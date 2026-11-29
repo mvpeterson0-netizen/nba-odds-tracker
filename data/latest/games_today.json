@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T23:00:21+00:00",
+  "fetched_at": "2026-11-29T23:15:19+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-11-29",
@@ -8,11 +8,11 @@
       "game_id": "401910054",
       "start_utc": "2026-11-29T20:30Z",
       "short_name": "MIA @ CLE",
-      "state": "in",
-      "status": "37.2 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "37.2",
+      "clock": "0.0",
       "venue": "Rocket Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -22,10 +22,10 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 118,
-        "winner": null,
-        "record": "9-10",
-        "home_record": "7-3",
+        "score": 119,
+        "winner": false,
+        "record": "9-11",
+        "home_record": "7-4",
         "away_record": "2-7",
         "leaders": {
           "points": {
@@ -50,15 +50,15 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 121,
-        "winner": null,
-        "record": "11-7",
+        "score": 124,
+        "winner": true,
+        "record": "12-7",
         "home_record": "6-3",
-        "away_record": "5-4",
+        "away_record": "6-4",
         "leaders": {
           "points": {
             "player": "Giannis Antetokounmpo",
-            "value": "35"
+            "value": "36"
           },
           "rebounds": {
             "player": "Giannis Antetokounmpo",
@@ -70,7 +70,7 @@
           },
           "rating": {
             "player": "Giannis Antetokounmpo",
-            "value": "35 PTS, 9 REB"
+            "value": "36 PTS, 9 REB"
           }
         }
       },
@@ -81,10 +81,10 @@
       "start_utc": "2026-11-29T21:00Z",
       "short_name": "LAL @ MEM",
       "state": "in",
-      "status": "10:10 - 4th",
+      "status": "4:04 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "10:10",
+      "clock": "4:04",
       "venue": "FedExForum",
       "neutral_site": false,
       "broadcasts": [
@@ -96,7 +96,7 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 71,
+        "score": 90,
         "winner": null,
         "record": "15-5",
         "home_record": "5-4",
@@ -104,19 +104,19 @@
         "leaders": {
           "points": {
             "player": "Cedric Coward",
-            "value": "12"
+            "value": "16"
           },
           "rebounds": {
             "player": "Cedric Coward",
-            "value": "12"
+            "value": "13"
           },
           "assists": {
-            "player": "Ty Jerome",
-            "value": "4"
+            "player": "Cam Spencer",
+            "value": "6"
           },
           "rating": {
             "player": "Cedric Coward",
-            "value": "12 PTS, 12 REB"
+            "value": "16 PTS, 13 REB"
           }
         }
       },
@@ -124,7 +124,7 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 79,
+        "score": 91,
         "winner": null,
         "record": "15-4",
         "home_record": "8-2",
@@ -132,19 +132,19 @@
         "leaders": {
           "points": {
             "player": "Luka Doncic",
-            "value": "28"
+            "value": "31"
           },
           "rebounds": {
             "player": "Walker Kessler",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Austin Reaves",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Luka Doncic",
-            "value": "28 PTS, 7 REB"
+            "value": "31 PTS, 7 REB"
           }
         }
       },
@@ -155,10 +155,10 @@
       "start_utc": "2026-11-29T21:00Z",
       "short_name": "BOS @ SA",
       "state": "in",
-      "status": "11:17 - 4th",
+      "status": "5:43 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "11:17",
+      "clock": "5:43",
       "venue": "Frost Bank Center",
       "neutral_site": false,
       "broadcasts": [
@@ -169,7 +169,7 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 96,
+        "score": 113,
         "winner": null,
         "record": "16-4",
         "home_record": "8-3",
@@ -177,19 +177,19 @@
         "leaders": {
           "points": {
             "player": "Victor Wembanyama",
-            "value": "30"
+            "value": "40"
           },
           "rebounds": {
             "player": "Victor Wembanyama",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Stephon Castle",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Victor Wembanyama",
-            "value": "30 PTS, 9 REB, 6 BLK"
+            "value": "40 PTS, 10 REB, 7 BLK"
           }
         }
       },
@@ -197,7 +197,7 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 88,
+        "score": 92,
         "winner": null,
         "record": "12-7",
         "home_record": "6-2",
@@ -213,7 +213,7 @@
           },
           "assists": {
             "player": "Payton Pritchard",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Jayson Tatum",
@@ -228,10 +228,10 @@
       "start_utc": "2026-11-29T22:00Z",
       "short_name": "PHX @ UTAH",
       "state": "in",
-      "status": "2:35 - 2nd",
+      "status": "Halftime",
       "completed": false,
       "period": 2,
-      "clock": "2:35",
+      "clock": "0.0",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -244,7 +244,7 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 51,
+        "score": 53,
         "winner": null,
         "record": "3-17",
         "home_record": "1-10",
@@ -256,7 +256,7 @@
           },
           "rebounds": {
             "player": "Jusuf Nurkic",
-            "value": "3"
+            "value": "6"
           },
           "assists": {
             "player": "Jusuf Nurkic",
@@ -264,7 +264,7 @@
           },
           "rating": {
             "player": "Jusuf Nurkic",
-            "value": "8 AST"
+            "value": "6 REB, 8 AST"
           }
         }
       },
@@ -272,7 +272,7 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 48,
+        "score": 52,
         "winner": null,
         "record": "9-9",
         "home_record": "5-5",
@@ -292,7 +292,7 @@
           },
           "rating": {
             "player": "Oso Ighodaro",
-            "value": "4 PTS"
+            "value": "6 PTS"
           }
         }
       },
@@ -302,11 +302,11 @@
       "game_id": "401910055",
       "start_utc": "2026-11-29T23:00Z",
       "short_name": "ORL @ DET",
-      "state": "pre",
-      "status": "11/29 - 6:00 PM EST",
+      "state": "in",
+      "status": "9:31 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:31",
       "venue": "Little Caesars Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -314,27 +314,23 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 0,
+        "score": 4,
         "winner": null,
         "record": "12-6",
         "home_record": "4-3",
         "away_record": "8-3",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
+            "player": "Kevin Huerter",
+            "value": "2"
+          },
+          "rebounds": {
             "player": "Daniss Jenkins",
-            "value": "14.1"
-          },
-          "reboundsPerGame": {
-            "player": "Ausar Thompson",
-            "value": "8.5"
-          },
-          "assistsPerGame": {
-            "player": "Ausar Thompson",
-            "value": "5.4"
+            "value": "1"
           },
           "rating": {
-            "player": "Ausar Thompson",
-            "value": "10.8 PPG, 8.5 RPG, 5.4 APG, 1.5 SPG, 1.0 BPG"
+            "player": "Kevin Huerter",
+            "value": "2 PTS"
           }
         }
       },
@@ -342,46 +338,41 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 0,
+        "score": 7,
         "winner": null,
         "record": "8-10",
         "home_record": "1-6",
         "away_record": "7-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Franz Wagner",
-            "value": "24.2"
+          "points": {
+            "player": "Desmond Bane",
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Wendell Carter Jr.",
-            "value": "8.7"
+          "rebounds": {
+            "player": "Goga Bitadze",
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Franz Wagner",
-            "value": "8.0"
+            "value": "1"
           },
           "rating": {
-            "player": "Franz Wagner",
-            "value": "24.2 PPG, 6.8 RPG, 8.0 APG, 1.1 SPG, 0.3 BPG"
+            "player": "Goga Bitadze",
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "DET -3.5",
-        "spread": -3.5,
-        "over_under": 206.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910056",
       "start_utc": "2026-11-29T23:00Z",
       "short_name": "ATL @ NY",
-      "state": "pre",
-      "status": "11/29 - 6:00 PM EST",
+      "state": "in",
+      "status": "10:38 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "10:38",
       "venue": "Madison Square Garden",
       "neutral_site": false,
       "broadcasts": null,
@@ -394,69 +385,43 @@
         "record": "12-7",
         "home_record": "7-4",
         "away_record": "5-3",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jalen Brunson",
-            "value": "26.2"
-          },
-          "reboundsPerGame": {
-            "player": "Karl-Anthony Towns",
-            "value": "13.4"
-          },
-          "assistsPerGame": {
-            "player": "Jalen Brunson",
-            "value": "6.0"
-          },
-          "rating": {
-            "player": "Karl-Anthony Towns",
-            "value": "21.1 PPG, 13.4 RPG, 4.2 APG, 0.9 SPG, 0.8 BPG"
-          }
-        }
+        "leaders": null
       },
       "away": {
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "12-6",
         "home_record": "5-3",
         "away_record": "7-3",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Nickeil Alexander-Walker",
-            "value": "21.2"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Jalen Johnson",
-            "value": "9.3"
+            "value": "2"
           },
-          "assistsPerGame": {
+          "rebounds": {
             "player": "Jalen Johnson",
-            "value": "6.7"
+            "value": "1"
           },
           "rating": {
             "player": "Jalen Johnson",
-            "value": "19.5 PPG, 9.3 RPG, 6.7 APG, 1.1 SPG, 0.6 BPG"
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "NY -5.5",
-        "spread": -5.5,
-        "over_under": 217.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910057",
       "start_utc": "2026-11-29T23:00Z",
       "short_name": "DEN @ TOR",
-      "state": "pre",
-      "status": "11/29 - 6:00 PM EST",
+      "state": "in",
+      "status": "9:53 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:53",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -470,21 +435,13 @@
         "home_record": "3-7",
         "away_record": "4-4",
         "leaders": {
-          "pointsPerGame": {
+          "rebounds": {
             "player": "Scottie Barnes",
-            "value": "25.5"
-          },
-          "reboundsPerGame": {
-            "player": "Jakob Poeltl",
-            "value": "7.1"
-          },
-          "assistsPerGame": {
-            "player": "Immanuel Quickley",
-            "value": "6.5"
+            "value": "2"
           },
           "rating": {
             "player": "Scottie Barnes",
-            "value": "25.5 PPG, 6.5 RPG, 5.0 APG, 1.7 SPG, 1.2 BPG"
+            "value": "2 REB"
           }
         }
       },
@@ -492,46 +449,37 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "11-6",
         "home_record": "4-4",
         "away_record": "6-2",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jamal Murray",
-            "value": "26.4"
+          "points": {
+            "player": "Aaron Gordon",
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Nikola Jokic",
-            "value": "10.8"
-          },
-          "assistsPerGame": {
-            "player": "Nikola Jokic",
-            "value": "9.3"
+          "rebounds": {
+            "player": "Aaron Gordon",
+            "value": "2"
           },
           "rating": {
-            "player": "Nikola Jokic",
-            "value": "24.2 PPG, 10.8 RPG, 9.3 APG, 1.5 SPG, 0.9 BPG"
+            "player": "Aaron Gordon",
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "DEN -2.5",
-        "spread": 2.5,
-        "over_under": 224.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910058",
       "start_utc": "2026-11-29T23:00Z",
       "short_name": "NO @ POR",
-      "state": "pre",
-      "status": "11/29 - 6:00 PM EST",
+      "state": "in",
+      "status": "9:25 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:25",
       "venue": "Moda Center",
       "neutral_site": false,
       "broadcasts": [
@@ -543,27 +491,27 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "13-6",
         "home_record": "5-2",
         "away_record": "8-4",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Deni Avdija",
-            "value": "24.9"
+            "value": "4"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Donovan Clingan",
-            "value": "11.2"
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Deni Avdija",
-            "value": "6.2"
+          "assists": {
+            "player": "Ja Morant",
+            "value": "3"
           },
           "rating": {
-            "player": "Deni Avdija",
-            "value": "24.9 PPG, 6.6 RPG, 6.2 APG, 1.1 SPG, 0.4 BPG"
+            "player": "Donovan Clingan",
+            "value": "2 PTS"
           }
         }
       },
@@ -571,36 +519,31 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "6-14",
         "home_record": "4-8",
         "away_record": "2-6",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Trey Murphy III",
-            "value": "15.9"
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Derik Queen",
-            "value": "7.1"
+          "rebounds": {
+            "player": "Yves Missi",
+            "value": "1"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jeremiah Fears",
-            "value": "5.6"
+            "value": "1"
           },
           "rating": {
-            "player": "Jeremiah Fears",
-            "value": "15.9 PPG, 4.8 RPG, 5.6 APG, 1.2 SPG, 0.4 BPG"
+            "player": "Trey Murphy III",
+            "value": "5 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "POR -12.5",
-        "spread": -12.5,
-        "over_under": 228.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910059",
@@ -674,8 +617,8 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "GS -3.5",
-        "spread": -3.5,
+        "details": "GS -2.5",
+        "spread": -2.5,
         "over_under": 215.5
       }
     },
