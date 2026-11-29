@@ -1,10 +1,94 @@
 {
-  "fetched_at": "2026-11-29T03:30:28+00:00",
+  "fetched_at": "2026-11-29T03:45:29+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-11-28",
   "division_i_games": 76,
   "rows": [
+    {
+      "game_id": "401920536",
+      "start_utc": "2026-11-29T03:30Z",
+      "short_name": "LOU VS CREI",
+      "state": "in",
+      "status": "15:10 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "15:10",
+      "venue": "Michelob ULTRA Arena",
+      "neutral_site": true,
+      "broadcasts": [
+        "ESPN"
+      ],
+      "home": {
+        "team_id": "156",
+        "abbr": "CREI",
+        "name": "Creighton Bluejays",
+        "score": 8,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "3-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "BJ Davis",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Fredrick King",
+            "value": "1"
+          },
+          "assists": {
+            "player": "BJ Davis",
+            "value": "1"
+          },
+          "rating": {
+            "player": "BJ Davis",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Creighton",
+        "nick": "Bluejays"
+      },
+      "away": {
+        "team_id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "score": 14,
+        "winner": null,
+        "record": "6-1",
+        "home_record": "3-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Jackson Shelstad",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Alvaro Folgueiras",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Alvaro Folgueiras",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Jackson Shelstad",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": 25,
+        "loc": "Louisville",
+        "nick": "Cardinals"
+      },
+      "espn_line": null,
+      "date": "2026-11-28",
+      "p4": true
+    },
     {
       "game_id": "401918961",
       "start_utc": "2026-11-28T17:00Z",
@@ -422,87 +506,6 @@
         "nick": "Golden Bears"
       },
       "espn_line": null,
-      "date": "2026-11-28",
-      "p4": true
-    },
-    {
-      "game_id": "401920536",
-      "start_utc": "2026-11-29T03:30Z",
-      "short_name": "LOU VS CREI",
-      "state": "pre",
-      "status": "11/28 - 10:30 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Michelob ULTRA Arena",
-      "neutral_site": true,
-      "broadcasts": [
-        "ESPN"
-      ],
-      "home": {
-        "team_id": "156",
-        "abbr": "CREI",
-        "name": "Creighton Bluejays",
-        "score": 0,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "3-0",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Wes Enis",
-            "value": "19.4"
-          },
-          "reboundsPerGame": {
-            "player": "BJ Davis",
-            "value": "4.9"
-          },
-          "assistsPerGame": {
-            "player": "Katrelle Harmon",
-            "value": "4.8"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": null,
-        "loc": "Creighton",
-        "nick": "Bluejays"
-      },
-      "away": {
-        "team_id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": 0,
-        "winner": null,
-        "record": "6-1",
-        "home_record": "3-0",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Seth Trimble",
-            "value": "19.0"
-          },
-          "reboundsPerGame": {
-            "player": "Flory Bidunga",
-            "value": "8.9"
-          },
-          "assistsPerGame": {
-            "player": "Seth Trimble",
-            "value": "3.8"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": 25,
-        "loc": "Louisville",
-        "nick": "Cardinals"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "LOU -6.5",
-        "spread": 6.5,
-        "over_under": 158.5
-      },
       "date": "2026-11-28",
       "p4": true
     }
