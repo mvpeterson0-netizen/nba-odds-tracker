@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-11-28T13:24:51+00:00",
+  "finished_at": "2026-11-29T01:45:29+00:00",
   "game_date": "2026-11-28",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,14 +12,14 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 2,
+    "player_rows": 49,
     "unparsed": [],
-    "queued": 0,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
@@ -28,14 +28,24 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 1920
+      "ODDS_API_KEY_20K": 1826
     },
     "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
     "due": 0,
     "pregame_pulled": false,
-    "links_backfill": [],
+    "links_backfill": [
+      "Miami Heat @ Cleveland Cavaliers: 96 links",
+      "Boston Celtics @ San Antonio Spurs: 88 links",
+      "Los Angeles Lakers @ Memphis Grizzlies: 80 links",
+      "Phoenix Suns @ Utah Jazz: 0 links",
+      "Atlanta Hawks @ New York Knicks: 0 links",
+      "Denver Nuggets @ Toronto Raptors: 0 links",
+      "Orlando Magic @ Detroit Pistons: 0 links",
+      "New Orleans Pelicans @ Portland Trail Blazers: 0 links",
+      "Los Angeles Clippers @ Golden State Warriors: 0 links"
+    ],
     "status": "ok"
   }
 }
