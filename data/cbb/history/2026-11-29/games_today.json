@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T22:45:42+00:00",
+  "fetched_at": "2026-11-29T23:00:30+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-11-29",
@@ -9,11 +9,11 @@
       "game_id": "401922232",
       "start_utc": "2026-11-29T21:00Z",
       "short_name": "QUC @ HOU",
-      "state": "in",
-      "status": "5:29 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "5:29",
+      "clock": "0:00",
       "venue": "Fertitta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,10 +23,10 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 86,
-        "winner": null,
-        "record": "7-0",
-        "home_record": "3-0",
+        "score": 95,
+        "winner": true,
+        "record": "8-0",
+        "home_record": "4-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -56,11 +56,11 @@
         "team_id": "2511",
         "abbr": "QUC",
         "name": "Queens University Royals",
-        "score": 52,
-        "winner": null,
-        "record": "3-4",
+        "score": 60,
+        "winner": false,
+        "record": "3-5",
         "home_record": "1-0",
-        "away_record": "1-4",
+        "away_record": "1-5",
         "leaders": {
           "points": {
             "player": "Caleb Jones",
@@ -68,7 +68,7 @@
           },
           "rebounds": {
             "player": "Nasir Mann",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Caleb Jones",
@@ -90,98 +90,14 @@
       "p4": true
     },
     {
-      "game_id": "401917552",
-      "start_utc": "2026-11-29T21:00Z",
-      "short_name": "PORT @ STAN",
-      "state": "in",
-      "status": "5:34 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "5:34",
-      "venue": "Maples Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home": {
-        "team_id": "24",
-        "abbr": "STAN",
-        "name": "Stanford Cardinal",
-        "score": 72,
-        "winner": null,
-        "record": "5-3",
-        "home_record": "5-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Julius Price",
-            "value": "22"
-          },
-          "rebounds": {
-            "player": "Nick Townsend",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Nick Townsend",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Julius Price",
-            "value": "22 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Stanford",
-        "nick": "Cardinal"
-      },
-      "away": {
-        "team_id": "2501",
-        "abbr": "PORT",
-        "name": "Portland Pilots",
-        "score": 51,
-        "winner": null,
-        "record": "4-4",
-        "home_record": "1-1",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Jaxon Olvera",
-            "value": "14"
-          },
-          "rebounds": {
-            "player": "Timo George",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Riley Parker",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Jaxon Olvera",
-            "value": "14 PTS"
-          }
-        },
-        "conf_id": "29",
-        "conf": null,
-        "rank": null,
-        "loc": "Portland",
-        "nick": "Pilots"
-      },
-      "espn_line": null,
-      "date": "2026-11-29",
-      "p4": true
-    },
-    {
       "game_id": "401916320",
       "start_utc": "2026-11-29T22:30Z",
       "short_name": "LIP @ OSU",
       "state": "in",
-      "status": "12:11 - 1st",
+      "status": "6:41 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "12:11",
+      "clock": "6:41",
       "venue": "Schottenstein Center",
       "neutral_site": false,
       "broadcasts": [
@@ -191,27 +107,27 @@
         "team_id": "194",
         "abbr": "OSU",
         "name": "Ohio State Buckeyes",
-        "score": 20,
+        "score": 32,
         "winner": null,
         "record": "4-3",
         "home_record": "4-1",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "John Mobley Jr.",
-            "value": "5"
+            "player": "Amare Bynum",
+            "value": "10"
           },
           "rebounds": {
-            "player": "John Mobley Jr.",
-            "value": "1"
+            "player": "Andrija Jelavic",
+            "value": "5"
           },
           "assists": {
             "player": "Justin Pippen",
-            "value": "2"
+            "value": "4"
           },
           "rating": {
             "player": "John Mobley Jr.",
-            "value": "5 PTS"
+            "value": "8 PTS"
           }
         },
         "conf_id": "7",
@@ -236,7 +152,7 @@
           },
           "rebounds": {
             "player": "Hugo Tidare",
-            "value": "1"
+            "value": "2"
           },
           "assists": {
             "player": "Mateo Esmeraldo",
@@ -426,6 +342,90 @@
       "p4": true
     },
     {
+      "game_id": "401917552",
+      "start_utc": "2026-11-29T21:00Z",
+      "short_name": "PORT @ STAN",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Maples Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACCNX"
+      ],
+      "home": {
+        "team_id": "24",
+        "abbr": "STAN",
+        "name": "Stanford Cardinal",
+        "score": 81,
+        "winner": true,
+        "record": "6-3",
+        "home_record": "6-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Julius Price",
+            "value": "22"
+          },
+          "rebounds": {
+            "player": "Nick Townsend",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Julius Price",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Julius Price",
+            "value": "22 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Stanford",
+        "nick": "Cardinal"
+      },
+      "away": {
+        "team_id": "2501",
+        "abbr": "PORT",
+        "name": "Portland Pilots",
+        "score": 60,
+        "winner": false,
+        "record": "4-5",
+        "home_record": "1-1",
+        "away_record": "2-1",
+        "leaders": {
+          "points": {
+            "player": "Jaxon Olvera",
+            "value": "16"
+          },
+          "rebounds": {
+            "player": "Timo George",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Riley Parker",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Jaxon Olvera",
+            "value": "16 PTS"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "Portland",
+        "nick": "Pilots"
+      },
+      "espn_line": null,
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
       "game_id": "401925898",
       "start_utc": "2026-11-30T00:30Z",
       "short_name": "NORF @ WASH",
@@ -498,7 +498,7 @@
         "nick": "Spartans"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "WASH -21.5",
         "spread": -21.5,
         "over_under": 143.5
