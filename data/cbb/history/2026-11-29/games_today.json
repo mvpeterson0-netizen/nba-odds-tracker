@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T22:30:35+00:00",
+  "fetched_at": "2026-11-29T22:45:42+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-11-29",
@@ -10,10 +10,10 @@
       "start_utc": "2026-11-29T21:00Z",
       "short_name": "QUC @ HOU",
       "state": "in",
-      "status": "11:12 - 2nd",
+      "status": "5:29 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "11:12",
+      "clock": "5:29",
       "venue": "Fertitta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 71,
+        "score": 86,
         "winner": null,
         "record": "7-0",
         "home_record": "3-0",
@@ -31,19 +31,19 @@
         "leaders": {
           "points": {
             "player": "Mercy Miller",
-            "value": "17"
+            "value": "21"
           },
           "rebounds": {
             "player": "Mercy Miller",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Dedan Thomas Jr.",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
-            "player": "Delrecco Gillespie",
-            "value": "15 PTS, 8 REB"
+            "player": "Mercy Miller",
+            "value": "21 PTS, 10 REB"
           }
         },
         "conf_id": "8",
@@ -56,7 +56,7 @@
         "team_id": "2511",
         "abbr": "QUC",
         "name": "Queens University Royals",
-        "score": 43,
+        "score": 52,
         "winner": null,
         "record": "3-4",
         "home_record": "1-0",
@@ -64,7 +64,7 @@
         "leaders": {
           "points": {
             "player": "Caleb Jones",
-            "value": "13"
+            "value": "17"
           },
           "rebounds": {
             "player": "Nasir Mann",
@@ -76,7 +76,7 @@
           },
           "rating": {
             "player": "Caleb Jones",
-            "value": "13 PTS"
+            "value": "17 PTS"
           }
         },
         "conf_id": "46",
@@ -94,10 +94,10 @@
       "start_utc": "2026-11-29T21:00Z",
       "short_name": "PORT @ STAN",
       "state": "in",
-      "status": "11:22 - 2nd",
+      "status": "5:34 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "11:22",
+      "clock": "5:34",
       "venue": "Maples Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "24",
         "abbr": "STAN",
         "name": "Stanford Cardinal",
-        "score": 66,
+        "score": 72,
         "winner": null,
         "record": "5-3",
         "home_record": "5-0",
@@ -140,7 +140,7 @@
         "team_id": "2501",
         "abbr": "PORT",
         "name": "Portland Pilots",
-        "score": 45,
+        "score": 51,
         "winner": null,
         "record": "4-4",
         "home_record": "1-1",
@@ -148,11 +148,11 @@
         "leaders": {
           "points": {
             "player": "Jaxon Olvera",
-            "value": "12"
+            "value": "14"
           },
           "rebounds": {
-            "player": "Jaxon Olvera",
-            "value": "4"
+            "player": "Timo George",
+            "value": "6"
           },
           "assists": {
             "player": "Riley Parker",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Jaxon Olvera",
-            "value": "12 PTS"
+            "value": "14 PTS"
           }
         },
         "conf_id": "29",
@@ -168,6 +168,90 @@
         "rank": null,
         "loc": "Portland",
         "nick": "Pilots"
+      },
+      "espn_line": null,
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
+      "game_id": "401916320",
+      "start_utc": "2026-11-29T22:30Z",
+      "short_name": "LIP @ OSU",
+      "state": "in",
+      "status": "12:11 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "12:11",
+      "venue": "Schottenstein Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "194",
+        "abbr": "OSU",
+        "name": "Ohio State Buckeyes",
+        "score": 20,
+        "winner": null,
+        "record": "4-3",
+        "home_record": "4-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "John Mobley Jr.",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "John Mobley Jr.",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Justin Pippen",
+            "value": "2"
+          },
+          "rating": {
+            "player": "John Mobley Jr.",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Ohio State",
+        "nick": "Buckeyes"
+      },
+      "away": {
+        "team_id": "288",
+        "abbr": "LIP",
+        "name": "Lipscomb Bisons",
+        "score": 23,
+        "winner": null,
+        "record": "4-5",
+        "home_record": "3-0",
+        "away_record": "1-5",
+        "leaders": {
+          "points": {
+            "player": "Hugo Tidare",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Hugo Tidare",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Mateo Esmeraldo",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Hugo Tidare",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "46",
+        "conf": null,
+        "rank": null,
+        "loc": "Lipscomb",
+        "nick": "Bisons"
       },
       "espn_line": null,
       "date": "2026-11-29",
@@ -338,87 +422,6 @@
         "nick": "Tigers"
       },
       "espn_line": null,
-      "date": "2026-11-29",
-      "p4": true
-    },
-    {
-      "game_id": "401916320",
-      "start_utc": "2026-11-29T22:30Z",
-      "short_name": "LIP @ OSU",
-      "state": "pre",
-      "status": "11/29 - 5:30 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Schottenstein Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "194",
-        "abbr": "OSU",
-        "name": "Ohio State Buckeyes",
-        "score": 0,
-        "winner": null,
-        "record": "4-3",
-        "home_record": "4-1",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "John Mobley Jr.",
-            "value": "17.1"
-          },
-          "reboundsPerGame": {
-            "player": "Andrija Jelavic",
-            "value": "6.3"
-          },
-          "assistsPerGame": {
-            "player": "John Mobley Jr.",
-            "value": "4.1"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Ohio State",
-        "nick": "Buckeyes"
-      },
-      "away": {
-        "team_id": "288",
-        "abbr": "LIP",
-        "name": "Lipscomb Bisons",
-        "score": 0,
-        "winner": null,
-        "record": "4-5",
-        "home_record": "3-0",
-        "away_record": "1-5",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Takai Simpkins",
-            "value": "17.4"
-          },
-          "reboundsPerGame": {
-            "player": "Takai Simpkins",
-            "value": "4.0"
-          },
-          "assistsPerGame": {
-            "player": "Mateo Esmeraldo",
-            "value": "4.9"
-          }
-        },
-        "conf_id": "46",
-        "conf": null,
-        "rank": null,
-        "loc": "Lipscomb",
-        "nick": "Bisons"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "OSU -25.5",
-        "spread": -25.5,
-        "over_under": 162.5
-      },
       "date": "2026-11-29",
       "p4": true
     },
