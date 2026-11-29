@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T03:15:29+00:00",
+  "fetched_at": "2026-11-29T03:30:18+00:00",
   "source": "espn",
   "count": 5,
   "game_date": "2026-11-28",
@@ -153,11 +153,11 @@
       "game_id": "401910048",
       "start_utc": "2026-11-29T01:00Z",
       "short_name": "IND @ CHI",
-      "state": "in",
-      "status": "1:55 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:55",
+      "clock": "0.0",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": [
@@ -167,27 +167,27 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 104,
-        "winner": null,
-        "record": "6-12",
-        "home_record": "2-6",
+        "score": 108,
+        "winner": true,
+        "record": "7-12",
+        "home_record": "3-6",
         "away_record": "4-6",
         "leaders": {
           "points": {
             "player": "Matas Buzelis",
-            "value": "20"
+            "value": "22"
           },
           "rebounds": {
             "player": "Jalen Smith",
             "value": "12"
           },
           "assists": {
-            "player": "Tre Jones",
+            "player": "Buddy Hield",
             "value": "8"
           },
           "rating": {
             "player": "Buddy Hield",
-            "value": "17 PTS, 8 AST"
+            "value": "19 PTS, 6 REB, 8 AST"
           }
         }
       },
@@ -195,14 +195,14 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 104,
-        "winner": null,
-        "record": "6-13",
-        "home_record": "3-6",
-        "away_record": "3-6",
+        "score": 107,
+        "winner": false,
+        "record": "6-14",
+        "home_record": "3-7",
+        "away_record": "3-7",
         "leaders": {
           "points": {
-            "player": "Kelly Oubre Jr.",
+            "player": "Aaron Nesmith",
             "value": "19"
           },
           "rebounds": {
@@ -211,7 +211,7 @@
           },
           "assists": {
             "player": "Andrew Nembhard",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Ivica Zubac",
@@ -225,11 +225,11 @@
       "game_id": "401910049",
       "start_utc": "2026-11-29T01:00Z",
       "short_name": "OKC @ MIL",
-      "state": "in",
-      "status": "33.1 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "33.1",
+      "clock": "0.0",
       "venue": "Fiserv Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -241,19 +241,19 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 115,
-        "winner": null,
-        "record": "2-18",
-        "home_record": "1-9",
+        "score": 119,
+        "winner": true,
+        "record": "3-18",
+        "home_record": "2-9",
         "away_record": "1-9",
         "leaders": {
           "points": {
             "player": "Kel'el Ware",
-            "value": "28"
+            "value": "30"
           },
           "rebounds": {
             "player": "Kel'el Ware",
-            "value": "12"
+            "value": "13"
           },
           "assists": {
             "player": "Ousmane Dieng",
@@ -261,7 +261,7 @@
           },
           "rating": {
             "player": "Kel'el Ware",
-            "value": "28 PTS, 12 REB"
+            "value": "30 PTS, 13 REB"
           }
         }
       },
@@ -269,15 +269,15 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 108,
-        "winner": null,
-        "record": "10-9",
+        "score": 111,
+        "winner": false,
+        "record": "10-10",
         "home_record": "6-2",
-        "away_record": "4-7",
+        "away_record": "4-8",
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "34"
+            "value": "31"
           },
           "rebounds": {
             "player": "Isaiah Hartenstein",
@@ -289,7 +289,7 @@
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "34 PTS, 8 AST"
+            "value": "31 PTS, 8 AST"
           }
         }
       },
@@ -300,10 +300,10 @@
       "start_utc": "2026-11-29T01:30Z",
       "short_name": "PHI @ HOU",
       "state": "in",
-      "status": "7.0 - 3rd",
+      "status": "6:39 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "7.0",
+      "period": 4,
+      "clock": "6:39",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": [
@@ -313,27 +313,27 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 93,
+        "score": 113,
         "winner": null,
         "record": "14-5",
         "home_record": "9-1",
         "away_record": "5-4",
         "leaders": {
           "points": {
-            "player": "Kevin Durant",
-            "value": "16"
+            "player": "Alperen Sengun",
+            "value": "21"
           },
           "rebounds": {
             "player": "Alperen Sengun",
             "value": "7"
           },
           "assists": {
-            "player": "Marcus Smart",
+            "player": "Amen Thompson",
             "value": "5"
           },
           "rating": {
-            "player": "Tari Eason",
-            "value": "15 PTS"
+            "player": "Alperen Sengun",
+            "value": "21 PTS, 7 REB"
           }
         }
       },
@@ -341,7 +341,7 @@
         "team_id": "20",
         "abbr": "PHI",
         "name": "Philadelphia 76ers",
-        "score": 75,
+        "score": 83,
         "winner": null,
         "record": "16-4",
         "home_record": "8-3",
@@ -353,15 +353,15 @@
           },
           "rebounds": {
             "player": "Adem Bona",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Tyrese Maxey",
             "value": "7"
           },
           "rating": {
-            "player": "Tyrese Maxey",
-            "value": "17 PTS, 7 AST"
+            "player": "Kentavious Caldwell-Pope",
+            "value": "14 PTS"
           }
         }
       },
