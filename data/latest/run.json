@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-11-29T21:45:25+00:00",
+  "finished_at": "2026-11-29T22:00:32+00:00",
   "game_date": "2026-11-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,13 +28,42 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 1707
+      "ODDS_API_KEY_20K": 1691
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Atlanta Hawks @ New York Knicks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 170,
+        "markets": 4
+      },
+      {
+        "matchup": "Denver Nuggets @ Toronto Raptors",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 164,
+        "markets": 4
+      },
+      {
+        "matchup": "Orlando Magic @ Detroit Pistons",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 170,
+        "markets": 4
+      },
+      {
+        "matchup": "New Orleans Pelicans @ Portland Trail Blazers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 180,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 4,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
