@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-11-29T13:00:29+00:00",
+  "finished_at": "2026-11-29T21:12:06+00:00",
   "game_date": "2026-11-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -29,19 +29,35 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 1778
+      "ODDS_API_KEY_20K": 1709
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Lipscomb Bisons @ Ohio State Buckeyes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Norfolk St Spartans @ Washington Huskies",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 45,
-    "p4_events": 6,
+    "events": 39,
+    "p4_events": 3,
     "unmatched": [],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   }

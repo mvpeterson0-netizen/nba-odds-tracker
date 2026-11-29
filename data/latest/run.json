@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-11-29T13:00:28+00:00",
+  "finished_at": "2026-11-29T21:12:05+00:00",
   "game_date": "2026-11-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -28,75 +28,12 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 1781
+      "ODDS_API_KEY_20K": 1711
     },
     "pulled": [
       {
-        "matchup": "Miami Heat @ Cleveland Cavaliers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 202,
-        "markets": 4
-      },
-      {
-        "matchup": "Boston Celtics @ San Antonio Spurs",
-        "type": "morning",
-        "status": "ok",
-        "rows": 184,
-        "markets": 4
-      },
-      {
-        "matchup": "Los Angeles Lakers @ Memphis Grizzlies",
-        "type": "morning",
-        "status": "ok",
-        "rows": 180,
-        "markets": 4
-      },
-      {
         "matchup": "Phoenix Suns @ Utah Jazz",
-        "type": "morning",
-        "status": "ok",
-        "rows": 182,
-        "markets": 4
-      },
-      {
-        "matchup": "Atlanta Hawks @ New York Knicks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 172,
-        "markets": 4
-      },
-      {
-        "matchup": "Denver Nuggets @ Toronto Raptors",
-        "type": "morning",
-        "status": "ok",
-        "rows": 158,
-        "markets": 4
-      },
-      {
-        "matchup": "Orlando Magic @ Detroit Pistons",
-        "type": "morning",
-        "status": "ok",
-        "rows": 148,
-        "markets": 4
-      },
-      {
-        "matchup": "New Orleans Pelicans @ Portland Trail Blazers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 176,
-        "markets": 4
-      },
-      {
-        "matchup": "Los Angeles Clippers @ Golden State Warriors",
-        "type": "morning",
-        "status": "ok",
-        "rows": 176,
-        "markets": 4
-      },
-      {
-        "matchup": "Minnesota Timberwolves @ Sacramento Kings",
-        "type": "morning",
+        "type": "pregame",
         "status": "ok",
         "rows": 174,
         "markets": 4
@@ -104,8 +41,8 @@
     ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 10,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
