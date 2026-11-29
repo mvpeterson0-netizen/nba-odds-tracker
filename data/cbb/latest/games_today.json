@@ -1,512 +1,494 @@
 {
-  "fetched_at": "2026-11-29T04:45:26+00:00",
+  "fetched_at": "2026-11-29T05:00:29+00:00",
   "source": "espn",
   "count": 6,
-  "game_date": "2026-11-28",
-  "division_i_games": 76,
+  "game_date": "2026-11-29",
+  "division_i_games": 50,
   "rows": [
     {
-      "game_id": "401920536",
-      "start_utc": "2026-11-29T03:30Z",
-      "short_name": "LOU VS CREI",
-      "state": "in",
-      "status": "18:33 - 2nd",
+      "game_id": "401922254",
+      "start_utc": "2026-11-29T20:00Z",
+      "short_name": "UWF VS FSU",
+      "state": "pre",
+      "status": "11/29 - 3:00 PM EST",
       "completed": false,
-      "period": 2,
-      "clock": "18:33",
-      "venue": "Michelob ULTRA Arena",
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Pensacola Bay Center",
       "neutral_site": true,
       "broadcasts": [
-        "ESPN"
+        "ACCNX"
       ],
       "home": {
-        "team_id": "156",
-        "abbr": "CREI",
-        "name": "Creighton Bluejays",
-        "score": 33,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "3-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Hudson Greer",
-            "value": "11"
-          },
-          "rebounds": {
-            "player": "Hudson Greer",
-            "value": "3"
-          },
-          "assists": {
-            "player": "BJ Davis",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Hudson Greer",
-            "value": "11 PTS"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": null,
-        "loc": "Creighton",
-        "nick": "Bluejays"
-      },
-      "away": {
-        "team_id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": 54,
+        "team_id": "52",
+        "abbr": "FSU",
+        "name": "Florida State Seminoles",
+        "score": 0,
         "winner": null,
         "record": "6-1",
+        "home_record": "5-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Sebastian Rancik",
+            "value": "21.0"
+          },
+          "reboundsPerGame": {
+            "player": "Marcis Ponder",
+            "value": "9.0"
+          },
+          "assistsPerGame": {
+            "player": "Shon Abaev",
+            "value": "3.6"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Florida State",
+        "nick": "Seminoles"
+      },
+      "away": {
+        "team_id": "2697",
+        "abbr": "UWF",
+        "name": "West Florida Argonauts",
+        "score": 0,
+        "winner": null,
+        "record": "3-5",
         "home_record": "3-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Karter Knox",
-            "value": "14"
-          },
-          "rebounds": {
-            "player": "Flory Bidunga",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Jackson Shelstad",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Karter Knox",
-            "value": "14 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": 25,
-        "loc": "Louisville",
-        "nick": "Cardinals"
-      },
-      "espn_line": null,
-      "date": "2026-11-28",
-      "p4": true
-    },
-    {
-      "game_id": "401918961",
-      "start_utc": "2026-11-28T17:00Z",
-      "short_name": "ELON @ NCSU",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Lenovo Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home": {
-        "team_id": "152",
-        "abbr": "NCSU",
-        "name": "NC State Wolfpack",
-        "score": 96,
-        "winner": true,
-        "record": "7-1",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Paul McNeil Jr.",
-            "value": "31"
-          },
-          "rebounds": {
-            "player": "Kyle Evans",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Paul McNeil Jr.",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Paul McNeil Jr.",
-            "value": "31 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "NC State",
-        "nick": "Wolfpack"
-      },
-      "away": {
-        "team_id": "2210",
-        "abbr": "ELON",
-        "name": "Elon Phoenix",
-        "score": 72,
-        "winner": false,
-        "record": "3-5",
-        "home_record": "2-1",
-        "away_record": "1-4",
-        "leaders": {
-          "points": {
-            "player": "Randall Pettus II",
-            "value": "28"
-          },
-          "rebounds": {
-            "player": "Josh Dalton",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Raúl Villar",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Randall Pettus II",
-            "value": "28 PTS"
-          }
-        },
-        "conf_id": "10",
-        "conf": null,
-        "rank": null,
-        "loc": "Elon",
-        "nick": "Phoenix"
-      },
-      "espn_line": null,
-      "date": "2026-11-28",
-      "p4": true
-    },
-    {
-      "game_id": "401920310",
-      "start_utc": "2026-11-28T18:00Z",
-      "short_name": "ALCN @ GT",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "McCamish Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home": {
-        "team_id": "59",
-        "abbr": "GT",
-        "name": "Georgia Tech Yellow Jackets",
-        "score": 97,
-        "winner": true,
-        "record": "6-2",
-        "home_record": "6-2",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Kam Craft",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "Jackson Fields",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Kaiden Bailey",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Kam Craft",
-            "value": "21 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Georgia Tech",
-        "nick": "Yellow Jackets"
-      },
-      "away": {
-        "team_id": "2016",
-        "abbr": "ALCN",
-        "name": "Alcorn State Braves",
-        "score": 77,
-        "winner": false,
-        "record": "0-9",
-        "home_record": "0-1",
-        "away_record": "0-7",
-        "leaders": {
-          "points": {
-            "player": "Trey Thomas",
-            "value": "30"
-          },
-          "rebounds": {
-            "player": "Christian Richardson",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Calvin Sirmans III",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Trey Thomas",
-            "value": "30 PTS"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Alcorn State",
-        "nick": "Braves"
-      },
-      "espn_line": null,
-      "date": "2026-11-28",
-      "p4": true
-    },
-    {
-      "game_id": "401920728",
-      "start_utc": "2026-11-28T19:00Z",
-      "short_name": "PV @ IOWA",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Carver-Hawkeye Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "B1G+"
-      ],
-      "home": {
-        "team_id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
-        "score": 88,
-        "winner": true,
-        "record": "5-2",
-        "home_record": "4-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Cam Manyawu",
-            "value": "19"
-          },
-          "rebounds": {
-            "player": "Cooper Koch",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Isaia Howard",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Cam Manyawu",
-            "value": "19 PTS, 8 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Iowa",
-        "nick": "Hawkeyes"
-      },
-      "away": {
-        "team_id": "2504",
-        "abbr": "PV",
-        "name": "Prairie View A&M Panthers",
-        "score": 47,
-        "winner": false,
-        "record": "2-6",
-        "home_record": "2-0",
-        "away_record": "0-6",
-        "leaders": {
-          "points": {
-            "player": "Davian Williams",
-            "value": "11"
-          },
-          "rebounds": {
-            "player": "Elijah Mitchell",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Jaelyn Lee",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Davian Williams",
-            "value": "11 PTS"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Prairie View A&M",
-        "nick": "Panthers"
-      },
-      "espn_line": null,
-      "date": "2026-11-28",
-      "p4": true
-    },
-    {
-      "game_id": "401919851",
-      "start_utc": "2026-11-29T01:00Z",
-      "short_name": "STO @ ND",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Purcell Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home": {
-        "team_id": "87",
-        "abbr": "ND",
-        "name": "Notre Dame Fighting Irish",
-        "score": 70,
-        "winner": true,
-        "record": "8-1",
-        "home_record": "5-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Logan Duncomb",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Logan Duncomb",
-            "value": "8"
-          },
-          "assists": {
-            "player": "Braeden Smith",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Jonathan Sanderson",
-            "value": "15 PTS, 6 REB"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Notre Dame",
-        "nick": "Fighting Irish"
-      },
-      "away": {
-        "team_id": "284",
-        "abbr": "STO",
-        "name": "Stonehill Skyhawks",
-        "score": 51,
-        "winner": false,
-        "record": "3-5",
-        "home_record": "3-1",
         "away_record": "0-4",
         "leaders": {
-          "points": {
-            "player": "Eli Greenberg",
-            "value": "12"
+          "pointsPerGame": {
+            "player": "DJ Shine",
+            "value": "17.9"
           },
-          "rebounds": {
-            "player": "Jack Medalie",
-            "value": "7"
+          "reboundsPerGame": {
+            "player": "Isaiah Alexander",
+            "value": "4.5"
           },
-          "assists": {
-            "player": "Trenton Ruth",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Eli Greenberg",
-            "value": "12 PTS"
+          "assistsPerGame": {
+            "player": "DJ Shine",
+            "value": "2.9"
           }
         },
-        "conf_id": "19",
+        "conf_id": "46",
         "conf": null,
         "rank": null,
-        "loc": "Stonehill",
-        "nick": "Skyhawks"
+        "loc": "West Florida",
+        "nick": "Argonauts"
       },
-      "espn_line": null,
-      "date": "2026-11-28",
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "FSU -27.5",
+        "spread": -27.5,
+        "over_under": 154.5
+      },
+      "date": "2026-11-29",
       "p4": true
     },
     {
-      "game_id": "401916308",
-      "start_utc": "2026-11-29T01:00Z",
-      "short_name": "CAL VS MINN",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
+      "game_id": "401919043",
+      "start_utc": "2026-11-29T20:00Z",
+      "short_name": "TNST @ OKST",
+      "state": "pre",
+      "status": "11/29 - 3:00 PM EST",
+      "completed": false,
+      "period": 0,
       "clock": "0:00",
-      "venue": "Sanford Pentagon",
-      "neutral_site": true,
+      "venue": "Gallagher-Iba Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "197",
+        "abbr": "OKST",
+        "name": "Oklahoma State Cowboys",
+        "score": 0,
+        "winner": null,
+        "record": "5-2",
+        "home_record": "4-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jordan Burks",
+            "value": "11.7"
+          },
+          "reboundsPerGame": {
+            "player": "Kashie Natt",
+            "value": "5.9"
+          },
+          "assistsPerGame": {
+            "player": "Jacob Walker",
+            "value": "6.4"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Oklahoma State",
+        "nick": "Cowboys"
+      },
+      "away": {
+        "team_id": "2634",
+        "abbr": "TNST",
+        "name": "Tennessee State Tigers",
+        "score": 0,
+        "winner": null,
+        "record": "2-3",
+        "home_record": "2-0",
+        "away_record": "0-2",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Ty-Laur Johnson",
+            "value": "14.0"
+          },
+          "reboundsPerGame": {
+            "player": "Aaron Bradshaw",
+            "value": "7.4"
+          },
+          "assistsPerGame": {
+            "player": "Ty-Laur Johnson",
+            "value": "5.6"
+          }
+        },
+        "conf_id": "20",
+        "conf": null,
+        "rank": null,
+        "loc": "Tennessee State",
+        "nick": "Tigers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "OKST -24.5",
+        "spread": -24.5,
+        "over_under": 172.5
+      },
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
+      "game_id": "401922232",
+      "start_utc": "2026-11-29T21:00Z",
+      "short_name": "QUC @ HOU",
+      "state": "pre",
+      "status": "11/29 - 4:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Fertitta Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "248",
+        "abbr": "HOU",
+        "name": "Houston Cougars",
+        "score": 0,
+        "winner": null,
+        "record": "7-0",
+        "home_record": "3-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Dedan Thomas Jr.",
+            "value": "17.9"
+          },
+          "reboundsPerGame": {
+            "player": "Joseph Tugler",
+            "value": "7.1"
+          },
+          "assistsPerGame": {
+            "player": "Dedan Thomas Jr.",
+            "value": "5.7"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 1,
+        "loc": "Houston",
+        "nick": "Cougars"
+      },
+      "away": {
+        "team_id": "2511",
+        "abbr": "QUC",
+        "name": "Queens University Royals",
+        "score": 0,
+        "winner": null,
+        "record": "3-4",
+        "home_record": "1-0",
+        "away_record": "1-4",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Nasir Mann",
+            "value": "18.4"
+          },
+          "reboundsPerGame": {
+            "player": "Isaiah Henry",
+            "value": "5.6"
+          },
+          "assistsPerGame": {
+            "player": "Jordan Watford",
+            "value": "5.7"
+          }
+        },
+        "conf_id": "46",
+        "conf": null,
+        "rank": null,
+        "loc": "Queens University",
+        "nick": "Royals"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "HOU -36.5",
+        "spread": -36.5,
+        "over_under": 155.5
+      },
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
+      "game_id": "401917552",
+      "start_utc": "2026-11-29T21:00Z",
+      "short_name": "PORT @ STAN",
+      "state": "pre",
+      "status": "11/29 - 4:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Maples Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACCNX"
+      ],
+      "home": {
+        "team_id": "24",
+        "abbr": "STAN",
+        "name": "Stanford Cardinal",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "5-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Julius Price",
+            "value": "16.8"
+          },
+          "reboundsPerGame": {
+            "player": "Nick Townsend",
+            "value": "7.0"
+          },
+          "assistsPerGame": {
+            "player": "Nick Townsend",
+            "value": "4.6"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Stanford",
+        "nick": "Cardinal"
+      },
+      "away": {
+        "team_id": "2501",
+        "abbr": "PORT",
+        "name": "Portland Pilots",
+        "score": 0,
+        "winner": null,
+        "record": "4-4",
+        "home_record": "1-1",
+        "away_record": "2-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jaxon Olvera",
+            "value": "16.2"
+          },
+          "reboundsPerGame": {
+            "player": "Hunter Adam",
+            "value": "5.8"
+          },
+          "assistsPerGame": {
+            "player": "Kaia Isaac",
+            "value": "3.2"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "Portland",
+        "nick": "Pilots"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "STAN -17.5",
+        "spread": -17.5,
+        "over_under": 146.5
+      },
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
+      "game_id": "401916320",
+      "start_utc": "2026-11-29T22:30Z",
+      "short_name": "LIP @ OSU",
+      "state": "pre",
+      "status": "11/29 - 5:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Schottenstein Center",
+      "neutral_site": false,
       "broadcasts": [
         "BTN"
       ],
       "home": {
-        "team_id": "135",
-        "abbr": "MINN",
-        "name": "Minnesota Golden Gophers",
-        "score": 54,
-        "winner": false,
-        "record": "7-1",
-        "home_record": "4-0",
-        "away_record": "1-0",
+        "team_id": "194",
+        "abbr": "OSU",
+        "name": "Ohio State Buckeyes",
+        "score": 0,
+        "winner": null,
+        "record": "4-3",
+        "home_record": "4-1",
+        "away_record": "0-1",
         "leaders": {
-          "points": {
-            "player": "Kyan Evans",
-            "value": "15"
+          "pointsPerGame": {
+            "player": "John Mobley Jr.",
+            "value": "17.1"
           },
-          "rebounds": {
-            "player": "Jaylen Crocker-Johnson",
-            "value": "7"
+          "reboundsPerGame": {
+            "player": "Andrija Jelavic",
+            "value": "6.3"
           },
-          "assists": {
-            "player": "Isaac Asuma",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Kyan Evans",
-            "value": "15 PTS"
+          "assistsPerGame": {
+            "player": "John Mobley Jr.",
+            "value": "4.1"
           }
         },
         "conf_id": "7",
         "conf": "Big Ten",
         "rank": null,
-        "loc": "Minnesota",
-        "nick": "Golden Gophers"
+        "loc": "Ohio State",
+        "nick": "Buckeyes"
       },
       "away": {
-        "team_id": "25",
-        "abbr": "CAL",
-        "name": "California Golden Bears",
-        "score": 66,
-        "winner": true,
-        "record": "6-2",
-        "home_record": "5-1",
-        "away_record": "0-0",
+        "team_id": "288",
+        "abbr": "LIP",
+        "name": "Lipscomb Bisons",
+        "score": 0,
+        "winner": null,
+        "record": "4-5",
+        "home_record": "3-0",
+        "away_record": "1-5",
         "leaders": {
-          "points": {
-            "player": "Michael Cooper",
-            "value": "24"
+          "pointsPerGame": {
+            "player": "Takai Simpkins",
+            "value": "17.4"
           },
-          "rebounds": {
-            "player": "Michael Cooper",
-            "value": "6"
+          "reboundsPerGame": {
+            "player": "Takai Simpkins",
+            "value": "4.0"
           },
-          "assists": {
-            "player": "Jordan Ross",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Michael Cooper",
-            "value": "24 PTS, 6 REB"
+          "assistsPerGame": {
+            "player": "Mateo Esmeraldo",
+            "value": "4.9"
           }
         },
-        "conf_id": "2",
-        "conf": "ACC",
+        "conf_id": "46",
+        "conf": null,
         "rank": null,
-        "loc": "California",
-        "nick": "Golden Bears"
+        "loc": "Lipscomb",
+        "nick": "Bisons"
       },
-      "espn_line": null,
-      "date": "2026-11-28",
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "OSU -24.5",
+        "spread": -24.5,
+        "over_under": 162.5
+      },
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
+      "game_id": "401925898",
+      "start_utc": "2026-11-30T00:30Z",
+      "short_name": "NORF @ WASH",
+      "state": "pre",
+      "status": "11/29 - 7:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Alaska Airlines Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": 0,
+        "winner": null,
+        "record": "5-2",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "LeJuan Watts",
+            "value": "15.3"
+          },
+          "reboundsPerGame": {
+            "player": "Lathan Sommerville",
+            "value": "6.7"
+          },
+          "assistsPerGame": {
+            "player": "Ryan Beasley",
+            "value": "4.7"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Washington",
+        "nick": "Huskies"
+      },
+      "away": {
+        "team_id": "2450",
+        "abbr": "NORF",
+        "name": "Norfolk State Spartans",
+        "score": 0,
+        "winner": null,
+        "record": "2-6",
+        "home_record": "2-2",
+        "away_record": "0-4",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Bahsil Laster",
+            "value": "15.2"
+          },
+          "reboundsPerGame": {
+            "player": "J.C. Riley Jr.",
+            "value": "5.9"
+          },
+          "assistsPerGame": {
+            "player": "Jordan Skyers",
+            "value": "3.9"
+          }
+        },
+        "conf_id": "16",
+        "conf": null,
+        "rank": null,
+        "loc": "Norfolk State",
+        "nick": "Spartans"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "WASH -22.5",
+        "spread": -22.5,
+        "over_under": 144.5
+      },
+      "date": "2026-11-29",
       "p4": true
     }
   ]
