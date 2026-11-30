@@ -1,10 +1,94 @@
 {
-  "fetched_at": "2026-11-30T00:30:26+00:00",
+  "fetched_at": "2026-11-30T00:45:32+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-11-29",
   "division_i_games": 50,
   "rows": [
+    {
+      "game_id": "401925898",
+      "start_utc": "2026-11-30T00:30Z",
+      "short_name": "NORF @ WASH",
+      "state": "in",
+      "status": "13:47 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "13:47",
+      "venue": "Alaska Airlines Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": 7,
+        "winner": null,
+        "record": "5-2",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Ryan Beasley",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "LeJuan Watts",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Tayshawn Comer",
+            "value": "1"
+          },
+          "rating": {
+            "player": "LeJuan Watts",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Washington",
+        "nick": "Huskies"
+      },
+      "away": {
+        "team_id": "2450",
+        "abbr": "NORF",
+        "name": "Norfolk State Spartans",
+        "score": 5,
+        "winner": null,
+        "record": "2-6",
+        "home_record": "2-2",
+        "away_record": "0-4",
+        "leaders": {
+          "points": {
+            "player": "Dramane Camara",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Dramane Camara",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Justin Jones",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Dramane Camara",
+            "value": "3 PTS"
+          }
+        },
+        "conf_id": "16",
+        "conf": null,
+        "rank": null,
+        "loc": "Norfolk State",
+        "nick": "Spartans"
+      },
+      "espn_line": null,
+      "date": "2026-11-29",
+      "p4": true
+    },
     {
       "game_id": "401922232",
       "start_utc": "2026-11-29T21:00Z",
@@ -422,87 +506,6 @@
         "nick": "Bisons"
       },
       "espn_line": null,
-      "date": "2026-11-29",
-      "p4": true
-    },
-    {
-      "game_id": "401925898",
-      "start_utc": "2026-11-30T00:30Z",
-      "short_name": "NORF @ WASH",
-      "state": "pre",
-      "status": "11/29 - 7:30 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Alaska Airlines Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
-        "score": 0,
-        "winner": null,
-        "record": "5-2",
-        "home_record": "4-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "LeJuan Watts",
-            "value": "15.3"
-          },
-          "reboundsPerGame": {
-            "player": "Lathan Sommerville",
-            "value": "6.7"
-          },
-          "assistsPerGame": {
-            "player": "Ryan Beasley",
-            "value": "4.7"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Washington",
-        "nick": "Huskies"
-      },
-      "away": {
-        "team_id": "2450",
-        "abbr": "NORF",
-        "name": "Norfolk State Spartans",
-        "score": 0,
-        "winner": null,
-        "record": "2-6",
-        "home_record": "2-2",
-        "away_record": "0-4",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Bahsil Laster",
-            "value": "15.2"
-          },
-          "reboundsPerGame": {
-            "player": "J.C. Riley Jr.",
-            "value": "5.9"
-          },
-          "assistsPerGame": {
-            "player": "Jordan Skyers",
-            "value": "3.9"
-          }
-        },
-        "conf_id": "16",
-        "conf": null,
-        "rank": null,
-        "loc": "Norfolk State",
-        "nick": "Spartans"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "WASH -21.5",
-        "spread": -21.5,
-        "over_under": 143.5
-      },
       "date": "2026-11-29",
       "p4": true
     }
