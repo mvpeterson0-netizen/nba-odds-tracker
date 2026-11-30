@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T02:00:22+00:00",
+  "fetched_at": "2026-11-30T02:15:26+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-11-29",
@@ -587,10 +587,10 @@
       "start_utc": "2026-11-30T01:30Z",
       "short_name": "LAC @ GS",
       "state": "in",
-      "status": "1:18 - 1st",
+      "status": "6:31 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "1:18",
+      "period": 2,
+      "clock": "6:31",
       "venue": "Chase Center",
       "neutral_site": false,
       "broadcasts": [
@@ -600,7 +600,7 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 19,
+        "score": 36,
         "winner": null,
         "record": "10-9",
         "home_record": "8-1",
@@ -616,11 +616,11 @@
           },
           "assists": {
             "player": "Brandon Williams",
-            "value": "2"
+            "value": "4"
           },
           "rating": {
-            "player": "Yaxel Lendeborg",
-            "value": "10 PTS"
+            "player": "Brandon Williams",
+            "value": "7 PTS"
           }
         }
       },
@@ -628,27 +628,27 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 31,
+        "score": 49,
         "winner": null,
         "record": "4-14",
         "home_record": "4-5",
         "away_record": "0-9",
         "leaders": {
           "points": {
-            "player": "Derrick Jones Jr.",
-            "value": "9"
+            "player": "Rui Hachimura",
+            "value": "12"
           },
           "rebounds": {
             "player": "Rui Hachimura",
-            "value": "3"
+            "value": "5"
           },
           "assists": {
             "player": "Darius Garland",
             "value": "4"
           },
           "rating": {
-            "player": "Derrick Jones Jr.",
-            "value": "9 PTS"
+            "player": "Rui Hachimura",
+            "value": "12 PTS"
           }
         }
       },
@@ -658,11 +658,11 @@
       "game_id": "401910060",
       "start_utc": "2026-11-30T02:00Z",
       "short_name": "MIN @ SAC",
-      "state": "pre",
-      "status": "11/29 - 9:00 PM EST",
+      "state": "in",
+      "status": "9:05 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:05",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -672,27 +672,23 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "2-16",
         "home_record": "1-10",
         "away_record": "1-6",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Darius Acuff Jr.",
-            "value": "24.4"
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Domantas Sabonis",
-            "value": "13.3"
-          },
-          "assistsPerGame": {
-            "player": "Darius Acuff Jr.",
-            "value": "7.3"
+          "assists": {
+            "player": "De'Andre Hunter",
+            "value": "1"
           },
           "rating": {
-            "player": "Domantas Sabonis",
-            "value": "15.2 PPG, 13.3 RPG, 5.5 APG, 0.6 SPG, 0.1 BPG"
+            "player": "Darius Acuff Jr.",
+            "value": "5 PTS"
           }
         }
       },
@@ -700,36 +696,31 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 0,
+        "score": 7,
         "winner": null,
         "record": "14-6",
         "home_record": "9-4",
         "away_record": "5-2",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jaden McDaniels",
-            "value": "18.9"
-          },
-          "reboundsPerGame": {
-            "player": "Rudy Gobert",
-            "value": "10.1"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "Ayo Dosunmu",
-            "value": "3.8"
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Ayo Dosunmu",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Jonathan Kuminga",
+            "value": "1"
           },
           "rating": {
-            "player": "Jaden McDaniels",
-            "value": "18.9 PPG, 6.4 RPG, 3.7 APG, 1.2 SPG, 0.9 BPG"
+            "player": "Ayo Dosunmu",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "MIN -9.5",
-        "spread": 9.5,
-        "over_under": 217.5
-      }
+      "espn_line": null
     }
   ]
 }
