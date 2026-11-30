@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-11-30T00:15:26+00:00",
+  "fetched_at": "2026-11-30T00:30:26+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-11-29",
   "division_i_games": 50,
   "rows": [
-    {
-      "game_id": "401916320",
-      "start_utc": "2026-11-29T22:30Z",
-      "short_name": "LIP @ OSU",
-      "state": "in",
-      "status": "3:15 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "3:15",
-      "venue": "Schottenstein Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "194",
-        "abbr": "OSU",
-        "name": "Ohio State Buckeyes",
-        "score": 89,
-        "winner": null,
-        "record": "4-3",
-        "home_record": "4-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Amare Bynum",
-            "value": "27"
-          },
-          "rebounds": {
-            "player": "Amare Bynum",
-            "value": "11"
-          },
-          "assists": {
-            "player": "Justin Pippen",
-            "value": "9"
-          },
-          "rating": {
-            "player": "Amare Bynum",
-            "value": "27 PTS, 11 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Ohio State",
-        "nick": "Buckeyes"
-      },
-      "away": {
-        "team_id": "288",
-        "abbr": "LIP",
-        "name": "Lipscomb Bisons",
-        "score": 63,
-        "winner": null,
-        "record": "4-5",
-        "home_record": "3-0",
-        "away_record": "1-5",
-        "leaders": {
-          "points": {
-            "player": "Mateo Esmeraldo",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Titas Sargiunas",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Mateo Esmeraldo",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Mateo Esmeraldo",
-            "value": "17 PTS"
-          }
-        },
-        "conf_id": "46",
-        "conf": null,
-        "rank": null,
-        "loc": "Lipscomb",
-        "nick": "Bisons"
-      },
-      "espn_line": null,
-      "date": "2026-11-29",
-      "p4": true
-    },
     {
       "game_id": "401922232",
       "start_utc": "2026-11-29T21:00Z",
@@ -420,6 +336,90 @@
         "rank": null,
         "loc": "Portland",
         "nick": "Pilots"
+      },
+      "espn_line": null,
+      "date": "2026-11-29",
+      "p4": true
+    },
+    {
+      "game_id": "401916320",
+      "start_utc": "2026-11-29T22:30Z",
+      "short_name": "LIP @ OSU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Schottenstein Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "194",
+        "abbr": "OSU",
+        "name": "Ohio State Buckeyes",
+        "score": 93,
+        "winner": true,
+        "record": "5-3",
+        "home_record": "5-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Amare Bynum",
+            "value": "27"
+          },
+          "rebounds": {
+            "player": "Amare Bynum",
+            "value": "11"
+          },
+          "assists": {
+            "player": "Justin Pippen",
+            "value": "10"
+          },
+          "rating": {
+            "player": "Amare Bynum",
+            "value": "27 PTS, 11 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Ohio State",
+        "nick": "Buckeyes"
+      },
+      "away": {
+        "team_id": "288",
+        "abbr": "LIP",
+        "name": "Lipscomb Bisons",
+        "score": 71,
+        "winner": false,
+        "record": "4-6",
+        "home_record": "3-0",
+        "away_record": "1-6",
+        "leaders": {
+          "points": {
+            "player": "Mateo Esmeraldo",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Titas Sargiunas",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Mateo Esmeraldo",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Mateo Esmeraldo",
+            "value": "17 PTS"
+          }
+        },
+        "conf_id": "46",
+        "conf": null,
+        "rank": null,
+        "loc": "Lipscomb",
+        "nick": "Bisons"
       },
       "espn_line": null,
       "date": "2026-11-29",
