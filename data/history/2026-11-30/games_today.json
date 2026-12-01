@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T03:15:25+00:00",
+  "fetched_at": "2026-12-01T03:30:25+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-11-30",
@@ -296,11 +296,11 @@
       "game_id": "401910065",
       "start_utc": "2026-12-01T01:00Z",
       "short_name": "BOS @ DAL",
-      "state": "in",
-      "status": "6:41 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "6:41",
+      "clock": "0.0",
       "venue": "American Airlines Center",
       "neutral_site": false,
       "broadcasts": [
@@ -311,10 +311,10 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 82,
-        "winner": null,
-        "record": "12-7",
-        "home_record": "7-2",
+        "score": 101,
+        "winner": false,
+        "record": "12-8",
+        "home_record": "7-3",
         "away_record": "5-5",
         "leaders": {
           "points": {
@@ -339,11 +339,11 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 108,
-        "winner": null,
-        "record": "12-8",
+        "score": 125,
+        "winner": true,
+        "record": "13-8",
         "home_record": "6-2",
-        "away_record": "6-6",
+        "away_record": "7-6",
         "leaders": {
           "points": {
             "player": "Jayson Tatum",
@@ -355,11 +355,11 @@
           },
           "assists": {
             "player": "Jayson Tatum",
-            "value": "8"
+            "value": "10"
           },
           "rating": {
             "player": "Jayson Tatum",
-            "value": "22 PTS, 7 REB, 8 AST, 3 STL"
+            "value": "22 PTS, 7 REB, 10 AST, 3 STL"
           }
         }
       },
@@ -397,7 +397,7 @@
           },
           "rebounds": {
             "player": "Kel'el Ware",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Ryan Rollins",
@@ -405,7 +405,7 @@
           },
           "rating": {
             "player": "Kel'el Ware",
-            "value": "20 PTS, 10 REB"
+            "value": "20 PTS, 11 REB"
           }
         }
       },
@@ -444,10 +444,10 @@
       "start_utc": "2026-12-01T03:00Z",
       "short_name": "NO @ SAC",
       "state": "in",
-      "status": "8:30 - 1st",
+      "status": "2:47 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "8:30",
+      "clock": "2:47",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -458,7 +458,7 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 6,
+        "score": 15,
         "winner": null,
         "record": "2-17",
         "home_record": "1-11",
@@ -466,19 +466,19 @@
         "leaders": {
           "points": {
             "player": "Darius Acuff Jr.",
-            "value": "4"
+            "value": "9"
           },
           "rebounds": {
-            "player": "Precious Achiuwa",
+            "player": "Keegan Murray",
             "value": "2"
           },
           "assists": {
-            "player": "Domantas Sabonis",
-            "value": "1"
+            "player": "De'Andre Hunter",
+            "value": "3"
           },
           "rating": {
             "player": "Darius Acuff Jr.",
-            "value": "4 PTS"
+            "value": "9 PTS"
           }
         }
       },
@@ -486,7 +486,7 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 8,
+        "score": 24,
         "winner": null,
         "record": "6-15",
         "home_record": "4-8",
@@ -494,19 +494,19 @@
         "leaders": {
           "points": {
             "player": "Zion Williamson",
-            "value": "4"
+            "value": "11"
           },
           "rebounds": {
             "player": "Zion Williamson",
-            "value": "1"
+            "value": "3"
           },
           "assists": {
-            "player": "Trendon Watford",
-            "value": "1"
+            "player": "Zion Williamson",
+            "value": "2"
           },
           "rating": {
             "player": "Zion Williamson",
-            "value": "4 PTS"
+            "value": "11 PTS"
           }
         }
       },
