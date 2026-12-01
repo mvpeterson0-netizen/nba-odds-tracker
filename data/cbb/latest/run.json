@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-01T00:45:29+00:00",
+  "finished_at": "2026-12-01T01:00:35+00:00",
   "game_date": "2026-11-30",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -28,29 +28,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 492,
-      "ODDS_API_KEY_2": 494,
+      "ODDS_API_KEY_2": 492,
       "ODDS_API_KEY_20K": 20000
     },
-    "pulled": [
-      {
-        "matchup": "Montana Grizzlies @ Arizona St Sun Devils",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 57,
-    "p4_events": 23,
+    "events": 62,
+    "p4_events": 25,
     "unmatched": [],
-    "due": 1,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
       "status": "ok",
-      "morning_due": true,
-      "pregame_due": 0,
-      "pull_type": "morning",
-      "rows": 172,
+      "morning_due": false,
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
       "credits_last": 2
     },
     "status": "ok"
