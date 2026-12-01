@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T03:00:27+00:00",
+  "fetched_at": "2026-12-01T03:15:25+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-11-30",
@@ -224,11 +224,11 @@
       "game_id": "401910064",
       "start_utc": "2026-12-01T00:30Z",
       "short_name": "LAL @ HOU",
-      "state": "in",
-      "status": "35.5 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "35.5",
+      "clock": "0.0",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": [
@@ -238,15 +238,15 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 107,
-        "winner": null,
-        "record": "15-5",
-        "home_record": "10-1",
+        "score": 110,
+        "winner": true,
+        "record": "16-5",
+        "home_record": "11-1",
         "away_record": "5-4",
         "leaders": {
           "points": {
             "player": "Alperen Sengun",
-            "value": "26"
+            "value": "27"
           },
           "rebounds": {
             "player": "Jabari Smith Jr.",
@@ -258,7 +258,7 @@
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "26 PTS, 8 AST"
+            "value": "27 PTS, 8 AST"
           }
         }
       },
@@ -266,11 +266,11 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 99,
-        "winner": null,
-        "record": "16-4",
+        "score": 105,
+        "winner": false,
+        "record": "16-5",
         "home_record": "8-2",
-        "away_record": "8-2",
+        "away_record": "8-3",
         "leaders": {
           "points": {
             "player": "Luka Doncic",
@@ -297,10 +297,10 @@
       "start_utc": "2026-12-01T01:00Z",
       "short_name": "BOS @ DAL",
       "state": "in",
-      "status": "End of 3rd",
+      "status": "6:41 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "0.0",
+      "period": 4,
+      "clock": "6:41",
       "venue": "American Airlines Center",
       "neutral_site": false,
       "broadcasts": [
@@ -311,7 +311,7 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 71,
+        "score": 82,
         "winner": null,
         "record": "12-7",
         "home_record": "7-2",
@@ -339,27 +339,27 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 95,
+        "score": 108,
         "winner": null,
         "record": "12-8",
         "home_record": "6-2",
         "away_record": "6-6",
         "leaders": {
           "points": {
-            "player": "Baylor Scheierman",
-            "value": "19"
+            "player": "Jayson Tatum",
+            "value": "22"
           },
           "rebounds": {
-            "player": "Baylor Scheierman",
-            "value": "6"
+            "player": "Mitchell Robinson",
+            "value": "8"
           },
           "assists": {
             "player": "Jayson Tatum",
-            "value": "7"
+            "value": "8"
           },
           "rating": {
-            "player": "Baylor Scheierman",
-            "value": "19 PTS, 6 REB"
+            "player": "Jayson Tatum",
+            "value": "22 PTS, 7 REB, 8 AST, 3 STL"
           }
         }
       },
@@ -369,11 +369,11 @@
       "game_id": "401910066",
       "start_utc": "2026-12-01T01:00Z",
       "short_name": "SA @ MIL",
-      "state": "in",
-      "status": "4:40 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "4:40",
+      "clock": "0.0",
       "venue": "Fiserv Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -385,27 +385,27 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 114,
-        "winner": null,
-        "record": "3-18",
-        "home_record": "2-9",
+        "score": 132,
+        "winner": true,
+        "record": "4-18",
+        "home_record": "3-9",
         "away_record": "1-9",
         "leaders": {
           "points": {
             "player": "Ryan Rollins",
-            "value": "19"
+            "value": "21"
           },
           "rebounds": {
+            "player": "Kel'el Ware",
+            "value": "10"
+          },
+          "assists": {
             "player": "Ryan Rollins",
             "value": "8"
           },
-          "assists": {
-            "player": "Ousmane Dieng",
-            "value": "7"
-          },
           "rating": {
-            "player": "Ryan Rollins",
-            "value": "19 PTS, 8 REB, 6 AST"
+            "player": "Kel'el Ware",
+            "value": "20 PTS, 10 REB"
           }
         }
       },
@@ -413,27 +413,27 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 107,
-        "winner": null,
-        "record": "17-4",
+        "score": 125,
+        "winner": false,
+        "record": "17-5",
         "home_record": "9-3",
-        "away_record": "8-1",
+        "away_record": "8-2",
         "leaders": {
           "points": {
-            "player": "Julian Champagnie",
-            "value": "24"
+            "player": "Stephon Castle",
+            "value": "27"
           },
           "rebounds": {
             "player": "Stephon Castle",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Devin Vassell",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
-            "player": "Devin Vassell",
-            "value": "17 PTS, 8 AST, 5 STL"
+            "player": "Stephon Castle",
+            "value": "27 PTS, 11 REB, 8 AST"
           }
         }
       },
@@ -443,11 +443,11 @@
       "game_id": "401910067",
       "start_utc": "2026-12-01T03:00Z",
       "short_name": "NO @ SAC",
-      "state": "pre",
-      "status": "11/30 - 10:00 PM EST",
+      "state": "in",
+      "status": "8:30 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "8:30",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -458,27 +458,27 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "2-17",
         "home_record": "1-11",
         "away_record": "1-6",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Darius Acuff Jr.",
-            "value": "24.8"
+            "value": "4"
           },
-          "reboundsPerGame": {
+          "rebounds": {
+            "player": "Precious Achiuwa",
+            "value": "2"
+          },
+          "assists": {
             "player": "Domantas Sabonis",
-            "value": "13.6"
-          },
-          "assistsPerGame": {
-            "player": "Darius Acuff Jr.",
-            "value": "7.2"
+            "value": "1"
           },
           "rating": {
-            "player": "Domantas Sabonis",
-            "value": "15.2 PPG, 13.6 RPG, 5.4 APG, 0.6 SPG, 0.1 BPG"
+            "player": "Darius Acuff Jr.",
+            "value": "4 PTS"
           }
         }
       },
@@ -486,36 +486,31 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "6-15",
         "home_record": "4-8",
         "away_record": "2-7",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Zion Williamson",
-            "value": "22.1"
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Derik Queen",
-            "value": "7.3"
+          "rebounds": {
+            "player": "Zion Williamson",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Jeremiah Fears",
-            "value": "5.5"
+          "assists": {
+            "player": "Trendon Watford",
+            "value": "1"
           },
           "rating": {
             "player": "Zion Williamson",
-            "value": "22.1 PPG, 5.4 RPG, 2.8 APG, 1.7 SPG, 0.6 BPG"
+            "value": "4 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "NO -1.5",
-        "spread": 1.5,
-        "over_under": 232.5
-      }
+      "espn_line": null
     }
   ]
 }
