@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T13:00:34+00:00",
+  "fetched_at": "2026-12-01T00:45:28+00:00",
   "source": "espn",
   "count": 24,
   "game_date": "2026-12-01",
@@ -77,7 +77,12 @@
         "loc": "Boston College",
         "nick": "Eagles"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "UGA -9.5",
+        "spread": -9.5,
+        "over_under": 149.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -120,7 +125,7 @@
         },
         "conf_id": "23",
         "conf": "SEC",
-        "rank": 9,
+        "rank": 11,
         "loc": "Tennessee",
         "nick": "Volunteers"
       },
@@ -153,7 +158,93 @@
         "loc": "Florida State",
         "nick": "Seminoles"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "TENN -5.5",
+        "spread": -5.5,
+        "over_under": 148.5
+      },
+      "date": "2026-12-01",
+      "p4": true
+    },
+    {
+      "game_id": "401909710",
+      "start_utc": "2026-12-02T00:00Z",
+      "short_name": "PITT @ MIZ",
+      "state": "pre",
+      "status": "12/1 - 7:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Mizzou Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "142",
+        "abbr": "MIZ",
+        "name": "Missouri Tigers",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jason Crowe Jr.",
+            "value": "21.0"
+          },
+          "reboundsPerGame": {
+            "player": "Bryson Tiller",
+            "value": "7.1"
+          },
+          "assistsPerGame": {
+            "player": "Mark Mitchell Jr.",
+            "value": "3.6"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Missouri",
+        "nick": "Tigers"
+      },
+      "away": {
+        "team_id": "221",
+        "abbr": "PITT",
+        "name": "Pittsburgh Panthers",
+        "score": 0,
+        "winner": null,
+        "record": "8-0",
+        "home_record": "4-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Baye Ndongo",
+            "value": "19.5"
+          },
+          "reboundsPerGame": {
+            "player": "Baye Ndongo",
+            "value": "11.2"
+          },
+          "assistsPerGame": {
+            "player": "Naithan George",
+            "value": "7.4"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": 25,
+        "loc": "Pittsburgh",
+        "nick": "Panthers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "MIZ -7.5",
+        "spread": -7.5,
+        "over_under": 151.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -229,7 +320,12 @@
         "loc": "Iowa",
         "nick": "Hawkeyes"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "PUR -1.5",
+        "spread": -1.5,
+        "over_under": 133.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -305,7 +401,12 @@
         "loc": "Jacksonville",
         "nick": "Dolphins"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "UCF -18.5",
+        "spread": -18.5,
+        "over_under": 151.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -381,7 +482,12 @@
         "loc": "Mercyhurst",
         "nick": "Lakers"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "WVU -30.5",
+        "spread": -30.5,
+        "over_under": 132.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -457,7 +563,12 @@
         "loc": "South Carolina",
         "nick": "Gamecocks"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "NCSU -8.5",
+        "spread": -8.5,
+        "over_under": 147.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -533,7 +644,12 @@
         "loc": "Auburn",
         "nick": "Tigers"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "AUB -3.5",
+        "spread": 3.5,
+        "over_under": 147.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -614,82 +730,6 @@
       "p4": true
     },
     {
-      "game_id": "401909710",
-      "start_utc": "2026-12-02T00:00Z",
-      "short_name": "PITT @ MIZ",
-      "state": "pre",
-      "status": "12/1 - 7:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Mizzou Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "142",
-        "abbr": "MIZ",
-        "name": "Missouri Tigers",
-        "score": 0,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jason Crowe Jr.",
-            "value": "21.0"
-          },
-          "reboundsPerGame": {
-            "player": "Bryson Tiller",
-            "value": "7.1"
-          },
-          "assistsPerGame": {
-            "player": "Mark Mitchell Jr.",
-            "value": "3.6"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Missouri",
-        "nick": "Tigers"
-      },
-      "away": {
-        "team_id": "221",
-        "abbr": "PITT",
-        "name": "Pittsburgh Panthers",
-        "score": 0,
-        "winner": null,
-        "record": "8-0",
-        "home_record": "4-0",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Baye Ndongo",
-            "value": "19.5"
-          },
-          "reboundsPerGame": {
-            "player": "Baye Ndongo",
-            "value": "11.2"
-          },
-          "assistsPerGame": {
-            "player": "Naithan George",
-            "value": "7.4"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Pittsburgh",
-        "nick": "Panthers"
-      },
-      "espn_line": null,
-      "date": "2026-12-01",
-      "p4": true
-    },
-    {
       "game_id": "401912712",
       "start_utc": "2026-12-02T00:30Z",
       "short_name": "ARK @ UNC",
@@ -761,7 +801,12 @@
         "loc": "Arkansas",
         "nick": "Razorbacks"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "ARK -1.5",
+        "spread": 1.5,
+        "over_under": 152.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -804,7 +849,7 @@
         },
         "conf_id": "8",
         "conf": "Big 12",
-        "rank": 12,
+        "rank": 10,
         "loc": "Kansas",
         "nick": "Jayhawks"
       },
@@ -837,7 +882,12 @@
         "loc": "Northern Iowa",
         "nick": "Panthers"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "KU -33.5",
+        "spread": -33.5,
+        "over_under": 158.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -880,7 +930,7 @@
         },
         "conf_id": "7",
         "conf": "Big Ten",
-        "rank": 23,
+        "rank": 19,
         "loc": "Indiana",
         "nick": "Hoosiers"
       },
@@ -913,7 +963,12 @@
         "loc": "Rutgers",
         "nick": "Scarlet Knights"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "IU -11.5",
+        "spread": -11.5,
+        "over_under": 154.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -1184,7 +1239,7 @@
         },
         "conf_id": "2",
         "conf": "ACC",
-        "rank": 25,
+        "rank": 7,
         "loc": "Louisville",
         "nick": "Cardinals"
       },
@@ -1213,11 +1268,16 @@
         },
         "conf_id": "23",
         "conf": "SEC",
-        "rank": 7,
+        "rank": 5,
         "loc": "Texas",
         "nick": "Longhorns"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "LOU -4.5",
+        "spread": -4.5,
+        "over_under": 161.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -1260,7 +1320,7 @@
         },
         "conf_id": "8",
         "conf": "Big 12",
-        "rank": 8,
+        "rank": 6,
         "loc": "Arizona",
         "nick": "Wildcats"
       },
@@ -1336,7 +1396,7 @@
         },
         "conf_id": "23",
         "conf": "SEC",
-        "rank": 20,
+        "rank": 17,
         "loc": "LSU",
         "nick": "Tigers"
       },
@@ -1369,7 +1429,93 @@
         "loc": "Wake Forest",
         "nick": "Demon Deacons"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "LSU -10.5",
+        "spread": -10.5,
+        "over_under": 155.5
+      },
+      "date": "2026-12-01",
+      "p4": true
+    },
+    {
+      "game_id": "401920383",
+      "start_utc": "2026-12-02T02:00Z",
+      "short_name": "MISS @ VT",
+      "state": "pre",
+      "status": "12/1 - 9:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Cassell Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACC Network"
+      ],
+      "home": {
+        "team_id": "259",
+        "abbr": "VT",
+        "name": "Virginia Tech Hokies",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "5-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Ben Hammond",
+            "value": "19.9"
+          },
+          "reboundsPerGame": {
+            "player": "Tyler Johnson",
+            "value": "7.4"
+          },
+          "assistsPerGame": {
+            "player": "Ben Hammond",
+            "value": "4.9"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Virginia Tech",
+        "nick": "Hokies"
+      },
+      "away": {
+        "team_id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": 0,
+        "winner": null,
+        "record": "6-1",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Adam Clark",
+            "value": "16.0"
+          },
+          "reboundsPerGame": {
+            "player": "Santiago Trouet",
+            "value": "6.1"
+          },
+          "assistsPerGame": {
+            "player": "Adam Clark",
+            "value": "4.3"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 23,
+        "loc": "Ole Miss",
+        "nick": "Rebels"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "VT -1.5",
+        "spread": -1.5,
+        "over_under": 149.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -1445,83 +1591,12 @@
         "loc": "Wisconsin",
         "nick": "Badgers"
       },
-      "espn_line": null,
-      "date": "2026-12-01",
-      "p4": true
-    },
-    {
-      "game_id": "401920383",
-      "start_utc": "2026-12-02T02:00Z",
-      "short_name": "MISS @ VT",
-      "state": "pre",
-      "status": "12/1 - 9:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Cassell Coliseum",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACC Network"
-      ],
-      "home": {
-        "team_id": "259",
-        "abbr": "VT",
-        "name": "Virginia Tech Hokies",
-        "score": 0,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "5-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Ben Hammond",
-            "value": "19.9"
-          },
-          "reboundsPerGame": {
-            "player": "Tyler Johnson",
-            "value": "7.4"
-          },
-          "assistsPerGame": {
-            "player": "Ben Hammond",
-            "value": "4.9"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Virginia Tech",
-        "nick": "Hokies"
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "WIS -6.5",
+        "spread": 6.5,
+        "over_under": 137.5
       },
-      "away": {
-        "team_id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
-        "score": 0,
-        "winner": null,
-        "record": "6-1",
-        "home_record": "4-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Adam Clark",
-            "value": "16.0"
-          },
-          "reboundsPerGame": {
-            "player": "Santiago Trouet",
-            "value": "6.1"
-          },
-          "assistsPerGame": {
-            "player": "Adam Clark",
-            "value": "4.3"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Ole Miss",
-        "nick": "Rebels"
-      },
-      "espn_line": null,
       "date": "2026-12-01",
       "p4": true
     },
@@ -1597,7 +1672,12 @@
         "loc": "UTEP",
         "nick": "Miners"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "COLO -8.5",
+        "spread": -8.5,
+        "over_under": 143.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -1673,7 +1753,12 @@
         "loc": "Syracuse",
         "nick": "Orange"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "OU -5.5",
+        "spread": -5.5,
+        "over_under": 147.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -1745,11 +1830,16 @@
         },
         "conf_id": "2",
         "conf": "ACC",
-        "rank": 16,
+        "rank": 13,
         "loc": "Duke",
         "nick": "Blue Devils"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "FLA -4.5",
+        "spread": -4.5,
+        "over_under": 153.5
+      },
       "date": "2026-12-01",
       "p4": true
     },
@@ -1792,7 +1882,7 @@
         },
         "conf_id": "7",
         "conf": "Big Ten",
-        "rank": 6,
+        "rank": 14,
         "loc": "UCLA",
         "nick": "Bruins"
       },
@@ -1825,7 +1915,12 @@
         "loc": "Oregon",
         "nick": "Ducks"
       },
-      "espn_line": null,
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "UCLA -12.5",
+        "spread": -12.5,
+        "over_under": 147.5
+      },
       "date": "2026-12-01",
       "p4": true
     }
