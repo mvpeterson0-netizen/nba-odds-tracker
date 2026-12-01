@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T05:30:22+00:00",
+  "fetched_at": "2026-12-01T05:45:22+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-11-30",
@@ -443,11 +443,11 @@
       "game_id": "401910067",
       "start_utc": "2026-12-01T03:00Z",
       "short_name": "NO @ SAC",
-      "state": "in",
-      "status": "52.5 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "52.5",
+      "clock": "12:00",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -458,10 +458,10 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 103,
-        "winner": null,
-        "record": "2-17",
-        "home_record": "1-11",
+        "score": 105,
+        "winner": false,
+        "record": "2-18",
+        "home_record": "1-12",
         "away_record": "1-6",
         "leaders": {
           "points": {
@@ -470,7 +470,7 @@
           },
           "rebounds": {
             "player": "Dylan Cardwell",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Darius Acuff Jr.",
@@ -486,19 +486,19 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 109,
-        "winner": null,
-        "record": "6-15",
+        "score": 113,
+        "winner": true,
+        "record": "7-15",
         "home_record": "4-8",
-        "away_record": "2-7",
+        "away_record": "3-7",
         "leaders": {
           "points": {
             "player": "Zion Williamson",
-            "value": "32"
+            "value": "34"
           },
           "rebounds": {
-            "player": "DeAndre Jordan",
-            "value": "11"
+            "player": "Zion Williamson",
+            "value": "12"
           },
           "assists": {
             "player": "Jeremiah Fears",
@@ -506,7 +506,7 @@
           },
           "rating": {
             "player": "Zion Williamson",
-            "value": "32 PTS, 10 REB"
+            "value": "34 PTS, 12 REB"
           }
         }
       },
