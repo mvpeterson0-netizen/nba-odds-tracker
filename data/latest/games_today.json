@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T02:45:20+00:00",
+  "fetched_at": "2026-12-01T03:00:27+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-11-30",
@@ -84,7 +84,7 @@
       "status": "Final",
       "completed": true,
       "period": 4,
-      "clock": "12:00",
+      "clock": "0.0",
       "venue": "Little Caesars Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -150,11 +150,11 @@
       "game_id": "401910063",
       "start_utc": "2026-12-01T00:30Z",
       "short_name": "OKC @ BKN",
-      "state": "in",
-      "status": "52.7 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "52.7",
+      "clock": "0.0",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -166,10 +166,10 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 100,
-        "winner": null,
-        "record": "5-14",
-        "home_record": "1-6",
+        "score": 101,
+        "winner": false,
+        "record": "5-15",
+        "home_record": "1-7",
         "away_record": "4-8",
         "leaders": {
           "points": {
@@ -194,11 +194,11 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 106,
-        "winner": null,
-        "record": "10-10",
+        "score": 109,
+        "winner": true,
+        "record": "11-10",
         "home_record": "6-2",
-        "away_record": "4-8",
+        "away_record": "5-8",
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
@@ -206,15 +206,15 @@
           },
           "rebounds": {
             "player": "Isaiah Hartenstein",
-            "value": "12"
+            "value": "13"
           },
           "assists": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "6"
+            "player": "Ajay Mitchell",
+            "value": "7"
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "31 PTS, 6 AST"
+            "value": "31 PTS, 6 REB, 6 AST"
           }
         }
       },
@@ -225,10 +225,10 @@
       "start_utc": "2026-12-01T00:30Z",
       "short_name": "LAL @ HOU",
       "state": "in",
-      "status": "5:53 - 4th",
+      "status": "35.5 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "5:53",
+      "clock": "35.5",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": [
@@ -238,27 +238,27 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 96,
+        "score": 107,
         "winner": null,
         "record": "15-5",
         "home_record": "10-1",
         "away_record": "5-4",
         "leaders": {
           "points": {
-            "player": "Amen Thompson",
-            "value": "21"
+            "player": "Alperen Sengun",
+            "value": "26"
           },
           "rebounds": {
             "player": "Jabari Smith Jr.",
-            "value": "8"
+            "value": "11"
           },
           "assists": {
             "player": "Fred VanVleet",
-            "value": "9"
+            "value": "10"
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "21 PTS, 8 AST"
+            "value": "26 PTS, 8 AST"
           }
         }
       },
@@ -266,7 +266,7 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 86,
+        "score": 99,
         "winner": null,
         "record": "16-4",
         "home_record": "8-2",
@@ -274,7 +274,7 @@
         "leaders": {
           "points": {
             "player": "Luka Doncic",
-            "value": "22"
+            "value": "26"
           },
           "rebounds": {
             "player": "Walker Kessler",
@@ -282,11 +282,11 @@
           },
           "assists": {
             "player": "Luka Doncic",
-            "value": "7"
+            "value": "9"
           },
           "rating": {
-            "player": "Walker Kessler",
-            "value": "10 PTS, 12 REB"
+            "player": "Luka Doncic",
+            "value": "26 PTS, 9 AST"
           }
         }
       },
@@ -297,10 +297,10 @@
       "start_utc": "2026-12-01T01:00Z",
       "short_name": "BOS @ DAL",
       "state": "in",
-      "status": "5:20 - 3rd",
+      "status": "End of 3rd",
       "completed": false,
       "period": 3,
-      "clock": "5:20",
+      "clock": "0.0",
       "venue": "American Airlines Center",
       "neutral_site": false,
       "broadcasts": [
@@ -311,27 +311,27 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 56,
+        "score": 71,
         "winner": null,
         "record": "12-7",
         "home_record": "7-2",
         "away_record": "5-5",
         "leaders": {
           "points": {
-            "player": "Kyrie Irving",
-            "value": "15"
+            "player": "Cooper Flagg",
+            "value": "17"
           },
           "rebounds": {
-            "player": "P.J. Washington",
-            "value": "6"
+            "player": "Cooper Flagg",
+            "value": "7"
           },
           "assists": {
             "player": "Cooper Flagg",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
-            "player": "P.J. Washington",
-            "value": "11 PTS, 6 REB"
+            "player": "Cooper Flagg",
+            "value": "17 PTS, 7 REB, 4 STL"
           }
         }
       },
@@ -339,18 +339,18 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 80,
+        "score": 95,
         "winner": null,
         "record": "12-8",
         "home_record": "6-2",
         "away_record": "6-6",
         "leaders": {
           "points": {
-            "player": "Jayson Tatum",
-            "value": "16"
+            "player": "Baylor Scheierman",
+            "value": "19"
           },
           "rebounds": {
-            "player": "Mitchell Robinson",
+            "player": "Baylor Scheierman",
             "value": "6"
           },
           "assists": {
@@ -358,8 +358,8 @@
             "value": "7"
           },
           "rating": {
-            "player": "Jayson Tatum",
-            "value": "16 PTS, 7 AST, 3 STL"
+            "player": "Baylor Scheierman",
+            "value": "19 PTS, 6 REB"
           }
         }
       },
@@ -370,10 +370,10 @@
       "start_utc": "2026-12-01T01:00Z",
       "short_name": "SA @ MIL",
       "state": "in",
-      "status": "11:15 - 4th",
+      "status": "4:40 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "11:15",
+      "clock": "4:40",
       "venue": "Fiserv Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -385,7 +385,7 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 104,
+        "score": 114,
         "winner": null,
         "record": "3-18",
         "home_record": "2-9",
@@ -393,10 +393,10 @@
         "leaders": {
           "points": {
             "player": "Ryan Rollins",
-            "value": "16"
+            "value": "19"
           },
           "rebounds": {
-            "player": "Kyle Kuzma",
+            "player": "Ryan Rollins",
             "value": "8"
           },
           "assists": {
@@ -404,8 +404,8 @@
             "value": "7"
           },
           "rating": {
-            "player": "Ousmane Dieng",
-            "value": "13 PTS, 6 REB, 7 AST"
+            "player": "Ryan Rollins",
+            "value": "19 PTS, 8 REB, 6 AST"
           }
         }
       },
@@ -413,7 +413,7 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 82,
+        "score": 107,
         "winner": null,
         "record": "17-4",
         "home_record": "9-3",
@@ -421,19 +421,19 @@
         "leaders": {
           "points": {
             "player": "Julian Champagnie",
-            "value": "15"
+            "value": "24"
           },
           "rebounds": {
             "player": "Stephon Castle",
-            "value": "7"
+            "value": "10"
           },
           "assists": {
             "player": "Devin Vassell",
-            "value": "6"
+            "value": "8"
           },
           "rating": {
             "player": "Devin Vassell",
-            "value": "12 PTS, 6 AST, 4 STL"
+            "value": "17 PTS, 8 AST, 5 STL"
           }
         }
       },
