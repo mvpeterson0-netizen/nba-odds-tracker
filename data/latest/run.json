@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-01T12:45:29+00:00",
+  "finished_at": "2026-12-01T13:00:38+00:00",
   "game_date": "2026-12-01",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,14 +26,71 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 488,
-      "ODDS_API_KEY_2": 492,
+      "ODDS_API_KEY": 472,
+      "ODDS_API_KEY_2": 476,
       "ODDS_API_KEY_20K": 19997
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Indiana Pacers @ Cleveland Cavaliers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 192,
+        "markets": 4
+      },
+      {
+        "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 156,
+        "markets": 4
+      },
+      {
+        "matchup": "Atlanta Hawks @ Miami Heat",
+        "type": "morning",
+        "status": "ok",
+        "rows": 164,
+        "markets": 4
+      },
+      {
+        "matchup": "New York Knicks @ Chicago Bulls",
+        "type": "morning",
+        "status": "ok",
+        "rows": 172,
+        "markets": 4
+      },
+      {
+        "matchup": "Toronto Raptors @ Houston Rockets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 148,
+        "markets": 4
+      },
+      {
+        "matchup": "Los Angeles Clippers @ Phoenix Suns",
+        "type": "morning",
+        "status": "ok",
+        "rows": 198,
+        "markets": 4
+      },
+      {
+        "matchup": "Utah Jazz @ Golden State Warriors",
+        "type": "morning",
+        "status": "ok",
+        "rows": 82,
+        "markets": 4
+      },
+      {
+        "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 182,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
+    "due": 8,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
