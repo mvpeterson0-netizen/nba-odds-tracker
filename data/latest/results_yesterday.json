@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T05:30:26+00:00",
+  "fetched_at": "2026-12-02T05:45:20+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-01",
@@ -439,11 +439,11 @@
       "game_id": "401910075",
       "start_utc": "2026-12-02T03:00Z",
       "short_name": "UTAH @ GS",
-      "state": "in",
-      "status": "21.6 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "21.6",
+      "clock": "0.0",
       "venue": "Chase Center",
       "neutral_site": false,
       "broadcasts": [
@@ -454,23 +454,23 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 102,
-        "winner": null,
-        "record": "11-9",
-        "home_record": "9-1",
+        "score": 110,
+        "winner": false,
+        "record": "11-10",
+        "home_record": "9-2",
         "away_record": "2-8",
         "leaders": {
           "points": {
-            "player": "Brandin Podziemski",
-            "value": "21"
+            "player": "Yaxel Lendeborg",
+            "value": "22"
           },
           "rebounds": {
             "player": "Yaxel Lendeborg",
-            "value": "6"
+            "value": "8"
           },
           "assists": {
             "player": "Brandin Podziemski",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Brandin Podziemski",
@@ -482,11 +482,11 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 111,
-        "winner": null,
-        "record": "4-17",
+        "score": 114,
+        "winner": true,
+        "record": "5-17",
         "home_record": "2-10",
-        "away_record": "2-7",
+        "away_record": "3-7",
         "leaders": {
           "points": {
             "player": "Ace Bailey",
@@ -513,10 +513,10 @@
       "start_utc": "2026-12-02T04:00Z",
       "short_name": "MIN @ POR",
       "state": "in",
-      "status": "9:53 - 3rd",
+      "status": "4:34 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "9:53",
+      "clock": "4:34",
       "venue": "Moda Center",
       "neutral_site": false,
       "broadcasts": [
@@ -529,7 +529,7 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 61,
+        "score": 72,
         "winner": null,
         "record": "14-6",
         "home_record": "6-2",
@@ -537,19 +537,19 @@
         "leaders": {
           "points": {
             "player": "Donovan Clingan",
-            "value": "14"
+            "value": "16"
           },
           "rebounds": {
             "player": "Deni Avdija",
-            "value": "6"
+            "value": "10"
           },
           "assists": {
             "player": "Deni Avdija",
-            "value": "4"
+            "value": "6"
           },
           "rating": {
             "player": "Donovan Clingan",
-            "value": "14 PTS"
+            "value": "16 PTS, 9 REB, 3 BLK"
           }
         }
       },
@@ -557,7 +557,7 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 65,
+        "score": 68,
         "winner": null,
         "record": "15-6",
         "home_record": "9-4",
@@ -577,7 +577,7 @@
           },
           "rating": {
             "player": "Jonathan Kuminga",
-            "value": "15 PTS"
+            "value": "15 PTS, 6 REB"
           }
         }
       },
