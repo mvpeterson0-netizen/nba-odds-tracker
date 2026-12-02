@@ -26,6 +26,7 @@ def test_team_plays_carry_slip_links(tmp_path):
     import shutil
     shutil.copytree(DATA, tmp_path / "d", ignore=shutil.ignore_patterns("history", "cbb", "odds_log"))
     shutil.copytree(DATA / "odds_log", tmp_path / "d" / "odds_log")
+    (tmp_path / "d" / "game_links.csv").unlink(missing_ok=True)   # live pulls write this file; keep the test independent of it
     base = signals.build(tmp_path / "d")
     plays = [p for s in base["signals"] if s["kind"] == "team" for p in s["plays"]]
     if not plays:
