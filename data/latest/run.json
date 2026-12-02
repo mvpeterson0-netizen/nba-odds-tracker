@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-02T22:45:37+00:00",
+  "finished_at": "2026-12-02T23:00:32+00:00",
   "game_date": "2026-12-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,30 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 429,
-      "ODDS_API_KEY_2": 431,
+      "ODDS_API_KEY": 425,
+      "ODDS_API_KEY_2": 427,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Denver Nuggets @ Philadelphia 76ers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 164,
+        "markets": 4
+      },
+      {
+        "matchup": "Memphis Grizzlies @ Detroit Pistons",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 156,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 2,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
