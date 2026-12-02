@@ -32,6 +32,7 @@ jobs:
     outputs:
       collect: ${{ steps.collect.outcome }}
       collect_cbb: ${{ steps.collect_cbb.outcome }}
+      tests: ${{ steps.tests.outcome }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,6 +41,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt -r requirements-dev.txt
       - name: Tests
+        id: tests
+        # A failing test must never stop data collection; the run is still marked failed at the end.
+        continue-on-error: true
         run: pytest -q
 
       - name: Pull stats (and odds if the secret exists)
@@ -120,7 +124,7 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
       - name: Report collection failure
-        if: needs.update.outputs.collect == 'failure' || needs.update.outputs.collect_cbb == 'failure'
+        if: needs.update.outputs.collect == 'failure' || needs.update.outputs.collect_cbb == 'failure' || needs.update.outputs.tests == 'failure'
         run: |
-          echo "::error::One or more data sources failed this run; see the 'Pull stats' / 'Pull college basketball' step logs."
+          echo "::error::A data source or the tests failed this run; see the 'Tests' / 'Pull stats' / 'Pull college basketball' step logs."
           exit 1
