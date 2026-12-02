@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-01T13:00:38+00:00",
+  "finished_at": "2026-12-02T03:02:47+00:00",
   "game_date": "2026-12-01",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,87 +12,49 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 2,
+    "player_rows": 47,
     "unparsed": [],
-    "queued": 0,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 472,
-      "ODDS_API_KEY_2": 476,
-      "ODDS_API_KEY_20K": 19997
+      "ODDS_API_KEY": 461,
+      "ODDS_API_KEY_2": 464,
+      "ODDS_API_KEY_20K": 19991
     },
     "pulled": [
       {
-        "matchup": "Indiana Pacers @ Cleveland Cavaliers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 192,
-        "markets": 4
-      },
-      {
-        "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 156,
-        "markets": 4
-      },
-      {
-        "matchup": "Atlanta Hawks @ Miami Heat",
-        "type": "morning",
-        "status": "ok",
-        "rows": 164,
-        "markets": 4
-      },
-      {
-        "matchup": "New York Knicks @ Chicago Bulls",
-        "type": "morning",
-        "status": "ok",
-        "rows": 172,
-        "markets": 4
-      },
-      {
-        "matchup": "Toronto Raptors @ Houston Rockets",
-        "type": "morning",
-        "status": "ok",
-        "rows": 148,
-        "markets": 4
-      },
-      {
-        "matchup": "Los Angeles Clippers @ Phoenix Suns",
-        "type": "morning",
-        "status": "ok",
-        "rows": 198,
-        "markets": 4
-      },
-      {
         "matchup": "Utah Jazz @ Golden State Warriors",
-        "type": "morning",
+        "type": "pregame",
         "status": "ok",
-        "rows": 82,
+        "rows": 184,
         "markets": 4
       },
       {
         "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
-        "type": "morning",
+        "type": "pregame",
         "status": "ok",
-        "rows": 182,
+        "rows": 196,
         "markets": 4
       }
     ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 8,
-    "pregame_pulled": false,
-    "links_backfill": [],
+    "due": 2,
+    "pregame_pulled": true,
+    "links_backfill": [
+      "Charlotte Hornets @ Boston Celtics: 94 links",
+      "Brooklyn Nets @ Oklahoma City Thunder: 96 links",
+      "Orlando Magic @ Dallas Mavericks: 94 links"
+    ],
     "status": "ok"
   }
 }
