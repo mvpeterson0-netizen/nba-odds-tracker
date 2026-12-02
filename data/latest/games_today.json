@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T03:30:26+00:00",
+  "fetched_at": "2026-12-02T03:45:27+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-01",
@@ -223,11 +223,11 @@
       "game_id": "401910071",
       "start_utc": "2026-12-02T01:00Z",
       "short_name": "NY @ CHI",
-      "state": "in",
-      "status": "1.5 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1.5",
+      "clock": "0.0",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": [
@@ -237,10 +237,10 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 121,
-        "winner": null,
-        "record": "7-12",
-        "home_record": "3-6",
+        "score": 123,
+        "winner": true,
+        "record": "8-12",
+        "home_record": "4-6",
         "away_record": "4-6",
         "leaders": {
           "points": {
@@ -266,10 +266,10 @@
         "abbr": "NY",
         "name": "New York Knicks",
         "score": 117,
-        "winner": null,
-        "record": "12-8",
+        "winner": false,
+        "record": "12-9",
         "home_record": "7-5",
-        "away_record": "5-3",
+        "away_record": "5-4",
         "leaders": {
           "points": {
             "player": "Jalen Brunson",
@@ -296,10 +296,10 @@
       "start_utc": "2026-12-02T01:30Z",
       "short_name": "TOR @ HOU",
       "state": "in",
-      "status": "8:36 - 4th",
+      "status": "2:53 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "8:36",
+      "clock": "2:53",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": null,
@@ -307,7 +307,7 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 94,
+        "score": 109,
         "winner": null,
         "record": "16-5",
         "home_record": "11-1",
@@ -315,7 +315,7 @@
         "leaders": {
           "points": {
             "player": "Kevin Durant",
-            "value": "20"
+            "value": "22"
           },
           "rebounds": {
             "player": "Alperen Sengun",
@@ -323,11 +323,11 @@
           },
           "assists": {
             "player": "Kevin Durant",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Kevin Durant",
-            "value": "20 PTS, 8 AST"
+            "value": "22 PTS, 6 REB, 9 AST"
           }
         }
       },
@@ -335,7 +335,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 96,
+        "score": 104,
         "winner": null,
         "record": "8-11",
         "home_record": "4-7",
@@ -343,7 +343,7 @@
         "leaders": {
           "points": {
             "player": "Scottie Barnes",
-            "value": "27"
+            "value": "31"
           },
           "rebounds": {
             "player": "Allen Graves",
@@ -351,11 +351,11 @@
           },
           "assists": {
             "player": "Scottie Barnes",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Scottie Barnes",
-            "value": "27 PTS, 8 AST, 3 STL"
+            "value": "31 PTS, 9 AST, 3 STL"
           }
         }
       },
@@ -366,10 +366,10 @@
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "LAC @ PHX",
       "state": "in",
-      "status": "9:42 - 3rd",
+      "status": "3:03 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "9:42",
+      "clock": "3:03",
       "venue": "Mortgage Matchup Center",
       "neutral_site": false,
       "broadcasts": [
@@ -381,27 +381,27 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 52,
+        "score": 64,
         "winner": null,
         "record": "9-10",
         "home_record": "5-5",
         "away_record": "4-5",
         "leaders": {
           "points": {
-            "player": "Miles Bridges",
-            "value": "13"
+            "player": "Dillon Brooks",
+            "value": "16"
           },
           "rebounds": {
             "player": "Khaman Maluach",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
             "player": "Devin Booker",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
-            "player": "Jalen Green",
-            "value": "12 PTS"
+            "player": "Dillon Brooks",
+            "value": "16 PTS"
           }
         }
       },
@@ -409,27 +409,27 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 55,
+        "score": 74,
         "winner": null,
         "record": "4-15",
         "home_record": "4-5",
         "away_record": "0-10",
         "leaders": {
           "points": {
-            "player": "Darius Garland",
+            "player": "Brandon Ingram",
             "value": "18"
           },
           "rebounds": {
             "player": "Brandon Ingram",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Brandon Ingram",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Brandon Ingram",
-            "value": "11 PTS, 3 STL"
+            "value": "18 PTS, 4 STL"
           }
         }
       },
@@ -440,10 +440,10 @@
       "start_utc": "2026-12-02T03:00Z",
       "short_name": "UTAH @ GS",
       "state": "in",
-      "status": "2:54 - 1st",
+      "status": "7:58 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:54",
+      "period": 2,
+      "clock": "7:58",
       "venue": "Chase Center",
       "neutral_site": false,
       "broadcasts": [
@@ -454,7 +454,7 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 26,
+        "score": 39,
         "winner": null,
         "record": "11-9",
         "home_record": "9-1",
@@ -466,7 +466,7 @@
           },
           "rebounds": {
             "player": "Charles Bassey",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
             "player": "Charles Bassey",
@@ -482,27 +482,27 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 15,
+        "score": 28,
         "winner": null,
         "record": "4-17",
         "home_record": "2-10",
         "away_record": "2-7",
         "leaders": {
           "points": {
-            "player": "Brice Sensabaugh",
-            "value": "3"
+            "player": "Kyle Filipowski",
+            "value": "8"
           },
           "rebounds": {
             "player": "Jaxson Hayes",
-            "value": "2"
+            "value": "4"
           },
           "assists": {
             "player": "Brice Sensabaugh",
             "value": "3"
           },
           "rating": {
-            "player": "Brice Sensabaugh",
-            "value": "3 PTS"
+            "player": "Kyle Filipowski",
+            "value": "8 PTS"
           }
         }
       },
@@ -582,7 +582,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "POR -4.5",
         "spread": -4.5,
         "over_under": 219.5
