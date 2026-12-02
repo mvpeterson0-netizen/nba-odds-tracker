@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T03:02:47+00:00",
+  "fetched_at": "2026-12-02T03:15:28+00:00",
   "source": "espn",
   "count": 24,
   "game_date": "2026-12-01",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-02T02:30Z",
       "short_name": "DUKE @ FLA",
       "state": "in",
-      "status": "8:12 - 1st",
+      "status": "4:19 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "8:12",
+      "clock": "4:19",
       "venue": "Tower Hill Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "57",
         "abbr": "FLA",
         "name": "Florida Gators",
-        "score": 19,
+        "score": 23,
         "winner": null,
         "record": "7-1",
         "home_record": "3-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Isaiah Brown",
-            "value": "5"
+            "player": "Rueben Chinyelu",
+            "value": "6"
           },
           "rebounds": {
             "player": "Rueben Chinyelu",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
-            "player": "Alex Condon",
+            "player": "Rueben Chinyelu",
             "value": "2"
           },
           "rating": {
             "player": "Alex Condon",
-            "value": "4 PTS"
+            "value": "6 PTS"
           }
         },
         "conf_id": "23",
@@ -56,7 +56,7 @@
         "team_id": "150",
         "abbr": "DUKE",
         "name": "Duke Blue Devils",
-        "score": 15,
+        "score": 24,
         "winner": null,
         "record": "5-2",
         "home_record": "3-1",
@@ -64,19 +64,19 @@
         "leaders": {
           "points": {
             "player": "Cayden Boozer",
-            "value": "6"
+            "value": "8"
           },
           "rebounds": {
             "player": "Patrick Ngongba II",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
-            "player": "Patrick Ngongba II",
+            "player": "Cayden Boozer",
             "value": "2"
           },
           "rating": {
             "player": "Cayden Boozer",
-            "value": "6 PTS"
+            "value": "8 PTS"
           }
         },
         "conf_id": "2",
@@ -178,10 +178,10 @@
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "NOLA @ ARIZ",
       "state": "in",
-      "status": "Halftime",
+      "status": "15:14 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "15:14",
       "venue": "McKale Center at ALKEME Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +191,7 @@
         "team_id": "12",
         "abbr": "ARIZ",
         "name": "Arizona Wildcats",
-        "score": 60,
+        "score": 72,
         "winner": null,
         "record": "7-1",
         "home_record": "3-0",
@@ -199,19 +199,19 @@
         "leaders": {
           "points": {
             "player": "Caleb Holt",
-            "value": "20"
+            "value": "24"
           },
           "rebounds": {
             "player": "Motiejus Krivas",
-            "value": "8"
+            "value": "10"
           },
           "assists": {
             "player": "JJ Mandaquit",
-            "value": "7"
+            "value": "8"
           },
           "rating": {
             "player": "Caleb Holt",
-            "value": "20 PTS, 6 STL"
+            "value": "24 PTS, 7 STL"
           }
         },
         "conf_id": "8",
@@ -224,14 +224,14 @@
         "team_id": "2443",
         "abbr": "NOLA",
         "name": "LSU New Orleans Privateers",
-        "score": 28,
+        "score": 37,
         "winner": null,
         "record": "3-4",
         "home_record": "2-2",
         "away_record": "1-2",
         "leaders": {
           "points": {
-            "player": "Yohandry Ortiz",
+            "player": "Cham Okey",
             "value": "9"
           },
           "rebounds": {
@@ -243,7 +243,7 @@
             "value": "4"
           },
           "rating": {
-            "player": "Yohandry Ortiz",
+            "player": "Cham Okey",
             "value": "9 PTS"
           }
         },
@@ -261,11 +261,11 @@
       "game_id": "401909790",
       "start_utc": "2026-12-02T01:00Z",
       "short_name": "UNI @ KU",
-      "state": "in",
-      "status": "4:48 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "4:48",
+      "clock": "0:00",
       "venue": "Allen Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
@@ -275,10 +275,10 @@
         "team_id": "2305",
         "abbr": "KU",
         "name": "Kansas Jayhawks",
-        "score": 69,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "4-0",
+        "score": 80,
+        "winner": true,
+        "record": "8-1",
+        "home_record": "5-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -291,11 +291,11 @@
           },
           "assists": {
             "player": "Trey Kaufman-Renn",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
             "player": "Keanu Dawes",
-            "value": "22 PTS, 8 REB"
+            "value": "22 PTS, 9 REB"
           }
         },
         "conf_id": "8",
@@ -308,15 +308,15 @@
         "team_id": "2460",
         "abbr": "UNI",
         "name": "Northern Iowa Panthers",
-        "score": 46,
-        "winner": null,
-        "record": "4-5",
+        "score": 57,
+        "winner": false,
+        "record": "4-6",
         "home_record": "4-0",
-        "away_record": "0-3",
+        "away_record": "0-4",
         "leaders": {
           "points": {
             "player": "Carson Vis",
-            "value": "16"
+            "value": "18"
           },
           "rebounds": {
             "player": "Isaiah Johnson-Arigu",
@@ -328,7 +328,7 @@
           },
           "rating": {
             "player": "Carson Vis",
-            "value": "16 PTS, 3 STL"
+            "value": "18 PTS, 4 STL"
           }
         },
         "conf_id": "18",
@@ -346,10 +346,10 @@
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "WAKE @ LSU",
       "state": "in",
-      "status": "Halftime",
+      "status": "20:00 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "20:00",
       "venue": "Pete Maravich Assembly Center",
       "neutral_site": false,
       "broadcasts": [
@@ -426,98 +426,14 @@
       "p4": true
     },
     {
-      "game_id": "401921873",
-      "start_utc": "2026-12-02T01:00Z",
-      "short_name": "RUTG @ IU",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Simon Skjodt Assembly Hall",
-      "neutral_site": false,
-      "broadcasts": [
-        "FS1"
-      ],
-      "home": {
-        "team_id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
-        "score": 77,
-        "winner": true,
-        "record": "9-0",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Samet Yigitoglu",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Jaeden Mustaf",
-            "value": "13"
-          },
-          "assists": {
-            "player": "Samet Yigitoglu",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Samet Yigitoglu",
-            "value": "20 PTS, 9 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": 19,
-        "loc": "Indiana",
-        "nick": "Hoosiers"
-      },
-      "away": {
-        "team_id": "164",
-        "abbr": "RUTG",
-        "name": "Rutgers Scarlet Knights",
-        "score": 61,
-        "winner": false,
-        "record": "5-3",
-        "home_record": "4-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Tariq Francis",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Christian Gurdak",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Christian Gurdak",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Christian Gurdak",
-            "value": "14 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Rutgers",
-        "nick": "Scarlet Knights"
-      },
-      "espn_line": null,
-      "date": "2026-12-01",
-      "p4": true
-    },
-    {
       "game_id": "401920383",
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "MISS @ VT",
       "state": "in",
-      "status": "Halftime",
+      "status": "19:21 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "19:21",
       "venue": "Cassell Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -527,7 +443,7 @@
         "team_id": "259",
         "abbr": "VT",
         "name": "Virginia Tech Hokies",
-        "score": 33,
+        "score": 35,
         "winner": null,
         "record": "7-1",
         "home_record": "5-0",
@@ -535,7 +451,7 @@
         "leaders": {
           "points": {
             "player": "Ben Hammond",
-            "value": "14"
+            "value": "15"
           },
           "rebounds": {
             "player": "Amani Hansberry",
@@ -547,7 +463,7 @@
           },
           "rating": {
             "player": "Ben Hammond",
-            "value": "14 PTS"
+            "value": "15 PTS, 3 STL"
           }
         },
         "conf_id": "2",
@@ -597,11 +513,11 @@
       "game_id": "401925689",
       "start_utc": "2026-12-02T01:00Z",
       "short_name": "ALCN @ ISU",
-      "state": "in",
-      "status": "0:22 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:22",
+      "clock": "0:00",
       "venue": "Hilton Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -612,9 +528,9 @@
         "abbr": "ISU",
         "name": "Iowa State Cyclones",
         "score": 96,
-        "winner": null,
-        "record": "4-3",
-        "home_record": "3-0",
+        "winner": true,
+        "record": "5-3",
+        "home_record": "4-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -644,11 +560,11 @@
         "team_id": "2016",
         "abbr": "ALCN",
         "name": "Alcorn State Braves",
-        "score": 48,
-        "winner": null,
-        "record": "0-9",
+        "score": 50,
+        "winner": false,
+        "record": "0-10",
         "home_record": "0-1",
-        "away_record": "0-7",
+        "away_record": "0-8",
         "leaders": {
           "points": {
             "player": "Trey Thomas",
@@ -682,10 +598,10 @@
       "start_utc": "2026-12-02T01:00Z",
       "short_name": "SFA @ SMU",
       "state": "in",
-      "status": "4:27 - 2nd",
+      "status": "0:36 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "4:27",
+      "clock": "0:36",
       "venue": "Moody Coliseum (Dallas)",
       "neutral_site": false,
       "broadcasts": [
@@ -695,7 +611,7 @@
         "team_id": "2567",
         "abbr": "SMU",
         "name": "SMU Mustangs",
-        "score": 86,
+        "score": 92,
         "winner": null,
         "record": "6-2",
         "home_record": "6-0",
@@ -703,11 +619,11 @@
         "leaders": {
           "points": {
             "player": "Oziyah Sellers",
-            "value": "23"
+            "value": "26"
           },
           "rebounds": {
             "player": "Jakub Szumert",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "David Terrell Jr.",
@@ -715,7 +631,7 @@
           },
           "rating": {
             "player": "Jakub Szumert",
-            "value": "22 PTS, 7 REB"
+            "value": "22 PTS, 8 REB"
           }
         },
         "conf_id": "2",
@@ -728,7 +644,7 @@
         "team_id": "2617",
         "abbr": "SFA",
         "name": "Stephen F. Austin Lumberjacks",
-        "score": 74,
+        "score": 83,
         "winner": null,
         "record": "6-1",
         "home_record": "2-1",
@@ -766,10 +682,10 @@
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "WIS @ NU",
       "state": "in",
-      "status": "19:44 - 2nd",
+      "status": "13:24 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "19:44",
+      "clock": "13:24",
       "venue": "Welsh-Ryan Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -779,15 +695,15 @@
         "team_id": "77",
         "abbr": "NU",
         "name": "Northwestern Wildcats",
-        "score": 34,
+        "score": 44,
         "winner": null,
         "record": "5-3",
         "home_record": "4-2",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "LA Pratt",
-            "value": "7"
+            "player": "Jake West",
+            "value": "11"
           },
           "rebounds": {
             "player": "Phoenix Gill",
@@ -795,11 +711,11 @@
           },
           "assists": {
             "player": "Jake West",
-            "value": "4"
+            "value": "6"
           },
           "rating": {
-            "player": "Phoenix Gill",
-            "value": "6 PTS"
+            "player": "Jake West",
+            "value": "11 PTS, 6 AST"
           }
         },
         "conf_id": "7",
@@ -812,7 +728,7 @@
         "team_id": "275",
         "abbr": "WIS",
         "name": "Wisconsin Badgers",
-        "score": 40,
+        "score": 54,
         "winner": null,
         "record": "5-2",
         "home_record": "5-0",
@@ -820,19 +736,19 @@
         "leaders": {
           "points": {
             "player": "Braeden Carrington",
-            "value": "11"
+            "value": "17"
           },
           "rebounds": {
             "player": "Hayden Jones",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "Owen Foxwell",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
             "player": "Braeden Carrington",
-            "value": "11 PTS"
+            "value": "17 PTS"
           }
         },
         "conf_id": "7",
@@ -850,10 +766,10 @@
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "UTEP @ COLO",
       "state": "in",
-      "status": "Halftime",
+      "status": "15:17 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "15:17",
       "venue": "CU Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -863,7 +779,7 @@
         "team_id": "38",
         "abbr": "COLO",
         "name": "Colorado Buffaloes",
-        "score": 54,
+        "score": 60,
         "winner": null,
         "record": "3-4",
         "home_record": "2-1",
@@ -871,7 +787,7 @@
         "leaders": {
           "points": {
             "player": "Alex Dickeson",
-            "value": "10"
+            "value": "13"
           },
           "rebounds": {
             "player": "Jalin Holland",
@@ -879,7 +795,7 @@
           },
           "assists": {
             "player": "Barrington Hargress",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Jalin Holland",
@@ -896,7 +812,7 @@
         "team_id": "2638",
         "abbr": "UTEP",
         "name": "UTEP Miners",
-        "score": 24,
+        "score": 31,
         "winner": null,
         "record": "6-1",
         "home_record": "3-0",
@@ -904,11 +820,11 @@
         "leaders": {
           "points": {
             "player": "Cam McDaniels",
-            "value": "9"
+            "value": "11"
           },
           "rebounds": {
             "player": "Augusto Cassia",
-            "value": "5"
+            "value": "7"
           },
           "assists": {
             "player": "Reese Miller",
@@ -916,7 +832,7 @@
           },
           "rating": {
             "player": "Cam McDaniels",
-            "value": "9 PTS"
+            "value": "11 PTS"
           }
         },
         "conf_id": "44",
@@ -934,10 +850,10 @@
       "start_utc": "2026-12-02T02:00Z",
       "short_name": "SYR @ OU",
       "state": "in",
-      "status": "Halftime",
+      "status": "17:49 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "17:49",
       "venue": "Lloyd Noble Center",
       "neutral_site": false,
       "broadcasts": [
@@ -947,7 +863,7 @@
         "team_id": "201",
         "abbr": "OU",
         "name": "Oklahoma Sooners",
-        "score": 32,
+        "score": 35,
         "winner": null,
         "record": "5-2",
         "home_record": "4-1",
@@ -959,11 +875,11 @@
           },
           "rebounds": {
             "player": "B.J. Edwards",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Pop Isaacs",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Xzayvier Brown",
@@ -980,15 +896,15 @@
         "team_id": "183",
         "abbr": "SYR",
         "name": "Syracuse Orange",
-        "score": 32,
+        "score": 34,
         "winner": null,
         "record": "5-2",
         "home_record": "5-0",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "Mark Morano",
-            "value": "10"
+            "player": "Amarri Monroe",
+            "value": "11"
           },
           "rebounds": {
             "player": "Garwey Dual",
@@ -1000,7 +916,7 @@
           },
           "rating": {
             "player": "Amarri Monroe",
-            "value": "9 PTS"
+            "value": "11 PTS"
           }
         },
         "conf_id": "2",
@@ -1092,6 +1008,90 @@
         "rank": null,
         "loc": "Florida State",
         "nick": "Seminoles"
+      },
+      "espn_line": null,
+      "date": "2026-12-01",
+      "p4": true
+    },
+    {
+      "game_id": "401921873",
+      "start_utc": "2026-12-02T01:00Z",
+      "short_name": "RUTG @ IU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Simon Skjodt Assembly Hall",
+      "neutral_site": false,
+      "broadcasts": [
+        "FS1"
+      ],
+      "home": {
+        "team_id": "84",
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
+        "score": 77,
+        "winner": true,
+        "record": "9-0",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Samet Yigitoglu",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "Jaeden Mustaf",
+            "value": "13"
+          },
+          "assists": {
+            "player": "Samet Yigitoglu",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Samet Yigitoglu",
+            "value": "20 PTS, 9 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 19,
+        "loc": "Indiana",
+        "nick": "Hoosiers"
+      },
+      "away": {
+        "team_id": "164",
+        "abbr": "RUTG",
+        "name": "Rutgers Scarlet Knights",
+        "score": 61,
+        "winner": false,
+        "record": "5-3",
+        "home_record": "4-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Tariq Francis",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "Christian Gurdak",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Christian Gurdak",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Christian Gurdak",
+            "value": "14 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Rutgers",
+        "nick": "Scarlet Knights"
       },
       "espn_line": null,
       "date": "2026-12-01",
@@ -1941,11 +1941,11 @@
       "game_id": "401921875",
       "start_utc": "2026-12-02T03:00Z",
       "short_name": "ORE @ UCLA",
-      "state": "pre",
-      "status": "12/1 - 10:00 PM EST",
+      "state": "in",
+      "status": "16:46 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "16:46",
       "venue": "Pauley Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -1955,23 +1955,27 @@
         "team_id": "26",
         "abbr": "UCLA",
         "name": "UCLA Bruins",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "7-1",
         "home_record": "5-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jaylen Petty",
-            "value": "13.6"
+          "points": {
+            "player": "Xavier Booker",
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Eric Dailey Jr.",
-            "value": "6.0"
-          },
-          "assistsPerGame": {
+          "rebounds": {
             "player": "Trent Perry",
-            "value": "5.0"
+            "value": "2"
+          },
+          "assists": {
+            "player": "Trent Perry",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Trent Perry",
+            "value": "2 PTS"
           }
         },
         "conf_id": "7",
@@ -1984,23 +1988,27 @@
         "team_id": "2483",
         "abbr": "ORE",
         "name": "Oregon Ducks",
-        "score": 0,
+        "score": 7,
         "winner": null,
         "record": "4-3",
         "home_record": "3-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Fred Payne",
-            "value": "13.1"
+          "points": {
+            "player": "Andrew Meadow",
+            "value": "5"
           },
-          "reboundsPerGame": {
+          "rebounds": {
+            "player": "Sean Stewart",
+            "value": "1"
+          },
+          "assists": {
             "player": "Malique Ewin",
-            "value": "8.6"
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Fred Payne",
-            "value": "3.6"
+          "rating": {
+            "player": "Andrew Meadow",
+            "value": "5 PTS"
           }
         },
         "conf_id": "7",
@@ -2009,12 +2017,7 @@
         "loc": "Oregon",
         "nick": "Ducks"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "UCLA -11.5",
-        "spread": -11.5,
-        "over_under": 145.5
-      },
+      "espn_line": null,
       "date": "2026-12-01",
       "p4": true
     }
