@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-02T23:15:32+00:00",
+  "finished_at": "2026-12-02T23:30:31+00:00",
   "game_date": "2026-12-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,23 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 425,
-      "ODDS_API_KEY_2": 425,
+      "ODDS_API_KEY": 423,
+      "ODDS_API_KEY_2": 421,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Charlotte Hornets @ Boston Celtics",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 192,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
