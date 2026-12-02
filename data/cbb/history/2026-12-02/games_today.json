@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T23:30:32+00:00",
+  "fetched_at": "2026-12-02T23:45:25+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-02",
@@ -9,11 +9,11 @@
       "game_id": "401921877",
       "start_utc": "2026-12-02T23:30Z",
       "short_name": "MINN @ MSU",
-      "state": "pre",
-      "status": "12/2 - 6:30 PM EST",
+      "state": "in",
+      "status": "13:08 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "13:08",
       "venue": "Breslin Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "127",
         "abbr": "MSU",
         "name": "Michigan State Spartans",
-        "score": 0,
+        "score": 9,
         "winner": null,
         "record": "6-1",
         "home_record": "4-0",
         "away_record": "0-1",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jeremy Fears Jr.",
-            "value": "17.1"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Jordan Scott",
-            "value": "6.3"
+            "value": "3"
           },
-          "assistsPerGame": {
+          "rebounds": {
+            "player": "Jasiah Jervis",
+            "value": "3"
+          },
+          "assists": {
             "player": "Jeremy Fears Jr.",
-            "value": "9.4"
+            "value": "2"
+          },
+          "rating": {
+            "player": "Coen Carr",
+            "value": "2 PTS"
           }
         },
         "conf_id": "7",
@@ -52,23 +56,27 @@
         "team_id": "135",
         "abbr": "MINN",
         "name": "Minnesota Golden Gophers",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "7-1",
         "home_record": "4-0",
         "away_record": "1-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Jaylen Crocker-Johnson",
-            "value": "14.5"
+            "value": "5"
           },
-          "reboundsPerGame": {
+          "rebounds": {
+            "player": "Kai Shinholster",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Kai Shinholster",
+            "value": "1"
+          },
+          "rating": {
             "player": "Jaylen Crocker-Johnson",
-            "value": "6.8"
-          },
-          "assistsPerGame": {
-            "player": "Kyan Evans",
-            "value": "6.0"
+            "value": "5 PTS"
           }
         },
         "conf_id": "7",
@@ -77,12 +85,7 @@
         "loc": "Minnesota",
         "nick": "Golden Gophers"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "MSU -8.5",
-        "spread": -8.5,
-        "over_under": 137.5
-      },
+      "espn_line": null,
       "date": "2026-12-02",
       "p4": true
     },
@@ -322,8 +325,8 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "UVA -13.5",
-        "spread": -13.5,
+        "details": "UVA -12.5",
+        "spread": -12.5,
         "over_under": 155.5
       },
       "date": "2026-12-02",
@@ -1053,7 +1056,7 @@
         "provider": "DraftKings",
         "details": "USC -13.5",
         "spread": -13.5,
-        "over_under": 149.5
+        "over_under": 150.5
       },
       "date": "2026-12-02",
       "p4": true
