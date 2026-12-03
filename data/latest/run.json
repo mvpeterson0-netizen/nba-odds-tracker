@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-03T12:45:34+00:00",
+  "finished_at": "2026-12-03T13:00:45+00:00",
   "game_date": "2026-12-03",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,14 +26,36 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 401,
-      "ODDS_API_KEY_2": 401,
+      "ODDS_API_KEY": 393,
+      "ODDS_API_KEY_2": 397,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Washington Wizards @ Miami Heat",
+        "type": "morning",
+        "status": "ok",
+        "rows": 178,
+        "markets": 4
+      },
+      {
+        "matchup": "Cleveland Cavaliers @ Chicago Bulls",
+        "type": "morning",
+        "status": "ok",
+        "rows": 212,
+        "markets": 4
+      },
+      {
+        "matchup": "Utah Jazz @ Portland Trail Blazers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 188,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
+    "due": 3,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
