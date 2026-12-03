@@ -1,89 +1,236 @@
 {
-  "fetched_at": "2026-12-03T04:45:30+00:00",
+  "fetched_at": "2026-12-03T05:00:35+00:00",
   "source": "espn",
-  "count": 1,
-  "game_date": "2026-12-03",
-  "division_i_games": 29,
+  "count": 3,
+  "game_date": "2026-12-04",
+  "division_i_games": 21,
   "rows": [
     {
-      "game_id": "401916292",
-      "start_utc": "2026-12-03T23:00Z",
-      "short_name": "WIU @ IU",
+      "game_id": "401913532",
+      "start_utc": "2026-12-05T00:00Z",
+      "short_name": "CONN VS ILL",
       "state": "pre",
-      "status": "12/3 - 6:00 PM EST",
+      "status": "12/4 - 7:00 PM EST",
       "completed": false,
       "period": 0,
       "clock": "0:00",
-      "venue": "Simon Skjodt Assembly Hall",
-      "neutral_site": false,
+      "venue": "United Center",
+      "neutral_site": true,
       "broadcasts": [
-        "BTN"
+        "Fox"
       ],
       "home": {
-        "team_id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
+        "team_id": "356",
+        "abbr": "ILL",
+        "name": "Illinois Fighting Illini",
         "score": 0,
         "winner": null,
-        "record": "9-0",
+        "record": "7-1",
         "home_record": "6-0",
-        "away_record": "0-0",
+        "away_record": "1-1",
         "leaders": {
           "pointsPerGame": {
-            "player": "Markus Burton",
-            "value": "13.2"
+            "player": "Andrej Stojakovic",
+            "value": "23.5"
           },
           "reboundsPerGame": {
-            "player": "Samet Yigitoglu",
-            "value": "7.4"
+            "player": "Quentin Coleman",
+            "value": "6.6"
           },
           "assistsPerGame": {
-            "player": "Markus Burton",
-            "value": "4.6"
+            "player": "Quentin Coleman",
+            "value": "4.7"
           }
         },
         "conf_id": "7",
         "conf": "Big Ten",
-        "rank": 19,
-        "loc": "Indiana",
-        "nick": "Hoosiers"
+        "rank": 4,
+        "loc": "Illinois",
+        "nick": "Fighting Illini"
       },
       "away": {
-        "team_id": "2710",
-        "abbr": "WIU",
-        "name": "Western Illinois Leathernecks",
+        "team_id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
         "score": 0,
         "winner": null,
-        "record": "2-8",
-        "home_record": "1-1",
-        "away_record": "1-4",
+        "record": "5-2",
+        "home_record": "4-0",
+        "away_record": "0-1",
         "leaders": {
           "pointsPerGame": {
-            "player": "Makai Kvamme",
-            "value": "10.7"
+            "player": "Braylon Mullins",
+            "value": "18.3"
           },
           "reboundsPerGame": {
-            "player": "Jack Riley",
-            "value": "6.3"
+            "player": "Na'jai Hines",
+            "value": "6.7"
           },
           "assistsPerGame": {
-            "player": "Makai Kvamme",
-            "value": "2.6"
+            "player": "Silas Demary Jr.",
+            "value": "5.7"
           }
         },
-        "conf_id": "20",
+        "conf_id": "4",
+        "conf": null,
+        "rank": 16,
+        "loc": "UConn",
+        "nick": "Huskies"
+      },
+      "espn_line": null,
+      "date": "2026-12-04",
+      "p4": true
+    },
+    {
+      "game_id": "401909569",
+      "start_utc": "2026-12-05T00:00Z",
+      "short_name": "HARV @ DUKE",
+      "state": "pre",
+      "status": "12/4 - 7:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Cameron Indoor Stadium",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
+        "score": 0,
+        "winner": null,
+        "record": "6-2",
+        "home_record": "3-1",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Patrick Ngongba II",
+            "value": "16.0"
+          },
+          "reboundsPerGame": {
+            "player": "Patrick Ngongba II",
+            "value": "7.5"
+          },
+          "assistsPerGame": {
+            "player": "Cayden Boozer",
+            "value": "4.4"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": 13,
+        "loc": "Duke",
+        "nick": "Blue Devils"
+      },
+      "away": {
+        "team_id": "108",
+        "abbr": "HARV",
+        "name": "Harvard Crimson",
+        "score": 0,
+        "winner": null,
+        "record": "3-7",
+        "home_record": "1-3",
+        "away_record": "2-4",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Tey Barbour",
+            "value": "14.6"
+          },
+          "reboundsPerGame": {
+            "player": "Tey Barbour",
+            "value": "4.2"
+          },
+          "assistsPerGame": {
+            "player": "Ben Eisendrath",
+            "value": "4.6"
+          }
+        },
+        "conf_id": "12",
         "conf": null,
         "rank": null,
-        "loc": "Western Illinois",
-        "nick": "Leathernecks"
+        "loc": "Harvard",
+        "nick": "Crimson"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "IU -37.5",
-        "spread": -37.5,
-        "over_under": 143.5
+      "espn_line": null,
+      "date": "2026-12-04",
+      "p4": true
+    },
+    {
+      "game_id": "401909801",
+      "start_utc": "2026-12-05T00:00Z",
+      "short_name": "KSU @ HALL",
+      "state": "pre",
+      "status": "12/4 - 7:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Prudential Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "truTV"
+      ],
+      "home": {
+        "team_id": "2550",
+        "abbr": "HALL",
+        "name": "Seton Hall Pirates",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "4-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Roddie Anderson",
+            "value": "11.2"
+          },
+          "reboundsPerGame": {
+            "player": "Elijah Fisher",
+            "value": "4.5"
+          },
+          "assistsPerGame": {
+            "player": "Mihailo Petrovic",
+            "value": "3.2"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Seton Hall",
+        "nick": "Pirates"
       },
-      "date": "2026-12-03",
+      "away": {
+        "team_id": "2306",
+        "abbr": "KSU",
+        "name": "Kansas State Wildcats",
+        "score": 0,
+        "winner": null,
+        "record": "3-5",
+        "home_record": "3-2",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Brandon Rechsteiner",
+            "value": "16.9"
+          },
+          "reboundsPerGame": {
+            "player": "Brock Vice",
+            "value": "5.6"
+          },
+          "assistsPerGame": {
+            "player": "Brandon Rechsteiner",
+            "value": "3.6"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Kansas State",
+        "nick": "Wildcats"
+      },
+      "espn_line": null,
+      "date": "2026-12-04",
       "p4": true
     }
   ]
