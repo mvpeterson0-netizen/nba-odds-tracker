@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T04:15:20+00:00",
+  "fetched_at": "2026-12-03T04:30:24+00:00",
   "source": "espn",
   "count": 11,
   "game_date": "2026-12-02",
@@ -657,11 +657,11 @@
       "game_id": "401910083",
       "start_utc": "2026-12-03T02:00Z",
       "short_name": "SAC @ PHX",
-      "state": "in",
-      "status": "3:51 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "3:51",
+      "clock": "0.0",
       "venue": "Mortgage Matchup Center",
       "neutral_site": false,
       "broadcasts": [
@@ -672,19 +672,19 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 112,
-        "winner": null,
-        "record": "9-11",
-        "home_record": "5-6",
+        "score": 116,
+        "winner": true,
+        "record": "10-11",
+        "home_record": "6-6",
         "away_record": "4-5",
         "leaders": {
           "points": {
             "player": "Devin Booker",
-            "value": "30"
+            "value": "31"
           },
           "rebounds": {
             "player": "Khaman Maluach",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Jordan Goodwin",
@@ -692,7 +692,7 @@
           },
           "rating": {
             "player": "Devin Booker",
-            "value": "30 PTS"
+            "value": "31 PTS"
           }
         }
       },
@@ -700,11 +700,11 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 93,
-        "winner": null,
-        "record": "2-18",
+        "score": 101,
+        "winner": false,
+        "record": "2-19",
         "home_record": "1-12",
-        "away_record": "1-6",
+        "away_record": "1-7",
         "leaders": {
           "points": {
             "player": "Darius Acuff Jr.",
@@ -731,10 +731,10 @@
       "start_utc": "2026-12-03T03:30Z",
       "short_name": "MIN @ LAC",
       "state": "in",
-      "status": "8:25 - 2nd",
+      "status": "2:17 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "8:25",
+      "clock": "2:17",
       "venue": "Intuit Dome",
       "neutral_site": false,
       "broadcasts": [
@@ -746,7 +746,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 48,
+        "score": 65,
         "winner": null,
         "record": "5-15",
         "home_record": "4-5",
@@ -754,11 +754,11 @@
         "leaders": {
           "points": {
             "player": "Brook Lopez",
-            "value": "13"
+            "value": "15"
           },
           "rebounds": {
-            "player": "Isaiah Jackson",
-            "value": "4"
+            "player": "Brook Lopez",
+            "value": "8"
           },
           "assists": {
             "player": "Darius Garland",
@@ -766,7 +766,7 @@
           },
           "rating": {
             "player": "Brook Lopez",
-            "value": "13 PTS"
+            "value": "15 PTS, 8 REB"
           }
         }
       },
@@ -774,27 +774,27 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 28,
+        "score": 45,
         "winner": null,
         "record": "16-6",
         "home_record": "9-4",
         "away_record": "7-2",
         "leaders": {
           "points": {
-            "player": "Bones Hyland",
-            "value": "11"
+            "player": "Terrence Shannon Jr.",
+            "value": "12"
           },
           "rebounds": {
-            "player": "Joan Beringer",
-            "value": "3"
+            "player": "Jaden McDaniels",
+            "value": "5"
           },
           "assists": {
             "player": "Jaden McDaniels",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
-            "player": "Bones Hyland",
-            "value": "11 PTS"
+            "player": "Joan Beringer",
+            "value": "9 PTS"
           }
         }
       },
