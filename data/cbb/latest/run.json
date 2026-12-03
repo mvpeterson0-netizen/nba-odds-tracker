@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-03T21:45:31+00:00",
+  "finished_at": "2026-12-03T22:00:55+00:00",
   "game_date": "2026-12-03",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -28,7 +28,7 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 390,
-      "ODDS_API_KEY_2": 394,
+      "ODDS_API_KEY_2": 392,
       "ODDS_API_KEY_20K": 19988
     },
     "pulled": [],
@@ -39,9 +39,12 @@
     "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   }
