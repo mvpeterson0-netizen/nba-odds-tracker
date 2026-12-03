@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-03T13:45:35+00:00",
+  "finished_at": "2026-12-03T14:00:57+00:00",
   "game_date": "2026-12-03",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -28,20 +28,30 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 390,
-      "ODDS_API_KEY_2": 397,
+      "ODDS_API_KEY_2": 395,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Western Illinois Leathernecks @ Indiana Hoosiers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 24,
     "p4_events": 1,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   }
