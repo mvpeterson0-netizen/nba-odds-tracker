@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T02:45:20+00:00",
+  "fetched_at": "2026-12-03T03:00:25+00:00",
   "source": "espn",
   "count": 11,
   "game_date": "2026-12-02",
@@ -33,12 +33,12 @@
             "value": "24"
           },
           "rebounds": {
-            "player": "Kevin Huerter",
-            "value": "8"
+            "player": "Daniss Jenkins",
+            "value": "3"
           },
           "assists": {
-            "player": "Ausar Thompson",
-            "value": "6"
+            "player": "Daniss Jenkins",
+            "value": "4"
           },
           "rating": {
             "player": "Daniss Jenkins",
@@ -152,11 +152,11 @@
       "game_id": "401910078",
       "start_utc": "2026-12-03T00:30Z",
       "short_name": "CHA @ BOS",
-      "state": "in",
-      "status": "1:56 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:56",
+      "clock": "0.0",
       "venue": "TD Garden",
       "neutral_site": false,
       "broadcasts": null,
@@ -164,27 +164,27 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 97,
-        "winner": null,
-        "record": "13-8",
-        "home_record": "6-2",
+        "score": 105,
+        "winner": true,
+        "record": "14-8",
+        "home_record": "7-2",
         "away_record": "7-6",
         "leaders": {
           "points": {
             "player": "Paul George",
-            "value": "19"
+            "value": "21"
           },
           "rebounds": {
             "player": "Jayson Tatum",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Jayson Tatum",
             "value": "7"
           },
           "rating": {
-            "player": "Payton Pritchard",
-            "value": "16 PTS"
+            "player": "Jayson Tatum",
+            "value": "17 PTS, 11 REB, 7 AST"
           }
         }
       },
@@ -192,11 +192,11 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 91,
-        "winner": null,
-        "record": "5-14",
+        "score": 99,
+        "winner": false,
+        "record": "5-15",
         "home_record": "4-7",
-        "away_record": "1-7",
+        "away_record": "1-8",
         "leaders": {
           "points": {
             "player": "Coby White",
@@ -208,7 +208,7 @@
           },
           "assists": {
             "player": "Coby White",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Coby White",
@@ -223,10 +223,10 @@
       "start_utc": "2026-12-03T01:00Z",
       "short_name": "ORL @ DAL",
       "state": "in",
-      "status": "6:43 - 3rd",
+      "status": "End of 3rd",
       "completed": false,
       "period": 3,
-      "clock": "6:43",
+      "clock": "0.0",
       "venue": "American Airlines Center",
       "neutral_site": false,
       "broadcasts": [
@@ -237,7 +237,7 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 62,
+        "score": 76,
         "winner": null,
         "record": "12-8",
         "home_record": "7-3",
@@ -245,7 +245,7 @@
         "leaders": {
           "points": {
             "player": "Cooper Flagg",
-            "value": "15"
+            "value": "17"
           },
           "rebounds": {
             "player": "P.J. Washington",
@@ -253,11 +253,11 @@
           },
           "assists": {
             "player": "Cooper Flagg",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Cooper Flagg",
-            "value": "15 PTS, 8 AST, 4 STL"
+            "value": "17 PTS, 6 REB, 9 AST, 4 STL"
           }
         }
       },
@@ -265,15 +265,15 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 61,
+        "score": 77,
         "winner": null,
         "record": "9-10",
         "home_record": "1-6",
         "away_record": "8-4",
         "leaders": {
           "points": {
-            "player": "Desmond Bane",
-            "value": "15"
+            "player": "Franz Wagner",
+            "value": "20"
           },
           "rebounds": {
             "player": "Franz Wagner",
@@ -281,11 +281,11 @@
           },
           "assists": {
             "player": "Anthony Black",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Franz Wagner",
-            "value": "12 PTS, 10 REB"
+            "value": "20 PTS, 10 REB"
           }
         }
       },
@@ -296,10 +296,10 @@
       "start_utc": "2026-12-03T01:00Z",
       "short_name": "NY @ MIL",
       "state": "in",
-      "status": "1:38 - 3rd",
+      "status": "6:00 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "1:38",
+      "period": 4,
+      "clock": "6:00",
       "venue": "Fiserv Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -310,7 +310,7 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 82,
+        "score": 101,
         "winner": null,
         "record": "4-18",
         "home_record": "3-9",
@@ -321,16 +321,16 @@
             "value": "19"
           },
           "rebounds": {
-            "player": "Kyle Kuzma",
-            "value": "7"
+            "player": "Kel'el Ware",
+            "value": "8"
           },
           "assists": {
             "player": "Tyler Herro",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Kyle Kuzma",
-            "value": "16 PTS, 7 REB"
+            "value": "18 PTS, 7 REB"
           }
         }
       },
@@ -338,7 +338,7 @@
         "team_id": "18",
         "abbr": "NY",
         "name": "New York Knicks",
-        "score": 80,
+        "score": 95,
         "winner": null,
         "record": "12-9",
         "home_record": "7-5",
@@ -350,7 +350,7 @@
           },
           "rebounds": {
             "player": "OG Anunoby",
-            "value": "8"
+            "value": "11"
           },
           "assists": {
             "player": "Jalen Brunson",
@@ -358,7 +358,7 @@
           },
           "rating": {
             "player": "OG Anunoby",
-            "value": "12 PTS, 8 REB, 6 AST"
+            "value": "13 PTS, 11 REB, 7 AST"
           }
         }
       },
@@ -369,10 +369,10 @@
       "start_utc": "2026-12-03T01:00Z",
       "short_name": "LAL @ NO",
       "state": "in",
-      "status": "3:09 - 3rd",
+      "status": "9:33 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "3:09",
+      "period": 4,
+      "clock": "9:33",
       "venue": "Smoothie King Center",
       "neutral_site": false,
       "broadcasts": [
@@ -385,7 +385,7 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 91,
+        "score": 101,
         "winner": null,
         "record": "7-15",
         "home_record": "4-8",
@@ -393,11 +393,11 @@
         "leaders": {
           "points": {
             "player": "Trey Murphy III",
-            "value": "18"
+            "value": "19"
           },
           "rebounds": {
-            "player": "Yves Missi",
-            "value": "9"
+            "player": "Derik Queen",
+            "value": "10"
           },
           "assists": {
             "player": "Jeremiah Fears",
@@ -413,7 +413,7 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 84,
+        "score": 97,
         "winner": null,
         "record": "16-5",
         "home_record": "8-2",
@@ -444,10 +444,10 @@
       "start_utc": "2026-12-03T01:00Z",
       "short_name": "BKN @ OKC",
       "state": "in",
-      "status": "2:56 - 3rd",
+      "status": "9:46 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "2:56",
+      "period": 4,
+      "clock": "9:46",
       "venue": "Paycom Center",
       "neutral_site": false,
       "broadcasts": [
@@ -459,7 +459,7 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 75,
+        "score": 85,
         "winner": null,
         "record": "11-10",
         "home_record": "6-2",
@@ -467,7 +467,7 @@
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "25"
+            "value": "29"
           },
           "rebounds": {
             "player": "Isaiah Hartenstein",
@@ -479,7 +479,7 @@
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "25 PTS, 6 REB, 6 AST"
+            "value": "29 PTS, 6 REB, 6 AST"
           }
         }
       },
@@ -487,7 +487,7 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 76,
+        "score": 88,
         "winner": null,
         "record": "5-15",
         "home_record": "1-7",
@@ -498,8 +498,8 @@
             "value": "24"
           },
           "rebounds": {
-            "player": "Mikel Brown Jr.",
-            "value": "6"
+            "player": "Danny Wolf",
+            "value": "7"
           },
           "assists": {
             "player": "Day'Ron Sharpe",
@@ -518,10 +518,10 @@
       "start_utc": "2026-12-03T01:00Z",
       "short_name": "IND @ ATL",
       "state": "in",
-      "status": "2:55 - 3rd",
+      "status": "9:16 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "2:55",
+      "period": 4,
+      "clock": "9:16",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -529,7 +529,7 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 83,
+        "score": 99,
         "winner": null,
         "record": "13-7",
         "home_record": "5-3",
@@ -557,7 +557,7 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 95,
+        "score": 110,
         "winner": null,
         "record": "7-14",
         "home_record": "3-6",
@@ -565,7 +565,7 @@
         "leaders": {
           "points": {
             "player": "Pascal Siakam",
-            "value": "16"
+            "value": "20"
           },
           "rebounds": {
             "player": "Pascal Siakam",
@@ -573,11 +573,11 @@
           },
           "assists": {
             "player": "Andrew Nembhard",
-            "value": "9"
+            "value": "10"
           },
           "rating": {
-            "player": "Andrew Nembhard",
-            "value": "10 PTS, 9 AST"
+            "player": "Pascal Siakam",
+            "value": "20 PTS"
           }
         }
       },
@@ -588,10 +588,10 @@
       "start_utc": "2026-12-03T01:00Z",
       "short_name": "TOR @ SA",
       "state": "in",
-      "status": "4:26 - 3rd",
+      "status": "11:04 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "4:26",
+      "period": 4,
+      "clock": "11:04",
       "venue": "Frost Bank Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -599,7 +599,7 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 71,
+        "score": 89,
         "winner": null,
         "record": "17-5",
         "home_record": "9-3",
@@ -607,11 +607,11 @@
         "leaders": {
           "points": {
             "player": "Victor Wembanyama",
-            "value": "19"
+            "value": "29"
           },
           "rebounds": {
             "player": "Victor Wembanyama",
-            "value": "8"
+            "value": "10"
           },
           "assists": {
             "player": "Victor Wembanyama",
@@ -619,7 +619,7 @@
           },
           "rating": {
             "player": "Victor Wembanyama",
-            "value": "19 PTS, 8 REB"
+            "value": "29 PTS, 10 REB"
           }
         }
       },
@@ -627,7 +627,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 76,
+        "score": 84,
         "winner": null,
         "record": "8-12",
         "home_record": "4-7",
@@ -646,8 +646,8 @@
             "value": "7"
           },
           "rating": {
-            "player": "Jamal Shead",
-            "value": "19 PTS, 7 AST"
+            "player": "Allen Graves",
+            "value": "19 PTS, 7 REB, 3 STL"
           }
         }
       },
@@ -658,10 +658,10 @@
       "start_utc": "2026-12-03T02:00Z",
       "short_name": "SAC @ PHX",
       "state": "in",
-      "status": "8:58 - 2nd",
+      "status": "2:34 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "8:58",
+      "clock": "2:34",
       "venue": "Mortgage Matchup Center",
       "neutral_site": false,
       "broadcasts": [
@@ -672,27 +672,27 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 34,
+        "score": 55,
         "winner": null,
         "record": "9-11",
         "home_record": "5-6",
         "away_record": "4-5",
         "leaders": {
           "points": {
-            "player": "Devin Booker",
-            "value": "9"
+            "player": "Dillon Brooks",
+            "value": "11"
           },
           "rebounds": {
-            "player": "Jordan Goodwin",
-            "value": "5"
+            "player": "Khaman Maluach",
+            "value": "7"
           },
           "assists": {
             "player": "Jordan Goodwin",
-            "value": "3"
+            "value": "5"
           },
           "rating": {
-            "player": "Ryan Dunn",
-            "value": "8 PTS"
+            "player": "Collin Gillespie",
+            "value": "10 PTS"
           }
         }
       },
@@ -700,27 +700,27 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 31,
+        "score": 41,
         "winner": null,
         "record": "2-18",
         "home_record": "1-12",
         "away_record": "1-6",
         "leaders": {
           "points": {
-            "player": "Darius Acuff Jr.",
-            "value": "9"
+            "player": "Domantas Sabonis",
+            "value": "10"
           },
           "rebounds": {
             "player": "Domantas Sabonis",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Keegan Murray",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
-            "player": "Darius Acuff Jr.",
-            "value": "9 PTS"
+            "player": "Domantas Sabonis",
+            "value": "10 PTS, 6 REB"
           }
         }
       },
