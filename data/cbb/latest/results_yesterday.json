@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T05:45:32+00:00",
+  "fetched_at": "2026-12-03T06:00:39+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-02",
@@ -9,11 +9,11 @@
       "game_id": "401921879",
       "start_utc": "2026-12-03T03:30Z",
       "short_name": "WASH @ USC",
-      "state": "in",
-      "status": "0:50 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:50",
+      "clock": "0:00",
       "venue": "Galen Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,19 +23,19 @@
         "team_id": "30",
         "abbr": "USC",
         "name": "USC Trojans",
-        "score": 73,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "4-0",
+        "score": 77,
+        "winner": true,
+        "record": "8-1",
+        "home_record": "5-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
             "player": "Christian Collins",
-            "value": "15"
+            "value": "16"
           },
           "rebounds": {
             "player": "Christian Collins",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Rodney Rice",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Christian Collins",
-            "value": "15 PTS, 9 REB"
+            "value": "16 PTS, 10 REB"
           }
         },
         "conf_id": "7",
@@ -56,11 +56,11 @@
         "team_id": "264",
         "abbr": "WASH",
         "name": "Washington Huskies",
-        "score": 66,
-        "winner": null,
-        "record": "6-2",
+        "score": 72,
+        "winner": false,
+        "record": "6-3",
         "home_record": "5-0",
-        "away_record": "0-0",
+        "away_record": "0-1",
         "leaders": {
           "points": {
             "player": "LeJuan Watts",
