@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T23:00:39+00:00",
+  "fetched_at": "2026-12-03T23:15:37+00:00",
   "source": "espn",
   "count": 1,
   "game_date": "2026-12-03",
@@ -9,11 +9,11 @@
       "game_id": "401916292",
       "start_utc": "2026-12-03T23:00Z",
       "short_name": "WIU @ IU",
-      "state": "pre",
-      "status": "12/3 - 6:00 PM EST",
+      "state": "in",
+      "status": "12:25 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "12:25",
       "venue": "Simon Skjodt Assembly Hall",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "84",
         "abbr": "IU",
         "name": "Indiana Hoosiers",
-        "score": 0,
+        "score": 21,
         "winner": null,
         "record": "9-0",
         "home_record": "6-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Markus Burton",
-            "value": "13.2"
+          "points": {
+            "player": "Aiden Sherrell",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Samet Yigitoglu",
-            "value": "7.4"
+          "rebounds": {
+            "player": "Aiden Sherrell",
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "Markus Burton",
-            "value": "4.6"
+          "assists": {
+            "player": "Trevor Manhertz",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Aiden Sherrell",
+            "value": "6 PTS"
           }
         },
         "conf_id": "7",
@@ -52,23 +56,27 @@
         "team_id": "2710",
         "abbr": "WIU",
         "name": "Western Illinois Leathernecks",
-        "score": 0,
+        "score": 13,
         "winner": null,
         "record": "2-8",
         "home_record": "1-1",
         "away_record": "1-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Makai Kvamme",
-            "value": "10.7"
+          "points": {
+            "player": "Tayelor Moore",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Jack Riley",
-            "value": "6.3"
+          "rebounds": {
+            "player": "Shay Stephens",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Makai Kvamme",
-            "value": "2.6"
+          "assists": {
+            "player": "Daivion Traylor",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Tayelor Moore",
+            "value": "6 PTS"
           }
         },
         "conf_id": "20",
@@ -77,12 +85,7 @@
         "loc": "Western Illinois",
         "nick": "Leathernecks"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "IU -37.5",
-        "spread": -37.5,
-        "over_under": 143.5
-      },
+      "espn_line": null,
       "date": "2026-12-03",
       "p4": true
     }
