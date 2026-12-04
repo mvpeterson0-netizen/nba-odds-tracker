@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T01:00:56+00:00",
+  "fetched_at": "2026-12-04T01:15:20+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-03",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-04T00:30Z",
       "short_name": "WSH @ MIA",
       "state": "in",
-      "status": "2:50 - 1st",
+      "status": "8:44 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:50",
+      "period": 2,
+      "clock": "8:44",
       "venue": "Kaseya Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,27 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 18,
+        "score": 39,
         "winner": null,
         "record": "13-7",
         "home_record": "7-3",
         "away_record": "6-4",
         "leaders": {
           "points": {
-            "player": "Giannis Antetokounmpo",
-            "value": "10"
+            "player": "Bam Adebayo",
+            "value": "14"
           },
           "rebounds": {
-            "player": "Giannis Antetokounmpo",
-            "value": "4"
+            "player": "Bam Adebayo",
+            "value": "6"
           },
           "assists": {
-            "player": "Bam Adebayo",
-            "value": "2"
+            "player": "Davion Mitchell",
+            "value": "5"
           },
           "rating": {
-            "player": "Giannis Antetokounmpo",
-            "value": "10 PTS"
+            "player": "Bam Adebayo",
+            "value": "14 PTS, 6 REB"
           }
         }
       },
@@ -50,7 +50,7 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 22,
+        "score": 29,
         "winner": null,
         "record": "7-14",
         "home_record": "3-7",
@@ -80,11 +80,11 @@
       "game_id": "401910087",
       "start_utc": "2026-12-04T01:00Z",
       "short_name": "CLE @ CHI",
-      "state": "pre",
-      "status": "12/3 - 8:00 PM EST",
+      "state": "in",
+      "status": "9:03 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:03",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": [
@@ -95,27 +95,27 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 0,
+        "score": 9,
         "winner": null,
         "record": "8-12",
         "home_record": "4-6",
         "away_record": "4-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Matas Buzelis",
-            "value": "16.5"
+          "points": {
+            "player": "Buddy Hield",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Jalen Smith",
-            "value": "7.4"
+          "rebounds": {
+            "player": "Buddy Hield",
+            "value": "1"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Josh Giddey",
-            "value": "9.4"
+            "value": "2"
           },
           "rating": {
-            "player": "Jalen Smith",
-            "value": "14.5 PPG, 7.4 RPG, 2.4 APG, 0.6 SPG, 0.9 BPG"
+            "player": "Buddy Hield",
+            "value": "6 PTS"
           }
         }
       },
@@ -123,36 +123,31 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "9-12",
         "home_record": "7-5",
         "away_record": "2-7",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
+            "player": "Peyton Watson",
+            "value": "3"
+          },
+          "rebounds": {
             "player": "Donovan Mitchell",
-            "value": "25.2"
+            "value": "1"
           },
-          "reboundsPerGame": {
-            "player": "Jarrett Allen",
-            "value": "8.6"
-          },
-          "assistsPerGame": {
+          "assists": {
             "player": "James Harden",
-            "value": "6.3"
+            "value": "2"
           },
           "rating": {
-            "player": "Donovan Mitchell",
-            "value": "25.2 PPG, 4.3 RPG, 5.2 APG, 1.5 SPG, 0.5 BPG"
+            "player": "Peyton Watson",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "CLE -4.5",
-        "spread": 4.5,
-        "over_under": 236.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910089",
