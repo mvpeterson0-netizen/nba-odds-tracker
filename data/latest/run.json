@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-04T13:00:34+00:00",
+  "finished_at": "2026-12-04T13:15:26+00:00",
   "game_date": "2026-12-04",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,29 +26,14 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 378,
+      "ODDS_API_KEY": 375,
       "ODDS_API_KEY_2": 376,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [
-      {
-        "matchup": "Philadelphia 76ers @ Atlanta Hawks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 184,
-        "markets": 4
-      },
-      {
-        "matchup": "San Antonio Spurs @ Dallas Mavericks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 186,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 2,
+    "due": 0,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
