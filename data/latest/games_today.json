@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T03:30:26+00:00",
+  "fetched_at": "2026-12-04T03:45:20+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-03",
@@ -80,11 +80,11 @@
       "game_id": "401910087",
       "start_utc": "2026-12-04T01:00Z",
       "short_name": "CLE @ CHI",
-      "state": "in",
-      "status": "39.7 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "39.7",
+      "clock": "0.0",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": [
@@ -95,10 +95,10 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 101,
-        "winner": null,
-        "record": "8-12",
-        "home_record": "4-6",
+        "score": 104,
+        "winner": false,
+        "record": "8-13",
+        "home_record": "4-7",
         "away_record": "4-6",
         "leaders": {
           "points": {
@@ -124,10 +124,10 @@
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
         "score": 116,
-        "winner": null,
-        "record": "9-12",
+        "winner": true,
+        "record": "10-12",
         "home_record": "7-5",
-        "away_record": "2-7",
+        "away_record": "3-7",
         "leaders": {
           "points": {
             "player": "Jarrett Allen",
@@ -154,10 +154,10 @@
       "start_utc": "2026-12-04T03:00Z",
       "short_name": "UTAH @ POR",
       "state": "in",
-      "status": "2:52 - 1st",
+      "status": "9:58 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:52",
+      "period": 2,
+      "clock": "9:58",
       "venue": "Moda Center",
       "neutral_site": false,
       "broadcasts": [
@@ -170,22 +170,22 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 10,
+        "score": 15,
         "winner": null,
         "record": "14-7",
         "home_record": "6-3",
         "away_record": "8-4",
         "leaders": {
           "points": {
-            "player": "Toumani Camara",
-            "value": "2"
+            "player": "Jrue Holiday",
+            "value": "4"
           },
           "rebounds": {
             "player": "Toumani Camara",
             "value": "7"
           },
           "assists": {
-            "player": "Sidy Cissoko",
+            "player": "Donovan Clingan",
             "value": "1"
           },
           "rating": {
@@ -198,27 +198,27 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 18,
+        "score": 30,
         "winner": null,
         "record": "5-17",
         "home_record": "2-10",
         "away_record": "3-7",
         "leaders": {
           "points": {
-            "player": "Darryn Peterson",
-            "value": "7"
+            "player": "Jaxson Hayes",
+            "value": "10"
           },
           "rebounds": {
             "player": "Jaxson Hayes",
-            "value": "4"
+            "value": "7"
           },
           "assists": {
-            "player": "Keyonte George",
-            "value": "2"
+            "player": "Ace Bailey",
+            "value": "3"
           },
           "rating": {
-            "player": "Brice Sensabaugh",
-            "value": "5 PTS"
+            "player": "Jaxson Hayes",
+            "value": "10 PTS, 7 REB"
           }
         }
       },
