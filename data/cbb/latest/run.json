@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-04T14:00:34+00:00",
+  "finished_at": "2026-12-04T14:15:29+00:00",
   "game_date": "2026-12-04",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -31,39 +31,17 @@
       "ODDS_API_KEY_2": 375,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [
-      {
-        "matchup": "Harvard Crimson @ Duke Blue Devils",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "UConn Huskies @ Illinois Fighting Illini",
-        "type": "morning",
-        "status": "ok",
-        "rows": 18
-      },
-      {
-        "matchup": "Kansas St Wildcats @ Seton Hall Pirates",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 23,
     "p4_events": 8,
     "unmatched": [],
-    "due": 3,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
-      "morning_due": true,
-      "pregame_due": 0,
-      "pull_type": "morning",
-      "rows": 52,
-      "credits_last": 2
+      "status": "not_due",
+      "morning_due": false,
+      "pregame_due": 0
     },
     "status": "ok"
   }
