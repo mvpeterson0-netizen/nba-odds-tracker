@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T03:00:24+00:00",
+  "fetched_at": "2026-12-04T03:15:19+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-03",
@@ -8,11 +8,11 @@
       "game_id": "401910086",
       "start_utc": "2026-12-04T00:30Z",
       "short_name": "WSH @ MIA",
-      "state": "in",
-      "status": "36.6 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "36.6",
+      "clock": "0.0",
       "venue": "Kaseya Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,10 +22,10 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 120,
-        "winner": null,
-        "record": "13-7",
-        "home_record": "7-3",
+        "score": 123,
+        "winner": true,
+        "record": "14-7",
+        "home_record": "8-3",
         "away_record": "6-4",
         "leaders": {
           "points": {
@@ -50,15 +50,15 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 112,
-        "winner": null,
-        "record": "7-14",
+        "score": 121,
+        "winner": false,
+        "record": "7-15",
         "home_record": "3-7",
-        "away_record": "4-7",
+        "away_record": "4-8",
         "leaders": {
           "points": {
-            "player": "AJ Dybantsa",
-            "value": "22"
+            "player": "Kyshawn George",
+            "value": "28"
           },
           "rebounds": {
             "player": "AJ Dybantsa",
@@ -70,7 +70,7 @@
           },
           "rating": {
             "player": "AJ Dybantsa",
-            "value": "22 PTS, 14 REB"
+            "value": "25 PTS, 14 REB"
           }
         }
       },
@@ -81,10 +81,10 @@
       "start_utc": "2026-12-04T01:00Z",
       "short_name": "CLE @ CHI",
       "state": "in",
-      "status": "10:13 - 4th",
+      "status": "6:25 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "10:13",
+      "clock": "6:25",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": [
@@ -95,7 +95,7 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 83,
+        "score": 87,
         "winner": null,
         "record": "8-12",
         "home_record": "4-6",
@@ -123,7 +123,7 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 90,
+        "score": 106,
         "winner": null,
         "record": "9-12",
         "home_record": "7-5",
@@ -135,15 +135,15 @@
           },
           "rebounds": {
             "player": "Jarrett Allen",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
             "player": "James Harden",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
-            "player": "Donovan Mitchell",
-            "value": "22 PTS, 3 STL"
+            "player": "James Harden",
+            "value": "19 PTS, 9 AST"
           }
         }
       },
@@ -153,11 +153,11 @@
       "game_id": "401910089",
       "start_utc": "2026-12-04T03:00Z",
       "short_name": "UTAH @ POR",
-      "state": "pre",
-      "status": "12/3 - 10:00 PM EST",
+      "state": "in",
+      "status": "9:09 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:09",
       "venue": "Moda Center",
       "neutral_site": false,
       "broadcasts": [
@@ -170,27 +170,27 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "14-7",
         "home_record": "6-3",
         "away_record": "8-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Deni Avdija",
-            "value": "23.7"
+          "points": {
+            "player": "Toumani Camara",
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Donovan Clingan",
-            "value": "11.3"
+          "rebounds": {
+            "player": "Toumani Camara",
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "Deni Avdija",
-            "value": "5.9"
+          "assists": {
+            "player": "Sidy Cissoko",
+            "value": "1"
           },
           "rating": {
-            "player": "Deni Avdija",
-            "value": "23.7 PPG, 7.1 RPG, 5.9 APG, 1.1 SPG, 0.5 BPG"
+            "player": "Toumani Camara",
+            "value": "2 PTS"
           }
         }
       },
@@ -198,36 +198,31 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "5-17",
         "home_record": "2-10",
         "away_record": "3-7",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Keyonte George",
-            "value": "21.0"
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Mo Bamba",
-            "value": "6.6"
-          },
-          "assistsPerGame": {
+          "rebounds": {
             "player": "Keyonte George",
-            "value": "6.5"
+            "value": "1"
+          },
+          "assists": {
+            "player": "Brice Sensabaugh",
+            "value": "1"
           },
           "rating": {
-            "player": "Keyonte George",
-            "value": "21.0 PPG, 4.0 RPG, 6.5 APG, 1.0 SPG, 0.2 BPG"
+            "player": "Brice Sensabaugh",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "POR -10.5",
-        "spread": -10.5,
-        "over_under": 226.5
-      }
+      "espn_line": null
     }
   ]
 }
