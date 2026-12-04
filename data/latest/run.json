@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-04T23:00:34+00:00",
+  "finished_at": "2026-12-04T23:15:31+00:00",
   "game_date": "2026-12-04",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,23 +26,15 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 373,
+      "ODDS_API_KEY": 371,
       "ODDS_API_KEY_2": 370,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [
-      {
-        "matchup": "Philadelphia 76ers @ Atlanta Hawks",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 184,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
   }
