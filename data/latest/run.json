@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-04T00:00:39+00:00",
+  "finished_at": "2026-12-04T00:15:34+00:00",
   "game_date": "2026-12-03",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,23 +27,17 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 386,
-      "ODDS_API_KEY_2": 388,
+      "ODDS_API_KEY_2": 384,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [
-      {
-        "matchup": "Cleveland Cavaliers @ Chicago Bulls",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 204,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
-    "links_backfill": [],
+    "due": 0,
+    "pregame_pulled": false,
+    "links_backfill": [
+      "Philadelphia 76ers @ Atlanta Hawks: 184 links"
+    ],
     "status": "ok"
   }
 }
