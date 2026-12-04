@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T00:30:46+00:00",
+  "fetched_at": "2026-12-04T00:45:47+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-03",
@@ -8,11 +8,11 @@
       "game_id": "401910086",
       "start_utc": "2026-12-04T00:30Z",
       "short_name": "WSH @ MIA",
-      "state": "pre",
-      "status": "12/3 - 7:30 PM EST",
+      "state": "in",
+      "status": "8:54 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "8:54",
       "venue": "Kaseya Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,27 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "13-7",
         "home_record": "7-3",
         "away_record": "6-4",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Giannis Antetokounmpo",
-            "value": "28.4"
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Giannis Antetokounmpo",
-            "value": "12.8"
+          "rebounds": {
+            "player": "Bam Adebayo",
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Davion Mitchell",
-            "value": "8.8"
+          "assists": {
+            "player": "Bam Adebayo",
+            "value": "1"
           },
           "rating": {
-            "player": "Giannis Antetokounmpo",
-            "value": "28.4 PPG, 12.8 RPG, 5.2 APG, 0.9 SPG, 1.1 BPG"
+            "player": "Bam Adebayo",
+            "value": "2 PTS"
           }
         }
       },
@@ -50,36 +50,31 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "7-14",
         "home_record": "3-7",
         "away_record": "4-7",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Anthony Davis",
-            "value": "25.3"
+          "points": {
+            "player": "AJ Dybantsa",
+            "value": "4"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Anthony Davis",
-            "value": "10.1"
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Trae Young",
-            "value": "8.8"
+          "assists": {
+            "player": "Alex Sarr",
+            "value": "1"
           },
           "rating": {
-            "player": "Anthony Davis",
-            "value": "25.3 PPG, 10.1 RPG, 2.3 APG, 1.2 SPG, 1.2 BPG"
+            "player": "AJ Dybantsa",
+            "value": "4 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "MIA -10.5",
-        "spread": -10.5,
-        "over_under": 231.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910087",
@@ -154,8 +149,8 @@
       },
       "espn_line": {
         "provider": "Draft Kings",
-        "details": "CLE -5.5",
-        "spread": 5.5,
+        "details": "CLE -4.5",
+        "spread": 4.5,
         "over_under": 236.5
       }
     },
