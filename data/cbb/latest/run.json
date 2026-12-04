@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-04T22:45:27+00:00",
+  "finished_at": "2026-12-04T23:00:35+00:00",
   "game_date": "2026-12-04",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -27,23 +27,39 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 373,
-      "ODDS_API_KEY_2": 374,
+      "ODDS_API_KEY": 371,
+      "ODDS_API_KEY_2": 370,
       "ODDS_API_KEY_20K": 19988
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Harvard Crimson @ Duke Blue Devils",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Kansas St Wildcats @ Seton Hall Pirates",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 98,
+    "events": 102,
     "p4_events": 27,
     "unmatched": [
       "Long Beach St 49ers @ CSU Fullerton Titans"
     ],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 3,
+      "pull_type": "pregame",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   }
