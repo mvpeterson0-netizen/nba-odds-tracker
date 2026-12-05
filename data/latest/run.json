@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-05T01:15:43+00:00",
+  "finished_at": "2026-12-05T01:30:30+00:00",
   "game_date": "2026-12-04",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,14 +27,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 367,
-      "ODDS_API_KEY_2": 370,
+      "ODDS_API_KEY_2": 366,
       "ODDS_API_KEY_20K": 19985
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Antonio Spurs @ Dallas Mavericks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 190,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
