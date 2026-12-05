@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T23:00:33+00:00",
+  "fetched_at": "2026-12-05T23:15:26+00:00",
   "source": "espn",
   "count": 26,
   "game_date": "2026-12-05",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-05T22:30Z",
       "short_name": "TXST @ HOU",
       "state": "in",
-      "status": "10:43 - 1st",
+      "status": "3:20 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "10:43",
+      "clock": "3:20",
       "venue": "Fertitta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 15,
+        "score": 24,
         "winner": null,
         "record": "9-0",
         "home_record": "5-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Dedan Thomas Jr.",
-            "value": "5"
+            "player": "Mercy Miller",
+            "value": "8"
           },
           "rebounds": {
             "player": "Mercy Miller",
-            "value": "2"
+            "value": "4"
           },
           "assists": {
             "player": "Dedan Thomas Jr.",
-            "value": "1"
+            "value": "4"
           },
           "rating": {
-            "player": "Dedan Thomas Jr.",
-            "value": "5 PTS"
+            "player": "Mercy Miller",
+            "value": "8 PTS"
           }
         },
         "conf_id": "8",
@@ -56,27 +56,27 @@
         "team_id": "326",
         "abbr": "TXST",
         "name": "Texas State Bobcats",
-        "score": 10,
+        "score": 21,
         "winner": null,
         "record": "11-0",
         "home_record": "7-0",
         "away_record": "3-0",
         "leaders": {
           "points": {
-            "player": "Dimp Pernell",
-            "value": "3"
+            "player": "DJ Hall",
+            "value": "5"
           },
           "rebounds": {
-            "player": "Dimp Pernell",
-            "value": "2"
-          },
-          "assists": {
             "player": "Robert Fields",
             "value": "2"
           },
+          "assists": {
+            "player": "Quel'Ron House",
+            "value": "3"
+          },
           "rating": {
-            "player": "Dimp Pernell",
-            "value": "3 PTS"
+            "player": "Quel'Ron House",
+            "value": "3 STL"
           }
         },
         "conf_id": "21",
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-05T22:00Z",
       "short_name": "STET @ MIA",
       "state": "in",
-      "status": "Halftime",
+      "status": "15:49 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "15:49",
       "venue": "Watsco Center",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "2390",
         "abbr": "MIA",
         "name": "Miami Hurricanes",
-        "score": 50,
+        "score": 60,
         "winner": null,
         "record": "8-2",
         "home_record": "6-0",
@@ -115,19 +115,19 @@
         "leaders": {
           "points": {
             "player": "Malik Reneau",
-            "value": "12"
+            "value": "14"
           },
           "rebounds": {
             "player": "Malik Reneau",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Acaden Lewis",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
             "player": "Acaden Lewis",
-            "value": "8 PTS, 6 AST"
+            "value": "10 PTS, 7 AST"
           }
         },
         "conf_id": "2",
@@ -140,7 +140,7 @@
         "team_id": "56",
         "abbr": "STET",
         "name": "Stetson Hatters",
-        "score": 34,
+        "score": 40,
         "winner": null,
         "record": "3-6",
         "home_record": "3-0",
@@ -156,7 +156,7 @@
           },
           "assists": {
             "player": "Thiago Sucatzky",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Magnus Entenmann",
@@ -174,98 +174,14 @@
       "p4": true
     },
     {
-      "game_id": "401920738",
+      "game_id": "401921880",
       "start_utc": "2026-12-05T21:00Z",
-      "short_name": "NU VS BYU",
+      "short_name": "USC @ ORE",
       "state": "post",
       "status": "Final",
       "completed": true,
       "period": 2,
       "clock": "0:00",
-      "venue": "Delta Center",
-      "neutral_site": true,
-      "broadcasts": [
-        "Peacock"
-      ],
-      "home": {
-        "team_id": "252",
-        "abbr": "BYU",
-        "name": "BYU Cougars",
-        "score": 91,
-        "winner": true,
-        "record": "8-1",
-        "home_record": "4-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Collin Chandler",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "Bruce Branch III",
-            "value": "11"
-          },
-          "assists": {
-            "player": "Robert Wright III",
-            "value": "8"
-          },
-          "rating": {
-            "player": "Collin Chandler",
-            "value": "21 PTS, 3 STL"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 21,
-        "loc": "BYU",
-        "nick": "Cougars"
-      },
-      "away": {
-        "team_id": "77",
-        "abbr": "NU",
-        "name": "Northwestern Wildcats",
-        "score": 57,
-        "winner": false,
-        "record": "5-5",
-        "home_record": "4-3",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "LA Pratt",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "LA Pratt",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Jake West",
-            "value": "4"
-          },
-          "rating": {
-            "player": "LA Pratt",
-            "value": "17 PTS, 9 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Northwestern",
-        "nick": "Wildcats"
-      },
-      "espn_line": null,
-      "date": "2026-12-05",
-      "p4": true
-    },
-    {
-      "game_id": "401921880",
-      "start_utc": "2026-12-05T21:00Z",
-      "short_name": "USC @ ORE",
-      "state": "in",
-      "status": "3:19 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "3:19",
       "venue": "Matthew Knight Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -275,19 +191,19 @@
         "team_id": "2483",
         "abbr": "ORE",
         "name": "Oregon Ducks",
-        "score": 66,
-        "winner": null,
-        "record": "4-4",
-        "home_record": "3-0",
+        "score": 75,
+        "winner": false,
+        "record": "4-5",
+        "home_record": "3-1",
         "away_record": "0-1",
         "leaders": {
           "points": {
             "player": "Malique Ewin",
-            "value": "15"
+            "value": "19"
           },
           "rebounds": {
             "player": "Malique Ewin",
-            "value": "8"
+            "value": "11"
           },
           "assists": {
             "player": "Tajh Ariza",
@@ -295,7 +211,7 @@
           },
           "rating": {
             "player": "Malique Ewin",
-            "value": "15 PTS, 8 REB"
+            "value": "19 PTS, 11 REB"
           }
         },
         "conf_id": "7",
@@ -308,11 +224,11 @@
         "team_id": "30",
         "abbr": "USC",
         "name": "USC Trojans",
-        "score": 74,
-        "winner": null,
-        "record": "8-1",
+        "score": 81,
+        "winner": true,
+        "record": "9-1",
         "home_record": "5-0",
-        "away_record": "1-0",
+        "away_record": "2-0",
         "leaders": {
           "points": {
             "player": "Alijah Arenas",
@@ -345,11 +261,11 @@
       "game_id": "401929374",
       "start_utc": "2026-12-05T21:00Z",
       "short_name": "ORU VS ARK",
-      "state": "in",
-      "status": "1:27 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "1:27",
+      "clock": "0:00",
       "venue": "Simmons Bank Arena",
       "neutral_site": true,
       "broadcasts": [
@@ -359,15 +275,15 @@
         "team_id": "8",
         "abbr": "ARK",
         "name": "Arkansas Razorbacks",
-        "score": 75,
-        "winner": null,
-        "record": "5-3",
+        "score": 80,
+        "winner": true,
+        "record": "6-3",
         "home_record": "4-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
             "player": "Jordan Smith Jr.",
-            "value": "26"
+            "value": "31"
           },
           "rebounds": {
             "player": "Cooper Bowser",
@@ -379,7 +295,7 @@
           },
           "rating": {
             "player": "Jordan Smith Jr.",
-            "value": "26 PTS, 3 STL"
+            "value": "31 PTS, 3 STL"
           }
         },
         "conf_id": "23",
@@ -393,8 +309,8 @@
         "abbr": "ORU",
         "name": "Oral Roberts Golden Eagles",
         "score": 69,
-        "winner": null,
-        "record": "5-3",
+        "winner": false,
+        "record": "5-4",
         "home_record": "4-0",
         "away_record": "1-3",
         "leaders": {
@@ -430,10 +346,10 @@
       "start_utc": "2026-12-05T21:30Z",
       "short_name": "VT @ WVU",
       "state": "in",
-      "status": "13:29 - 2nd",
+      "status": "7:50 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "13:29",
+      "clock": "7:50",
       "venue": "Hope Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -443,7 +359,7 @@
         "team_id": "277",
         "abbr": "WVU",
         "name": "West Virginia Mountaineers",
-        "score": 45,
+        "score": 49,
         "winner": null,
         "record": "6-2",
         "home_record": "4-0",
@@ -454,16 +370,16 @@
             "value": "16"
           },
           "rebounds": {
-            "player": "Javan Buchanan",
-            "value": "3"
-          },
-          "assists": {
             "player": "Brenen Lorient",
             "value": "4"
           },
+          "assists": {
+            "player": "Brenen Lorient",
+            "value": "5"
+          },
           "rating": {
             "player": "Mouhamed Sylla",
-            "value": "16 PTS"
+            "value": "16 PTS, 3 BLK"
           }
         },
         "conf_id": "8",
@@ -476,7 +392,7 @@
         "team_id": "259",
         "abbr": "VT",
         "name": "Virginia Tech Hokies",
-        "score": 43,
+        "score": 51,
         "winner": null,
         "record": "7-2",
         "home_record": "5-1",
@@ -484,11 +400,11 @@
         "leaders": {
           "points": {
             "player": "Butta Johnson",
-            "value": "12"
+            "value": "14"
           },
           "rebounds": {
-            "player": "Miles Heide",
-            "value": "3"
+            "player": "Tyler Johnson",
+            "value": "5"
           },
           "assists": {
             "player": "Ben Hammond",
@@ -496,7 +412,7 @@
           },
           "rating": {
             "player": "Butta Johnson",
-            "value": "12 PTS"
+            "value": "14 PTS"
           }
         },
         "conf_id": "2",
@@ -514,10 +430,10 @@
       "start_utc": "2026-12-05T22:30Z",
       "short_name": "SMU @ DEP",
       "state": "in",
-      "status": "6:19 - 1st",
+      "status": "1:42 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "6:19",
+      "clock": "1:42",
       "venue": "Wintrust Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -527,7 +443,7 @@
         "team_id": "305",
         "abbr": "DEP",
         "name": "DePaul Blue Demons",
-        "score": 17,
+        "score": 19,
         "winner": null,
         "record": "7-1",
         "home_record": "5-0",
@@ -538,16 +454,16 @@
             "value": "6"
           },
           "rebounds": {
-            "player": "Layden Blocker",
-            "value": "3"
+            "player": "Noah Meeusen",
+            "value": "4"
           },
           "assists": {
             "player": "Noah Meeusen",
             "value": "1"
           },
           "rating": {
-            "player": "Koree Cotton",
-            "value": "6 PTS"
+            "player": "Magoon Gwath",
+            "value": "3 BLK"
           }
         },
         "conf_id": "4",
@@ -560,27 +476,27 @@
         "team_id": "2567",
         "abbr": "SMU",
         "name": "SMU Mustangs",
-        "score": 16,
+        "score": 29,
         "winner": null,
         "record": "7-2",
         "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Jaden Toombs",
-            "value": "4"
+            "player": "Oziyah Sellers",
+            "value": "10"
           },
           "rebounds": {
             "player": "Oziyah Sellers",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
-            "player": "Jaden Toombs",
-            "value": "1"
+            "player": "David Terrell Jr.",
+            "value": "5"
           },
           "rating": {
-            "player": "Jaden Toombs",
-            "value": "4 PTS"
+            "player": "Oziyah Sellers",
+            "value": "10 PTS"
           }
         },
         "conf_id": "2",
@@ -1008,6 +924,90 @@
         "rank": 18,
         "loc": "Nebraska",
         "nick": "Cornhuskers"
+      },
+      "espn_line": null,
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401920738",
+      "start_utc": "2026-12-05T21:00Z",
+      "short_name": "NU VS BYU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Delta Center",
+      "neutral_site": true,
+      "broadcasts": [
+        "Peacock"
+      ],
+      "home": {
+        "team_id": "252",
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "score": 91,
+        "winner": true,
+        "record": "8-1",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Collin Chandler",
+            "value": "21"
+          },
+          "rebounds": {
+            "player": "Bruce Branch III",
+            "value": "11"
+          },
+          "assists": {
+            "player": "Robert Wright III",
+            "value": "8"
+          },
+          "rating": {
+            "player": "Collin Chandler",
+            "value": "21 PTS, 3 STL"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 21,
+        "loc": "BYU",
+        "nick": "Cougars"
+      },
+      "away": {
+        "team_id": "77",
+        "abbr": "NU",
+        "name": "Northwestern Wildcats",
+        "score": 57,
+        "winner": false,
+        "record": "5-5",
+        "home_record": "4-3",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "LA Pratt",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "LA Pratt",
+            "value": "9"
+          },
+          "assists": {
+            "player": "Jake West",
+            "value": "4"
+          },
+          "rating": {
+            "player": "LA Pratt",
+            "value": "17 PTS, 9 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Northwestern",
+        "nick": "Wildcats"
       },
       "espn_line": null,
       "date": "2026-12-05",
@@ -1842,7 +1842,7 @@
         "nick": "River Hawks"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BC -16.5",
         "spread": -16.5,
         "over_under": 136.5
@@ -1923,7 +1923,7 @@
         "nick": "Boilermakers"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ISU -9.5",
         "spread": -9.5,
         "over_under": 138.5
@@ -2004,7 +2004,7 @@
         "nick": "Musketeers"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CIN -3.5",
         "spread": -3.5,
         "over_under": 153.5
@@ -2085,7 +2085,7 @@
         "nick": "Rams"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "COLO -3.5",
         "spread": -3.5,
         "over_under": 150.5
@@ -2166,7 +2166,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UCLA -1.5",
         "spread": -1.5,
         "over_under": 151.5
