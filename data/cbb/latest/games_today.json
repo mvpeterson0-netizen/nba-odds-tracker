@@ -1,260 +1,2114 @@
 {
-  "fetched_at": "2026-12-05T04:45:27+00:00",
+  "fetched_at": "2026-12-05T05:00:31+00:00",
   "source": "espn",
-  "count": 3,
-  "game_date": "2026-12-04",
-  "division_i_games": 21,
+  "count": 26,
+  "game_date": "2026-12-05",
+  "division_i_games": 121,
   "rows": [
     {
-      "game_id": "401913532",
-      "start_utc": "2026-12-05T00:00Z",
-      "short_name": "CONN VS ILL",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
+      "game_id": "401909745",
+      "start_utc": "2026-12-05T17:00Z",
+      "short_name": "ARIZ @ SJU",
+      "state": "pre",
+      "status": "12/5 - 12:00 PM EST",
+      "completed": false,
+      "period": 0,
       "clock": "0:00",
-      "venue": "United Center",
-      "neutral_site": true,
+      "venue": "Madison Square Garden",
+      "neutral_site": false,
       "broadcasts": [
         "Fox"
       ],
       "home": {
-        "team_id": "356",
-        "abbr": "ILL",
-        "name": "Illinois Fighting Illini",
-        "score": 90,
-        "winner": true,
+        "team_id": "2599",
+        "abbr": "SJU",
+        "name": "St. John's Red Storm",
+        "score": 0,
+        "winner": null,
         "record": "8-1",
         "home_record": "6-0",
-        "away_record": "1-1",
+        "away_record": "0-0",
         "leaders": {
-          "points": {
-            "player": "Andrej Stojakovic",
-            "value": "19"
+          "pointsPerGame": {
+            "player": "Keyshawn Hall",
+            "value": "17.7"
           },
-          "rebounds": {
-            "player": "Quentin Coleman",
-            "value": "8"
+          "reboundsPerGame": {
+            "player": "Tounde Yessoufou",
+            "value": "6.2"
           },
-          "assists": {
-            "player": "Quentin Coleman",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Quentin Coleman",
-            "value": "16 PTS, 8 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": 4,
-        "loc": "Illinois",
-        "nick": "Fighting Illini"
-      },
-      "away": {
-        "team_id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": 68,
-        "winner": false,
-        "record": "5-3",
-        "home_record": "4-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Na'jai Hines",
-            "value": "22"
-          },
-          "rebounds": {
-            "player": "Colben Landrew",
-            "value": "12"
-          },
-          "assists": {
-            "player": "Silas Demary Jr.",
-            "value": "9"
-          },
-          "rating": {
-            "player": "Na'jai Hines",
-            "value": "22 PTS, 4 BLK"
+          "assistsPerGame": {
+            "player": "Quinn Ellis",
+            "value": "7.3"
           }
         },
         "conf_id": "4",
         "conf": null,
-        "rank": 16,
-        "loc": "UConn",
-        "nick": "Huskies"
+        "rank": 15,
+        "loc": "St. John's",
+        "nick": "Red Storm"
       },
-      "espn_line": null,
-      "date": "2026-12-04",
+      "away": {
+        "team_id": "12",
+        "abbr": "ARIZ",
+        "name": "Arizona Wildcats",
+        "score": 0,
+        "winner": null,
+        "record": "8-1",
+        "home_record": "4-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Ivan Kharchenkov",
+            "value": "21.2"
+          },
+          "reboundsPerGame": {
+            "player": "Motiejus Krivas",
+            "value": "9.9"
+          },
+          "assistsPerGame": {
+            "player": "Ivan Kharchenkov",
+            "value": "5.4"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 6,
+        "loc": "Arizona",
+        "nick": "Wildcats"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "SJU -3.5",
+        "spread": -3.5,
+        "over_under": 167.5
+      },
+      "date": "2026-12-05",
       "p4": true
     },
     {
-      "game_id": "401909569",
-      "start_utc": "2026-12-05T00:00Z",
-      "short_name": "HARV @ DUKE",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
+      "game_id": "401918951",
+      "start_utc": "2026-12-05T17:00Z",
+      "short_name": "LOU VS MICH",
+      "state": "pre",
+      "status": "12/5 - 12:00 PM EST",
+      "completed": false,
+      "period": 0,
       "clock": "0:00",
-      "venue": "Cameron Indoor Stadium",
+      "venue": "Little Caesars Arena",
+      "neutral_site": true,
+      "broadcasts": [
+        "Peacock"
+      ],
+      "home": {
+        "team_id": "130",
+        "abbr": "MICH",
+        "name": "Michigan Wolverines",
+        "score": 0,
+        "winner": null,
+        "record": "5-4",
+        "home_record": "4-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "J.P. Estrella",
+            "value": "16.7"
+          },
+          "reboundsPerGame": {
+            "player": "Moustapha Thiam",
+            "value": "8.9"
+          },
+          "assistsPerGame": {
+            "player": "Elliot Cadeau",
+            "value": "6.8"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Michigan",
+        "nick": "Wolverines"
+      },
+      "away": {
+        "team_id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "3-1",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Seth Trimble",
+            "value": "17.4"
+          },
+          "reboundsPerGame": {
+            "player": "Flory Bidunga",
+            "value": "8.1"
+          },
+          "assistsPerGame": {
+            "player": "Seth Trimble",
+            "value": "3.8"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": 7,
+        "loc": "Louisville",
+        "nick": "Cardinals"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "LOU -5.5",
+        "spread": 5.5,
+        "over_under": 164.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909754",
+      "start_utc": "2026-12-05T17:00Z",
+      "short_name": "MEM @ BAY",
+      "state": "pre",
+      "status": "12/5 - 12:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Foster Pavilion",
       "neutral_site": false,
       "broadcasts": [
         "ESPN2"
       ],
       "home": {
-        "team_id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
-        "score": 78,
-        "winner": true,
-        "record": "7-2",
-        "home_record": "4-1",
-        "away_record": "1-0",
+        "team_id": "239",
+        "abbr": "BAY",
+        "name": "Baylor Bears",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-0",
+        "away_record": "0-0",
         "leaders": {
-          "points": {
-            "player": "Patrick Ngongba II",
-            "value": "18"
+          "pointsPerGame": {
+            "player": "Kayden Mingo",
+            "value": "16.2"
           },
-          "rebounds": {
-            "player": "Cameron Williams",
-            "value": "8"
+          "reboundsPerGame": {
+            "player": "Dylan Mingo",
+            "value": "5.6"
           },
-          "assists": {
-            "player": "Cayden Boozer",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Patrick Ngongba II",
-            "value": "18 PTS, 6 REB"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": 13,
-        "loc": "Duke",
-        "nick": "Blue Devils"
-      },
-      "away": {
-        "team_id": "108",
-        "abbr": "HARV",
-        "name": "Harvard Crimson",
-        "score": 46,
-        "winner": false,
-        "record": "3-8",
-        "home_record": "1-3",
-        "away_record": "2-5",
-        "leaders": {
-          "points": {
-            "player": "Robert Hinton",
-            "value": "11"
-          },
-          "rebounds": {
-            "player": "Robert Hinton",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Ben Eisendrath",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Thomas Batties II",
-            "value": "8 PTS, 4 BLK"
-          }
-        },
-        "conf_id": "12",
-        "conf": null,
-        "rank": null,
-        "loc": "Harvard",
-        "nick": "Crimson"
-      },
-      "espn_line": null,
-      "date": "2026-12-04",
-      "p4": true
-    },
-    {
-      "game_id": "401909801",
-      "start_utc": "2026-12-05T00:00Z",
-      "short_name": "KSU @ HALL",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Prudential Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "truTV"
-      ],
-      "home": {
-        "team_id": "2550",
-        "abbr": "HALL",
-        "name": "Seton Hall Pirates",
-        "score": 72,
-        "winner": true,
-        "record": "8-1",
-        "home_record": "5-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Mihailo Petrovic",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Elijah Fisher",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Mihailo Petrovic",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Devin Williams",
-            "value": "9 PTS, 9 REB, 8 BLK"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": null,
-        "loc": "Seton Hall",
-        "nick": "Pirates"
-      },
-      "away": {
-        "team_id": "2306",
-        "abbr": "KSU",
-        "name": "Kansas State Wildcats",
-        "score": 57,
-        "winner": false,
-        "record": "3-6",
-        "home_record": "3-2",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Brock Vice",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Jaden Schutt",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Brandon Rechsteiner",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Brock Vice",
-            "value": "15 PTS"
+          "assistsPerGame": {
+            "player": "Kayden Mingo",
+            "value": "4.2"
           }
         },
         "conf_id": "8",
         "conf": "Big 12",
         "rank": null,
-        "loc": "Kansas State",
+        "loc": "Baylor",
+        "nick": "Bears"
+      },
+      "away": {
+        "team_id": "235",
+        "abbr": "MEM",
+        "name": "Memphis Tigers",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "4-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jayden Reid",
+            "value": "22.0"
+          },
+          "reboundsPerGame": {
+            "player": "Julius Thedford",
+            "value": "4.8"
+          },
+          "assistsPerGame": {
+            "player": "Jayden Reid",
+            "value": "5.8"
+          }
+        },
+        "conf_id": "62",
+        "conf": null,
+        "rank": null,
+        "loc": "Memphis",
+        "nick": "Tigers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "BAY -10.5",
+        "spread": -10.5,
+        "over_under": 158.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909700",
+      "start_utc": "2026-12-05T17:00Z",
+      "short_name": "DAY @ FSU",
+      "state": "pre",
+      "status": "12/5 - 12:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Donald L. Tucker Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "CW"
+      ],
+      "home": {
+        "team_id": "52",
+        "abbr": "FSU",
+        "name": "Florida State Seminoles",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "5-1",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Sebastian Rancik",
+            "value": "20.6"
+          },
+          "reboundsPerGame": {
+            "player": "Marcis Ponder",
+            "value": "9.0"
+          },
+          "assistsPerGame": {
+            "player": "Anthony Robinson II",
+            "value": "3.9"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Florida State",
+        "nick": "Seminoles"
+      },
+      "away": {
+        "team_id": "2168",
+        "abbr": "DAY",
+        "name": "Dayton Flyers",
+        "score": 0,
+        "winner": null,
+        "record": "5-4",
+        "home_record": "3-3",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Aiden Derkack",
+            "value": "14.0"
+          },
+          "reboundsPerGame": {
+            "player": "Aiden Derkack",
+            "value": "7.1"
+          },
+          "assistsPerGame": {
+            "player": "Landen Joseph",
+            "value": "3.8"
+          }
+        },
+        "conf_id": "3",
+        "conf": null,
+        "rank": null,
+        "loc": "Dayton",
+        "nick": "Flyers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "FSU -10.5",
+        "spread": -10.5,
+        "over_under": 153.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401906809",
+      "start_utc": "2026-12-05T17:00Z",
+      "short_name": "ASU VS OU",
+      "state": "pre",
+      "status": "12/5 - 12:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "BOK Center",
+      "neutral_site": true,
+      "broadcasts": [
+        "ESPNU"
+      ],
+      "home": {
+        "team_id": "201",
+        "abbr": "OU",
+        "name": "Oklahoma Sooners",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-2",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Xzayvier Brown",
+            "value": "15.7"
+          },
+          "reboundsPerGame": {
+            "player": "Derrion Reid",
+            "value": "6.1"
+          },
+          "assistsPerGame": {
+            "player": "Xzayvier Brown",
+            "value": "5.3"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Oklahoma",
+        "nick": "Sooners"
+      },
+      "away": {
+        "team_id": "9",
+        "abbr": "ASU",
+        "name": "Arizona State Sun Devils",
+        "score": 0,
+        "winner": null,
+        "record": "6-2",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Paulius Murauskas",
+            "value": "26.6"
+          },
+          "reboundsPerGame": {
+            "player": "Dillan Shaw",
+            "value": "10.0"
+          },
+          "assistsPerGame": {
+            "player": "Joel Foxwell",
+            "value": "6.9"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Arizona State",
+        "nick": "Sun Devils"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "ASU -1.5",
+        "spread": 1.5,
+        "over_under": 141.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909497",
+      "start_utc": "2026-12-05T18:00Z",
+      "short_name": "NEB @ CREI",
+      "state": "pre",
+      "status": "12/5 - 1:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "CHI Health Center Omaha",
+      "neutral_site": false,
+      "broadcasts": [
+        "TNT"
+      ],
+      "home": {
+        "team_id": "156",
+        "abbr": "CREI",
+        "name": "Creighton Bluejays",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "3-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Wes Enis",
+            "value": "18.6"
+          },
+          "reboundsPerGame": {
+            "player": "BJ Davis",
+            "value": "4.7"
+          },
+          "assistsPerGame": {
+            "player": "BJ Davis",
+            "value": "4.4"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Creighton",
+        "nick": "Bluejays"
+      },
+      "away": {
+        "team_id": "158",
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "4-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Pryce Sandfort",
+            "value": "19.9"
+          },
+          "reboundsPerGame": {
+            "player": "Damon Wilkinson",
+            "value": "5.2"
+          },
+          "assistsPerGame": {
+            "player": "Taj DeGourville",
+            "value": "3.5"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 18,
+        "loc": "Nebraska",
+        "nick": "Cornhuskers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "CREI -1.5",
+        "spread": -1.5,
+        "over_under": 155.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401921805",
+      "start_utc": "2026-12-05T18:00Z",
+      "short_name": "APP @ UK",
+      "state": "pre",
+      "status": "12/5 - 1:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Rupp Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home": {
+        "team_id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-1",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Milan Momcilovic",
+            "value": "16.0"
+          },
+          "reboundsPerGame": {
+            "player": "Malachi Moreno",
+            "value": "8.7"
+          },
+          "assistsPerGame": {
+            "player": "Malachi Moreno",
+            "value": "3.4"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Kentucky",
         "nick": "Wildcats"
       },
-      "espn_line": null,
-      "date": "2026-12-04",
+      "away": {
+        "team_id": "2026",
+        "abbr": "APP",
+        "name": "App State Mountaineers",
+        "score": 0,
+        "winner": null,
+        "record": "7-3",
+        "home_record": "4-0",
+        "away_record": "1-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Ben Kopetzki",
+            "value": "11.2"
+          },
+          "reboundsPerGame": {
+            "player": "Ben Kopetzki",
+            "value": "4.5"
+          },
+          "assistsPerGame": {
+            "player": "Jaylen Colon",
+            "value": "2.8"
+          }
+        },
+        "conf_id": "27",
+        "conf": null,
+        "rank": null,
+        "loc": "App State",
+        "nick": "Mountaineers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "UK -17.5",
+        "spread": -17.5,
+        "over_under": 143.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401921812",
+      "start_utc": "2026-12-05T19:00Z",
+      "short_name": "HOF @ LSU",
+      "state": "pre",
+      "status": "12/5 - 2:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Pete Maravich Assembly Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home": {
+        "team_id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": 0,
+        "winner": null,
+        "record": "9-0",
+        "home_record": "6-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Donovan Dent",
+            "value": "16.6"
+          },
+          "reboundsPerGame": {
+            "player": "Michael Ruzic",
+            "value": "7.9"
+          },
+          "assistsPerGame": {
+            "player": "Donovan Dent",
+            "value": "9.3"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 17,
+        "loc": "LSU",
+        "nick": "Tigers"
+      },
+      "away": {
+        "team_id": "2275",
+        "abbr": "HOF",
+        "name": "Hofstra Pride",
+        "score": 0,
+        "winner": null,
+        "record": "3-6",
+        "home_record": "3-2",
+        "away_record": "0-3",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Justin Moore",
+            "value": "14.4"
+          },
+          "reboundsPerGame": {
+            "player": "Tanner Thomas",
+            "value": "5.1"
+          },
+          "assistsPerGame": {
+            "player": "Justin Moore",
+            "value": "4.3"
+          }
+        },
+        "conf_id": "10",
+        "conf": null,
+        "rank": null,
+        "loc": "Hofstra",
+        "nick": "Pride"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "LSU -25.5",
+        "spread": -25.5,
+        "over_under": 143.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401919051",
+      "start_utc": "2026-12-05T19:00Z",
+      "short_name": "TCU @ ND",
+      "state": "pre",
+      "status": "12/5 - 2:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Purcell Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPNU"
+      ],
+      "home": {
+        "team_id": "87",
+        "abbr": "ND",
+        "name": "Notre Dame Fighting Irish",
+        "score": 0,
+        "winner": null,
+        "record": "8-2",
+        "home_record": "5-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Brady Koehler",
+            "value": "16.4"
+          },
+          "reboundsPerGame": {
+            "player": "Brady Koehler",
+            "value": "7.3"
+          },
+          "assistsPerGame": {
+            "player": "Braeden Smith",
+            "value": "5.2"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Notre Dame",
+        "nick": "Fighting Irish"
+      },
+      "away": {
+        "team_id": "2628",
+        "abbr": "TCU",
+        "name": "TCU Horned Frogs",
+        "score": 0,
+        "winner": null,
+        "record": "6-2",
+        "home_record": "4-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Micah Robinson",
+            "value": "17.6"
+          },
+          "reboundsPerGame": {
+            "player": "Xavier Edmonds",
+            "value": "8.2"
+          },
+          "assistsPerGame": {
+            "player": "Brock Harding",
+            "value": "8.9"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "TCU",
+        "nick": "Horned Frogs"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "ND -1.5",
+        "spread": -1.5,
+        "over_under": 152.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909529",
+      "start_utc": "2026-12-05T19:00Z",
+      "short_name": "WIS @ MARQ",
+      "state": "pre",
+      "status": "12/5 - 2:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Fiserv Forum",
+      "neutral_site": false,
+      "broadcasts": [
+        "NBCSN"
+      ],
+      "home": {
+        "team_id": "269",
+        "abbr": "MARQ",
+        "name": "Marquette Golden Eagles",
+        "score": 0,
+        "winner": null,
+        "record": "5-4",
+        "home_record": "5-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Royce Parham",
+            "value": "13.0"
+          },
+          "reboundsPerGame": {
+            "player": "Sananda Fru",
+            "value": "7.1"
+          },
+          "assistsPerGame": {
+            "player": "Nigel James Jr.",
+            "value": "5.8"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Marquette",
+        "nick": "Golden Eagles"
+      },
+      "away": {
+        "team_id": "275",
+        "abbr": "WIS",
+        "name": "Wisconsin Badgers",
+        "score": 0,
+        "winner": null,
+        "record": "6-2",
+        "home_record": "5-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Owen Foxwell",
+            "value": "13.8"
+          },
+          "reboundsPerGame": {
+            "player": "Nolan Winter",
+            "value": "7.1"
+          },
+          "assistsPerGame": {
+            "player": "Owen Foxwell",
+            "value": "5.4"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Wisconsin",
+        "nick": "Badgers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "MARQ -6.5",
+        "spread": -6.5,
+        "over_under": 143.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401925758",
+      "start_utc": "2026-12-05T19:30Z",
+      "short_name": "DRKE @ MSU",
+      "state": "pre",
+      "status": "12/5 - 2:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Breslin Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "FS1"
+      ],
+      "home": {
+        "team_id": "127",
+        "abbr": "MSU",
+        "name": "Michigan State Spartans",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "5-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jeremy Fears Jr.",
+            "value": "16.6"
+          },
+          "reboundsPerGame": {
+            "player": "Jordan Scott",
+            "value": "6.1"
+          },
+          "assistsPerGame": {
+            "player": "Jeremy Fears Jr.",
+            "value": "9.2"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 8,
+        "loc": "Michigan State",
+        "nick": "Spartans"
+      },
+      "away": {
+        "team_id": "2181",
+        "abbr": "DRKE",
+        "name": "Drake Bulldogs",
+        "score": 0,
+        "winner": null,
+        "record": "5-4",
+        "home_record": "4-1",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jon Carroll",
+            "value": "16.6"
+          },
+          "reboundsPerGame": {
+            "player": "Jon Carroll",
+            "value": "7.4"
+          },
+          "assistsPerGame": {
+            "player": "Owen Larson",
+            "value": "4.2"
+          }
+        },
+        "conf_id": "18",
+        "conf": null,
+        "rank": null,
+        "loc": "Drake",
+        "nick": "Bulldogs"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "MSU -23.5",
+        "spread": -23.5,
+        "over_under": 142.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909711",
+      "start_utc": "2026-12-05T20:00Z",
+      "short_name": "TAR @ PITT",
+      "state": "pre",
+      "status": "12/5 - 3:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Petersen Events Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACCNX"
+      ],
+      "home": {
+        "team_id": "221",
+        "abbr": "PITT",
+        "name": "Pittsburgh Panthers",
+        "score": 0,
+        "winner": null,
+        "record": "9-0",
+        "home_record": "4-0",
+        "away_record": "2-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Baye Ndongo",
+            "value": "18.8"
+          },
+          "reboundsPerGame": {
+            "player": "Baye Ndongo",
+            "value": "10.7"
+          },
+          "assistsPerGame": {
+            "player": "Naithan George",
+            "value": "7.7"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": 25,
+        "loc": "Pittsburgh",
+        "nick": "Panthers"
+      },
+      "away": {
+        "team_id": "2627",
+        "abbr": "TAR",
+        "name": "Tarleton State Texans",
+        "score": 0,
+        "winner": null,
+        "record": "6-3",
+        "home_record": "4-0",
+        "away_record": "2-3",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Franck Emmou",
+            "value": "12.9"
+          },
+          "reboundsPerGame": {
+            "player": "Leroy Kelly IV",
+            "value": "7.3"
+          },
+          "assistsPerGame": {
+            "player": "Franck Emmou",
+            "value": "4.0"
+          }
+        },
+        "conf_id": "30",
+        "conf": null,
+        "rank": null,
+        "loc": "Tarleton State",
+        "nick": "Texans"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "PITT -22.5",
+        "spread": -22.5,
+        "over_under": 147.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401921760",
+      "start_utc": "2026-12-05T20:00Z",
+      "short_name": "WASH @ UTAH",
+      "state": "pre",
+      "status": "12/5 - 3:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Jon M. Huntsman Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "254",
+        "abbr": "UTAH",
+        "name": "Utah Utes",
+        "score": 0,
+        "winner": null,
+        "record": "3-4",
+        "home_record": "3-2",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Trey Campbell",
+            "value": "14.4"
+          },
+          "reboundsPerGame": {
+            "player": "Jackson Holcombe",
+            "value": "5.6"
+          },
+          "assistsPerGame": {
+            "player": "Trey Campbell",
+            "value": "5.9"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Utah",
+        "nick": "Utes"
+      },
+      "away": {
+        "team_id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": 0,
+        "winner": null,
+        "record": "6-3",
+        "home_record": "5-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "LeJuan Watts",
+            "value": "17.4"
+          },
+          "reboundsPerGame": {
+            "player": "LeJuan Watts",
+            "value": "6.6"
+          },
+          "assistsPerGame": {
+            "player": "Ryan Beasley",
+            "value": "4.6"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Washington",
+        "nick": "Huskies"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "UTAH -1.5",
+        "spread": -1.5,
+        "over_under": 142.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401917558",
+      "start_utc": "2026-12-05T20:15Z",
+      "short_name": "SMC @ OKST",
+      "state": "pre",
+      "status": "12/5 - 3:15 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Gallagher-Iba Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "TNT"
+      ],
+      "home": {
+        "team_id": "197",
+        "abbr": "OKST",
+        "name": "Oklahoma State Cowboys",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "6-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Kashie Natt",
+            "value": "11.8"
+          },
+          "reboundsPerGame": {
+            "player": "Kashie Natt",
+            "value": "6.7"
+          },
+          "assistsPerGame": {
+            "player": "Jacob Walker",
+            "value": "6.2"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Oklahoma State",
+        "nick": "Cowboys"
+      },
+      "away": {
+        "team_id": "2608",
+        "abbr": "SMC",
+        "name": "Saint Mary's Gaels",
+        "score": 0,
+        "winner": null,
+        "record": "8-2",
+        "home_record": "7-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Mantas Juzenas",
+            "value": "19.6"
+          },
+          "reboundsPerGame": {
+            "player": "Mantas Juzenas",
+            "value": "7.5"
+          },
+          "assistsPerGame": {
+            "player": "Joshua Dent",
+            "value": "5.1"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "Saint Mary's",
+        "nick": "Gaels"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "OKST -6.5",
+        "spread": -6.5,
+        "over_under": 159.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401920738",
+      "start_utc": "2026-12-05T21:00Z",
+      "short_name": "NU VS BYU",
+      "state": "pre",
+      "status": "12/5 - 4:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Delta Center",
+      "neutral_site": true,
+      "broadcasts": [
+        "Peacock"
+      ],
+      "home": {
+        "team_id": "252",
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Collin Chandler",
+            "value": "19.8"
+          },
+          "reboundsPerGame": {
+            "player": "Jaxon Kohler",
+            "value": "6.5"
+          },
+          "assistsPerGame": {
+            "player": "Brooks Bahr",
+            "value": "3.1"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 21,
+        "loc": "BYU",
+        "nick": "Cougars"
+      },
+      "away": {
+        "team_id": "77",
+        "abbr": "NU",
+        "name": "Northwestern Wildcats",
+        "score": 0,
+        "winner": null,
+        "record": "5-4",
+        "home_record": "4-3",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jake West",
+            "value": "20.3"
+          },
+          "reboundsPerGame": {
+            "player": "Angelo Ciaravino",
+            "value": "5.2"
+          },
+          "assistsPerGame": {
+            "player": "Jake West",
+            "value": "6.8"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Northwestern",
+        "nick": "Wildcats"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "BYU -14.5",
+        "spread": -14.5,
+        "over_under": 149.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401921880",
+      "start_utc": "2026-12-05T21:00Z",
+      "short_name": "USC @ ORE",
+      "state": "pre",
+      "status": "12/5 - 4:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Matthew Knight Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "2483",
+        "abbr": "ORE",
+        "name": "Oregon Ducks",
+        "score": 0,
+        "winner": null,
+        "record": "4-4",
+        "home_record": "3-0",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Fred Payne",
+            "value": "12.8"
+          },
+          "reboundsPerGame": {
+            "player": "Malique Ewin",
+            "value": "7.8"
+          },
+          "assistsPerGame": {
+            "player": "Fred Payne",
+            "value": "3.5"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Oregon",
+        "nick": "Ducks"
+      },
+      "away": {
+        "team_id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "score": 0,
+        "winner": null,
+        "record": "8-1",
+        "home_record": "5-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Alijah Arenas",
+            "value": "22.4"
+          },
+          "reboundsPerGame": {
+            "player": "Darius Ratliff",
+            "value": "5.1"
+          },
+          "assistsPerGame": {
+            "player": "Rodney Rice",
+            "value": "5.1"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 22,
+        "loc": "USC",
+        "nick": "Trojans"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "USC -4.5",
+        "spread": 4.5,
+        "over_under": 152.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401929374",
+      "start_utc": "2026-12-05T21:00Z",
+      "short_name": "ORU VS ARK",
+      "state": "pre",
+      "status": "12/5 - 4:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Simmons Bank Arena",
+      "neutral_site": true,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home": {
+        "team_id": "8",
+        "abbr": "ARK",
+        "name": "Arkansas Razorbacks",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Billy Richmond III",
+            "value": "15.8"
+          },
+          "reboundsPerGame": {
+            "player": "Billy Richmond III",
+            "value": "5.9"
+          },
+          "assistsPerGame": {
+            "player": "Davion Thompson",
+            "value": "5.9"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Arkansas",
+        "nick": "Razorbacks"
+      },
+      "away": {
+        "team_id": "198",
+        "abbr": "ORU",
+        "name": "Oral Roberts Golden Eagles",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-0",
+        "away_record": "1-3",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Luke Gray",
+            "value": "17.8"
+          },
+          "reboundsPerGame": {
+            "player": "Luke Gray",
+            "value": "4.9"
+          },
+          "assistsPerGame": {
+            "player": "Cal Furnish",
+            "value": "4.5"
+          }
+        },
+        "conf_id": "49",
+        "conf": null,
+        "rank": null,
+        "loc": "Oral Roberts",
+        "nick": "Golden Eagles"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "ARK -23.5",
+        "spread": -23.5,
+        "over_under": 151.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401920384",
+      "start_utc": "2026-12-05T21:30Z",
+      "short_name": "VT @ WVU",
+      "state": "pre",
+      "status": "12/5 - 4:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Hope Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "FS1"
+      ],
+      "home": {
+        "team_id": "277",
+        "abbr": "WVU",
+        "name": "West Virginia Mountaineers",
+        "score": 0,
+        "winner": null,
+        "record": "6-2",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Miles Sadler",
+            "value": "18.0"
+          },
+          "reboundsPerGame": {
+            "player": "Amadou Seini",
+            "value": "5.2"
+          },
+          "assistsPerGame": {
+            "player": "Miles Sadler",
+            "value": "5.2"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "West Virginia",
+        "nick": "Mountaineers"
+      },
+      "away": {
+        "team_id": "259",
+        "abbr": "VT",
+        "name": "Virginia Tech Hokies",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "5-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Ben Hammond",
+            "value": "19.9"
+          },
+          "reboundsPerGame": {
+            "player": "Tyler Johnson",
+            "value": "7.0"
+          },
+          "assistsPerGame": {
+            "player": "Ben Hammond",
+            "value": "4.7"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Virginia Tech",
+        "nick": "Hokies"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "WVU -7.5",
+        "spread": -7.5,
+        "over_under": 146.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401921724",
+      "start_utc": "2026-12-05T22:00Z",
+      "short_name": "STET @ MIA",
+      "state": "pre",
+      "status": "12/5 - 5:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Watsco Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACC Network"
+      ],
+      "home": {
+        "team_id": "2390",
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "score": 0,
+        "winner": null,
+        "record": "8-2",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Shelton Henderson",
+            "value": "15.1"
+          },
+          "reboundsPerGame": {
+            "player": "Shelton Henderson",
+            "value": "7.5"
+          },
+          "assistsPerGame": {
+            "player": "Acaden Lewis",
+            "value": "5.2"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": 20,
+        "loc": "Miami",
+        "nick": "Hurricanes"
+      },
+      "away": {
+        "team_id": "56",
+        "abbr": "STET",
+        "name": "Stetson Hatters",
+        "score": 0,
+        "winner": null,
+        "record": "3-6",
+        "home_record": "3-0",
+        "away_record": "0-6",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Collin Kuhl",
+            "value": "18.7"
+          },
+          "reboundsPerGame": {
+            "player": "Magnus Entenmann",
+            "value": "6.2"
+          },
+          "assistsPerGame": {
+            "player": "Thiago Sucatzky",
+            "value": "6.1"
+          }
+        },
+        "conf_id": "46",
+        "conf": null,
+        "rank": null,
+        "loc": "Stetson",
+        "nick": "Hatters"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "MIA -36.5",
+        "spread": -36.5,
+        "over_under": 152.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401925704",
+      "start_utc": "2026-12-05T22:30Z",
+      "short_name": "TXST @ HOU",
+      "state": "pre",
+      "status": "12/5 - 5:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Fertitta Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "248",
+        "abbr": "HOU",
+        "name": "Houston Cougars",
+        "score": 0,
+        "winner": null,
+        "record": "9-0",
+        "home_record": "5-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Mercy Miller",
+            "value": "15.9"
+          },
+          "reboundsPerGame": {
+            "player": "Joseph Tugler",
+            "value": "6.8"
+          },
+          "assistsPerGame": {
+            "player": "Dedan Thomas Jr.",
+            "value": "5.9"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 1,
+        "loc": "Houston",
+        "nick": "Cougars"
+      },
+      "away": {
+        "team_id": "326",
+        "abbr": "TXST",
+        "name": "Texas State Bobcats",
+        "score": 0,
+        "winner": null,
+        "record": "11-0",
+        "home_record": "7-0",
+        "away_record": "3-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "DJ Hall",
+            "value": "14.2"
+          },
+          "reboundsPerGame": {
+            "player": "DJ Hall",
+            "value": "5.8"
+          },
+          "assistsPerGame": {
+            "player": "Kaden Gumbs",
+            "value": "3.1"
+          }
+        },
+        "conf_id": "21",
+        "conf": null,
+        "rank": null,
+        "loc": "Texas State",
+        "nick": "Bobcats"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "HOU -21.5",
+        "spread": -21.5,
+        "over_under": 135.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909508",
+      "start_utc": "2026-12-05T22:30Z",
+      "short_name": "SMU @ DEP",
+      "state": "pre",
+      "status": "12/5 - 5:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Wintrust Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "TNT"
+      ],
+      "home": {
+        "team_id": "305",
+        "abbr": "DEP",
+        "name": "DePaul Blue Demons",
+        "score": 0,
+        "winner": null,
+        "record": "7-1",
+        "home_record": "5-0",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Ade Popoola",
+            "value": "12.8"
+          },
+          "reboundsPerGame": {
+            "player": "Fabian Flores",
+            "value": "5.2"
+          },
+          "assistsPerGame": {
+            "player": "Noah Meeusen",
+            "value": "5.3"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "DePaul",
+        "nick": "Blue Demons"
+      },
+      "away": {
+        "team_id": "2567",
+        "abbr": "SMU",
+        "name": "SMU Mustangs",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "7-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Oziyah Sellers",
+            "value": "17.0"
+          },
+          "reboundsPerGame": {
+            "player": "Jaden Toombs",
+            "value": "6.0"
+          },
+          "assistsPerGame": {
+            "player": "David Terrell Jr.",
+            "value": "5.2"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "SMU",
+        "nick": "Mustangs"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "DEP -7.5",
+        "spread": -7.5,
+        "over_under": 147.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909557",
+      "start_utc": "2026-12-06T00:00Z",
+      "short_name": "UML @ BC",
+      "state": "pre",
+      "status": "12/5 - 7:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Conte Forum",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACC Network"
+      ],
+      "home": {
+        "team_id": "103",
+        "abbr": "BC",
+        "name": "Boston College Eagles",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "4-0",
+        "away_record": "1-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Zak Smrekar",
+            "value": "11.6"
+          },
+          "reboundsPerGame": {
+            "player": "Brandon Benjamin",
+            "value": "8.2"
+          },
+          "assistsPerGame": {
+            "player": "Armoni Zeigler",
+            "value": "3.6"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Boston College",
+        "nick": "Eagles"
+      },
+      "away": {
+        "team_id": "2349",
+        "abbr": "UML",
+        "name": "UMass Lowell River Hawks",
+        "score": 0,
+        "winner": null,
+        "record": "6-4",
+        "home_record": "3-0",
+        "away_record": "2-3",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Victor Okojie",
+            "value": "13.8"
+          },
+          "reboundsPerGame": {
+            "player": "Victor Okojie",
+            "value": "7.6"
+          },
+          "assistsPerGame": {
+            "player": "Christian Jones",
+            "value": "4.2"
+          }
+        },
+        "conf_id": "1",
+        "conf": null,
+        "rank": null,
+        "loc": "UMass Lowell",
+        "nick": "River Hawks"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "BC -17.5",
+        "spread": -17.5,
+        "over_under": 133.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909777",
+      "start_utc": "2026-12-06T01:00Z",
+      "short_name": "PUR @ ISU",
+      "state": "pre",
+      "status": "12/5 - 8:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Hilton Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN"
+      ],
+      "home": {
+        "team_id": "66",
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "score": 0,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Tre Singleton",
+            "value": "18.1"
+          },
+          "reboundsPerGame": {
+            "player": "Tre Singleton",
+            "value": "6.2"
+          },
+          "assistsPerGame": {
+            "player": "Tamin Lipsey",
+            "value": "4.8"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Iowa State",
+        "nick": "Cyclones"
+      },
+      "away": {
+        "team_id": "2509",
+        "abbr": "PUR",
+        "name": "Purdue Boilermakers",
+        "score": 0,
+        "winner": null,
+        "record": "4-5",
+        "home_record": "4-2",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Daniel Jacobsen",
+            "value": "15.0"
+          },
+          "reboundsPerGame": {
+            "player": "Daniel Jacobsen",
+            "value": "6.6"
+          },
+          "assistsPerGame": {
+            "player": "Antione West Jr",
+            "value": "2.7"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Purdue",
+        "nick": "Boilermakers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "ISU -8.5",
+        "spread": -8.5,
+        "over_under": 140.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909547",
+      "start_utc": "2026-12-06T01:00Z",
+      "short_name": "XAV @ CIN",
+      "state": "pre",
+      "status": "12/5 - 8:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Fifth Third Arena (OH)",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "2132",
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "score": 0,
+        "winner": null,
+        "record": "8-1",
+        "home_record": "5-1",
+        "away_record": "1-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Tyler Tejada",
+            "value": "14.1"
+          },
+          "reboundsPerGame": {
+            "player": "Tyler Tejada",
+            "value": "4.4"
+          },
+          "assistsPerGame": {
+            "player": "Elijah Perryman",
+            "value": "4.8"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Cincinnati",
+        "nick": "Bearcats"
+      },
+      "away": {
+        "team_id": "2752",
+        "abbr": "XAV",
+        "name": "Xavier Musketeers",
+        "score": 0,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "5-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Mike Nwoko",
+            "value": "13.9"
+          },
+          "reboundsPerGame": {
+            "player": "Mike Nwoko",
+            "value": "6.3"
+          },
+          "assistsPerGame": {
+            "player": "Filip Borovicanin",
+            "value": "4.4"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Xavier",
+        "nick": "Musketeers"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "CIN -4.5",
+        "spread": -4.5,
+        "over_under": 152.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909765",
+      "start_utc": "2026-12-06T03:00Z",
+      "short_name": "CSU @ COLO",
+      "state": "pre",
+      "status": "12/5 - 10:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "CU Events Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "TNT"
+      ],
+      "home": {
+        "team_id": "38",
+        "abbr": "COLO",
+        "name": "Colorado Buffaloes",
+        "score": 0,
+        "winner": null,
+        "record": "4-4",
+        "home_record": "3-1",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Barrington Hargress",
+            "value": "16.5"
+          },
+          "reboundsPerGame": {
+            "player": "Justin Neely",
+            "value": "6.9"
+          },
+          "assistsPerGame": {
+            "player": "Barrington Hargress",
+            "value": "4.5"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Colorado",
+        "nick": "Buffaloes"
+      },
+      "away": {
+        "team_id": "36",
+        "abbr": "CSU",
+        "name": "Colorado State Rams",
+        "score": 0,
+        "winner": null,
+        "record": "6-3",
+        "home_record": "5-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Carey Booth",
+            "value": "14.0"
+          },
+          "reboundsPerGame": {
+            "player": "Carey Booth",
+            "value": "7.2"
+          },
+          "assistsPerGame": {
+            "player": "Jase Butler",
+            "value": "5.9"
+          }
+        },
+        "conf_id": "21",
+        "conf": null,
+        "rank": null,
+        "loc": "Colorado State",
+        "nick": "Rams"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "COLO -4.5",
+        "spread": -4.5,
+        "over_under": 149.5
+      },
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401926138",
+      "start_utc": "2026-12-06T04:30Z",
+      "short_name": "GONZ VS UCLA",
+      "state": "pre",
+      "status": "12/5 - 11:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0:00",
+      "venue": "Honda Center",
+      "neutral_site": true,
+      "broadcasts": [
+        "Fox"
+      ],
+      "home": {
+        "team_id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
+        "score": 0,
+        "winner": null,
+        "record": "8-1",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Jaylen Petty",
+            "value": "13.5"
+          },
+          "reboundsPerGame": {
+            "player": "Eric Dailey Jr.",
+            "value": "6.0"
+          },
+          "assistsPerGame": {
+            "player": "Trent Perry",
+            "value": "5.3"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 14,
+        "loc": "UCLA",
+        "nick": "Bruins"
+      },
+      "away": {
+        "team_id": "2250",
+        "abbr": "GONZ",
+        "name": "Gonzaga Bulldogs",
+        "score": 0,
+        "winner": null,
+        "record": "6-2",
+        "home_record": "3-1",
+        "away_record": "0-0",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Davis Fogle",
+            "value": "15.2"
+          },
+          "reboundsPerGame": {
+            "player": "Davis Fogle",
+            "value": "5.9"
+          },
+          "assistsPerGame": {
+            "player": "Xaivian Lee",
+            "value": "6.4"
+          }
+        },
+        "conf_id": "21",
+        "conf": null,
+        "rank": null,
+        "loc": "Gonzaga",
+        "nick": "Bulldogs"
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "UCLA -1.5",
+        "spread": -1.5,
+        "over_under": 151.5
+      },
+      "date": "2026-12-05",
       "p4": true
     }
   ]
