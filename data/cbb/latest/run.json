@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-05T22:45:32+00:00",
+  "finished_at": "2026-12-05T23:00:34+00:00",
   "game_date": "2026-12-05",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,33 +17,49 @@
     "props": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 29,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 341,
+      "ODDS_API_KEY": 339,
       "ODDS_API_KEY_2": 341,
       "ODDS_API_KEY_20K": 19979
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "UMass Lowell River Hawks @ Boston College Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Colorado St Rams @ Colorado Buffaloes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 91,
     "p4_events": 19,
     "unmatched": [
       "Long Beach St 49ers @ CSU Fullerton Titans"
     ],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   }
