@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T21:15:31+00:00",
+  "fetched_at": "2026-12-05T21:30:29+00:00",
   "source": "espn",
   "count": 26,
   "game_date": "2026-12-05",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-05T19:30Z",
       "short_name": "DRKE @ MSU",
       "state": "in",
-      "status": "5:06 - 2nd",
+      "status": "1:05 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "5:06",
+      "clock": "1:05",
       "venue": "Breslin Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "127",
         "abbr": "MSU",
         "name": "Michigan State Spartans",
-        "score": 63,
+        "score": 73,
         "winner": null,
         "record": "7-1",
         "home_record": "5-0",
@@ -31,19 +31,19 @@
         "leaders": {
           "points": {
             "player": "Jeremy Fears Jr.",
-            "value": "15"
+            "value": "17"
           },
           "rebounds": {
             "player": "Coen Carr",
-            "value": "10"
+            "value": "12"
           },
           "assists": {
             "player": "Jeremy Fears Jr.",
-            "value": "10"
+            "value": "12"
           },
           "rating": {
             "player": "Jeremy Fears Jr.",
-            "value": "15 PTS, 9 REB, 10 AST"
+            "value": "17 PTS, 10 REB, 12 AST"
           }
         },
         "conf_id": "7",
@@ -67,8 +67,8 @@
             "value": "16"
           },
           "rebounds": {
-            "player": "Owen Larson",
-            "value": "2"
+            "player": "Andrew Alia",
+            "value": "3"
           },
           "assists": {
             "player": "Dre Kindell",
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-05T21:00Z",
       "short_name": "NU VS BYU",
       "state": "in",
-      "status": "12:56 - 1st",
+      "status": "6:38 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "12:56",
+      "clock": "6:38",
       "venue": "Delta Center",
       "neutral_site": true,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "252",
         "abbr": "BYU",
         "name": "BYU Cougars",
-        "score": 28,
+        "score": 36,
         "winner": null,
         "record": "7-1",
         "home_record": "4-0",
@@ -119,11 +119,11 @@
           },
           "rebounds": {
             "player": "Bruce Branch III",
-            "value": "1"
+            "value": "3"
           },
           "assists": {
             "player": "Robert Wright III",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Jaxon Kohler",
@@ -140,7 +140,7 @@
         "team_id": "77",
         "abbr": "NU",
         "name": "Northwestern Wildcats",
-        "score": 19,
+        "score": 24,
         "winner": null,
         "record": "5-4",
         "home_record": "4-3",
@@ -152,7 +152,7 @@
           },
           "rebounds": {
             "player": "LA Pratt",
-            "value": "1"
+            "value": "3"
           },
           "assists": {
             "player": "Angelo Ciaravino",
@@ -174,14 +174,98 @@
       "p4": true
     },
     {
+      "game_id": "401921880",
+      "start_utc": "2026-12-05T21:00Z",
+      "short_name": "USC @ ORE",
+      "state": "in",
+      "status": "9:01 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "9:01",
+      "venue": "Matthew Knight Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "2483",
+        "abbr": "ORE",
+        "name": "Oregon Ducks",
+        "score": 20,
+        "winner": null,
+        "record": "4-4",
+        "home_record": "3-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Malique Ewin",
+            "value": "8"
+          },
+          "rebounds": {
+            "player": "Malique Ewin",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Fred Payne",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Malique Ewin",
+            "value": "8 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Oregon",
+        "nick": "Ducks"
+      },
+      "away": {
+        "team_id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "score": 21,
+        "winner": null,
+        "record": "8-1",
+        "home_record": "5-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Rodney Rice",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "KJ Lewis",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Alijah Arenas",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Christian Collins",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 22,
+        "loc": "USC",
+        "nick": "Trojans"
+      },
+      "espn_line": null,
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
       "game_id": "401909711",
       "start_utc": "2026-12-05T20:00Z",
       "short_name": "TAR @ PITT",
       "state": "in",
-      "status": "16:15 - 2nd",
+      "status": "11:54 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "16:15",
+      "clock": "11:54",
       "venue": "Petersen Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -191,27 +275,27 @@
         "team_id": "221",
         "abbr": "PITT",
         "name": "Pittsburgh Panthers",
-        "score": 36,
+        "score": 44,
         "winner": null,
         "record": "9-0",
         "home_record": "4-0",
         "away_record": "2-0",
         "leaders": {
           "points": {
-            "player": "Chase Foster",
-            "value": "11"
+            "player": "Baye Ndongo",
+            "value": "14"
           },
           "rebounds": {
-            "player": "Chase Foster",
+            "player": "Baye Ndongo",
             "value": "6"
           },
           "assists": {
-            "player": "A'lahn Sumler",
+            "player": "Naithan George",
             "value": "5"
           },
           "rating": {
-            "player": "Chase Foster",
-            "value": "11 PTS, 6 REB"
+            "player": "Baye Ndongo",
+            "value": "14 PTS, 6 REB"
           }
         },
         "conf_id": "2",
@@ -224,7 +308,7 @@
         "team_id": "2627",
         "abbr": "TAR",
         "name": "Tarleton State Texans",
-        "score": 35,
+        "score": 37,
         "winner": null,
         "record": "6-3",
         "home_record": "4-0",
@@ -258,98 +342,14 @@
       "p4": true
     },
     {
-      "game_id": "401919051",
-      "start_utc": "2026-12-05T19:00Z",
-      "short_name": "TCU @ ND",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Purcell Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPNU"
-      ],
-      "home": {
-        "team_id": "87",
-        "abbr": "ND",
-        "name": "Notre Dame Fighting Irish",
-        "score": 73,
-        "winner": false,
-        "record": "8-3",
-        "home_record": "5-2",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Braeden Shrewsberry",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Brady Koehler",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Braeden Smith",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Brady Koehler",
-            "value": "15 PTS, 6 REB, 3 BLK"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Notre Dame",
-        "nick": "Fighting Irish"
-      },
-      "away": {
-        "team_id": "2628",
-        "abbr": "TCU",
-        "name": "TCU Horned Frogs",
-        "score": 76,
-        "winner": true,
-        "record": "7-2",
-        "home_record": "4-1",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Robbie Avila",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Xavier Edmonds",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Brock Harding",
-            "value": "8"
-          },
-          "rating": {
-            "player": "Robbie Avila",
-            "value": "18 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "TCU",
-        "nick": "Horned Frogs"
-      },
-      "espn_line": null,
-      "date": "2026-12-05",
-      "p4": true
-    },
-    {
       "game_id": "401921760",
       "start_utc": "2026-12-05T20:00Z",
       "short_name": "WASH @ UTAH",
       "state": "in",
-      "status": "15:13 - 2nd",
+      "status": "10:13 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "15:13",
+      "clock": "10:13",
       "venue": "Jon M. Huntsman Center",
       "neutral_site": false,
       "broadcasts": [
@@ -359,19 +359,19 @@
         "team_id": "254",
         "abbr": "UTAH",
         "name": "Utah Utes",
-        "score": 47,
+        "score": 52,
         "winner": null,
         "record": "3-4",
         "home_record": "3-2",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Trey Campbell",
+            "player": "Jackson Holcombe",
             "value": "11"
           },
           "rebounds": {
             "player": "Jackson Holcombe",
-            "value": "5"
+            "value": "8"
           },
           "assists": {
             "player": "Jackson Holcombe",
@@ -379,7 +379,7 @@
           },
           "rating": {
             "player": "Jackson Holcombe",
-            "value": "8 PTS"
+            "value": "11 PTS, 8 REB"
           }
         },
         "conf_id": "8",
@@ -392,7 +392,7 @@
         "team_id": "264",
         "abbr": "WASH",
         "name": "Washington Huskies",
-        "score": 36,
+        "score": 44,
         "winner": null,
         "record": "6-3",
         "home_record": "5-0",
@@ -400,19 +400,19 @@
         "leaders": {
           "points": {
             "player": "LeJuan Watts",
-            "value": "9"
+            "value": "12"
           },
           "rebounds": {
             "player": "LeJuan Watts",
-            "value": "4"
+            "value": "6"
           },
           "assists": {
-            "player": "Tayshawn Comer",
+            "player": "Parker Friedrichsen",
             "value": "3"
           },
           "rating": {
             "player": "LeJuan Watts",
-            "value": "9 PTS"
+            "value": "12 PTS, 6 REB"
           }
         },
         "conf_id": "7",
@@ -430,10 +430,10 @@
       "start_utc": "2026-12-05T20:15Z",
       "short_name": "SMC @ OKST",
       "state": "in",
-      "status": "Halftime",
+      "status": "15:55 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "15:55",
       "venue": "Gallagher-Iba Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -443,27 +443,27 @@
         "team_id": "197",
         "abbr": "OKST",
         "name": "Oklahoma State Cowboys",
-        "score": 43,
+        "score": 49,
         "winner": null,
         "record": "7-2",
         "home_record": "6-0",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "Jacob Walker",
+            "player": "Kashie Natt",
             "value": "11"
           },
           "rebounds": {
             "player": "Kashie Natt",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
-            "player": "Kashie Natt",
-            "value": "2"
+            "player": "Jacob Walker",
+            "value": "3"
           },
           "rating": {
             "player": "Kashie Natt",
-            "value": "9 PTS, 8 REB, 5 STL"
+            "value": "11 PTS, 9 REB, 5 STL"
           }
         },
         "conf_id": "8",
@@ -476,15 +476,15 @@
         "team_id": "2608",
         "abbr": "SMC",
         "name": "Saint Mary's Gaels",
-        "score": 28,
+        "score": 38,
         "winner": null,
         "record": "8-2",
         "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Mantas Juzenas",
-            "value": "12"
+            "player": "Jeremy Dent-Smith",
+            "value": "14"
           },
           "rebounds": {
             "player": "Vangelis Zougris",
@@ -492,11 +492,11 @@
           },
           "assists": {
             "player": "Joshua Dent",
-            "value": "5"
+            "value": "7"
           },
           "rating": {
-            "player": "Mantas Juzenas",
-            "value": "12 PTS"
+            "player": "Jeremy Dent-Smith",
+            "value": "14 PTS"
           }
         },
         "conf_id": "29",
@@ -514,10 +514,10 @@
       "start_utc": "2026-12-05T21:00Z",
       "short_name": "ORU VS ARK",
       "state": "in",
-      "status": "13:29 - 1st",
+      "status": "7:34 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "13:29",
+      "clock": "7:34",
       "venue": "Simmons Bank Arena",
       "neutral_site": true,
       "broadcasts": [
@@ -527,15 +527,15 @@
         "team_id": "8",
         "abbr": "ARK",
         "name": "Arkansas Razorbacks",
-        "score": 11,
+        "score": 26,
         "winner": null,
         "record": "5-3",
         "home_record": "4-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Cooper Bowser",
-            "value": "4"
+            "player": "Jordan Smith Jr.",
+            "value": "8"
           },
           "rebounds": {
             "player": "Cooper Bowser",
@@ -547,7 +547,7 @@
           },
           "rating": {
             "player": "Cooper Bowser",
-            "value": "4 PTS"
+            "value": "6 PTS"
           }
         },
         "conf_id": "23",
@@ -560,27 +560,27 @@
         "team_id": "198",
         "abbr": "ORU",
         "name": "Oral Roberts Golden Eagles",
-        "score": 13,
+        "score": 21,
         "winner": null,
         "record": "5-3",
         "home_record": "4-0",
         "away_record": "1-3",
         "leaders": {
           "points": {
-            "player": "Boden Williams",
-            "value": "3"
+            "player": "Thomas Zorbas",
+            "value": "6"
           },
           "rebounds": {
-            "player": "Boden Williams",
-            "value": "1"
+            "player": "Connor Dow",
+            "value": "2"
           },
           "assists": {
             "player": "Boden Williams",
             "value": "1"
           },
           "rating": {
-            "player": "Boden Williams",
-            "value": "3 PTS"
+            "player": "Thomas Zorbas",
+            "value": "6 PTS"
           }
         },
         "conf_id": "49",
@@ -1266,6 +1266,90 @@
       "p4": true
     },
     {
+      "game_id": "401919051",
+      "start_utc": "2026-12-05T19:00Z",
+      "short_name": "TCU @ ND",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Purcell Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPNU"
+      ],
+      "home": {
+        "team_id": "87",
+        "abbr": "ND",
+        "name": "Notre Dame Fighting Irish",
+        "score": 73,
+        "winner": false,
+        "record": "8-3",
+        "home_record": "5-2",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Braeden Shrewsberry",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Brady Koehler",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Braeden Smith",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Brady Koehler",
+            "value": "15 PTS, 6 REB, 3 BLK"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Notre Dame",
+        "nick": "Fighting Irish"
+      },
+      "away": {
+        "team_id": "2628",
+        "abbr": "TCU",
+        "name": "TCU Horned Frogs",
+        "score": 76,
+        "winner": true,
+        "record": "7-2",
+        "home_record": "4-1",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Robbie Avila",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Xavier Edmonds",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Brock Harding",
+            "value": "8"
+          },
+          "rating": {
+            "player": "Robbie Avila",
+            "value": "18 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "TCU",
+        "nick": "Horned Frogs"
+      },
+      "espn_line": null,
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
       "game_id": "401909529",
       "start_utc": "2026-12-05T19:00Z",
       "short_name": "WIS @ MARQ",
@@ -1350,86 +1434,6 @@
       "p4": true
     },
     {
-      "game_id": "401921880",
-      "start_utc": "2026-12-05T21:00Z",
-      "short_name": "USC @ ORE",
-      "state": "in",
-      "status": "15:18 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "15:18",
-      "venue": "Matthew Knight Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "2483",
-        "abbr": "ORE",
-        "name": "Oregon Ducks",
-        "score": 8,
-        "winner": null,
-        "record": "4-4",
-        "home_record": "3-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Malique Ewin",
-            "value": "4"
-          },
-          "rebounds": {
-            "player": "Malique Ewin",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Malique Ewin",
-            "value": "4 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Oregon",
-        "nick": "Ducks"
-      },
-      "away": {
-        "team_id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
-        "score": 11,
-        "winner": null,
-        "record": "8-1",
-        "home_record": "5-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Adonis Ratliff",
-            "value": "3"
-          },
-          "rebounds": {
-            "player": "Adonis Ratliff",
-            "value": "1"
-          },
-          "assists": {
-            "player": "Alijah Arenas",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Alijah Arenas",
-            "value": "3 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": 22,
-        "loc": "USC",
-        "nick": "Trojans"
-      },
-      "espn_line": null,
-      "date": "2026-12-05",
-      "p4": true
-    },
-    {
       "game_id": "401920384",
       "start_utc": "2026-12-05T21:30Z",
       "short_name": "VT @ WVU",
@@ -1505,7 +1509,7 @@
         "provider": "DraftKings",
         "details": "WVU -7.5",
         "spread": -7.5,
-        "over_under": 142.5
+        "over_under": 143.5
       },
       "date": "2026-12-05",
       "p4": true

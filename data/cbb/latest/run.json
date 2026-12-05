@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-05T21:15:32+00:00",
+  "finished_at": "2026-12-05T21:30:29+00:00",
   "game_date": "2026-12-05",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,10 +17,10 @@
     "props": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 32,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
@@ -28,22 +28,25 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 341,
-      "ODDS_API_KEY_2": 343,
+      "ODDS_API_KEY_2": 341,
       "ODDS_API_KEY_20K": 19979
     },
     "pulled": [],
     "errors": [],
-    "events": 116,
-    "p4_events": 23,
+    "events": 107,
+    "p4_events": 22,
     "unmatched": [
       "Long Beach St 49ers @ CSU Fullerton Titans"
     ],
     "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   }
