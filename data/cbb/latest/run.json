@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-05T21:00:34+00:00",
+  "finished_at": "2026-12-05T21:11:45+00:00",
   "game_date": "2026-12-05",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -18,7 +18,7 @@
   },
   "boxscores": {
     "new_games": 1,
-    "player_rows": 31,
+    "player_rows": 29,
     "unparsed": [],
     "queued": 1,
     "errors": [],
@@ -31,53 +31,19 @@
       "ODDS_API_KEY_2": 343,
       "ODDS_API_KEY_20K": 19979
     },
-    "pulled": [
-      {
-        "matchup": "Stetson Hatters @ Miami Hurricanes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "SMU Mustangs @ DePaul Blue Demons",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Texas State Bobcats @ Houston Cougars",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "UMass Lowell River Hawks @ Boston College Eagles",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Colorado St Rams @ Colorado Buffaloes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 128,
+    "events": 121,
     "p4_events": 23,
     "unmatched": [
       "Long Beach St 49ers @ CSU Fullerton Titans"
     ],
-    "due": 5,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   }
