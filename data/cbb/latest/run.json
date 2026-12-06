@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T19:00:43+00:00",
+  "finished_at": "2026-12-06T19:13:57+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,10 +17,10 @@
     "props": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 30,
+    "new_games": 2,
+    "player_rows": 61,
     "unparsed": [],
-    "queued": 1,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
@@ -31,45 +31,17 @@
       "ODDS_API_KEY_2": 301,
       "ODDS_API_KEY_20K": 19906
     },
-    "pulled": [
-      {
-        "matchup": "Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Eastern Kentucky Colonels @ Auburn Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Murray St Racers @ Georgia Tech Yellow Jackets",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Pacific Tigers @ Stanford Cardinal",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 35,
+    "events": 34,
     "p4_events": 10,
     "unmatched": [],
-    "due": 4,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   }
