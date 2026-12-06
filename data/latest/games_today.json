@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T00:45:28+00:00",
+  "fetched_at": "2026-12-06T01:00:34+00:00",
   "source": "espn",
   "count": 2,
   "game_date": "2026-12-05",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-06T00:30Z",
       "short_name": "BOS @ DET",
       "state": "in",
-      "status": "10:28 - 1st",
+      "status": "3:34 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "10:28",
+      "clock": "3:34",
       "venue": "Little Caesars Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -22,15 +22,27 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 0,
+        "score": 15,
         "winner": null,
         "record": "14-7",
         "home_record": "6-4",
         "away_record": "8-3",
         "leaders": {
+          "points": {
+            "player": "John Collins",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Ausar Thompson",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Ausar Thompson",
+            "value": "2"
+          },
           "rating": {
-            "player": "Duncan Robinson",
-            "value": "1 STL"
+            "player": "Ausar Thompson",
+            "value": "2 PTS"
           }
         }
       },
@@ -38,23 +50,27 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 2,
+        "score": 18,
         "winner": null,
         "record": "14-8",
         "home_record": "7-2",
         "away_record": "7-6",
         "leaders": {
           "points": {
-            "player": "Paul George",
-            "value": "2"
+            "player": "Jayson Tatum",
+            "value": "7"
           },
           "rebounds": {
             "player": "Jordan Walsh",
             "value": "1"
           },
+          "assists": {
+            "player": "Derrick White",
+            "value": "3"
+          },
           "rating": {
-            "player": "Paul George",
-            "value": "2 PTS"
+            "player": "Jayson Tatum",
+            "value": "7 PTS"
           }
         }
       },
