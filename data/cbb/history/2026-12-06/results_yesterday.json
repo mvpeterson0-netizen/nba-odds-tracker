@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T07:00:36+00:00",
+  "fetched_at": "2026-12-06T07:15:25+00:00",
   "source": "espn",
   "count": 26,
   "game_date": "2026-12-05",
@@ -9,11 +9,11 @@
       "game_id": "401926138",
       "start_utc": "2026-12-06T04:30Z",
       "short_name": "GONZ VS UCLA",
-      "state": "in",
-      "status": "2:10 - OT",
-      "completed": false,
+      "state": "post",
+      "status": "Final/OT",
+      "completed": true,
       "period": 3,
-      "clock": "2:10",
+      "clock": "0:00",
       "venue": "Honda Center",
       "neutral_site": true,
       "broadcasts": [
@@ -23,19 +23,19 @@
         "team_id": "26",
         "abbr": "UCLA",
         "name": "UCLA Bruins",
-        "score": 82,
-        "winner": null,
-        "record": "8-1",
+        "score": 89,
+        "winner": true,
+        "record": "9-1",
         "home_record": "6-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Xavier Booker",
-            "value": "20"
+            "player": "Trent Perry",
+            "value": "22"
           },
           "rebounds": {
             "player": "Nikola Kusturica",
-            "value": "7"
+            "value": "9"
           },
           "assists": {
             "player": "Trent Perry",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Xavier Booker",
-            "value": "20 PTS"
+            "value": "20 PTS, 6 REB"
           }
         },
         "conf_id": "7",
@@ -56,19 +56,19 @@
         "team_id": "2250",
         "abbr": "GONZ",
         "name": "Gonzaga Bulldogs",
-        "score": 79,
-        "winner": null,
-        "record": "6-2",
+        "score": 81,
+        "winner": false,
+        "record": "6-3",
         "home_record": "3-1",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Xaivian Lee",
-            "value": "15"
+            "player": "Davis Fogle",
+            "value": "16"
           },
           "rebounds": {
-            "player": "Davis Fogle",
-            "value": "7"
+            "player": "Massamba Diop",
+            "value": "9"
           },
           "assists": {
             "player": "Xaivian Lee",
