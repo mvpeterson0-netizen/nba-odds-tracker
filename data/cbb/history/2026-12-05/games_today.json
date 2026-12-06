@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T23:45:25+00:00",
+  "fetched_at": "2026-12-06T00:00:36+00:00",
   "source": "espn",
   "count": 26,
   "game_date": "2026-12-05",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-05T22:30Z",
       "short_name": "TXST @ HOU",
       "state": "in",
-      "status": "18:01 - 2nd",
+      "status": "12:29 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "18:01",
+      "clock": "12:29",
       "venue": "Fertitta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 31,
+        "score": 38,
         "winner": null,
         "record": "9-0",
         "home_record": "5-0",
@@ -31,11 +31,11 @@
         "leaders": {
           "points": {
             "player": "Mercy Miller",
-            "value": "13"
+            "value": "16"
           },
           "rebounds": {
             "player": "Joseph Tugler",
-            "value": "5"
+            "value": "7"
           },
           "assists": {
             "player": "Dedan Thomas Jr.",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Mercy Miller",
-            "value": "13 PTS, 3 STL"
+            "value": "16 PTS, 6 REB, 3 STL"
           }
         },
         "conf_id": "8",
@@ -56,7 +56,7 @@
         "team_id": "326",
         "abbr": "TXST",
         "name": "Texas State Bobcats",
-        "score": 28,
+        "score": 32,
         "winner": null,
         "record": "11-0",
         "home_record": "7-0",
@@ -76,7 +76,7 @@
           },
           "rating": {
             "player": "Quel'Ron House",
-            "value": "3 STL"
+            "value": "6 PTS, 3 STL"
           }
         },
         "conf_id": "21",
@@ -93,11 +93,11 @@
       "game_id": "401921724",
       "start_utc": "2026-12-05T22:00Z",
       "short_name": "STET @ MIA",
-      "state": "in",
-      "status": "4:39 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "4:39",
+      "clock": "0:00",
       "venue": "Watsco Center",
       "neutral_site": false,
       "broadcasts": [
@@ -107,10 +107,10 @@
         "team_id": "2390",
         "abbr": "MIA",
         "name": "Miami Hurricanes",
-        "score": 91,
-        "winner": null,
-        "record": "8-2",
-        "home_record": "6-0",
+        "score": 102,
+        "winner": true,
+        "record": "9-2",
+        "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -123,11 +123,11 @@
           },
           "assists": {
             "player": "Acaden Lewis",
-            "value": "10"
+            "value": "12"
           },
           "rating": {
-            "player": "Shelton Henderson",
-            "value": "19 PTS"
+            "player": "Acaden Lewis",
+            "value": "12 PTS, 12 AST"
           }
         },
         "conf_id": "2",
@@ -140,15 +140,15 @@
         "team_id": "56",
         "abbr": "STET",
         "name": "Stetson Hatters",
-        "score": 50,
-        "winner": null,
-        "record": "3-6",
+        "score": 61,
+        "winner": false,
+        "record": "3-7",
         "home_record": "3-0",
-        "away_record": "0-6",
+        "away_record": "0-7",
         "leaders": {
           "points": {
-            "player": "Collin Kuhl",
-            "value": "15"
+            "player": "Magnus Entenmann",
+            "value": "17"
           },
           "rebounds": {
             "player": "Collin Kuhl",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Magnus Entenmann",
-            "value": "15 PTS"
+            "value": "17 PTS"
           }
         },
         "conf_id": "46",
@@ -177,11 +177,11 @@
       "game_id": "401920384",
       "start_utc": "2026-12-05T21:30Z",
       "short_name": "VT @ WVU",
-      "state": "in",
-      "status": "0:33 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:33",
+      "clock": "0:00",
       "venue": "Hope Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -191,10 +191,10 @@
         "team_id": "277",
         "abbr": "WVU",
         "name": "West Virginia Mountaineers",
-        "score": 60,
-        "winner": null,
-        "record": "6-2",
-        "home_record": "4-0",
+        "score": 64,
+        "winner": true,
+        "record": "7-2",
+        "home_record": "5-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -224,15 +224,15 @@
         "team_id": "259",
         "abbr": "VT",
         "name": "Virginia Tech Hokies",
-        "score": 57,
-        "winner": null,
-        "record": "7-2",
+        "score": 59,
+        "winner": false,
+        "record": "7-3",
         "home_record": "5-1",
-        "away_record": "0-0",
+        "away_record": "0-1",
         "leaders": {
           "points": {
             "player": "Butta Johnson",
-            "value": "16"
+            "value": "18"
           },
           "rebounds": {
             "player": "Miles Heide",
@@ -244,7 +244,7 @@
           },
           "rating": {
             "player": "Butta Johnson",
-            "value": "16 PTS"
+            "value": "18 PTS"
           }
         },
         "conf_id": "2",
@@ -262,10 +262,10 @@
       "start_utc": "2026-12-05T22:30Z",
       "short_name": "SMU @ DEP",
       "state": "in",
-      "status": "14:55 - 2nd",
+      "status": "10:55 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "14:55",
+      "clock": "10:55",
       "venue": "Wintrust Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -275,7 +275,7 @@
         "team_id": "305",
         "abbr": "DEP",
         "name": "DePaul Blue Demons",
-        "score": 27,
+        "score": 37,
         "winner": null,
         "record": "7-1",
         "home_record": "5-0",
@@ -283,7 +283,7 @@
         "leaders": {
           "points": {
             "player": "Layden Blocker",
-            "value": "8"
+            "value": "14"
           },
           "rebounds": {
             "player": "Noah Meeusen",
@@ -294,8 +294,8 @@
             "value": "2"
           },
           "rating": {
-            "player": "Magoon Gwath",
-            "value": "7 PTS, 5 BLK"
+            "player": "Layden Blocker",
+            "value": "14 PTS"
           }
         },
         "conf_id": "4",
@@ -308,7 +308,7 @@
         "team_id": "2567",
         "abbr": "SMU",
         "name": "SMU Mustangs",
-        "score": 39,
+        "score": 47,
         "winner": null,
         "record": "7-2",
         "home_record": "7-0",
