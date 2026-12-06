@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T00:30:21+00:00",
+  "fetched_at": "2026-12-06T00:45:28+00:00",
   "source": "espn",
   "count": 2,
   "game_date": "2026-12-05",
@@ -8,11 +8,11 @@
       "game_id": "401909452",
       "start_utc": "2026-12-06T00:30Z",
       "short_name": "BOS @ DET",
-      "state": "pre",
-      "status": "12/5 - 7:30 PM EST",
+      "state": "in",
+      "status": "10:28 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "10:28",
       "venue": "Little Caesars Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -28,21 +28,9 @@
         "home_record": "6-4",
         "away_record": "8-3",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Duncan Robinson",
-            "value": "16.2"
-          },
-          "reboundsPerGame": {
-            "player": "Ausar Thompson",
-            "value": "7.9"
-          },
-          "assistsPerGame": {
-            "player": "Ausar Thompson",
-            "value": "5.5"
-          },
           "rating": {
-            "player": "Ausar Thompson",
-            "value": "10.8 PPG, 7.9 RPG, 5.5 APG, 1.5 SPG, 1.1 BPG"
+            "player": "Duncan Robinson",
+            "value": "1 STL"
           }
         }
       },
@@ -50,36 +38,27 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "14-8",
         "home_record": "7-2",
         "away_record": "7-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "26.0"
+          "points": {
+            "player": "Paul George",
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Neemias Queta",
-            "value": "7.4"
-          },
-          "assistsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "6.9"
+          "rebounds": {
+            "player": "Jordan Walsh",
+            "value": "1"
           },
           "rating": {
-            "player": "Jayson Tatum",
-            "value": "26.0 PPG, 7.2 RPG, 6.9 APG, 0.9 SPG, 0.6 BPG"
+            "player": "Paul George",
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "BOS -5.5",
-        "spread": 5.5,
-        "over_under": 205.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401909453",
@@ -152,7 +131,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "POR -3.5",
         "spread": -3.5,
         "over_under": 222.5
