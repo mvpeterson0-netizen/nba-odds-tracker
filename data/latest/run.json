@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T21:45:28+00:00",
+  "finished_at": "2026-12-06T22:00:37+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,30 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 293,
-      "ODDS_API_KEY_2": 295,
-      "ODDS_API_KEY_20K": 19745
+      "ODDS_API_KEY": 289,
+      "ODDS_API_KEY_2": 291,
+      "ODDS_API_KEY_20K": 19738
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Orlando Magic @ Cleveland Cavaliers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 178,
+        "markets": 4
+      },
+      {
+        "matchup": "Washington Wizards @ New York Knicks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 166,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 2,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
