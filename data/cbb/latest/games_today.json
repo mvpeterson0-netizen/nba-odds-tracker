@@ -1,89 +1,85 @@
 {
-  "fetched_at": "2026-12-06T20:10:03+00:00",
+  "fetched_at": "2026-12-06T20:15:35+00:00",
   "source": "espn",
   "count": 14,
   "game_date": "2026-12-06",
   "division_i_games": 41,
   "rows": [
     {
-      "game_id": "401909732",
-      "start_utc": "2026-12-06T18:00Z",
-      "short_name": "WAKE VS MASS",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "MassMutual Center",
-      "neutral_site": true,
+      "game_id": "401902284",
+      "start_utc": "2026-12-06T20:00Z",
+      "short_name": "BTLR @ UNC",
+      "state": "in",
+      "status": "13:12 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "13:12",
+      "venue": "Dean E. Smith Center",
+      "neutral_site": false,
       "broadcasts": [
         "ESPN2"
       ],
       "home": {
-        "team_id": "113",
-        "abbr": "MASS",
-        "name": "Massachusetts Minutemen",
-        "score": 59,
-        "winner": false,
-        "record": "4-4",
-        "home_record": "3-1",
-        "away_record": "1-1",
+        "team_id": "153",
+        "abbr": "UNC",
+        "name": "North Carolina Tar Heels",
+        "score": 7,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "5-2",
+        "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Junjie Wang",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Cheick Sylla",
-            "value": "12"
-          },
-          "assists": {
-            "player": "Danny Carbuccia",
+            "player": "Jaydon Young",
             "value": "3"
           },
-          "rating": {
-            "player": "Cheick Sylla",
-            "value": "6 PTS, 12 REB"
-          }
-        },
-        "conf_id": "14",
-        "conf": null,
-        "rank": null,
-        "loc": "Massachusetts",
-        "nick": "Minutemen"
-      },
-      "away": {
-        "team_id": "154",
-        "abbr": "WAKE",
-        "name": "Wake Forest Demon Deacons",
-        "score": 88,
-        "winner": true,
-        "record": "7-3",
-        "home_record": "5-0",
-        "away_record": "0-2",
-        "leaders": {
-          "points": {
-            "player": "Justin Ray",
-            "value": "28"
-          },
           "rebounds": {
-            "player": "Gavin Placide",
-            "value": "8"
+            "player": "Jarin Stevenson",
+            "value": "2"
           },
           "assists": {
-            "player": "Kevair Kennedy",
-            "value": "5"
+            "player": "Angelo Brizzi",
+            "value": "1"
           },
           "rating": {
-            "player": "Justin Ray",
-            "value": "28 PTS, 4 STL"
+            "player": "Jarin Stevenson",
+            "value": "2 PTS"
           }
         },
         "conf_id": "2",
         "conf": "ACC",
         "rank": null,
-        "loc": "Wake Forest",
-        "nick": "Demon Deacons"
+        "loc": "North Carolina",
+        "nick": "Tar Heels"
+      },
+      "away": {
+        "team_id": "2086",
+        "abbr": "BTLR",
+        "name": "Butler Bulldogs",
+        "score": 2,
+        "winner": null,
+        "record": "6-3",
+        "home_record": "6-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Jalen Jackson",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Drayton Jones",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Jalen Jackson",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Butler",
+        "nick": "Bulldogs"
       },
       "espn_line": null,
       "date": "2026-12-06",
@@ -511,76 +507,84 @@
       "p4": true
     },
     {
-      "game_id": "401902284",
-      "start_utc": "2026-12-06T20:00Z",
-      "short_name": "BTLR @ UNC",
-      "state": "in",
-      "status": "15:58 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "15:58",
-      "venue": "Dean E. Smith Center",
-      "neutral_site": false,
+      "game_id": "401909732",
+      "start_utc": "2026-12-06T18:00Z",
+      "short_name": "WAKE VS MASS",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "MassMutual Center",
+      "neutral_site": true,
       "broadcasts": [
         "ESPN2"
       ],
       "home": {
-        "team_id": "153",
-        "abbr": "UNC",
-        "name": "North Carolina Tar Heels",
-        "score": 2,
-        "winner": null,
-        "record": "5-3",
-        "home_record": "5-2",
-        "away_record": "0-0",
+        "team_id": "113",
+        "abbr": "MASS",
+        "name": "Massachusetts Minutemen",
+        "score": 59,
+        "winner": false,
+        "record": "4-4",
+        "home_record": "3-1",
+        "away_record": "1-1",
         "leaders": {
           "points": {
-            "player": "Jarin Stevenson",
-            "value": "2"
+            "player": "Junjie Wang",
+            "value": "16"
           },
           "rebounds": {
-            "player": "Maximo Adams",
-            "value": "2"
+            "player": "Cheick Sylla",
+            "value": "12"
+          },
+          "assists": {
+            "player": "Danny Carbuccia",
+            "value": "3"
           },
           "rating": {
-            "player": "Jarin Stevenson",
-            "value": "2 PTS"
+            "player": "Cheick Sylla",
+            "value": "6 PTS, 12 REB"
+          }
+        },
+        "conf_id": "14",
+        "conf": null,
+        "rank": null,
+        "loc": "Massachusetts",
+        "nick": "Minutemen"
+      },
+      "away": {
+        "team_id": "154",
+        "abbr": "WAKE",
+        "name": "Wake Forest Demon Deacons",
+        "score": 88,
+        "winner": true,
+        "record": "7-3",
+        "home_record": "5-0",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Justin Ray",
+            "value": "28"
+          },
+          "rebounds": {
+            "player": "Gavin Placide",
+            "value": "8"
+          },
+          "assists": {
+            "player": "Kevair Kennedy",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Justin Ray",
+            "value": "28 PTS, 4 STL"
           }
         },
         "conf_id": "2",
         "conf": "ACC",
         "rank": null,
-        "loc": "North Carolina",
-        "nick": "Tar Heels"
-      },
-      "away": {
-        "team_id": "2086",
-        "abbr": "BTLR",
-        "name": "Butler Bulldogs",
-        "score": 2,
-        "winner": null,
-        "record": "6-3",
-        "home_record": "6-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Jalen Jackson",
-            "value": "2"
-          },
-          "rebounds": {
-            "player": "Drayton Jones",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Jalen Jackson",
-            "value": "2 PTS"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": null,
-        "loc": "Butler",
-        "nick": "Bulldogs"
+        "loc": "Wake Forest",
+        "nick": "Demon Deacons"
       },
       "espn_line": null,
       "date": "2026-12-06",
