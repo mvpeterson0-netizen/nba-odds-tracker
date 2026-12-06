@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T12:45:26+00:00",
+  "finished_at": "2026-12-06T13:00:35+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,14 +26,64 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 323,
-      "ODDS_API_KEY_2": 323,
+      "ODDS_API_KEY": 307,
+      "ODDS_API_KEY_2": 311,
       "ODDS_API_KEY_20K": 19976
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Phoenix Suns @ Houston Rockets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 170,
+        "markets": 4
+      },
+      {
+        "matchup": "Milwaukee Bucks @ Utah Jazz",
+        "type": "morning",
+        "status": "ok",
+        "rows": 222,
+        "markets": 4
+      },
+      {
+        "matchup": "Orlando Magic @ Cleveland Cavaliers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 188,
+        "markets": 4
+      },
+      {
+        "matchup": "Washington Wizards @ New York Knicks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 172,
+        "markets": 4
+      },
+      {
+        "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
+        "type": "morning",
+        "status": "ok",
+        "rows": 214,
+        "markets": 4
+      },
+      {
+        "matchup": "Los Angeles Lakers @ Oklahoma City Thunder",
+        "type": "morning",
+        "status": "ok",
+        "rows": 192,
+        "markets": 4
+      },
+      {
+        "matchup": "Sacramento Kings @ Denver Nuggets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 136,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
+    "due": 7,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
