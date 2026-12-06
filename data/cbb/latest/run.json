@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T16:45:25+00:00",
+  "finished_at": "2026-12-06T17:00:31+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -28,20 +28,60 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 301,
-      "ODDS_API_KEY_2": 303,
+      "ODDS_API_KEY_2": 301,
       "ODDS_API_KEY_20K": 19976
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Le Moyne Dolphins @ Clemson Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Wake Forest Demon Deacons @ Massachusetts Minutemen",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Eastern Kentucky Colonels @ Auburn Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Murray St Racers @ Georgia Tech Yellow Jackets",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Pacific Tigers @ Stanford Cardinal",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 34,
-    "p4_events": 14,
+    "events": 35,
+    "p4_events": 12,
     "unmatched": [],
-    "due": 0,
+    "due": 6,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 3,
+      "pull_type": "pregame",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   }
