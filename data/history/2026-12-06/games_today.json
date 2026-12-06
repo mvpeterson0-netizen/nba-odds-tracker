@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T22:45:29+00:00",
+  "fetched_at": "2026-12-06T23:00:22+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-12-06",
@@ -8,11 +8,11 @@
       "game_id": "401937096",
       "start_utc": "2026-12-06T20:30Z",
       "short_name": "PHX @ HOU",
-      "state": "in",
-      "status": "2:33 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "2:33",
+      "clock": "0.0",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": [
@@ -23,10 +23,10 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 118,
-        "winner": null,
-        "record": "17-5",
-        "home_record": "12-1",
+        "score": 121,
+        "winner": true,
+        "record": "18-5",
+        "home_record": "13-1",
         "away_record": "5-4",
         "leaders": {
           "points": {
@@ -51,11 +51,11 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 103,
-        "winner": null,
-        "record": "10-11",
+        "score": 110,
+        "winner": false,
+        "record": "10-12",
         "home_record": "6-6",
-        "away_record": "4-5",
+        "away_record": "4-6",
         "leaders": {
           "points": {
             "player": "Dillon Brooks",
@@ -63,7 +63,7 @@
           },
           "rebounds": {
             "player": "Miles Bridges",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "Collin Gillespie",
@@ -82,10 +82,10 @@
       "start_utc": "2026-12-06T22:00Z",
       "short_name": "MIL @ UTAH",
       "state": "in",
-      "status": "9:33 - 2nd",
+      "status": "4:33 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "9:33",
+      "clock": "4:33",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -98,27 +98,27 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 37,
+        "score": 48,
         "winner": null,
         "record": "5-18",
         "home_record": "2-10",
         "away_record": "3-8",
         "leaders": {
           "points": {
-            "player": "Brice Sensabaugh",
-            "value": "9"
+            "player": "Keyonte George",
+            "value": "11"
           },
           "rebounds": {
-            "player": "Brice Sensabaugh",
-            "value": "3"
+            "player": "Ace Bailey",
+            "value": "5"
           },
           "assists": {
             "player": "Josh Okogie",
             "value": "3"
           },
           "rating": {
-            "player": "Brice Sensabaugh",
-            "value": "9 PTS"
+            "player": "Keyonte George",
+            "value": "11 PTS"
           }
         }
       },
@@ -126,7 +126,7 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 42,
+        "score": 47,
         "winner": null,
         "record": "5-18",
         "home_record": "4-9",
@@ -137,8 +137,8 @@
             "value": "14"
           },
           "rebounds": {
-            "player": "Tyler Herro",
-            "value": "3"
+            "player": "Jaime Jaquez Jr.",
+            "value": "4"
           },
           "assists": {
             "player": "Ousmane Dieng",
@@ -223,10 +223,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CLE -1.5",
         "spread": -1.5,
-        "over_under": 221.5
+        "over_under": 220.5
       }
     },
     {
@@ -300,7 +300,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "NY -9.5",
         "spread": -9.5,
         "over_under": 216.5
@@ -378,7 +378,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIN -6.5",
         "spread": -6.5,
         "over_under": 217.5
@@ -458,10 +458,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OKC -1.5",
         "spread": -1.5,
-        "over_under": 223.5
+        "over_under": 224.5
       }
     },
     {
@@ -533,7 +533,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DEN -14.5",
         "spread": -14.5,
         "over_under": 230.5

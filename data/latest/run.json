@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T22:45:38+00:00",
+  "finished_at": "2026-12-06T23:00:29+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -16,25 +16,40 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 27,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 289,
-      "ODDS_API_KEY_2": 291,
+      "ODDS_API_KEY": 285,
+      "ODDS_API_KEY_2": 287,
       "ODDS_API_KEY_20K": 19738
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 186,
+        "markets": 4
+      },
+      {
+        "matchup": "Los Angeles Lakers @ Oklahoma City Thunder",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 192,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 2,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
