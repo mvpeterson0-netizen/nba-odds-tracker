@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-06T03:15:35+00:00",
+  "fetched_at": "2026-12-06T03:30:29+00:00",
   "source": "espn",
   "count": 26,
   "game_date": "2026-12-05",
   "division_i_games": 121,
   "rows": [
     {
-      "game_id": "401909547",
-      "start_utc": "2026-12-06T01:00Z",
-      "short_name": "XAV @ CIN",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Fifth Third Arena (OH)",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN2"
-      ],
-      "home": {
-        "team_id": "2132",
-        "abbr": "CIN",
-        "name": "Cincinnati Bearcats",
-        "score": 95,
-        "winner": true,
-        "record": "9-1",
-        "home_record": "6-1",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Tyler Tejada",
-            "value": "34"
-          },
-          "rebounds": {
-            "player": "Tyler Tejada",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Tylen Riley",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Tyler Tejada",
-            "value": "34 PTS, 6 REB"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Cincinnati",
-        "nick": "Bearcats"
-      },
-      "away": {
-        "team_id": "2752",
-        "abbr": "XAV",
-        "name": "Xavier Musketeers",
-        "score": 81,
-        "winner": false,
-        "record": "7-3",
-        "home_record": "5-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Jovan Milicevic",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Tru Washington",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Filip Borovicanin",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Jovan Milicevic",
-            "value": "20 PTS"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": null,
-        "loc": "Xavier",
-        "nick": "Musketeers"
-      },
-      "espn_line": null,
-      "date": "2026-12-05",
-      "p4": true
-    },
-    {
       "game_id": "401909765",
       "start_utc": "2026-12-06T03:00Z",
       "short_name": "CSU @ COLO",
       "state": "in",
-      "status": "12:44 - 1st",
+      "status": "7:11 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "12:44",
+      "clock": "7:11",
       "venue": "CU Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -118,8 +34,8 @@
             "value": "7"
           },
           "rebounds": {
-            "player": "Josiah Sanders",
-            "value": "2"
+            "player": "Alex Dickeson",
+            "value": "4"
           },
           "assists": {
             "player": "Josiah Sanders",
@@ -140,27 +56,27 @@
         "team_id": "36",
         "abbr": "CSU",
         "name": "Colorado State Rams",
-        "score": 5,
+        "score": 12,
         "winner": null,
         "record": "6-3",
         "home_record": "5-1",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Justin Menard",
-            "value": "3"
+            "player": "Rashaan Mbemba",
+            "value": "4"
           },
           "rebounds": {
-            "player": "Justin Menard",
-            "value": "1"
+            "player": "Rashaan Mbemba",
+            "value": "3"
           },
           "assists": {
             "player": "Jase Butler",
             "value": "1"
           },
           "rating": {
-            "player": "Justin Menard",
-            "value": "3 PTS"
+            "player": "Rashaan Mbemba",
+            "value": "4 PTS"
           }
         },
         "conf_id": "21",
@@ -2106,6 +2022,90 @@
       "p4": true
     },
     {
+      "game_id": "401909547",
+      "start_utc": "2026-12-06T01:00Z",
+      "short_name": "XAV @ CIN",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Fifth Third Arena (OH)",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "2132",
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "score": 95,
+        "winner": true,
+        "record": "9-1",
+        "home_record": "6-1",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Tyler Tejada",
+            "value": "34"
+          },
+          "rebounds": {
+            "player": "Tyler Tejada",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Tylen Riley",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Tyler Tejada",
+            "value": "34 PTS, 6 REB"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Cincinnati",
+        "nick": "Bearcats"
+      },
+      "away": {
+        "team_id": "2752",
+        "abbr": "XAV",
+        "name": "Xavier Musketeers",
+        "score": 81,
+        "winner": false,
+        "record": "7-3",
+        "home_record": "5-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Jovan Milicevic",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "Tru Washington",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Filip Borovicanin",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Jovan Milicevic",
+            "value": "20 PTS"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Xavier",
+        "nick": "Musketeers"
+      },
+      "espn_line": null,
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
       "game_id": "401926138",
       "start_utc": "2026-12-06T04:30Z",
       "short_name": "GONZ VS UCLA",
@@ -2178,7 +2178,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UCLA -1.5",
         "spread": -1.5,
         "over_under": 151.5
