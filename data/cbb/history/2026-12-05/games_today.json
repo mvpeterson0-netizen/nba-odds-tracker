@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T01:00:46+00:00",
+  "fetched_at": "2026-12-06T01:15:26+00:00",
   "source": "espn",
   "count": 26,
   "game_date": "2026-12-05",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-06T00:00Z",
       "short_name": "UML @ BC",
       "state": "in",
-      "status": "Halftime",
+      "status": "16:27 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "16:27",
       "venue": "Conte Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "103",
         "abbr": "BC",
         "name": "Boston College Eagles",
-        "score": 35,
+        "score": 38,
         "winner": null,
         "record": "7-2",
         "home_record": "4-0",
@@ -56,7 +56,7 @@
         "team_id": "2349",
         "abbr": "UML",
         "name": "UMass Lowell River Hawks",
-        "score": 24,
+        "score": 32,
         "winner": null,
         "record": "6-4",
         "home_record": "3-0",
@@ -71,8 +71,8 @@
             "value": "4"
           },
           "assists": {
-            "player": "Christian Jones",
-            "value": "2"
+            "player": "Jayden Harris",
+            "value": "3"
           },
           "rating": {
             "player": "Jakai Newton",
@@ -84,6 +84,170 @@
         "rank": null,
         "loc": "UMass Lowell",
         "nick": "River Hawks"
+      },
+      "espn_line": null,
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909777",
+      "start_utc": "2026-12-06T01:00Z",
+      "short_name": "PUR @ ISU",
+      "state": "in",
+      "status": "12:29 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "12:29",
+      "venue": "Hilton Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN"
+      ],
+      "home": {
+        "team_id": "66",
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "score": 10,
+        "winner": null,
+        "record": "5-3",
+        "home_record": "4-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Leon Bond III",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Ryan Prather Jr.",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Tre Singleton",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Leon Bond III",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Iowa State",
+        "nick": "Cyclones"
+      },
+      "away": {
+        "team_id": "2509",
+        "abbr": "PUR",
+        "name": "Purdue Boilermakers",
+        "score": 10,
+        "winner": null,
+        "record": "4-5",
+        "home_record": "4-2",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Caden Pierce",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Caden Pierce",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Luke Ertel",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Caden Pierce",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Purdue",
+        "nick": "Boilermakers"
+      },
+      "espn_line": null,
+      "date": "2026-12-05",
+      "p4": true
+    },
+    {
+      "game_id": "401909547",
+      "start_utc": "2026-12-06T01:00Z",
+      "short_name": "XAV @ CIN",
+      "state": "in",
+      "status": "14:50 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "14:50",
+      "venue": "Fifth Third Arena (OH)",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "2132",
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "score": 6,
+        "winner": null,
+        "record": "8-1",
+        "home_record": "5-1",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Tyler Tejada",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Tyler Tejada",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Tyler Tejada",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Cincinnati",
+        "nick": "Bearcats"
+      },
+      "away": {
+        "team_id": "2752",
+        "abbr": "XAV",
+        "name": "Xavier Musketeers",
+        "score": 11,
+        "winner": null,
+        "record": "7-2",
+        "home_record": "5-1",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Jovan Milicevic",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Jovan Milicevic",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Gabriel Pozzato",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Jovan Milicevic",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": null,
+        "loc": "Xavier",
+        "nick": "Musketeers"
       },
       "espn_line": null,
       "date": "2026-12-05",
@@ -1854,168 +2018,6 @@
       "p4": true
     },
     {
-      "game_id": "401909777",
-      "start_utc": "2026-12-06T01:00Z",
-      "short_name": "PUR @ ISU",
-      "state": "pre",
-      "status": "12/5 - 8:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Hilton Coliseum",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN"
-      ],
-      "home": {
-        "team_id": "66",
-        "abbr": "ISU",
-        "name": "Iowa State Cyclones",
-        "score": 0,
-        "winner": null,
-        "record": "5-3",
-        "home_record": "4-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Tre Singleton",
-            "value": "18.1"
-          },
-          "reboundsPerGame": {
-            "player": "Tre Singleton",
-            "value": "6.2"
-          },
-          "assistsPerGame": {
-            "player": "Tamin Lipsey",
-            "value": "4.8"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Iowa State",
-        "nick": "Cyclones"
-      },
-      "away": {
-        "team_id": "2509",
-        "abbr": "PUR",
-        "name": "Purdue Boilermakers",
-        "score": 0,
-        "winner": null,
-        "record": "4-5",
-        "home_record": "4-2",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Daniel Jacobsen",
-            "value": "15.0"
-          },
-          "reboundsPerGame": {
-            "player": "Daniel Jacobsen",
-            "value": "6.6"
-          },
-          "assistsPerGame": {
-            "player": "Antione West Jr",
-            "value": "2.7"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Purdue",
-        "nick": "Boilermakers"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "ISU -9.5",
-        "spread": -9.5,
-        "over_under": 138.5
-      },
-      "date": "2026-12-05",
-      "p4": true
-    },
-    {
-      "game_id": "401909547",
-      "start_utc": "2026-12-06T01:00Z",
-      "short_name": "XAV @ CIN",
-      "state": "pre",
-      "status": "12/5 - 8:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Fifth Third Arena (OH)",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN2"
-      ],
-      "home": {
-        "team_id": "2132",
-        "abbr": "CIN",
-        "name": "Cincinnati Bearcats",
-        "score": 0,
-        "winner": null,
-        "record": "8-1",
-        "home_record": "5-1",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Tyler Tejada",
-            "value": "14.1"
-          },
-          "reboundsPerGame": {
-            "player": "Tyler Tejada",
-            "value": "4.4"
-          },
-          "assistsPerGame": {
-            "player": "Elijah Perryman",
-            "value": "4.8"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Cincinnati",
-        "nick": "Bearcats"
-      },
-      "away": {
-        "team_id": "2752",
-        "abbr": "XAV",
-        "name": "Xavier Musketeers",
-        "score": 0,
-        "winner": null,
-        "record": "7-2",
-        "home_record": "5-1",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Mike Nwoko",
-            "value": "13.9"
-          },
-          "reboundsPerGame": {
-            "player": "Mike Nwoko",
-            "value": "6.3"
-          },
-          "assistsPerGame": {
-            "player": "Filip Borovicanin",
-            "value": "4.4"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": null,
-        "loc": "Xavier",
-        "nick": "Musketeers"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "CIN -3.5",
-        "spread": -3.5,
-        "over_under": 153.5
-      },
-      "date": "2026-12-05",
-      "p4": true
-    },
-    {
       "game_id": "401909765",
       "start_utc": "2026-12-06T03:00Z",
       "short_name": "CSU @ COLO",
@@ -2088,7 +2090,7 @@
         "nick": "Rams"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "COLO -3.5",
         "spread": -3.5,
         "over_under": 150.5
@@ -2169,7 +2171,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UCLA -1.5",
         "spread": -1.5,
         "over_under": 151.5
