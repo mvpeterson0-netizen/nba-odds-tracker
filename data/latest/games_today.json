@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T20:30:22+00:00",
+  "fetched_at": "2026-12-06T20:45:18+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-12-06",
@@ -8,11 +8,11 @@
       "game_id": "401937096",
       "start_utc": "2026-12-06T20:30Z",
       "short_name": "PHX @ HOU",
-      "state": "pre",
-      "status": "12/6 - 3:30 PM EST",
+      "state": "in",
+      "status": "8:49 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "8:49",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "17-5",
         "home_record": "12-1",
         "away_record": "5-4",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Alperen Sengun",
-            "value": "22.0"
+            "value": "4"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Alperen Sengun",
-            "value": "8.9"
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Alperen Sengun",
-            "value": "7.2"
+          "assists": {
+            "player": "Fred VanVleet",
+            "value": "2"
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "22.0 PPG, 8.9 RPG, 7.2 APG, 0.9 SPG, 0.9 BPG"
+            "value": "4 PTS"
           }
         }
       },
@@ -51,36 +51,31 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "10-11",
         "home_record": "6-6",
         "away_record": "4-5",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Devin Booker",
-            "value": "24.5"
+          "points": {
+            "player": "Collin Gillespie",
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Miles Bridges",
-            "value": "7.0"
+          "rebounds": {
+            "player": "Collin Gillespie",
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Devin Booker",
-            "value": "5.2"
+          "assists": {
+            "player": "Khaman Maluach",
+            "value": "1"
           },
           "rating": {
-            "player": "Devin Booker",
-            "value": "24.5 PPG, 2.9 RPG, 5.2 APG, 1.1 SPG, 0.3 BPG"
+            "player": "Collin Gillespie",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "HOU -9.5",
-        "spread": -9.5,
-        "over_under": 217.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401937097",
