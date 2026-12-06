@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T20:45:24+00:00",
+  "finished_at": "2026-12-06T21:00:40+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,23 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 297,
+      "ODDS_API_KEY": 293,
       "ODDS_API_KEY_2": 297,
-      "ODDS_API_KEY_20K": 19794
+      "ODDS_API_KEY_20K": 19752
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Milwaukee Bucks @ Utah Jazz",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 204,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
