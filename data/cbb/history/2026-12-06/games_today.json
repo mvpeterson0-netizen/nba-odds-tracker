@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T20:00:31+00:00",
+  "fetched_at": "2026-12-06T20:10:03+00:00",
   "source": "espn",
   "count": 14,
   "game_date": "2026-12-06",
@@ -9,11 +9,11 @@
       "game_id": "401909732",
       "start_utc": "2026-12-06T18:00Z",
       "short_name": "WAKE VS MASS",
-      "state": "in",
-      "status": "3:00 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:00",
+      "clock": "0:00",
       "venue": "MassMutual Center",
       "neutral_site": true,
       "broadcasts": [
@@ -23,9 +23,9 @@
         "team_id": "113",
         "abbr": "MASS",
         "name": "Massachusetts Minutemen",
-        "score": 54,
-        "winner": null,
-        "record": "4-3",
+        "score": 59,
+        "winner": false,
+        "record": "4-4",
         "home_record": "3-1",
         "away_record": "1-1",
         "leaders": {
@@ -56,9 +56,9 @@
         "team_id": "154",
         "abbr": "WAKE",
         "name": "Wake Forest Demon Deacons",
-        "score": 79,
-        "winner": null,
-        "record": "6-3",
+        "score": 88,
+        "winner": true,
+        "record": "7-3",
         "home_record": "5-0",
         "away_record": "0-2",
         "leaders": {
@@ -68,7 +68,7 @@
           },
           "rebounds": {
             "player": "Gavin Placide",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "Kevair Kennedy",
@@ -514,11 +514,11 @@
       "game_id": "401902284",
       "start_utc": "2026-12-06T20:00Z",
       "short_name": "BTLR @ UNC",
-      "state": "pre",
-      "status": "12/6 - 3:00 PM EST",
+      "state": "in",
+      "status": "15:58 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "15:58",
       "venue": "Dean E. Smith Center",
       "neutral_site": false,
       "broadcasts": [
@@ -528,23 +528,23 @@
         "team_id": "153",
         "abbr": "UNC",
         "name": "North Carolina Tar Heels",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "5-3",
         "home_record": "5-2",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Terrence Brown",
-            "value": "16.6"
+          "points": {
+            "player": "Jarin Stevenson",
+            "value": "2"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Maximo Adams",
-            "value": "7.2"
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Terrence Brown",
-            "value": "2.6"
+          "rating": {
+            "player": "Jarin Stevenson",
+            "value": "2 PTS"
           }
         },
         "conf_id": "2",
@@ -557,23 +557,23 @@
         "team_id": "2086",
         "abbr": "BTLR",
         "name": "Butler Bulldogs",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "6-3",
         "home_record": "6-1",
         "away_record": "0-1",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Asim Djulovic",
-            "value": "18.1"
-          },
-          "reboundsPerGame": {
-            "player": "Drayton Jones",
-            "value": "7.6"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "Jalen Jackson",
-            "value": "4.4"
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Drayton Jones",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Jalen Jackson",
+            "value": "2 PTS"
           }
         },
         "conf_id": "4",
@@ -582,12 +582,7 @@
         "loc": "Butler",
         "nick": "Bulldogs"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "UNC -6.5",
-        "spread": -6.5,
-        "over_under": 156.5
-      },
+      "espn_line": null,
       "date": "2026-12-06",
       "p4": true
     },
