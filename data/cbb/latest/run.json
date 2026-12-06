@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-06T13:45:29+00:00",
+  "finished_at": "2026-12-06T14:00:34+00:00",
   "game_date": "2026-12-06",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -28,20 +28,108 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 304,
-      "ODDS_API_KEY_2": 311,
+      "ODDS_API_KEY_2": 305,
       "ODDS_API_KEY_20K": 19976
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Vermont Catamounts @ Florida Gators",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Maryland Terrapins @ Ohio State Buckeyes",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "Tenn-Martin Skyhawks @ South Carolina Gamecocks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 8
+      },
+      {
+        "matchup": "American Eagles @ UCF Knights",
+        "type": "morning",
+        "status": "ok",
+        "rows": 4
+      },
+      {
+        "matchup": "Le Moyne Dolphins @ Clemson Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Wake Forest Demon Deacons @ Massachusetts Minutemen",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Butler Bulldogs @ North Carolina Tar Heels",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Eastern Kentucky Colonels @ Auburn Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Murray St Racers @ Georgia Tech Yellow Jackets",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Pacific Tigers @ Stanford Cardinal",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Kansas Jayhawks @ Missouri Tigers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 10
+      },
+      {
+        "matchup": "NC State Wolfpack @ Tennessee Volunteers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Vanderbilt Commodores @ California Golden Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 34,
     "p4_events": 14,
     "unmatched": [],
-    "due": 0,
+    "due": 14,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 112,
+      "credits_last": 2
     },
     "status": "ok"
   }
