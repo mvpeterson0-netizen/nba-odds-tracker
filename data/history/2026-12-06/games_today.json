@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T04:15:22+00:00",
+  "fetched_at": "2026-12-07T04:30:25+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-12-06",
@@ -448,11 +448,11 @@
       "game_id": "401937102",
       "start_utc": "2026-12-07T02:00Z",
       "short_name": "SAC @ DEN",
-      "state": "in",
-      "status": "57.3 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "57.3",
+      "clock": "0.0",
       "venue": "Ball Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -460,11 +460,11 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 113,
-        "winner": null,
-        "record": "11-9",
-        "home_record": "4-4",
-        "away_record": "6-5",
+        "score": 115,
+        "winner": true,
+        "record": "12-9",
+        "home_record": "5-4",
+        "away_record": "7-5",
         "leaders": {
           "points": {
             "player": "Nikola Jokic",
@@ -476,11 +476,11 @@
           },
           "assists": {
             "player": "Nikola Jokic",
-            "value": "9"
+            "value": "10"
           },
           "rating": {
             "player": "Nikola Jokic",
-            "value": "30 PTS, 13 REB, 9 AST"
+            "value": "30 PTS, 13 REB, 10 AST"
           }
         }
       },
@@ -488,15 +488,15 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 98,
-        "winner": null,
-        "record": "2-19",
+        "score": 102,
+        "winner": false,
+        "record": "2-20",
         "home_record": "1-12",
-        "away_record": "1-7",
+        "away_record": "1-8",
         "leaders": {
           "points": {
             "player": "De'Andre Hunter",
-            "value": "24"
+            "value": "26"
           },
           "rebounds": {
             "player": "Domantas Sabonis",
@@ -508,7 +508,7 @@
           },
           "rating": {
             "player": "De'Andre Hunter",
-            "value": "24 PTS, 10 REB"
+            "value": "26 PTS, 10 REB"
           }
         }
       },
