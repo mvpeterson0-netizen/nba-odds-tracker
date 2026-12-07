@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T00:15:20+00:00",
+  "fetched_at": "2026-12-07T00:30:23+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-12-06",
@@ -81,11 +81,11 @@
       "game_id": "401937097",
       "start_utc": "2026-12-06T22:00Z",
       "short_name": "MIL @ UTAH",
-      "state": "in",
-      "status": "3:44 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "3:44",
+      "clock": "0.0",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -98,10 +98,10 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 121,
-        "winner": null,
-        "record": "5-18",
-        "home_record": "2-10",
+        "score": 136,
+        "winner": true,
+        "record": "6-18",
+        "home_record": "3-10",
         "away_record": "3-8",
         "leaders": {
           "points": {
@@ -126,11 +126,11 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 99,
-        "winner": null,
-        "record": "5-18",
+        "score": 109,
+        "winner": false,
+        "record": "5-19",
         "home_record": "4-9",
-        "away_record": "1-9",
+        "away_record": "1-10",
         "leaders": {
           "points": {
             "player": "Tyler Herro",
@@ -157,10 +157,10 @@
       "start_utc": "2026-12-06T23:00Z",
       "short_name": "ORL @ CLE",
       "state": "in",
-      "status": "Halftime",
+      "status": "7:02 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "7:02",
       "venue": "Rocket Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -170,27 +170,27 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 43,
+        "score": 60,
         "winner": null,
         "record": "10-12",
         "home_record": "7-5",
         "away_record": "3-7",
         "leaders": {
           "points": {
-            "player": "Peyton Watson",
-            "value": "9"
+            "player": "Donovan Mitchell",
+            "value": "18"
           },
           "rebounds": {
             "player": "Peyton Watson",
-            "value": "3"
+            "value": "4"
           },
           "assists": {
             "player": "Donovan Mitchell",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Donovan Mitchell",
-            "value": "9 PTS"
+            "value": "18 PTS"
           }
         }
       },
@@ -198,7 +198,7 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 47,
+        "score": 59,
         "winner": null,
         "record": "10-10",
         "home_record": "1-6",
@@ -206,11 +206,11 @@
         "leaders": {
           "points": {
             "player": "Franz Wagner",
-            "value": "12"
+            "value": "14"
           },
           "rebounds": {
             "player": "Goga Bitadze",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Franz Wagner",
@@ -218,7 +218,7 @@
           },
           "rating": {
             "player": "Franz Wagner",
-            "value": "12 PTS"
+            "value": "14 PTS"
           }
         }
       },
@@ -229,10 +229,10 @@
       "start_utc": "2026-12-06T23:00Z",
       "short_name": "WSH @ NY",
       "state": "in",
-      "status": "Halftime",
+      "status": "11:10 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "11:10",
       "venue": "Madison Square Garden",
       "neutral_site": false,
       "broadcasts": [
@@ -242,7 +242,7 @@
         "team_id": "18",
         "abbr": "NY",
         "name": "New York Knicks",
-        "score": 56,
+        "score": 58,
         "winner": null,
         "record": "12-10",
         "home_record": "7-5",
@@ -282,7 +282,7 @@
           },
           "rebounds": {
             "player": "Anthony Davis",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "Trae Young",
@@ -290,7 +290,7 @@
           },
           "rating": {
             "player": "Anthony Davis",
-            "value": "25 PTS, 7 REB"
+            "value": "25 PTS, 8 REB"
           }
         }
       },
@@ -301,10 +301,10 @@
       "start_utc": "2026-12-07T00:00Z",
       "short_name": "LAC @ MIN",
       "state": "in",
-      "status": "9:27 - 1st",
+      "status": "3:20 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "9:27",
+      "clock": "3:20",
       "venue": "Target Center",
       "neutral_site": false,
       "broadcasts": [
@@ -315,7 +315,7 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 8,
+        "score": 24,
         "winner": null,
         "record": "17-6",
         "home_record": "9-4",
@@ -323,15 +323,19 @@
         "leaders": {
           "points": {
             "player": "Terrence Shannon Jr.",
-            "value": "5"
+            "value": "7"
           },
           "rebounds": {
-            "player": "Jonathan Kuminga",
+            "player": "Trey Lyles",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Bones Hyland",
             "value": "1"
           },
           "rating": {
             "player": "Terrence Shannon Jr.",
-            "value": "5 PTS"
+            "value": "7 PTS"
           }
         }
       },
@@ -339,7 +343,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 2,
+        "score": 15,
         "winner": null,
         "record": "5-16",
         "home_record": "4-6",
@@ -347,19 +351,19 @@
         "leaders": {
           "points": {
             "player": "Darius Garland",
-            "value": "2"
+            "value": "4"
           },
           "rebounds": {
             "player": "Brook Lopez",
             "value": "3"
           },
           "assists": {
-            "player": "Brook Lopez",
-            "value": "1"
+            "player": "Darius Garland",
+            "value": "2"
           },
           "rating": {
-            "player": "Brook Lopez",
-            "value": "3 REB"
+            "player": "Derrick Jones Jr.",
+            "value": "2 PTS"
           }
         }
       },
@@ -370,10 +374,10 @@
       "start_utc": "2026-12-07T00:00Z",
       "short_name": "LAL @ OKC",
       "state": "in",
-      "status": "9:38 - 1st",
+      "status": "2:30 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "9:38",
+      "clock": "2:30",
       "venue": "Paycom Center",
       "neutral_site": false,
       "broadcasts": [
@@ -386,7 +390,7 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 4,
+        "score": 29,
         "winner": null,
         "record": "11-11",
         "home_record": "6-3",
@@ -394,19 +398,19 @@
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "2"
+            "value": "7"
           },
           "rebounds": {
-            "player": "Jared McCain",
-            "value": "1"
+            "player": "Aday Mara",
+            "value": "6"
           },
           "assists": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "1"
+            "value": "3"
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "2 PTS"
+            "value": "7 PTS"
           }
         }
       },
@@ -414,27 +418,27 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 9,
+        "score": 28,
         "winner": null,
         "record": "17-5",
         "home_record": "8-2",
         "away_record": "9-3",
         "leaders": {
           "points": {
-            "player": "Jake LaRavia",
-            "value": "5"
+            "player": "Austin Reaves",
+            "value": "8"
           },
           "rebounds": {
-            "player": "Jake LaRavia",
+            "player": "Luka Doncic",
             "value": "1"
           },
           "assists": {
             "player": "Luka Doncic",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
-            "player": "Jake LaRavia",
-            "value": "5 PTS"
+            "player": "Austin Reaves",
+            "value": "8 PTS"
           }
         }
       },
