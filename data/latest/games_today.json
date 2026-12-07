@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T02:15:22+00:00",
+  "fetched_at": "2026-12-07T02:30:24+00:00",
   "source": "espn",
   "count": 7,
   "game_date": "2026-12-06",
@@ -301,10 +301,10 @@
       "start_utc": "2026-12-07T00:00Z",
       "short_name": "LAC @ MIN",
       "state": "in",
-      "status": "4:43 - 4th",
+      "status": "1:22 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "4:43",
+      "clock": "1:22",
       "venue": "Target Center",
       "neutral_site": false,
       "broadcasts": [
@@ -315,19 +315,19 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 93,
+        "score": 101,
         "winner": null,
         "record": "17-6",
         "home_record": "9-4",
         "away_record": "8-2",
         "leaders": {
           "points": {
-            "player": "Terrence Shannon Jr.",
-            "value": "18"
+            "player": "Jonathan Kuminga",
+            "value": "19"
           },
           "rebounds": {
             "player": "Trey Lyles",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Terrence Shannon Jr.",
@@ -335,7 +335,7 @@
           },
           "rating": {
             "player": "Bones Hyland",
-            "value": "15 PTS"
+            "value": "17 PTS"
           }
         }
       },
@@ -343,7 +343,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 95,
+        "score": 102,
         "winner": null,
         "record": "5-16",
         "home_record": "4-6",
@@ -351,11 +351,11 @@
         "leaders": {
           "points": {
             "player": "Brandon Ingram",
-            "value": "30"
+            "value": "33"
           },
           "rebounds": {
-            "player": "Kris Dunn",
-            "value": "6"
+            "player": "Brook Lopez",
+            "value": "7"
           },
           "assists": {
             "player": "Darius Garland",
@@ -363,7 +363,7 @@
           },
           "rating": {
             "player": "Brandon Ingram",
-            "value": "30 PTS"
+            "value": "33 PTS"
           }
         }
       },
@@ -373,11 +373,11 @@
       "game_id": "401937101",
       "start_utc": "2026-12-07T00:00Z",
       "short_name": "LAL @ OKC",
-      "state": "in",
-      "status": "1:39 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:39",
+      "clock": "0.0",
       "venue": "Paycom Center",
       "neutral_site": false,
       "broadcasts": [
@@ -390,19 +390,19 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 111,
-        "winner": null,
-        "record": "11-11",
-        "home_record": "6-3",
+        "score": 113,
+        "winner": false,
+        "record": "11-12",
+        "home_record": "6-4",
         "away_record": "5-8",
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "21"
+            "value": "23"
           },
           "rebounds": {
             "player": "Aday Mara",
-            "value": "13"
+            "value": "14"
           },
           "assists": {
             "player": "Shai Gilgeous-Alexander",
@@ -410,7 +410,7 @@
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "21 PTS, 13 AST"
+            "value": "23 PTS, 13 AST"
           }
         }
       },
@@ -418,15 +418,15 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 113,
-        "winner": null,
-        "record": "17-5",
+        "score": 117,
+        "winner": true,
+        "record": "18-5",
         "home_record": "8-2",
-        "away_record": "9-3",
+        "away_record": "10-3",
         "leaders": {
           "points": {
-            "player": "Austin Reaves",
-            "value": "26"
+            "player": "Luka Doncic",
+            "value": "27"
           },
           "rebounds": {
             "player": "Walker Kessler",
@@ -437,8 +437,8 @@
             "value": "8"
           },
           "rating": {
-            "player": "Austin Reaves",
-            "value": "26 PTS"
+            "player": "Luka Doncic",
+            "value": "27 PTS, 10 REB, 8 AST"
           }
         }
       },
@@ -449,10 +449,10 @@
       "start_utc": "2026-12-07T02:00Z",
       "short_name": "SAC @ DEN",
       "state": "in",
-      "status": "8:04 - 1st",
+      "status": "1:56 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "8:04",
+      "clock": "1:56",
       "venue": "Ball Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -460,27 +460,27 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 9,
+        "score": 24,
         "winner": null,
         "record": "11-9",
         "home_record": "4-4",
         "away_record": "6-5",
         "leaders": {
           "points": {
-            "player": "Christian Braun",
-            "value": "4"
+            "player": "Nikola Jokic",
+            "value": "11"
           },
           "rebounds": {
             "player": "Nikola Jokic",
-            "value": "2"
+            "value": "5"
           },
           "assists": {
-            "player": "Aaron Gordon",
+            "player": "Nikola Jokic",
             "value": "2"
           },
           "rating": {
             "player": "Nikola Jokic",
-            "value": "3 PTS"
+            "value": "11 PTS"
           }
         }
       },
@@ -488,27 +488,27 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 5,
+        "score": 19,
         "winner": null,
         "record": "2-19",
         "home_record": "1-12",
         "away_record": "1-7",
         "leaders": {
           "points": {
-            "player": "De'Andre Hunter",
-            "value": "3"
+            "player": "Darius Acuff Jr.",
+            "value": "7"
           },
           "rebounds": {
             "player": "Precious Achiuwa",
             "value": "3"
           },
           "assists": {
-            "player": "Domantas Sabonis",
+            "player": "Darius Acuff Jr.",
             "value": "1"
           },
           "rating": {
-            "player": "De'Andre Hunter",
-            "value": "3 PTS"
+            "player": "Darius Acuff Jr.",
+            "value": "7 PTS"
           }
         }
       },

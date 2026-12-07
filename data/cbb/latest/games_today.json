@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-07T02:15:34+00:00",
+  "fetched_at": "2026-12-07T02:30:38+00:00",
   "source": "espn",
   "count": 14,
   "game_date": "2026-12-06",
   "division_i_games": 41,
   "rows": [
     {
-      "game_id": "401906855",
-      "start_utc": "2026-12-07T00:00Z",
-      "short_name": "NCSU VS TENN",
-      "state": "in",
-      "status": "0:11 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:11",
-      "venue": "Bridgestone Arena",
-      "neutral_site": true,
-      "broadcasts": [
-        "ESPN"
-      ],
-      "home": {
-        "team_id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
-        "score": 78,
-        "winner": null,
-        "record": "8-1",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Jalen Haralson",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "DeWayne Brown II",
-            "value": "14"
-          },
-          "assists": {
-            "player": "Terrence Hill Jr.",
-            "value": "6"
-          },
-          "rating": {
-            "player": "DeWayne Brown II",
-            "value": "10 PTS, 14 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 11,
-        "loc": "Tennessee",
-        "nick": "Volunteers"
-      },
-      "away": {
-        "team_id": "152",
-        "abbr": "NCSU",
-        "name": "NC State Wolfpack",
-        "score": 79,
-        "winner": null,
-        "record": "7-2",
-        "home_record": "6-1",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Preston Edmead",
-            "value": "22"
-          },
-          "rebounds": {
-            "player": "Zymicah Wilkins",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Preston Edmead",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Preston Edmead",
-            "value": "22 PTS, 7 AST"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "NC State",
-        "nick": "Wolfpack"
-      },
-      "espn_line": null,
-      "date": "2026-12-06",
-      "p4": true
-    },
-    {
       "game_id": "401918059",
       "start_utc": "2026-12-07T01:00Z",
       "short_name": "VAN @ CAL",
       "state": "in",
-      "status": "13:52 - 2nd",
+      "status": "10:15 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "13:52",
+      "clock": "10:15",
       "venue": "Haas Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +23,7 @@
         "team_id": "25",
         "abbr": "CAL",
         "name": "California Golden Bears",
-        "score": 44,
+        "score": 49,
         "winner": null,
         "record": "7-2",
         "home_record": "5-1",
@@ -115,7 +31,7 @@
         "leaders": {
           "points": {
             "player": "Jake Wilkins",
-            "value": "12"
+            "value": "15"
           },
           "rebounds": {
             "player": "Lee Dort",
@@ -127,7 +43,7 @@
           },
           "rating": {
             "player": "Jake Wilkins",
-            "value": "12 PTS, 3 STL"
+            "value": "15 PTS, 3 STL"
           }
         },
         "conf_id": "2",
@@ -140,7 +56,7 @@
         "team_id": "238",
         "abbr": "VAN",
         "name": "Vanderbilt Commodores",
-        "score": 50,
+        "score": 56,
         "winner": null,
         "record": "9-0",
         "home_record": "7-0",
@@ -152,11 +68,11 @@
           },
           "rebounds": {
             "player": "T.O. Barrett",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Tyler Tanner",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Ace Glass",
@@ -336,6 +252,90 @@
         "rank": 10,
         "loc": "Kansas",
         "nick": "Jayhawks"
+      },
+      "espn_line": null,
+      "date": "2026-12-06",
+      "p4": true
+    },
+    {
+      "game_id": "401906855",
+      "start_utc": "2026-12-07T00:00Z",
+      "short_name": "NCSU VS TENN",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Bridgestone Arena",
+      "neutral_site": true,
+      "broadcasts": [
+        "ESPN"
+      ],
+      "home": {
+        "team_id": "2633",
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
+        "score": 78,
+        "winner": false,
+        "record": "8-2",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Jalen Haralson",
+            "value": "21"
+          },
+          "rebounds": {
+            "player": "DeWayne Brown II",
+            "value": "14"
+          },
+          "assists": {
+            "player": "Terrence Hill Jr.",
+            "value": "6"
+          },
+          "rating": {
+            "player": "DeWayne Brown II",
+            "value": "10 PTS, 14 REB"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 11,
+        "loc": "Tennessee",
+        "nick": "Volunteers"
+      },
+      "away": {
+        "team_id": "152",
+        "abbr": "NCSU",
+        "name": "NC State Wolfpack",
+        "score": 79,
+        "winner": true,
+        "record": "8-2",
+        "home_record": "6-1",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Preston Edmead",
+            "value": "22"
+          },
+          "rebounds": {
+            "player": "Zymicah Wilkins",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Preston Edmead",
+            "value": "7"
+          },
+          "rating": {
+            "player": "Preston Edmead",
+            "value": "22 PTS, 7 AST"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "NC State",
+        "nick": "Wolfpack"
       },
       "espn_line": null,
       "date": "2026-12-06",
