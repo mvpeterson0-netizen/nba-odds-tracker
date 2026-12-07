@@ -1,518 +1,319 @@
 {
-  "fetched_at": "2026-12-07T04:45:23+00:00",
+  "fetched_at": "2026-12-07T05:00:24+00:00",
   "source": "espn",
-  "count": 7,
-  "game_date": "2026-12-06",
+  "count": 4,
+  "game_date": "2026-12-07",
   "rows": [
     {
-      "game_id": "401937096",
-      "start_utc": "2026-12-06T20:30Z",
-      "short_name": "PHX @ HOU",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "12:00",
-      "venue": "Toyota Center (Houston)",
+      "game_id": "401937103",
+      "start_utc": "2026-12-08T00:00Z",
+      "short_name": "MIA @ IND",
+      "state": "pre",
+      "status": "12/7 - 7:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0.0",
+      "venue": "Gainbridge Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
-        "Arizona's Family 3TV",
-        "Suns Live"
+        "NBCSN",
+        "Peacock",
+        "DAZN IND"
       ],
       "home": {
-        "team_id": "10",
-        "abbr": "HOU",
-        "name": "Houston Rockets",
-        "score": 121,
-        "winner": true,
-        "record": "18-5",
-        "home_record": "13-1",
-        "away_record": "5-4",
+        "team_id": "11",
+        "abbr": "IND",
+        "name": "Indiana Pacers",
+        "score": 0,
+        "winner": null,
+        "record": "8-14",
+        "home_record": "3-6",
+        "away_record": "5-7",
         "leaders": {
-          "points": {
-            "player": "Alperen Sengun",
-            "value": "35"
+          "pointsPerGame": {
+            "player": "Pascal Siakam",
+            "value": "22.7"
           },
-          "rebounds": {
-            "player": "Alperen Sengun",
-            "value": "12"
+          "reboundsPerGame": {
+            "player": "Ivica Zubac",
+            "value": "9.7"
           },
-          "assists": {
-            "player": "Alperen Sengun",
-            "value": "8"
+          "assistsPerGame": {
+            "player": "Andrew Nembhard",
+            "value": "7.5"
           },
           "rating": {
-            "player": "Alperen Sengun",
-            "value": "35 PTS, 12 REB, 8 AST"
+            "player": "Tyrese Haliburton",
+            "value": "19.8 PPG, 4.0 RPG, 8.8 APG, 1.0 SPG, 0.6 BPG"
           }
         }
       },
       "away": {
-        "team_id": "21",
-        "abbr": "PHX",
-        "name": "Phoenix Suns",
-        "score": 110,
-        "winner": false,
-        "record": "10-12",
-        "home_record": "6-6",
+        "team_id": "14",
+        "abbr": "MIA",
+        "name": "Miami Heat",
+        "score": 0,
+        "winner": null,
+        "record": "14-7",
+        "home_record": "8-3",
+        "away_record": "6-4",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Giannis Antetokounmpo",
+            "value": "28.5"
+          },
+          "reboundsPerGame": {
+            "player": "Giannis Antetokounmpo",
+            "value": "12.9"
+          },
+          "assistsPerGame": {
+            "player": "Davion Mitchell",
+            "value": "8.9"
+          },
+          "rating": {
+            "player": "Giannis Antetokounmpo",
+            "value": "28.5 PPG, 12.9 RPG, 5.1 APG, 0.9 SPG, 1.1 BPG"
+          }
+        }
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "IND -1.5",
+        "spread": -1.5,
+        "over_under": 236.5
+      }
+    },
+    {
+      "game_id": "401937104",
+      "start_utc": "2026-12-08T00:30Z",
+      "short_name": "CHA @ TOR",
+      "state": "pre",
+      "status": "12/7 - 7:30 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0.0",
+      "venue": "Scotiabank Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "NBA League Pass"
+      ],
+      "home": {
+        "team_id": "28",
+        "abbr": "TOR",
+        "name": "Toronto Raptors",
+        "score": 0,
+        "winner": null,
+        "record": "8-13",
+        "home_record": "4-7",
         "away_record": "4-6",
         "leaders": {
-          "points": {
-            "player": "Dillon Brooks",
-            "value": "32"
+          "pointsPerGame": {
+            "player": "Scottie Barnes",
+            "value": "27.5"
           },
-          "rebounds": {
-            "player": "Miles Bridges",
-            "value": "8"
+          "reboundsPerGame": {
+            "player": "Jakob Poeltl",
+            "value": "7.3"
           },
-          "assists": {
-            "player": "Collin Gillespie",
-            "value": "8"
-          },
-          "rating": {
-            "player": "Dillon Brooks",
-            "value": "32 PTS"
-          }
-        }
-      },
-      "espn_line": null
-    },
-    {
-      "game_id": "401937097",
-      "start_utc": "2026-12-06T22:00Z",
-      "short_name": "MIL @ UTAH",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "12:00",
-      "venue": "Delta Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "KJZZ-TV",
-        "Jazz+",
-        "MyMi",
-        "Bucks App"
-      ],
-      "home": {
-        "team_id": "26",
-        "abbr": "UTAH",
-        "name": "Utah Jazz",
-        "score": 136,
-        "winner": true,
-        "record": "6-18",
-        "home_record": "3-10",
-        "away_record": "3-8",
-        "leaders": {
-          "points": {
-            "player": "Ace Bailey",
-            "value": "23"
-          },
-          "rebounds": {
-            "player": "Jaxson Hayes",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Keyonte George",
-            "value": "7"
+          "assistsPerGame": {
+            "player": "Immanuel Quickley",
+            "value": "7.1"
           },
           "rating": {
-            "player": "Ace Bailey",
-            "value": "23 PTS"
+            "player": "Scottie Barnes",
+            "value": "27.5 PPG, 6.6 RPG, 5.2 APG, 1.7 SPG, 1.2 BPG"
           }
         }
       },
       "away": {
-        "team_id": "15",
-        "abbr": "MIL",
-        "name": "Milwaukee Bucks",
-        "score": 109,
-        "winner": false,
-        "record": "5-19",
-        "home_record": "4-9",
-        "away_record": "1-10",
-        "leaders": {
-          "points": {
-            "player": "Tyler Herro",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Kel'el Ware",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Ousmane Dieng",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Jaime Jaquez Jr.",
-            "value": "19 PTS, 8 REB"
-          }
-        }
-      },
-      "espn_line": null
-    },
-    {
-      "game_id": "401937098",
-      "start_utc": "2026-12-06T23:00Z",
-      "short_name": "ORL @ CLE",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "12:00",
-      "venue": "Rocket Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "DAZN CLE"
-      ],
-      "home": {
-        "team_id": "5",
-        "abbr": "CLE",
-        "name": "Cleveland Cavaliers",
-        "score": 105,
-        "winner": false,
-        "record": "10-13",
-        "home_record": "7-6",
-        "away_record": "3-7",
-        "leaders": {
-          "points": {
-            "player": "Donovan Mitchell",
-            "value": "31"
-          },
-          "rebounds": {
-            "player": "Jarrett Allen",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Donovan Mitchell",
-            "value": "8"
-          },
-          "rating": {
-            "player": "Donovan Mitchell",
-            "value": "31 PTS, 8 AST"
-          }
-        }
-      },
-      "away": {
-        "team_id": "19",
-        "abbr": "ORL",
-        "name": "Orlando Magic",
-        "score": 118,
-        "winner": true,
-        "record": "11-10",
-        "home_record": "1-6",
-        "away_record": "10-4",
-        "leaders": {
-          "points": {
-            "player": "Franz Wagner",
-            "value": "37"
-          },
-          "rebounds": {
-            "player": "Goga Bitadze",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Franz Wagner",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Franz Wagner",
-            "value": "37 PTS, 7 REB, 7 AST"
-          }
-        }
-      },
-      "espn_line": null
-    },
-    {
-      "game_id": "401937099",
-      "start_utc": "2026-12-06T23:00Z",
-      "short_name": "WSH @ NY",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "12:00",
-      "venue": "Madison Square Garden",
-      "neutral_site": false,
-      "broadcasts": [
-        "MNMT"
-      ],
-      "home": {
-        "team_id": "18",
-        "abbr": "NY",
-        "name": "New York Knicks",
-        "score": 112,
-        "winner": false,
-        "record": "12-11",
-        "home_record": "7-6",
-        "away_record": "5-5",
-        "leaders": {
-          "points": {
-            "player": "Jalen Brunson",
-            "value": "37"
-          },
-          "rebounds": {
-            "player": "Karl-Anthony Towns",
-            "value": "13"
-          },
-          "assists": {
-            "player": "Mikal Bridges",
-            "value": "8"
-          },
-          "rating": {
-            "player": "Jalen Brunson",
-            "value": "37 PTS, 7 AST"
-          }
-        }
-      },
-      "away": {
-        "team_id": "27",
-        "abbr": "WSH",
-        "name": "Washington Wizards",
-        "score": 115,
-        "winner": true,
-        "record": "8-15",
-        "home_record": "3-7",
-        "away_record": "5-8",
-        "leaders": {
-          "points": {
-            "player": "Anthony Davis",
-            "value": "37"
-          },
-          "rebounds": {
-            "player": "Anthony Davis",
-            "value": "16"
-          },
-          "assists": {
-            "player": "Trae Young",
-            "value": "12"
-          },
-          "rating": {
-            "player": "Anthony Davis",
-            "value": "37 PTS, 16 REB"
-          }
-        }
-      },
-      "espn_line": null
-    },
-    {
-      "game_id": "401937100",
-      "start_utc": "2026-12-07T00:00Z",
-      "short_name": "LAC @ MIN",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "12:00",
-      "venue": "Target Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "DAZN MIN",
-        "ClipperVision"
-      ],
-      "home": {
-        "team_id": "16",
-        "abbr": "MIN",
-        "name": "Minnesota Timberwolves",
-        "score": 105,
-        "winner": true,
-        "record": "18-6",
-        "home_record": "10-4",
-        "away_record": "8-2",
-        "leaders": {
-          "points": {
-            "player": "Jonathan Kuminga",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "Trey Lyles",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Terrence Shannon Jr.",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Bones Hyland",
-            "value": "17 PTS"
-          }
-        }
-      },
-      "away": {
-        "team_id": "12",
-        "abbr": "LAC",
-        "name": "LA Clippers",
-        "score": 104,
-        "winner": false,
-        "record": "5-17",
-        "home_record": "4-6",
-        "away_record": "1-11",
-        "leaders": {
-          "points": {
-            "player": "Brandon Ingram",
-            "value": "35"
-          },
-          "rebounds": {
-            "player": "Brook Lopez",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Darius Garland",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Brandon Ingram",
-            "value": "35 PTS"
-          }
-        }
-      },
-      "espn_line": null
-    },
-    {
-      "game_id": "401937101",
-      "start_utc": "2026-12-07T00:00Z",
-      "short_name": "LAL @ OKC",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "0.0",
-      "venue": "Paycom Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "KSBI",
-        "Thunder App",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
-      ],
-      "home": {
-        "team_id": "25",
-        "abbr": "OKC",
-        "name": "Oklahoma City Thunder",
-        "score": 113,
-        "winner": false,
-        "record": "11-12",
-        "home_record": "6-4",
-        "away_record": "5-8",
-        "leaders": {
-          "points": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "23"
-          },
-          "rebounds": {
-            "player": "Aday Mara",
-            "value": "14"
-          },
-          "assists": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "13"
-          },
-          "rating": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "23 PTS, 13 AST"
-          }
-        }
-      },
-      "away": {
-        "team_id": "13",
-        "abbr": "LAL",
-        "name": "Los Angeles Lakers",
-        "score": 117,
-        "winner": true,
-        "record": "18-5",
-        "home_record": "8-2",
-        "away_record": "10-3",
-        "leaders": {
-          "points": {
-            "player": "Luka Doncic",
-            "value": "27"
-          },
-          "rebounds": {
-            "player": "Walker Kessler",
-            "value": "11"
-          },
-          "assists": {
-            "player": "Luka Doncic",
-            "value": "8"
-          },
-          "rating": {
-            "player": "Luka Doncic",
-            "value": "27 PTS, 10 REB, 8 AST"
-          }
-        }
-      },
-      "espn_line": null
-    },
-    {
-      "game_id": "401937102",
-      "start_utc": "2026-12-07T02:00Z",
-      "short_name": "SAC @ DEN",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 4,
-      "clock": "12:00",
-      "venue": "Ball Arena",
-      "neutral_site": false,
-      "broadcasts": null,
-      "home": {
-        "team_id": "7",
-        "abbr": "DEN",
-        "name": "Denver Nuggets",
-        "score": 115,
-        "winner": true,
-        "record": "12-9",
-        "home_record": "5-4",
-        "away_record": "7-5",
-        "leaders": {
-          "points": {
-            "player": "Nikola Jokic",
-            "value": "30"
-          },
-          "rebounds": {
-            "player": "Nikola Jokic",
-            "value": "13"
-          },
-          "assists": {
-            "player": "Nikola Jokic",
-            "value": "10"
-          },
-          "rating": {
-            "player": "Nikola Jokic",
-            "value": "30 PTS, 13 REB, 10 AST"
-          }
-        }
-      },
-      "away": {
-        "team_id": "23",
-        "abbr": "SAC",
-        "name": "Sacramento Kings",
-        "score": 102,
-        "winner": false,
-        "record": "2-20",
-        "home_record": "1-12",
+        "team_id": "30",
+        "abbr": "CHA",
+        "name": "Charlotte Hornets",
+        "score": 0,
+        "winner": null,
+        "record": "5-15",
+        "home_record": "4-7",
         "away_record": "1-8",
         "leaders": {
-          "points": {
-            "player": "De'Andre Hunter",
-            "value": "26"
+          "pointsPerGame": {
+            "player": "Brandon Miller",
+            "value": "19.6"
           },
-          "rebounds": {
-            "player": "Domantas Sabonis",
-            "value": "13"
+          "reboundsPerGame": {
+            "player": "Moussa Diabate",
+            "value": "10.5"
           },
-          "assists": {
-            "player": "Darius Acuff Jr.",
-            "value": "5"
+          "assistsPerGame": {
+            "player": "Coby White",
+            "value": "3.8"
           },
           "rating": {
-            "player": "De'Andre Hunter",
-            "value": "26 PTS, 10 REB"
+            "player": "Naz Reid",
+            "value": "17.6 PPG, 7.9 RPG, 2.4 APG, 0.9 SPG, 0.6 BPG"
           }
         }
       },
-      "espn_line": null
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "TOR -6.5",
+        "spread": -6.5,
+        "over_under": 209.5
+      }
+    },
+    {
+      "game_id": "401937105",
+      "start_utc": "2026-12-08T01:00Z",
+      "short_name": "BKN @ CHI",
+      "state": "pre",
+      "status": "12/7 - 8:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0.0",
+      "venue": "United Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "DAZN (YES)"
+      ],
+      "home": {
+        "team_id": "4",
+        "abbr": "CHI",
+        "name": "Chicago Bulls",
+        "score": 0,
+        "winner": null,
+        "record": "8-13",
+        "home_record": "4-7",
+        "away_record": "4-6",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Matas Buzelis",
+            "value": "16.4"
+          },
+          "reboundsPerGame": {
+            "player": "Jalen Smith",
+            "value": "7.6"
+          },
+          "assistsPerGame": {
+            "player": "Josh Giddey",
+            "value": "9.1"
+          },
+          "rating": {
+            "player": "Jalen Smith",
+            "value": "14.4 PPG, 7.6 RPG, 2.4 APG, 0.7 SPG, 0.9 BPG"
+          }
+        }
+      },
+      "away": {
+        "team_id": "17",
+        "abbr": "BKN",
+        "name": "Brooklyn Nets",
+        "score": 0,
+        "winner": null,
+        "record": "6-15",
+        "home_record": "1-7",
+        "away_record": "5-8",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Julius Randle",
+            "value": "21.9"
+          },
+          "reboundsPerGame": {
+            "player": "Day'Ron Sharpe",
+            "value": "7.4"
+          },
+          "assistsPerGame": {
+            "player": "Julius Randle",
+            "value": "4.6"
+          },
+          "rating": {
+            "player": "Julius Randle",
+            "value": "21.9 PPG, 5.9 RPG, 4.6 APG, 1.0 SPG, 0.1 BPG"
+          }
+        }
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "CHI -2.5",
+        "spread": -2.5,
+        "over_under": 230.5
+      }
+    },
+    {
+      "game_id": "401937106",
+      "start_utc": "2026-12-08T01:00Z",
+      "short_name": "GS @ NO",
+      "state": "pre",
+      "status": "12/7 - 8:00 PM EST",
+      "completed": false,
+      "period": 0,
+      "clock": "0.0",
+      "venue": "Smoothie King Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "GCSEN",
+        "Pelicans.com"
+      ],
+      "home": {
+        "team_id": "3",
+        "abbr": "NO",
+        "name": "New Orleans Pelicans",
+        "score": 0,
+        "winner": null,
+        "record": "7-16",
+        "home_record": "4-9",
+        "away_record": "3-7",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Zion Williamson",
+            "value": "22.5"
+          },
+          "reboundsPerGame": {
+            "player": "Derik Queen",
+            "value": "7.3"
+          },
+          "assistsPerGame": {
+            "player": "Jeremiah Fears",
+            "value": "5.7"
+          },
+          "rating": {
+            "player": "Zion Williamson",
+            "value": "22.5 PPG, 5.8 RPG, 3.0 APG, 1.6 SPG, 0.8 BPG"
+          }
+        }
+      },
+      "away": {
+        "team_id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "score": 0,
+        "winner": null,
+        "record": "11-10",
+        "home_record": "9-2",
+        "away_record": "2-8",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Yaxel Lendeborg",
+            "value": "19.4"
+          },
+          "reboundsPerGame": {
+            "player": "Yaxel Lendeborg",
+            "value": "7.4"
+          },
+          "assistsPerGame": {
+            "player": "Draymond Green",
+            "value": "5.8"
+          },
+          "rating": {
+            "player": "Yaxel Lendeborg",
+            "value": "19.4 PPG, 7.4 RPG, 3.6 APG, 1.1 SPG, 0.8 BPG"
+          }
+        }
+      },
+      "espn_line": {
+        "provider": "DraftKings",
+        "details": "GS -3.5",
+        "spread": 3.5,
+        "over_under": 230.5
+      }
     }
   ]
 }
