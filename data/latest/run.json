@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-07T13:00:43+00:00",
+  "finished_at": "2026-12-07T13:15:35+00:00",
   "game_date": "2026-12-07",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,43 +26,14 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 271,
+      "ODDS_API_KEY": 268,
       "ODDS_API_KEY_2": 273,
       "ODDS_API_KEY_20K": 19703
     },
-    "pulled": [
-      {
-        "matchup": "Miami Heat @ Indiana Pacers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 164,
-        "markets": 4
-      },
-      {
-        "matchup": "Charlotte Hornets @ Toronto Raptors",
-        "type": "morning",
-        "status": "ok",
-        "rows": 152,
-        "markets": 4
-      },
-      {
-        "matchup": "Brooklyn Nets @ Chicago Bulls",
-        "type": "morning",
-        "status": "ok",
-        "rows": 186,
-        "markets": 4
-      },
-      {
-        "matchup": "Golden State Warriors @ New Orleans Pelicans",
-        "type": "morning",
-        "status": "ok",
-        "rows": 166,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 4,
+    "due": 0,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
