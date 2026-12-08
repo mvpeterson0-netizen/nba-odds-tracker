@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-12-08T04:15:32+00:00",
+  "fetched_at": "2026-12-08T04:30:35+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-07",
   "division_i_games": 20,
   "rows": [
-    {
-      "game_id": "401906810",
-      "start_utc": "2026-12-08T02:00Z",
-      "short_name": "ALST @ OU",
-      "state": "in",
-      "status": "0:00 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Lloyd Noble Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "201",
-        "abbr": "OU",
-        "name": "Oklahoma Sooners",
-        "score": 86,
-        "winner": null,
-        "record": "5-4",
-        "home_record": "4-2",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Kai Rogers",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Kai Rogers",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Pop Isaacs",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Kai Rogers",
-            "value": "16 PTS, 7 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Oklahoma",
-        "nick": "Sooners"
-      },
-      "away": {
-        "team_id": "2011",
-        "abbr": "ALST",
-        "name": "Alabama State Hornets",
-        "score": 45,
-        "winner": null,
-        "record": "3-5",
-        "home_record": "2-1",
-        "away_record": "1-4",
-        "leaders": {
-          "points": {
-            "player": "Paul McMillan IV",
-            "value": "13"
-          },
-          "rebounds": {
-            "player": "Marquintez Dixon",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Trey Miller",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Paul McMillan IV",
-            "value": "13 PTS"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Alabama State",
-        "nick": "Hornets"
-      },
-      "espn_line": null,
-      "date": "2026-12-07",
-      "p4": true
-    },
     {
       "game_id": "401921882",
       "start_utc": "2026-12-08T00:00Z",
@@ -336,6 +252,90 @@
         "rank": null,
         "loc": "Alabama A&M",
         "nick": "Bulldogs"
+      },
+      "espn_line": null,
+      "date": "2026-12-07",
+      "p4": true
+    },
+    {
+      "game_id": "401906810",
+      "start_utc": "2026-12-08T02:00Z",
+      "short_name": "ALST @ OU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Lloyd Noble Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "201",
+        "abbr": "OU",
+        "name": "Oklahoma Sooners",
+        "score": 86,
+        "winner": true,
+        "record": "6-4",
+        "home_record": "5-2",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Kai Rogers",
+            "value": "16"
+          },
+          "rebounds": {
+            "player": "Kai Rogers",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Pop Isaacs",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Kai Rogers",
+            "value": "16 PTS, 7 REB"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Oklahoma",
+        "nick": "Sooners"
+      },
+      "away": {
+        "team_id": "2011",
+        "abbr": "ALST",
+        "name": "Alabama State Hornets",
+        "score": 45,
+        "winner": false,
+        "record": "3-6",
+        "home_record": "2-1",
+        "away_record": "1-5",
+        "leaders": {
+          "points": {
+            "player": "Paul McMillan IV",
+            "value": "13"
+          },
+          "rebounds": {
+            "player": "Marquintez Dixon",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Trey Miller",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Paul McMillan IV",
+            "value": "13 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Alabama State",
+        "nick": "Hornets"
       },
       "espn_line": null,
       "date": "2026-12-07",
