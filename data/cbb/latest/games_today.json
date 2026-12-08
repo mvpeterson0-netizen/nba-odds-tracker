@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-08T03:20:43+00:00",
+  "fetched_at": "2026-12-08T03:30:30+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-07",
   "division_i_games": 20,
   "rows": [
     {
-      "game_id": "401918458",
-      "start_utc": "2026-12-08T01:00Z",
-      "short_name": "W&M @ MISS",
-      "state": "in",
-      "status": "End of 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "The Sandy and John Black Pavilion at Ole Miss",
-      "neutral_site": false,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home": {
-        "team_id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
-        "score": 93,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "4-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Ben Henshall",
-            "value": "19"
-          },
-          "rebounds": {
-            "player": "Corey Stephenson",
-            "value": "12"
-          },
-          "assists": {
-            "player": "Adam Clark",
-            "value": "9"
-          },
-          "rating": {
-            "player": "Ben Henshall",
-            "value": "19 PTS, 7 AST"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 21,
-        "loc": "Ole Miss",
-        "nick": "Rebels"
-      },
-      "away": {
-        "team_id": "2729",
-        "abbr": "W&M",
-        "name": "William & Mary Tribe",
-        "score": 72,
-        "winner": null,
-        "record": "7-3",
-        "home_record": "5-0",
-        "away_record": "1-3",
-        "leaders": {
-          "points": {
-            "player": "Brian Carter Jr.",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Josh Baldwin",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Brian Carter Jr.",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Brian Carter Jr.",
-            "value": "16 PTS"
-          }
-        },
-        "conf_id": "10",
-        "conf": null,
-        "rank": null,
-        "loc": "William & Mary",
-        "nick": "Tribe"
-      },
-      "espn_line": null,
-      "date": "2026-12-07",
-      "p4": true
-    },
-    {
       "game_id": "401906810",
       "start_utc": "2026-12-08T02:00Z",
       "short_name": "ALST @ OU",
       "state": "in",
-      "status": "16:37 - 2nd",
+      "status": "14:51 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "16:37",
+      "clock": "14:51",
       "venue": "Lloyd Noble Center",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +23,7 @@
         "team_id": "201",
         "abbr": "OU",
         "name": "Oklahoma Sooners",
-        "score": 49,
+        "score": 52,
         "winner": null,
         "record": "5-4",
         "home_record": "4-2",
@@ -252,6 +168,90 @@
         "rank": 15,
         "loc": "Indiana",
         "nick": "Hoosiers"
+      },
+      "espn_line": null,
+      "date": "2026-12-07",
+      "p4": true
+    },
+    {
+      "game_id": "401918458",
+      "start_utc": "2026-12-08T01:00Z",
+      "short_name": "W&M @ MISS",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "neutral_site": false,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home": {
+        "team_id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": 93,
+        "winner": true,
+        "record": "8-1",
+        "home_record": "5-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Ben Henshall",
+            "value": "19"
+          },
+          "rebounds": {
+            "player": "Corey Stephenson",
+            "value": "12"
+          },
+          "assists": {
+            "player": "Adam Clark",
+            "value": "9"
+          },
+          "rating": {
+            "player": "Ben Henshall",
+            "value": "19 PTS, 7 AST"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 21,
+        "loc": "Ole Miss",
+        "nick": "Rebels"
+      },
+      "away": {
+        "team_id": "2729",
+        "abbr": "W&M",
+        "name": "William & Mary Tribe",
+        "score": 72,
+        "winner": false,
+        "record": "7-4",
+        "home_record": "5-0",
+        "away_record": "1-4",
+        "leaders": {
+          "points": {
+            "player": "Brian Carter Jr.",
+            "value": "16"
+          },
+          "rebounds": {
+            "player": "Josh Baldwin",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Brian Carter Jr.",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Brian Carter Jr.",
+            "value": "16 PTS"
+          }
+        },
+        "conf_id": "10",
+        "conf": null,
+        "rank": null,
+        "loc": "William & Mary",
+        "nick": "Tribe"
       },
       "espn_line": null,
       "date": "2026-12-07",
