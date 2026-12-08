@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-08T13:00:38+00:00",
+  "finished_at": "2026-12-08T13:15:25+00:00",
   "game_date": "2026-12-08",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,29 +26,14 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 248,
+      "ODDS_API_KEY": 245,
       "ODDS_API_KEY_2": 252,
       "ODDS_API_KEY_20K": 19594
     },
-    "pulled": [
-      {
-        "matchup": "Boston Celtics @ Atlanta Hawks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 198,
-        "markets": 4
-      },
-      {
-        "matchup": "San Antonio Spurs @ Memphis Grizzlies",
-        "type": "morning",
-        "status": "ok",
-        "rows": 198,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 2,
+    "due": 0,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
