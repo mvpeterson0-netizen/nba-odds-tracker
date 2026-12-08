@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-08T22:45:32+00:00",
+  "finished_at": "2026-12-08T23:00:40+00:00",
   "game_date": "2026-12-08",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,14 +27,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 243,
-      "ODDS_API_KEY_2": 245,
+      "ODDS_API_KEY_2": 241,
       "ODDS_API_KEY_20K": 19516
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Boston Celtics @ Atlanta Hawks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 220,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
