@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T00:00:23+00:00",
+  "fetched_at": "2026-12-08T00:15:19+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-07",
@@ -8,11 +8,11 @@
       "game_id": "401937103",
       "start_utc": "2026-12-08T00:00Z",
       "short_name": "MIA @ IND",
-      "state": "pre",
-      "status": "12/7 - 7:00 PM EST",
+      "state": "in",
+      "status": "9:25 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:25",
       "venue": "Gainbridge Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
@@ -24,27 +24,27 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "8-14",
         "home_record": "3-6",
         "away_record": "5-7",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Pascal Siakam",
-            "value": "22.7"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Ivica Zubac",
-            "value": "9.7"
+            "value": "4"
           },
-          "assistsPerGame": {
+          "rebounds": {
             "player": "Andrew Nembhard",
-            "value": "7.5"
+            "value": "1"
+          },
+          "assists": {
+            "player": "Aaron Nesmith",
+            "value": "1"
           },
           "rating": {
-            "player": "Tyrese Haliburton",
-            "value": "19.8 PPG, 4.0 RPG, 8.8 APG, 1.0 SPG, 0.6 BPG"
+            "player": "Ivica Zubac",
+            "value": "4 PTS"
           }
         }
       },
@@ -52,36 +52,27 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 0,
+        "score": 4,
         "winner": null,
         "record": "14-7",
         "home_record": "8-3",
         "away_record": "6-4",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Bam Adebayo",
-            "value": "19.0"
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Bam Adebayo",
-            "value": "8.6"
-          },
-          "assistsPerGame": {
+          "assists": {
             "player": "Davion Mitchell",
-            "value": "8.9"
+            "value": "1"
           },
           "rating": {
             "player": "Bam Adebayo",
-            "value": "19.0 PPG, 8.6 RPG, 3.8 APG, 1.8 SPG, 0.7 BPG"
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "IND -3.5",
-        "spread": -3.5,
-        "over_under": 232.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401937104",
