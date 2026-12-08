@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-07T23:47:13+00:00",
+  "finished_at": "2026-12-08T00:00:35+00:00",
   "game_date": "2026-12-07",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,30 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 262,
-      "ODDS_API_KEY_2": 266,
-      "ODDS_API_KEY_20K": 19645
+      "ODDS_API_KEY": 258,
+      "ODDS_API_KEY_2": 262,
+      "ODDS_API_KEY_20K": 19638
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Brooklyn Nets @ Chicago Bulls",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 174,
+        "markets": 4
+      },
+      {
+        "matchup": "Golden State Warriors @ New Orleans Pelicans",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 168,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 2,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
