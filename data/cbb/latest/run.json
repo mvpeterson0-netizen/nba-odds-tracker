@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-08T00:45:32+00:00",
+  "finished_at": "2026-12-08T01:00:35+00:00",
   "game_date": "2026-12-07",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -27,21 +27,31 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 258,
+      "ODDS_API_KEY": 256,
       "ODDS_API_KEY_2": 256,
-      "ODDS_API_KEY_20K": 19631
+      "ODDS_API_KEY_20K": 19617
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Alabama St Hornets @ Oklahoma Sooners",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 57,
-    "p4_events": 21,
+    "p4_events": 20,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   }
