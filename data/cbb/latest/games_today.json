@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T23:30:37+00:00",
+  "fetched_at": "2026-12-08T23:45:28+00:00",
   "source": "espn",
   "count": 19,
   "game_date": "2026-12-08",
@@ -9,11 +9,11 @@
       "game_id": "401906764",
       "start_utc": "2026-12-08T23:30Z",
       "short_name": "ALA VS HOU",
-      "state": "pre",
-      "status": "12/8 - 6:30 PM EST",
+      "state": "in",
+      "status": "15:58 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "15:58",
       "venue": "Madison Square Garden",
       "neutral_site": true,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 0,
+        "score": 7,
         "winner": null,
         "record": "10-0",
         "home_record": "6-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Mercy Miller",
-            "value": "17.9"
+            "value": "3"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Joseph Tugler",
-            "value": "7.1"
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Dedan Thomas Jr.",
-            "value": "6.1"
+          "assists": {
+            "player": "Joseph Tugler",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Joseph Tugler",
+            "value": "2 PTS"
           }
         },
         "conf_id": "8",
@@ -52,23 +56,27 @@
         "team_id": "333",
         "abbr": "ALA",
         "name": "Alabama Crimson Tide",
-        "score": 0,
+        "score": 7,
         "winner": null,
         "record": "6-3",
         "home_record": "5-0",
         "away_record": "0-1",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Amari Allen",
-            "value": "14.1"
+            "value": "3"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Amari Allen",
-            "value": "5.8"
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Amari Allen",
-            "value": "5.6"
+          "assists": {
+            "player": "Aden Holloway",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Aden Holloway",
+            "value": "2 PTS"
           }
         },
         "conf_id": "23",
@@ -77,12 +85,7 @@
         "loc": "Alabama",
         "nick": "Crimson Tide"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "HOU -11.5",
-        "spread": -11.5,
-        "over_under": 157.5
-      },
+      "espn_line": null,
       "date": "2026-12-08",
       "p4": true
     },
@@ -486,7 +489,7 @@
         "provider": "Draft Kings",
         "details": "SYR -13.5",
         "spread": -13.5,
-        "over_under": 141.5
+        "over_under": 140.5
       },
       "date": "2026-12-08",
       "p4": true
@@ -808,9 +811,9 @@
       },
       "espn_line": {
         "provider": "Draft Kings",
-        "details": "NEB -7.5",
-        "spread": 7.5,
-        "over_under": 153.5
+        "details": "NEB -8.5",
+        "spread": 8.5,
+        "over_under": 154.5
       },
       "date": "2026-12-08",
       "p4": true
