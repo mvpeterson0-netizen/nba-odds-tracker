@@ -25,7 +25,7 @@
     if (!m || !m.proj || m.final) return "";      // not for finished games: the ratings are today's, so a model line there would look like hindsight
     const lean = (gap, hi, lo) => (gap == null ? "" : Math.abs(gap) < 0.05 ? "even" : `${esc(gap > 0 ? hi : lo)} ${n1(Math.abs(gap))}`);
     const ls = lean(m.gap_sp, m.home, m.away), lt = lean(m.gap_tot, "Over", "Under");
-    const tip = `Model v${d.model_version || "?"}: Barttorvik adjusted offense, defense and tempo, plus an assumed ${d.params ? d.params.hca : 3.5}-point home-court swing. The lean is model minus market, not a pick, and it has not been tested against results.`;
+    const tip = `Model v${d.model_version || "?"}: Barttorvik adjusted offense, defense and tempo, plus an assumed ${d.params ? d.params.hca : 3.5}-point home-court swing. The lean is model minus market, not a pick. See the scorecard on the Teams tab.`;
     return `<span class="gline gmodel" title="${esc(tip)}">Model <b>${esc(m.home)} ${sgn(-m.proj.margin)}</b> · O/U <b>${n1(m.proj.total)}</b>${ls || lt ? ` <span class="lean">lean ${[ls, lt].filter(Boolean).join(" · ")}</span>` : ""}</span>`;
   }
   function glineHtml(gid) {
@@ -208,6 +208,30 @@
       <td class="num" data-label="Model pace">${pr ? n1(pr.poss) : "—"}</td></tr>`;
   }
 
+
+  // Model scorecard: projections frozen before tip (data/cbb/projections.csv), scored against final results, one row per model version.
+  const recCell = (r) => (!r || r.w + r.l + r.p === 0 ? "—" : `<span title="95% interval for the win rate: ${r.ci ? r.ci[0] + "% to " + r.ci[1] + "%" : "n/a"}">${r.w}-${r.l}${r.p ? "-" + r.p : ""}${r.pct != null ? ` <span class="muted small">${r.pct}%</span>` : ""}</span>`);
+  const errCell = (a, b) => (a == null ? "—" : `${n1(a)} <span class="muted small">/ ${n1(b)}</span>`);
+  function scorecardHtml(d) {
+    const sc = d.scorecards || {}, vers = Object.keys(sc).sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+    let h = `<div class="panel"><h3>Model scorecard</h3>`;
+    if (!vers.length) return h + `<div class="body muted">No projections logged yet. Each game's projection is frozen at the 8 AM and 1-hour-before-tip captures and scored once the game finishes. The first ones are written on the next run that has Barttorvik ratings saved.</div></div>`;
+    h += `<div class="scroll"><table class="ptable"><thead><tr><th>Version</th><th class="num">Scored</th><th class="num">Waiting</th>
+      <th class="num" title="Average miss of the final margin, in points: model / market. Lower is better.">Spread error<br><span class="small muted">model / market</span></th>
+      <th class="num" title="Average miss of the final total, in points: model / market. Lower is better.">Total error<br><span class="small muted">model / market</span></th>
+      <th class="num">Spread lean<br><span class="small muted">any</span></th><th class="num">≥ 2 pts</th><th class="num">≥ 4 pts</th>
+      <th class="num">Total lean<br><span class="small muted">any</span></th><th class="num">≥ 3 pts</th><th class="num">≥ 6 pts</th></tr></thead><tbody>`;
+    for (const v of vers) {
+      const x = sc[v], sl = x.spread_leans || {}, tl = x.total_leans || {};
+      h += `<tr><td><b>v${esc(v)}</b>${v === d.model_version ? ` <span class="chip">shown</span>` : ""}</td><td class="num">${x.scored}</td><td class="num">${x.pending}</td>
+        <td class="num">${errCell(x.spread.mae_model, x.spread.mae_market)}</td><td class="num">${errCell(x.total.mae_model, x.total.mae_market)}</td>
+        <td class="num">${recCell(sl["0.0"])}</td><td class="num">${recCell(sl["2.0"])}</td><td class="num">${recCell(sl["4.0"])}</td>
+        <td class="num">${recCell(tl["0.0"])}</td><td class="num">${recCell(tl["3.0"])}</td><td class="num">${recCell(tl["6.0"])}</td></tr>`;
+    }
+    return h + `</tbody></table></div><div class="body small muted">Leans are the side or total the model liked more than the market, scored win-loss-push (the % leaves out pushes; hover for its 95% interval). Break-even at -110 is 52.4%. For the model to be useful as a predictor its error should be below the market's; for a lean to be worth acting on, the interval has to sit clear of 52.4%, which takes many more games than we have early on.
+      Each version is frozen once it has logged projections and keeps being scored when a newer one ships. A projection counts only if it was written before tip; the pregame line is used, else the 8 AM line. Rules: <code>docs/CBB_TEAM_MODEL.md</code>.</div></div>`;
+  }
+
   function viewTeams() {
     const d = TD();
     if (!d) return `<p class="muted pad">Team stats aren't available yet. They are built on each scheduled run — check the <a href="#/cbb/log">Log</a>.</p>`;
@@ -219,9 +243,10 @@
       h += `<table class="ptable tmatch"><thead><tr><th>Game</th><th>Tip</th><th class="num" title="Latest DraftKings/FanDuel capture; arrow shows the move since 8 AM">Market spread</th><th class="num" title="Barttorvik adjusted ratings, tempo and an assumed home-court swing">Model spread</th>
         <th class="num" title="Which side the model likes more than the market, and by how many points">Lean</th><th class="num">Market total</th><th class="num">Model total</th><th class="num">Lean</th><th class="num" title="Average of the two teams' adjusted tempos">Model pace</th></tr></thead><tbody>${upcoming.map(matchRow).join("")}</tbody></table>`;
     } else h += `<div class="body muted">No upcoming Power 4 games with a captured spread or total right now.</div>`;
-    h += `</div><div class="body small muted">Model v${esc(d.model_version || "?")}: Barttorvik's adjusted offense, defense and tempo with a ${d.params ? d.params.hca : 3.5}-point home-court swing (an assumption, not fitted). The lean is a difference from the market, not a pick: it has not been tested against results yet.
+    h += `</div><div class="body small muted">Model v${esc(d.model_version || "?")}: Barttorvik's adjusted offense, defense and tempo with a ${d.params ? d.params.hca : 3.5}-point home-court swing (an assumption, not fitted). The lean is a difference from the market, not a pick. Projections are frozen before tip and scored in the scorecard below.
       ${tv.asof ? `Ratings from ${esc(fmtDate(tv.asof))}.` : `<b>No Barttorvik ratings saved yet</b>, so there are no model numbers.`}</div></div>`;
 
+    h += scorecardHtml(d);
     const confs = ["", ...new Set((d.teams || []).map((t) => t.conf).filter(Boolean)), "Other"];
     const teams = (d.teams || []).filter((t) => !T.conf || (T.conf === "Other" ? !t.conf : t.conf === T.conf));
     const col = TCOLS.find((c) => c[0] === T.sort);
@@ -268,7 +293,7 @@
   function viewLog() {
     const run = D.cbb_run;
     const label = { ok: ["ok", "OK"], failed: ["out", "Failed"], no_key: ["dtd", "Waiting for API key"], skipped: ["other", "Skipped"] };
-    const names = { results_yesterday: "yesterday's games", games_today: "today's games", games_tomorrow: "tomorrow's games", boxscores: "box scores", teamstats: "team box scores", torvik: "Barttorvik ratings", props: "points props" };
+    const names = { results_yesterday: "yesterday's games", games_today: "today's games", games_tomorrow: "tomorrow's games", boxscores: "box scores", teamstats: "team box scores", torvik: "Barttorvik ratings", projlog: "model projections", props: "points props" };
     let h = `<div class="grid2"><div class="panel"><h3>Last college data pull</h3><div class="body">`;
     if (run) {
       h += `<div class="kv"><div>Finished</div><div>${fmtTime(run.finished_at)} (${ago(run.finished_at)})</div><div>Game date</div><div>${fmtDate(run.game_date)}</div>
@@ -276,7 +301,7 @@
       for (const [k, v] of Object.entries(run.sources || {})) {
         const [cls, txt] = label[v] || ["other", v];
         const f = D.cbb_run && D.cbb_run[k];
-        h += `<div>${esc(names[k] || k)}</div><div><span class="st ${cls}">${esc(txt)}</span>${(k === "boxscores" || k === "teamstats") && f && f.new_games != null ? ` <span class="muted small">${f.new_games} new games${f.queued > f.new_games ? `, ${f.queued - f.new_games} queued` : ""}</span>` : ""}</div>`;
+        h += `<div>${esc(names[k] || k)}</div><div><span class="st ${cls}">${esc(txt)}</span>${k === "projlog" && f && f.logged != null ? ` <span class="muted small">${f.logged} logged this run</span>` : ""}${(k === "boxscores" || k === "teamstats") && f && f.new_games != null ? ` <span class="muted small">${f.new_games} new games${f.queued > f.new_games ? `, ${f.queued - f.new_games} queued` : ""}</span>` : ""}</div>`;
       }
       h += `</div>`;
       const pr = run.props;
@@ -310,7 +335,7 @@
       <p><b>AVG / L5 / HIT / Trend.</b> Same as the NBA tab (season average, last-5 average, how many of the last ${HIT_N} games went over <i>today's</i> line (not the lines he had in those games; games with no line are simply marked "no line" in the game log), last ${TREND.lastN} vs season ±${TREND.pct}%), but computed over the games Dime tracks: Power 4 games since opening night (Nov 2). A mid-major player's numbers only include his games against Power 4 teams, and a Power 4 player's games against other opponents (such as Division II exhibitions) aren't counted.</p>
       <p><b>Players with "no games yet"</b> have a line but no tracked box score (first game, a transfer or a freshman). They're matched to ESPN's roster; stats appear after their first game.</p>
       <p><b>Teams tab.</b> <i>Our numbers</i> (Pace through dFTr) are summed from ESPN box scores over the Power 4 games Dime tracks, so they are raw, not opponent-adjusted. Possessions = FGA - OREB + TO + 0.475 x FTA, averaged across both teams; Pace is per 40 minutes (overtime is scaled out). ORtg and DRtg are points per 100 possessions; eFG%, TO%, OR% and FTr are the four factors, with the d-prefixed columns showing what opponents did against the team. Last 10 and Last 5 use only that team's most recent games. <i>Barttorvik's numbers</i> (AdjO, AdjD, AdjT, T-Rank) are adjusted for opponent quality across all Division I and are saved once a day.</p>
-      <p><b>Market vs model.</b> Model score = both teams' adjusted offense against the other's adjusted defense, scaled by the average of their adjusted tempos, with a home-court swing of ${(TD() && TD().params && TD().params.hca) || 3.5} points added to the home team (assumed, not fitted; neutral-site games are not detected). The lean is model minus market: for the spread, the side the model likes more than the market; for the total, over or under. It is a comparison for context, not a pick, and it has not been graded. ATS and O/U records use the latest captured line, DraftKings first.</p>
+      <p><b>Market vs model.</b> Model score = both teams' adjusted offense against the other's adjusted defense, scaled by the average of their adjusted tempos, with a home-court swing of ${(TD() && TD().params && TD().params.hca) || 3.5} points added to the home team (assumed, not fitted; neutral-site games are not detected). The lean is model minus market: for the spread, the side the model likes more than the market; for the total, over or under. It is a comparison for context, not a pick. Each game\'s projection is frozen before tip for every model version (kept in <code>data/cbb/projections.csv</code>) and scored against the final result on the Teams tab scorecard; a version is never edited once it has logged projections. ATS and O/U records use the latest captured line, DraftKings first.</p>
       <p class="muted">Data quality: ESPN's feeds are unofficial and can change. Team and player names are matched between ESPN and the sportsbooks by name; anything unmatched is listed in the Log tab. Research tool only — not betting advice.</p>
     </div></div>`;
   }

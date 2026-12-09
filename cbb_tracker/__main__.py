@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 from nba_tracker.__main__ import envelope, write
 
-from . import boxscores, espn, props, teamstats, torvik
+from . import boxscores, espn, projlog, props, teamstats, torvik
 
 log = logging.getLogger("cbb_tracker")
 ET = ZoneInfo("America/New_York")
@@ -84,6 +84,15 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
             failures += 1
             status["props"] = "failed"
             log.error("props failed: %s", e)
+
+    try:        # after the lines are captured, so a game's pregame line is already in; freezes projections before tip
+        extra["projlog"] = projlog.run(out, datetime.now(timezone.utc))
+        status["projlog"] = "ok"
+    except Exception as e:
+        failures += 1
+        status["projlog"] = "failed"
+        extra["projlog"] = {"error": f"{type(e).__name__}: {e}"[:500]}
+        log.exception("projlog failed")
 
     (out / "latest").mkdir(parents=True, exist_ok=True)
     (out / "latest" / "run.json").write_text(json.dumps({

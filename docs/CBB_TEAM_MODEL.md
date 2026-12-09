@@ -1,10 +1,11 @@
 # CBB team model: how it works
 
-**Current version: 1.0** (2026-12-08). Code: `cbb_tracker/team_metrics.py` (`MODEL_VERSION`, `PARAMS`, `project()`).
-Shown on the Teams tab as "Market vs model". Output file: `site/data/cbb_teams.json` (field `model_version`).
+**Current version: 1.0** (2026-12-08). Code: `cbb_tracker/models.py` (the frozen version functions and registry), `cbb_tracker/projlog.py` (freezes
+projections before tip), `cbb_tracker/model_score.py` (scoring), `cbb_tracker/team_metrics.py` (builds the site file).
+Shown on the Teams tab as "Market vs model" and "Model scorecard". Output file: `site/data/cbb_teams.json` (fields `model_version`, `scorecards`).
 
-This is a deliberately small model. It is a comparison tool, not a bet-picker: it has not been tested against results.
-Every number in it can be traced to one of the inputs below.
+This is a deliberately small model. It is a comparison tool, not a bet-picker. Its projections are frozen before tip and scored forward
+(section 7), but there is no track record yet. Every number in it can be traced to one of the inputs below.
 
 ## 1. What it answers
 
@@ -68,8 +69,7 @@ Home: `adjoe` 118, `adjde` 96, `adjt` 70. Away: `adjoe` 108, `adjde` 103, `adjt`
 - No neutral-site detection: every game gets the full home-court swing.
 - No rest, travel, or schedule effects.
 - Our own box-score numbers (pace, four factors, last 5 and last 10) are shown beside it but are **not inputs**.
-- No grading yet: Barttorvik snapshots begin the day we started saving them, and projections are recomputed on each build, not stored.
-  Until projections are logged by version, no version can be fairly scored.
+- No backtest: Barttorvik snapshots only exist from the day we started saving them, so the only fair score is forward from the day each version ships.
 
 ## 6. Known weak points to check first
 
@@ -78,23 +78,46 @@ Home: `adjoe` 118, `adjde` 96, `adjt` 70. Away: `adjoe` 108, `adjde` 103, `adjt`
 3. Using the latest daily snapshot, which may not include games finished that day.
 4. Name matching between ESPN and Barttorvik: unmatched teams are listed on the Teams tab and produce no model numbers.
 
-## 7. How we manage refinements
+## 7. How versions are managed and scored
 
-- Any change to a formula, a parameter, or an input bumps the version (`MODEL_VERSION`) and adds a row to the change log below,
-  with the reason and what we expect it to change.
-- A version's description in this file is never edited after the fact except to fix errors; the next version gets its own section.
-- Do not judge a version by games it was tuned on. Plan: log each projection with its version and snapshot date at the pregame
-  capture, then grade forward only. (Not built yet; see "Next".)
-- Changes proposed here first, built on a branch, previewed, then merged.
+**Registry.** Every version lives in `cbb_tracker/models.py` as a frozen function plus its parameters. A version is **never edited** once it has
+logged a projection. Any change to a formula, a parameter or an input is a new version, registered alongside the old one. `tests/test_cbb_projlog.py`
+pins v1.0's output, so an accidental edit fails the tests. `CURRENT` is only the version the site displays.
+
+**Shadow mode.** Every registered version is logged for every game, every run. When v1.1 ships, v1.0 keeps collecting results beside it, so the two are
+compared on the same games. A new version is logged only from the day it ships: nothing is back-filled.
+
+**The projection log** (`data/cbb/projections.csv`, append-only, written by `cbb_tracker/projlog.py` at the end of each run):
+
+- One row per (game, model version, stage). Stages: `morning` (the 8 AM line) and `pregame` (the capture about 1 hour before tip).
+- Written only while the clock is before the game's start, only once per (game, version, stage), only when both teams match a Barttorvik rating.
+  A projection that couldn't have been made in advance is never written.
+- Each row stores the market line used, the ratings used (adjoe, adjde, adjt for both teams and the league average), the Barttorvik file date,
+  and the projection, so any row can be re-derived and a later version can be run on exactly the same inputs.
+
+**Scoring rules** (`cbb_tracker/model_score.py`, declared 2026-12-08 before any result existed; change them only by adding a new scorecard, never to
+improve a record):
+
+- One row per game per version: the `pregame` projection if there is one, else the `morning` one. Only games that are now final.
+- **Accuracy:** average miss (in points) of the model and of the market against the actual margin and total, on the same games. To be useful as a
+  predictor the model's miss has to be smaller than the market's. Bias = mean of (actual - prediction).
+- **Leans:** spread lean = the side the model likes more than the market; total lean = Over or Under. A lean wins if that side covers or that total
+  hits. Pushes are counted apart and left out of the win %. Buckets are cumulative by lean size: spread at least 0 (any), 2 and 4 points;
+  total at least 0, 3 and 6 points. These buckets are fixed so no cut is chosen after seeing results.
+- Break-even at -110 is 52.4%. Each record shows a 95% interval (Wilson). With few games the interval is wide, and a record is not evidence until the
+  interval sits clear of 52.4%.
+
+**Process for a change.** Propose it here (what, why, what we expect it to change), build it as a new version on a branch, preview, merge. Add a row to
+the change log below. Do not tune a version on the games it is being scored on.
 
 ## 8. Change log
 
 | Version | Date | Change | Why |
 |---|---|---|---|
-| 1.0 | 2026-12-08 | First version: Barttorvik adjusted ratings, average tempo, 3.5-point home swing. | Smallest model that uses opponent-adjusted data. |
+| 1.0 | 2026-12-08 | First version: Barttorvik adjusted ratings, average tempo, 3.5-point home swing. Projection logging for scoring starts 2026-12-09 (first run after the log shipped). | Smallest model that uses opponent-adjusted data. |
 
-## 9. Next (not built)
+## 9. Next
 
-- Log each projection (game, version, snapshot date, model margin and total, market line) at the pregame capture, so versions can be graded forward.
-- Show model spread and total on the Board's game header (preview exists on a branch; not merged).
-- Candidates to test as v1.1+ (ideas, not commitments): fit `hca` from results; recency-weighted ratings; neutral-site flag; multiplicative tempo.
+- Let the log run for a few weeks before reading the scorecard; early records will be noise.
+- Candidates to test as new versions (ideas, not commitments): fit `hca` from results; recency-weighted ratings; neutral-site flag;
+  multiplicative tempo; using our own box-score pace and four factors as inputs. Each would be built as a separate version and scored in parallel with v1.0.

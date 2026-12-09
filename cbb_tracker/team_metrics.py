@@ -26,10 +26,10 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import torvik
+from . import model_score, models, torvik
 
-MODEL_VERSION = "1.0"     # bump on any change to the formula, a parameter or an input; log it in docs/CBB_TEAM_MODEL.md
-PARAMS = {"hca": 3.5, "minutes": 40}      # home-court points swing between the two teams: an assumption, not fitted
+MODEL_VERSION = models.CURRENT     # the version shown on the site. Versions live in models.py and are never edited once they have logged projections
+PARAMS = {**models.MODELS[models.CURRENT]["params"], "minutes": 40}      # hca = home-court points swing between the two teams: an assumption, not fitted
 SPANS = {"season": None, "l10": 10, "l5": 5}
 
 
@@ -108,17 +108,8 @@ def summarize(games: list[dict]) -> dict | None:
 
 
 def project(h: dict, a: dict, avg_eff: float, hca: float = PARAMS["hca"]) -> dict | None:
-    """Model score from two Barttorvik rows (adjoe, adjde, adjt). None when a needed number is missing."""
-    need = [h.get("adjoe"), h.get("adjde"), a.get("adjoe"), a.get("adjde")]
-    if any(v is None for v in need) or not avg_eff:
-        return None
-    tempos = [t for t in (h.get("adjt"), a.get("adjt")) if t is not None]
-    if len(tempos) < 2:
-        return None
-    poss = sum(tempos) / 2
-    ph = h["adjoe"] * a["adjde"] / avg_eff * poss / 100 + hca / 2
-    pa = a["adjoe"] * h["adjde"] / avg_eff * poss / 100 - hca / 2
-    return {"poss": round(poss, 1), "home": round(ph, 1), "away": round(pa, 1), "margin": round(ph - pa, 1), "total": round(ph + pa, 1)}
+    """Model score from two Barttorvik rows (adjoe, adjde, adjt). None when a needed number is missing. Version 1 maths (models._v1)."""
+    return models._v1(h, a, avg_eff, hca)
 
 
 def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
@@ -169,7 +160,7 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
              "sp": line.get("sp"), "tot": line.get("tot"), "book": line.get("book"),
              "am_sp": (line.get("am") or {}).get("sp"), "am_tot": (line.get("am") or {}).get("tot"), "mb": line.get("mb")}
         h, a = tv_of.get(g["home"]), tv_of.get(g["away"])
-        pr = project(h, a, avg_eff) if h and a else None
+        pr = models.fn(models.CURRENT)(h, a, avg_eff) if h and a else None
         if pr:
             m["proj"] = pr
             if m["sp"] is not None:
@@ -196,6 +187,8 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
     return {
         "generated_utc": now.isoformat(timespec="seconds"),
         "model_version": MODEL_VERSION,
+        "versions": {v: {"since": m["since"], "params": m["params"]} for v, m in models.MODELS.items()},
+        "scorecards": model_score.score(_read(data_dir / "projections.csv"), all_games),
         "params": PARAMS,
         "torvik": {"asof": asof, "teams": len(tv_rows), "avg_adjoe": round(avg_eff, 1) if avg_eff else None, "unmatched": unmatched[:40]},
         "team_games": sum(len(v) for v in paired.values()) // 2,
