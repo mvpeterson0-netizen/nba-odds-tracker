@@ -362,3 +362,4 @@ th.sortable { cursor: pointer; white-space: nowrap; user-select: none; } th.sort
 .lean { font-weight: 650; white-space: nowrap; color: var(--accent); }   /* a difference from the market, not good or bad: one colour for both sides */
 .ttable th:first-child, .ttable td:first-child { position: sticky; left: 0; background: var(--panel); z-index: 1; }
 .tspans { margin-bottom: 8px; }
+.gmodel { display: inline-block; margin-left: 10px; padding-left: 10px; border-left: 1px solid var(--line); }
