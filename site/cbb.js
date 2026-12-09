@@ -206,7 +206,7 @@
       h += `<table class="ptable tmatch"><thead><tr><th>Game</th><th>Tip</th><th class="num" title="Latest DraftKings/FanDuel capture; arrow shows the move since 8 AM">Market spread</th><th class="num" title="Barttorvik adjusted ratings, tempo and an assumed home-court swing">Model spread</th>
         <th class="num" title="Which side the model likes more than the market, and by how many points">Lean</th><th class="num">Market total</th><th class="num">Model total</th><th class="num">Lean</th><th class="num" title="Average of the two teams' adjusted tempos">Model pace</th></tr></thead><tbody>${upcoming.map(matchRow).join("")}</tbody></table>`;
     } else h += `<div class="body muted">No upcoming Power 4 games with a captured spread or total right now.</div>`;
-    h += `</div><div class="body small muted">The model is Barttorvik's adjusted offense, defense and tempo with a ${d.params ? d.params.hca : 3.5}-point home-court swing (an assumption, not fitted). The lean is a difference from the market, not a pick: it has not been tested against results yet.
+    h += `</div><div class="body small muted">Model v${esc(d.model_version || "?")}: Barttorvik's adjusted offense, defense and tempo with a ${d.params ? d.params.hca : 3.5}-point home-court swing (an assumption, not fitted). The lean is a difference from the market, not a pick: it has not been tested against results yet.
       ${tv.asof ? `Ratings from ${esc(fmtDate(tv.asof))}.` : `<b>No Barttorvik ratings saved yet</b>, so there are no model numbers.`}</div></div>`;
 
     const confs = ["", ...new Set((d.teams || []).map((t) => t.conf).filter(Boolean)), "Other"];

@@ -147,7 +147,7 @@ def test_build_teams_matchups_model_gap_and_ats_ou(tmp_path):
     t = {x["abbr"]: x for x in out["teams"]}
     assert t["AAA"]["ats"] == [1, 0, 0] and t["BBB"]["ats"] == [0, 1, 0] and t["AAA"]["ou"] == [1, 0, 0]
     assert t["AAA"]["season"]["g"] == 3 and t["AAA"]["l5"] is None and t["AAA"]["tv_name"] == "Michigan St."
-    assert out["torvik"]["asof"] == "2026-12-08"
+    assert out["torvik"]["asof"] == "2026-12-08" and out["model_version"] == tm.MODEL_VERSION == "1.0"
 
 
 def test_build_teams_without_ratings_or_box_scores_still_returns(tmp_path):

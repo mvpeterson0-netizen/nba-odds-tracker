@@ -54,6 +54,7 @@ points** only, styled like the NBA side (Board, Results, player pages, Log, Guid
   since 8 AM; not graded. Raw rows: `data/cbb/line_captures.csv`, calls: `lines_log.csv`.
 - Credits come from the **same keys** as the NBA; college never spends credits the NBA pre-game pulls need for the rest of the
   month. Books post college props for only some games; the rest show under "No points lines".
+- Team model (Teams tab): how the model score is built, its parameters, limits and change log are in `docs/CBB_TEAM_MODEL.md`. Bump `MODEL_VERSION` in `cbb_tracker/team_metrics.py` and add a log row whenever the model changes.
 - Credit use: `python -m cbb_tracker.credits --since 2026-11-02` summarizes college spend by day and type from the pull logs,
   next to the all-keys balance drop from `data/cbb/credit_log.csv` (a balance snapshot per run when it changes).
 - ESPN and the Odds API spell some schools differently. Odds events matching no ESPN game are listed in the CBB Log tab;

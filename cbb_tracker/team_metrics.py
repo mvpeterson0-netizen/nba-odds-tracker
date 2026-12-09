@@ -10,7 +10,7 @@ Inputs
 Our numbers use only the Power 4 games we track, so they are raw (not opponent-adjusted) and a mid-major's sample is
 small. The adjusted columns come from Barttorvik, which covers every Division I team.
 
-Model (an assumption set, not a fitted model; see PARAMS):
+Model (an assumption set, not a fitted model; see PARAMS; full description in docs/CBB_TEAM_MODEL.md):
   possessions = average of the two teams' adjusted tempos
   home points = home adjusted offense x away adjusted defense / league-average efficiency x possessions / 100, + HCA/2
   away points = the same the other way, - HCA/2
@@ -28,6 +28,7 @@ from pathlib import Path
 
 from . import torvik
 
+MODEL_VERSION = "1.0"     # bump on any change to the formula, a parameter or an input; log it in docs/CBB_TEAM_MODEL.md
 PARAMS = {"hca": 3.5, "minutes": 40}      # home-court points swing between the two teams: an assumption, not fitted
 SPANS = {"season": None, "l10": 10, "l5": 5}
 
@@ -194,6 +195,7 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
     matchups.sort(key=lambda m: str(m["start"]))
     return {
         "generated_utc": now.isoformat(timespec="seconds"),
+        "model_version": MODEL_VERSION,
         "params": PARAMS,
         "torvik": {"asof": asof, "teams": len(tv_rows), "avg_adjoe": round(avg_eff, 1) if avg_eff else None, "unmatched": unmatched[:40]},
         "team_games": sum(len(v) for v in paired.values()) // 2,
