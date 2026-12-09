@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-09T13:45:32+00:00",
+  "finished_at": "2026-12-09T14:00:45+00:00",
   "game_date": "2026-12-09",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "ok",
+    "torvik": "failed",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,34 +34,86 @@
     "errors": []
   },
   "torvik": {
-    "status": "not_due"
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
   },
   "props": {
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 230,
-      "ODDS_API_KEY_2": 235,
+      "ODDS_API_KEY_2": 231,
       "ODDS_API_KEY_20K": 19368
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "West Virginia Mountaineers @ Pittsburgh Panthers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 10
+      },
+      {
+        "matchup": "Michigan Wolverines @ Rutgers Scarlet Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "The Citadel Bulldogs @ Georgia Tech Yellow Jackets",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Queens University Royals @ Baylor Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Michigan St Spartans @ Maryland Terrapins",
+        "type": "morning",
+        "status": "ok",
+        "rows": 10
+      },
+      {
+        "matchup": "Northeastern Huskies @ Boston College Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Cal Baptist Lancers @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Utah State Aggies @ BYU Cougars",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 38,
     "p4_events": 8,
     "unmatched": [
       "American Eagles @ GW Revolutionaries"
     ],
-    "due": 0,
+    "due": 8,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 64,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 8,
     "torvik_asof": "2026-12-08",
     "unmatched": []
   }
