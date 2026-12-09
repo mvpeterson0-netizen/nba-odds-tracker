@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-09T03:30:45+00:00",
+  "finished_at": "2026-12-09T03:45:40+00:00",
   "game_date": "2026-12-08",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "props": "ok",
     "projlog": "ok"
   },
@@ -30,11 +30,13 @@
   "teamstats": {
     "new_games": 40,
     "unparsed": [],
-    "queued": 308,
+    "queued": 268,
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-08.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
@@ -60,7 +62,9 @@
     "status": "ok"
   },
   "projlog": {
-    "status": "no_ratings",
-    "logged": 0
+    "status": "ok",
+    "logged": 0,
+    "torvik_asof": "2026-12-08",
+    "unmatched": []
   }
 }
