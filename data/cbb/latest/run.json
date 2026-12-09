@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-09T01:00:39+00:00",
+  "finished_at": "2026-12-09T01:15:32+00:00",
   "game_date": "2026-12-08",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -31,51 +31,17 @@
       "ODDS_API_KEY_2": 239,
       "ODDS_API_KEY_20K": 19498
     },
-    "pulled": [
-      {
-        "matchup": "Oakland Golden Grizzlies @ Arkansas Razorbacks",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "IUPUI Jaguars @ Kansas St Wildcats",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "USC Trojans @ San Diego Toreros",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Mercer Bears @ Arizona St Sun Devils",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Southern Utah Thunderbirds @ Washington Huskies",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 72,
+    "events": 71,
     "p4_events": 14,
     "unmatched": [],
-    "due": 5,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 4,
-      "pull_type": "pregame",
-      "rows": 32,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   }
