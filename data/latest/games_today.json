@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T00:00:24+00:00",
+  "fetched_at": "2026-12-09T00:15:23+00:00",
   "source": "espn",
   "count": 2,
   "game_date": "2026-12-08",
@@ -8,11 +8,11 @@
       "game_id": "401937079",
       "start_utc": "2026-12-09T00:00Z",
       "short_name": "BOS @ ATL",
-      "state": "pre",
-      "status": "12/8 - 7:00 PM EST",
+      "state": "in",
+      "status": "10:22 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "10:22",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,23 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "14-8",
         "home_record": "6-4",
         "away_record": "8-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jalen Johnson",
-            "value": "20.8"
+          "points": {
+            "player": "Onyeka Okongwu",
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Jalen Johnson",
-            "value": "9.4"
-          },
-          "assistsPerGame": {
-            "player": "Jalen Johnson",
-            "value": "6.5"
+          "assists": {
+            "player": "Nickeil Alexander-Walker",
+            "value": "1"
           },
           "rating": {
-            "player": "Jalen Johnson",
-            "value": "20.8 PPG, 9.4 RPG, 6.5 APG, 0.8 SPG, 0.5 BPG"
+            "player": "Onyeka Okongwu",
+            "value": "2 PTS"
           }
         }
       },
@@ -50,36 +46,31 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "15-8",
         "home_record": "7-2",
         "away_record": "8-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "26.0"
+          "points": {
+            "player": "Derrick White",
+            "value": "3"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Neemias Queta",
-            "value": "7.3"
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jayson Tatum",
-            "value": "6.9"
+            "value": "1"
           },
           "rating": {
-            "player": "Jayson Tatum",
-            "value": "26.0 PPG, 7.1 RPG, 6.9 APG, 0.9 SPG, 0.7 BPG"
+            "player": "Derrick White",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "BOS -5.5",
-        "spread": 5.5,
-        "over_under": 217.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401937080",
