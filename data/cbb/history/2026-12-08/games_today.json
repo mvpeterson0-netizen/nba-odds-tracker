@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T02:41:24+00:00",
+  "fetched_at": "2026-12-09T02:45:33+00:00",
   "source": "espn",
   "count": 19,
   "game_date": "2026-12-08",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-09T01:00Z",
       "short_name": "JKST @ TEX",
       "state": "in",
-      "status": "9:37 - 2nd",
+      "status": "8:03 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "9:37",
+      "clock": "8:03",
       "venue": "Moody Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "251",
         "abbr": "TEX",
         "name": "Texas Longhorns",
-        "score": 63,
+        "score": 68,
         "winner": null,
         "record": "9-0",
         "home_record": "5-0",
@@ -31,11 +31,11 @@
         "leaders": {
           "points": {
             "player": "Matas Vokietaitis",
-            "value": "16"
+            "value": "17"
           },
           "rebounds": {
             "player": "Matas Vokietaitis",
-            "value": "11"
+            "value": "12"
           },
           "assists": {
             "player": "Isaiah Johnson",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Matas Vokietaitis",
-            "value": "16 PTS, 11 REB"
+            "value": "17 PTS, 12 REB"
           }
         },
         "conf_id": "23",
@@ -56,7 +56,7 @@
         "team_id": "2296",
         "abbr": "JKST",
         "name": "Jackson State Tigers",
-        "score": 31,
+        "score": 34,
         "winner": null,
         "record": "2-6",
         "home_record": "0-0",
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-09T02:00Z",
       "short_name": "UGA VS DUKE",
       "state": "in",
-      "status": "9:40 - 1st",
+      "status": "7:47 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "9:40",
+      "clock": "7:47",
       "venue": "Madison Square Garden",
       "neutral_site": true,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "150",
         "abbr": "DUKE",
         "name": "Duke Blue Devils",
-        "score": 17,
+        "score": 21,
         "winner": null,
         "record": "7-2",
         "home_record": "4-1",
@@ -118,8 +118,8 @@
             "value": "8"
           },
           "rebounds": {
-            "player": "Patrick Ngongba II",
-            "value": "3"
+            "player": "Caleb Foster",
+            "value": "4"
           },
           "assists": {
             "player": "Patrick Ngongba II",
@@ -140,7 +140,7 @@
         "team_id": "61",
         "abbr": "UGA",
         "name": "Georgia Bulldogs",
-        "score": 20,
+        "score": 22,
         "winner": null,
         "record": "7-2",
         "home_record": "5-0",
@@ -177,11 +177,11 @@
       "game_id": "401921135",
       "start_utc": "2026-12-09T00:30Z",
       "short_name": "OMA @ TTU",
-      "state": "in",
-      "status": "1:41 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "1:41",
+      "clock": "0:00",
       "venue": "United Supermarkets Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -191,10 +191,10 @@
         "team_id": "2641",
         "abbr": "TTU",
         "name": "Texas Tech Red Raiders",
-        "score": 77,
-        "winner": null,
-        "record": "7-1",
-        "home_record": "5-0",
+        "score": 79,
+        "winner": true,
+        "record": "8-1",
+        "home_record": "6-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -225,10 +225,10 @@
         "abbr": "OMA",
         "name": "Omaha Mavericks",
         "score": 38,
-        "winner": null,
-        "record": "6-5",
+        "winner": false,
+        "record": "6-6",
         "home_record": "4-1",
-        "away_record": "1-2",
+        "away_record": "1-3",
         "leaders": {
           "points": {
             "player": "Jonny Jordan Jr.",
@@ -258,14 +258,98 @@
       "p4": true
     },
     {
+      "game_id": "401917563",
+      "start_utc": "2026-12-09T02:30Z",
+      "short_name": "USC @ USD",
+      "state": "in",
+      "status": "15:02 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "15:02",
+      "venue": "Jenny Craig Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "301",
+        "abbr": "USD",
+        "name": "San Diego Toreros",
+        "score": 9,
+        "winner": null,
+        "record": "8-2",
+        "home_record": "6-0",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Dusty Stromer",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Davion Hill",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Chace Holley",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Davion Hill",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "San Diego",
+        "nick": "Toreros"
+      },
+      "away": {
+        "team_id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "score": 5,
+        "winner": null,
+        "record": "9-1",
+        "home_record": "5-0",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Alijah Arenas",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Alijah Arenas",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Adonis Ratliff",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Darius Ratliff",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 22,
+        "loc": "USC",
+        "nick": "Trojans"
+      },
+      "espn_line": null,
+      "date": "2026-12-08",
+      "p4": true
+    },
+    {
       "game_id": "401921884",
       "start_utc": "2026-12-09T01:09Z",
       "short_name": "NEB @ PSU",
       "state": "in",
-      "status": "8:04 - 2nd",
+      "status": "6:33 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "8:04",
+      "clock": "6:33",
       "venue": "Bryce Jordan Center",
       "neutral_site": false,
       "broadcasts": [
@@ -275,7 +359,7 @@
         "team_id": "213",
         "abbr": "PSU",
         "name": "Penn State Nittany Lions",
-        "score": 50,
+        "score": 54,
         "winner": null,
         "record": "7-2",
         "home_record": "6-0",
@@ -308,7 +392,7 @@
         "team_id": "158",
         "abbr": "NEB",
         "name": "Nebraska Cornhuskers",
-        "score": 83,
+        "score": 88,
         "winner": null,
         "record": "8-1",
         "home_record": "4-1",
@@ -346,10 +430,10 @@
       "start_utc": "2026-12-09T01:00Z",
       "short_name": "ALST @ TCU",
       "state": "in",
-      "status": "9:20 - 2nd",
+      "status": "7:33 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "9:20",
+      "clock": "7:33",
       "venue": "Schollmaier Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -359,7 +443,7 @@
         "team_id": "2628",
         "abbr": "TCU",
         "name": "TCU Horned Frogs",
-        "score": 64,
+        "score": 68,
         "winner": null,
         "record": "7-2",
         "home_record": "4-1",
@@ -379,7 +463,7 @@
           },
           "rating": {
             "player": "Xavier Edmonds",
-            "value": "19 PTS"
+            "value": "19 PTS, 3 BLK"
           }
         },
         "conf_id": "8",
@@ -392,7 +476,7 @@
         "team_id": "2011",
         "abbr": "ALST",
         "name": "Alabama State Hornets",
-        "score": 34,
+        "score": 36,
         "winner": null,
         "record": "3-6",
         "home_record": "2-1",
@@ -400,7 +484,7 @@
         "leaders": {
           "points": {
             "player": "Paul McMillan IV",
-            "value": "11"
+            "value": "13"
           },
           "rebounds": {
             "player": "Isaiah Barganier",
@@ -412,7 +496,7 @@
           },
           "rating": {
             "player": "Paul McMillan IV",
-            "value": "11 PTS"
+            "value": "13 PTS"
           }
         },
         "conf_id": "26",
@@ -430,10 +514,10 @@
       "start_utc": "2026-12-09T01:00Z",
       "short_name": "UTSA @ SMU",
       "state": "in",
-      "status": "6:37 - 2nd",
+      "status": "5:58 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "6:37",
+      "clock": "5:58",
       "venue": "Moody Coliseum (Dallas)",
       "neutral_site": false,
       "broadcasts": [
@@ -443,7 +527,7 @@
         "team_id": "2567",
         "abbr": "SMU",
         "name": "SMU Mustangs",
-        "score": 80,
+        "score": 81,
         "winner": null,
         "record": "8-2",
         "home_record": "7-0",
@@ -514,10 +598,10 @@
       "start_utc": "2026-12-09T02:00Z",
       "short_name": "OAK @ ARK",
       "state": "in",
-      "status": "3:21 - 1st",
+      "status": "2:17 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "3:21",
+      "clock": "2:17",
       "venue": "Bud Walton Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -527,7 +611,7 @@
         "team_id": "8",
         "abbr": "ARK",
         "name": "Arkansas Razorbacks",
-        "score": 32,
+        "score": 35,
         "winner": null,
         "record": "6-3",
         "home_record": "4-0",
@@ -539,7 +623,7 @@
           },
           "rebounds": {
             "player": "Cooper Bowser",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Davion Thompson",
@@ -560,7 +644,7 @@
         "team_id": "2473",
         "abbr": "OAK",
         "name": "Oakland Golden Grizzlies",
-        "score": 31,
+        "score": 36,
         "winner": null,
         "record": "1-10",
         "home_record": "1-1",
@@ -576,7 +660,7 @@
           },
           "assists": {
             "player": "Chris Fields Jr.",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Chris Fields Jr.",
@@ -598,10 +682,10 @@
       "start_utc": "2026-12-09T02:00Z",
       "short_name": "PUR @ WIS",
       "state": "in",
-      "status": "2:35 - 1st",
+      "status": "0:47 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "2:35",
+      "clock": "0:47",
       "venue": "Kohl Center",
       "neutral_site": false,
       "broadcasts": [
@@ -611,7 +695,7 @@
         "team_id": "275",
         "abbr": "WIS",
         "name": "Wisconsin Badgers",
-        "score": 25,
+        "score": 29,
         "winner": null,
         "record": "6-3",
         "home_record": "5-0",
@@ -619,19 +703,19 @@
         "leaders": {
           "points": {
             "player": "Owen Foxwell",
-            "value": "7"
+            "value": "9"
           },
           "rebounds": {
             "player": "Nolan Winter",
             "value": "7"
           },
           "assists": {
-            "player": "Will Garlock",
+            "player": "Owen Foxwell",
             "value": "2"
           },
           "rating": {
-            "player": "Nolan Winter",
-            "value": "7 REB"
+            "player": "Owen Foxwell",
+            "value": "9 PTS"
           }
         },
         "conf_id": "7",
@@ -682,10 +766,10 @@
       "start_utc": "2026-12-09T02:00Z",
       "short_name": "IUIN @ KSU",
       "state": "in",
-      "status": "3:12 - 1st",
+      "status": "2:04 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "3:12",
+      "clock": "2:04",
       "venue": "Bramlage Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -695,7 +779,7 @@
         "team_id": "2306",
         "abbr": "KSU",
         "name": "Kansas State Wildcats",
-        "score": 27,
+        "score": 29,
         "winner": null,
         "record": "3-6",
         "home_record": "3-2",
@@ -714,8 +798,8 @@
             "value": "3"
           },
           "rating": {
-            "player": "Jaylen Alexander",
-            "value": "7 PTS"
+            "player": "Brandon Rechsteiner",
+            "value": "6 PTS"
           }
         },
         "conf_id": "8",
@@ -728,7 +812,7 @@
         "team_id": "85",
         "abbr": "IUIN",
         "name": "IU Indianapolis Jaguars",
-        "score": 21,
+        "score": 23,
         "winner": null,
         "record": "6-4",
         "home_record": "5-0",
@@ -740,15 +824,15 @@
           },
           "rebounds": {
             "player": "Peyton Heiss",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Gus Etchison",
             "value": "3"
           },
           "rating": {
-            "player": "Gus Etchison",
-            "value": "6 PTS"
+            "player": "Peyton Heiss",
+            "value": "6 REB"
           }
         },
         "conf_id": "45",
@@ -1350,86 +1434,6 @@
       "p4": true
     },
     {
-      "game_id": "401917563",
-      "start_utc": "2026-12-09T02:30Z",
-      "short_name": "USC @ USD",
-      "state": "in",
-      "status": "16:17 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "16:17",
-      "venue": "Jenny Craig Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN2"
-      ],
-      "home": {
-        "team_id": "301",
-        "abbr": "USD",
-        "name": "San Diego Toreros",
-        "score": 7,
-        "winner": null,
-        "record": "8-2",
-        "home_record": "6-0",
-        "away_record": "0-2",
-        "leaders": {
-          "points": {
-            "player": "Dusty Stromer",
-            "value": "3"
-          },
-          "rebounds": {
-            "player": "Davion Hill",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Davion Hill",
-            "value": "2 PTS"
-          }
-        },
-        "conf_id": "29",
-        "conf": null,
-        "rank": null,
-        "loc": "San Diego",
-        "nick": "Toreros"
-      },
-      "away": {
-        "team_id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
-        "score": 5,
-        "winner": null,
-        "record": "9-1",
-        "home_record": "5-0",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Alijah Arenas",
-            "value": "3"
-          },
-          "rebounds": {
-            "player": "Alijah Arenas",
-            "value": "1"
-          },
-          "assists": {
-            "player": "Adonis Ratliff",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Darius Ratliff",
-            "value": "2 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": 22,
-        "loc": "USC",
-        "nick": "Trojans"
-      },
-      "espn_line": null,
-      "date": "2026-12-08",
-      "p4": true
-    },
-    {
       "game_id": "401925924",
       "start_utc": "2026-12-09T03:00Z",
       "short_name": "SUU @ WASH",
@@ -1502,7 +1506,7 @@
         "nick": "Thunderbirds"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "WASH -18.5",
         "spread": -18.5,
         "over_under": 148.5
@@ -1583,7 +1587,7 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ASU -19.5",
         "spread": -19.5,
         "over_under": 151.5
