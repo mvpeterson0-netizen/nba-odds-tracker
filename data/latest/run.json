@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-09T01:15:31+00:00",
+  "finished_at": "2026-12-09T01:30:38+00:00",
   "game_date": "2026-12-08",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,14 +27,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 237,
-      "ODDS_API_KEY_2": 239,
+      "ODDS_API_KEY_2": 235,
       "ODDS_API_KEY_20K": 19498
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 184,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
