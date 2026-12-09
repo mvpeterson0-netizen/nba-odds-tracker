@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-09T16:45:35+00:00",
+  "finished_at": "2026-12-09T17:00:42+00:00",
   "game_date": "2026-12-09",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -40,18 +40,49 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 230,
+      "ODDS_API_KEY": 229,
       "ODDS_API_KEY_2": 230,
       "ODDS_API_KEY_20K": 19246
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Michigan Wolverines @ Rutgers Scarlet Knights",
+        "type": "morning",
+        "status": "ok",
+        "rows": 14
+      },
+      {
+        "matchup": "The Citadel Bulldogs @ Georgia Tech Yellow Jackets",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Queens University Royals @ Baylor Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Northeastern Huskies @ Boston College Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Cal Baptist Lancers @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 38,
     "p4_events": 8,
     "unmatched": [
       "American Eagles @ GW Revolutionaries"
     ],
-    "due": 0,
+    "due": 5,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
