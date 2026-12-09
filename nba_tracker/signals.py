@@ -1,4 +1,4 @@
-"""Signals page data: frozen NBA signals (NBA-TH-010 .. 015), every graded bet this season and today's plays.
+"""Signals page data: frozen NBA signals (NBA-TH-010 .. 016), every graded bet this season and today's plays.
 
     python -m nba_tracker.signals [data_dir] [out_dir]     (also called from nba_tracker.build)
 
@@ -61,6 +61,12 @@ SIGNALS = [
      "rule": "Last 5 games FG% minus season-to-date FG% is 0.08 or more, with 50+ FGA on the season: points Under.",
      "why": "Shooting streaks regress; the line tends to follow the hot stretch.",
      "found": "No prop history before this season. In the sweep, points Unders overall returned about -1.7%."},
+    {"id": "NBA-TH-016", "key": "mindrop", "bet": "Under", "gates": ["Bench player: started under half of his prior played games, 6+ games played", "Last-3 minutes average is 6+ below his earlier average", "Points, rebounds, assists or threes prop"], "kind": "player", "market": "Pts/Reb/Ast/3PM", "title": "Bench minutes-drop under",
+     "frozen": "2026-12-08", "since": "2026-12-09",
+     "short": "Prop Under on a bench player whose recent minutes dropped 6+",
+     "rule": "Bench = started under 50% of his prior played games, with 6+ prior played games. Last-3 average minutes minus his earlier average is -6.0 or lower: Under on points, rebounds, assists and threes.",
+     "why": "Lines tend to follow a role the player may be losing. Cutoff picked after seeing the data, so the record before the freeze is not a clean test.",
+     "found": "2026-10-31 to 2026-12-07, DraftKings: Under 68-41 (62.4%) vs 51.5% fair, +13.6% ROI, 109 bets from 25 players. Cutoff chosen after viewing five minute buckets; ROI interval -7% to +35%."},
 ]
 
 
@@ -74,6 +80,19 @@ def _dt(s):
 def _et_date(start) -> str | None:
     t = _dt(start)
     return (t - timedelta(hours=5)).date().isoformat() if t else None
+
+
+def minutes_drop(past) -> float | None:
+    """NBA-TH-016 gate. `past` = the player's earlier played games, oldest first (box-score rows).
+    Returns last-3 average minutes minus the average of all earlier games if he is a bench player
+    (started under 50% of those games) with 6+ played games, else None."""
+    rows = [x for x in past if (_f(x.get("min")) or 0) > 0]
+    if len(rows) < 6:
+        return None
+    if sum(x.get("starter") == "True" for x in rows) / len(rows) >= 0.5:
+        return None
+    mins = [_f(x.get("min")) for x in rows]
+    return sum(mins[-3:]) / 3 - sum(mins[:-3]) / len(mins[:-3])
 
 
 def _wk(d: str) -> int:
@@ -430,6 +449,9 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
                 l5 = sum(m for m, _ in last5) / sum(a for _, a in last5)
                 if l5 - season >= 0.08:
                     emit("NBA-TH-015", f"Last {len(last5)} FG% {l5:.0%} vs season {season:.0%}")
+        drop = minutes_drop(past)
+        if drop is not None and drop <= -6.0:
+            emit("NBA-TH-016", f"Bench; last-3 minutes {drop:+.1f} vs earlier")
 
     for s in out.values():
         s["bets"].sort(key=lambda b: (b["date"], b.get("start") or "", b.get("player") or ""))

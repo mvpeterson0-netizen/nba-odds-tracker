@@ -99,6 +99,22 @@
       "data_needs": "player_games.csv fgm/fga (added 2026-11-28)",
       "metric_source": "site/data/signals.json (nba_tracker/signals.py); Signals tab",
       "notes": "Discovery evidence only before the freeze date (pre-freeze record is shown on the Signals tab). No prop history before this season. In the sweep, points Unders overall returned about -1.7%. Records after the freeze are the prospective test. Definition frozen: change only by adding a new versioned thesis."
+    },
+    {
+      "id": "NBA-TH-016",
+      "title": "Bench minutes-drop under",
+      "question": "Going forward from 2026-12-09, does this frozen rule beat its blind same-side baseline? Prop Under on a bench player whose last-3-game minutes are 6+ below his earlier average.",
+      "created": "2026-12-08",
+      "origin": "2026-12-08 bench home/road and minutes-trend analysis (project doc claude/NBA_bench_home_road_minutes_trend_2026-12-08.md); frozen at Michael's request",
+      "status": "forward_monitoring",
+      "scope": "player props: Points, Rebounds, Assists, Threes",
+      "signal_type": "player",
+      "frozen_rule": "Bench = started under 50% of his prior played games, with 6+ prior played games this season (a played game = minutes above 0). Trend = average minutes of his last 3 played games minus average minutes of all earlier played games. Trend of -6.0 or lower: bet the Under on each of Points, Rebounds, Assists and Threes.",
+      "frozen_on": "2026-12-08",
+      "bet_point": "DraftKings ~1 h pre-game prop capture (FanDuel if no DK); morning-only lines not graded",
+      "data_needs": "player_games.csv min and starter from earlier games only (history starts 2026-10-20)",
+      "metric_source": "site/data/signals.json (nba_tracker/signals.py); Signals tab",
+      "notes": "Discovery evidence only before the freeze date. Games 2026-10-31 to 2026-12-07, DraftKings 97%: Under 68-41 (62.4%) vs 51.5% fair, +13.6% ROI, 109 bets, 25 players, 36 games, one player supplies 13 bets. Game-clustered one-sided p about 0.034; ROI 95% interval -7.2% to +34.7%. The -6 cutoff was picked after viewing five minute buckets, so treat it as post-hoc. Reference points: the -3 or lower bucket was Under 56.2%, +3.3% ROI (479 bets); the rest of the bench was Under 52.1%, -3.8% ROI. Records after the freeze are the prospective test. Definition frozen: change only by adding a new versioned thesis."
     }
   ]
 }
