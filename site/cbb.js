@@ -16,9 +16,22 @@
   };
   // Game spread and total (bulk pull at 8 AM and about 1 hour before tip): "DUKE -7.5 · O/U 151.5 ▼1.5".
   const sgn = (x) => (x > 0 ? "+" : "") + n1(x);
+  // Model v1 (Barttorvik ratings; docs/CBB_TEAM_MODEL.md): model spread and total, and how far each is from the market.
+  function modelHtml(gid) {
+    const d = D.cbb_teams;
+    if (!d) return "";
+    if (!d._byGid) d._byGid = Object.fromEntries((d.matchups || []).map((m) => [m.gid, m]));
+    const m = d._byGid[gid];
+    if (!m || !m.proj || m.final) return "";      // not for finished games: the ratings are today's, so a model line there would look like hindsight
+    const lean = (gap, hi, lo) => (gap == null ? "" : Math.abs(gap) < 0.05 ? "even" : `${esc(gap > 0 ? hi : lo)} ${n1(Math.abs(gap))}`);
+    const ls = lean(m.gap_sp, m.home, m.away), lt = lean(m.gap_tot, "Over", "Under");
+    const tip = `Model v${d.model_version || "?"}: Barttorvik adjusted offense, defense and tempo, plus an assumed ${d.params ? d.params.hca : 3.5}-point home-court swing. The lean is model minus market, not a pick, and it has not been tested against results.`;
+    return `<span class="gline gmodel" title="${esc(tip)}">Model <b>${esc(m.home)} ${sgn(-m.proj.margin)}</b> · O/U <b>${n1(m.proj.total)}</b>${ls || lt ? ` <span class="lean">lean ${[ls, lt].filter(Boolean).join(" · ")}</span>` : ""}</span>`;
+  }
   function glineHtml(gid) {
+    const mh = modelHtml(gid);
     const gl = (PX().game_lines || {})[gid], g = gameOf(gid);
-    if (!gl || (gl.sp == null && gl.tot == null)) return "";
+    if (!gl || (gl.sp == null && gl.tot == null)) return mh;
     const mv = (cur, old) => (cur != null && old != null && cur !== old ? ` <span class="mv ${cur > old ? "up" : "down"}">${cur > old ? "▲" : "▼"}${n1(Math.abs(cur - old))}</span>` : "");
     const am = gl.am || {};
     const parts = [];
@@ -26,7 +39,7 @@
     if (gl.tot != null) parts.push(`O/U <b>${n1(gl.tot)}</b>${mv(gl.tot, am.tot)}`);
     const tip = `${bookShort(gl.book)}, captured ${fmtTime(gl.cap)} (${gl.mb} min before tip)` +
       (gl.am ? `. 8 AM: ${gl.am.sp != null ? esc(g.home || "") + " " + sgn(gl.am.sp) : ""}${gl.am.tot != null ? " / O/U " + n1(gl.am.tot) : ""}` : "");
-    return `<span class="gline" title="${esc(tip)}">${parts.join(" · ")}</span>`;
+    return `<span class="gline" title="${esc(tip)}">${parts.join(" · ")}</span>${mh}`;
   }
   const byStart = (a, b) => String(gameOf(a).start).localeCompare(String(gameOf(b).start));
   const phone = () => !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
