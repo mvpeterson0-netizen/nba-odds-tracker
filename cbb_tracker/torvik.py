@@ -15,6 +15,7 @@ from __future__ import annotations
 import csv
 import io
 import logging
+import time
 from datetime import date, datetime
 from pathlib import Path
 from typing import Callable
@@ -43,10 +44,33 @@ def season_year(day: date) -> int:
     return day.year + 1 if day.month >= 7 else day.year
 
 
-def fetch_text(url: str) -> str:
-    r = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; nba-odds-tracker/0.1)", "Accept": "text/csv,*/*"}, timeout=30)
-    r.raise_for_status()
-    return r.text
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "text/csv,text/plain,application/octet-stream,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://barttorvik.com/trank.php",
+}
+
+
+def fetch_text(url: str, attempts: int = 3) -> str:
+    """GET with browser-like headers; retries 429/5xx. A 403 is not retried: it means the host is blocking this network.
+
+    When that happens, drop the day's file in by hand or with scripts/fetch_torvik.py from another machine; run() uses it.
+    """
+    last: Exception | None = None
+    for i in range(attempts):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=30)
+            if r.status_code in (429, 500, 502, 503, 504) and i < attempts - 1:
+                time.sleep(2 * (i + 1))
+                continue
+            r.raise_for_status()
+            return r.text
+        except requests.ConnectionError as e:
+            last = e
+            if i < attempts - 1:
+                time.sleep(2 * (i + 1))
+    raise last or RuntimeError("fetch failed")
 
 
 def parse(text: str) -> list[dict]:
