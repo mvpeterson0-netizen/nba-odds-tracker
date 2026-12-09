@@ -8,7 +8,7 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 def test_signals_build_shape():
     d = signals.build(DATA)
     ids = [s["id"] for s in d["signals"]]
-    assert ids == [s["id"] for s in signals.SIGNALS] and len(set(ids)) == 6
+    assert ids == [s["id"] for s in signals.SIGNALS] and len(set(ids)) == len(signals.SIGNALS) == 7
     for s in d["signals"]:
         assert s["kind"] in ("team", "player") and s["gates"]
         for b in s["bets"]:
@@ -32,3 +32,18 @@ def test_team_plays_carry_slip_links(tmp_path):
     if not plays:
         return   # no upcoming team plays in this snapshot
     assert all(p.get("links") is None for p in plays)   # no game_links.csv yet
+
+
+def _rows(mins, starters):
+    return [{"min": str(m), "starter": "True" if st else "False"} for m, st in zip(mins, starters)]
+
+
+def test_minutes_drop_gate():
+    # bench, last 3 avg 12 vs earlier avg 22 -> -10
+    assert signals.minutes_drop(_rows([22, 22, 22, 12, 12, 12], [0] * 6)) == -10
+    # a starter (starts 3 of 6 = 50%) is not bench
+    assert signals.minutes_drop(_rows([22, 22, 22, 12, 12, 12], [1, 1, 1, 0, 0, 0])) is None
+    # fewer than 6 played games: no signal
+    assert signals.minutes_drop(_rows([22, 22, 12, 12, 12], [0] * 5)) is None
+    # DNPs (no minutes) do not count as played games
+    assert signals.minutes_drop(_rows([22, 22, 22, 0, 12, 12, 12], [0] * 7)) == -10

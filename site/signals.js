@@ -13,8 +13,9 @@
   const E = (s) => (typeof esc === "function" ? esc(s) : String(s ?? ""));
   const sig = (id) => (SD() && SD().signals.find((s) => s.id === id)) || null;
   const daysAgo = (n) => { const d = new Date(SD().today + "T12:00:00"); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); };
-  function inScope(b) {
-    if (S.scope === "fwd") return b.date >= SD().freeze_date;
+  const since = (t) => t.since || SD().freeze_date;   // a signal frozen later than the first six carries its own date
+  function inScope(b, t) {
+    if (S.scope === "fwd") return b.date >= since(t);
     if (S.scope === "last7") return b.date > daysAgo(7);
     return true;
   }
@@ -155,7 +156,7 @@
   const kindTag = (t) => `<span class="sg-kind ${t.kind}">${KIND[t.kind][0]}</span><span class="sg-mkt">${E(t.market)}</span>`;
   const todayPlays = (t) => t.plays.filter((p) => p.date === SD().today);
   function tileHtml(t) {
-    const bets = t.bets.filter(inScope), s = tally(bets), on = S.sel === t.id;
+    const bets = t.bets.filter((b) => inScope(b, t)), s = tally(bets), on = S.sel === t.id;
     const cls = s.n ? (s.U > 0 ? "la-pos" : s.U < 0 ? "la-neg" : "") : "";
     const cnt = todayPlays(t).length;
     return `<div class="sg-cell"><button type="button" class="sg-tile ${t.kind} ${on ? "on" : ""}" data-sig="${t.id}" aria-pressed="${on}">
@@ -185,7 +186,7 @@
       <div class="muted small">${E(b.why)}</div></div>`;
   }
   function detailHtml(t) {
-    const bets = t.bets.filter(inScope), s = tally(bets), cls = s.U > 0 ? "la-pos" : s.U < 0 ? "la-neg" : "";
+    const bets = t.bets.filter((b) => inScope(b, t)), s = tally(bets), cls = s.U > 0 ? "la-pos" : s.U < 0 ? "la-neg" : "";
     const today = SD().today, tp = t.plays.filter((p) => p.date === today), tm = t.plays.filter((p) => p.date > today);
     const weeks = [...new Set(bets.map((b) => b.wk))].sort((a, b) => b - a).map((w) => {
       const list = bets.filter((b) => b.wk === w).slice().reverse(), st = tally(list);
@@ -229,7 +230,7 @@
       const [tag, ttl, note] = KIND[kind];
       h += `<div class="sg-grp"><b><span class="sg-kind ${kind}">${tag}</span> ${ttl}</b><span class="muted small">${note}</span></div>${gridHtml(kind)}`;
     }
-    h += `<p class="muted small sg-foot">Records before ${fz} are the in-season sweep the signals were chosen from, so they flatter the signals. "Since freeze" counts only bets made after the rules were locked. Research tool, not betting advice.</p></div>`;
+    h += `<p class="muted small sg-foot">Records before each signal's freeze date (${fz} for NBA-TH-010 to 015, Dec 8 for NBA-TH-016) are the data the signals were chosen from, so they flatter the signals. "Since freeze" counts only bets made after the rules were locked. Research tool, not betting advice.</p></div>`;
     return h;
   }
   function closeInfo() { const o = document.getElementById("sgi-ov"); if (o) o.remove(); }
@@ -245,8 +246,8 @@
       <ol class="sgp-gl">${t.gates.map((g) => `<li>${E(g)}</li>`).join("")}</ol>
       <p class="small"><b>Bet:</b> ${t.kind === "team" ? (t.bet === "Under" ? "the game Under" : "the other team on the spread") : "the Under"} · ${E(t.rule)}</p>
       <p class="small muted sgp-why">💡 ${E(t.why)}</p>
-      <div class="sgp-res small">${(() => { const pre = tally(t.bets.filter((b) => b.date < SD().freeze_date)), fw = tally(t.bets.filter((b) => b.date >= SD().freeze_date)); return `<b>This season before the freeze:</b> ${pre.n ? `${recTxt(pre)}, ${roiTxt(pre)} ROI` : "no bets"}<br><b>Since the freeze:</b> ${fw.n ? `${recTxt(fw)}, ${roiTxt(fw)} ROI` : "no bets yet"}<br><b>History:</b> ${E(t.found)}`; })()}</div>
-      <p class="small muted">Frozen ${md(SD().freeze_date)}. The rule won't change; a new version would be a new signal.</p></div>`;
+      <div class="sgp-res small">${(() => { const pre = tally(t.bets.filter((b) => b.date < since(t))), fw = tally(t.bets.filter((b) => b.date >= since(t))); return `<b>This season before the freeze:</b> ${pre.n ? `${recTxt(pre)}, ${roiTxt(pre)} ROI` : "no bets"}<br><b>Since the freeze:</b> ${fw.n ? `${recTxt(fw)}, ${roiTxt(fw)} ROI` : "no bets yet"}<br><b>History:</b> ${E(t.found)}`; })()}</div>
+      <p class="small muted">Frozen ${md(t.frozen || SD().freeze_date)}. The rule won't change; a new version would be a new signal.</p></div>`;
     document.body.appendChild(ov);
     ov.addEventListener("click", (e) => { if (e.target === ov || e.target.closest(".nw-x")) closeInfo(); });
   }
