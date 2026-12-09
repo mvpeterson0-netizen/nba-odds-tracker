@@ -114,7 +114,7 @@ the change log below. Do not tune a version on the games it is being scored on.
 
 | Version | Date | Change | Why |
 |---|---|---|---|
-| 1.0 | 2026-12-08 | First version: Barttorvik adjusted ratings, average tempo, 3.5-point home swing. Projection logging for scoring starts 2026-12-09 (first run after the log shipped). | Smallest model that uses opponent-adjusted data. |
+| 1.0 | 2026-12-08 | First version: Barttorvik adjusted ratings, average tempo, 3.5-point home swing. Projection logging for scoring starts with the first scheduled run after the log shipped on 2026-12-08 (it needs a saved Barttorvik file first; games that had already tipped are not logged). | Smallest model that uses opponent-adjusted data. |
 
 ## 9. Next
 
