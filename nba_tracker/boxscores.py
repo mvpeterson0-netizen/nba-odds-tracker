@@ -70,6 +70,7 @@ def parse_summary(summary: dict, game: dict) -> list[dict]:
             i_fg = col("FG", "fieldGoalsMade-fieldGoalsAttempted")
             i_ft = col("FT", "freeThrowsMade-freeThrowsAttempted")
             i_stl, i_blk, i_to = col("STL", "steals"), col("BLK", "blocks"), col("TO", "turnovers")
+            i_oreb, i_dreb = col("OREB", "offensiveRebounds"), col("DREB", "defensiveRebounds")   # not in FIELDS (the CSV ignores extras); cbb_tracker/teamstats.py sums them
             for a in st.get("athletes") or []:
                 ath = a.get("athlete") or {}
                 stats = a.get("stats") or []
@@ -92,6 +93,7 @@ def parse_summary(summary: dict, game: dict) -> list[dict]:
                     "fg3m": m3, "fg3a": a3,
                     "stl": _num(get(i_stl)), "blk": _num(get(i_blk)), "tov": _num(get(i_to)),
                     "fgm": fgm, "fga": fga, "fta": fta,
+                    "oreb": _num(get(i_oreb)), "dreb": _num(get(i_dreb)),
                 })
     return rows
 
