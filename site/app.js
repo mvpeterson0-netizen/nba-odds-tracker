@@ -2,7 +2,7 @@
 // Dime front end (NBA props). Reads the JSON the GitHub Action writes to data/. No external libraries.
 
 const FILES = ["run", "props", "updates", "research_theses", "signals"];
-const CBB_FILES = ["cbb", "cbb_run"];   // college basketball (cbb.js); loaded the first time the CBB toggle is used
+const CBB_FILES = ["cbb", "cbb_run", "cbb_teams"];   // college basketball (cbb.js); loaded the first time the CBB toggle is used
 let MODE = "nba";                       // "nba" | "cbb": the section being shown (props.js and cbb.js read it)
 const D = {};               // file name -> parsed JSON (or null if missing; undefined = not loaded yet)
 let LIVE = null;            // recent workflow runs from the GitHub API (or null)
@@ -121,10 +121,10 @@ function propsLog(px = D.props) {
 
 // ---------- router ----------
 // NBA:  #/board  #/results  #/signals  #/defense  #/log  #/guide  #/player/<id>[/<market>]
-// CBB:  #/cbb/board  #/cbb/results  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
+// CBB:  #/cbb/board  #/cbb/teams  #/cbb/results  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
 const TABS = {
   nba: [["board", "Board"], ["results", "Results"], ["signals", "Signals"], ["defense", "Defense"], ["log", "Log & sources"], ["guide", "Guide"]],
-  cbb: [["board", "Board"], ["results", "Results"], ["log", "Log"], ["guide", "Guide"]],
+  cbb: [["board", "Board"], ["teams", "Teams"], ["results", "Results"], ["log", "Log"], ["guide", "Guide"]],
 };
 const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 points · 2026–27" };
 const FOOT = {

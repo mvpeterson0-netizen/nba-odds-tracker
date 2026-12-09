@@ -150,11 +150,112 @@
     return h;
   }
 
+
+  // ---------- Teams: pace, efficiency and four factors, plus market vs model (data/cbb_teams.json, cbb_tracker/team_metrics.py) ----------
+  const T = { span: "season", sort: "net", dir: -1, conf: "" };
+  const TD = () => D.cbb_teams;
+  const SPANS = [["season", "Season"], ["l10", "Last 10"], ["l5", "Last 5"]];
+  const num = (v, d = 1) => (v == null ? "—" : Number(v).toFixed(d));
+  const recStr = (a) => (a ? `${a[0]}-${a[1]}${a[2] ? "-" + a[2] : ""}` : "—");
+  // key, label, hover text, value getter (team, selected-span summary), lower-is-better (sorts ascending first)
+  const TCOLS = [
+    ["pace", "Pace", "Possessions per 40 minutes, from our box scores (Power 4 games only)", (t, s) => s && s.pace, 0],
+    ["ortg", "ORtg", "Points per 100 possessions scored", (t, s) => s && s.ortg, 0],
+    ["drtg", "DRtg", "Points per 100 possessions allowed (lower is better)", (t, s) => s && s.drtg, 1],
+    ["net", "Net", "ORtg minus DRtg", (t, s) => s && s.net, 0],
+    ["efg", "eFG%", "Effective field goal %: (FGM + 0.5 x 3PM) / FGA", (t, s) => s && s.efg, 0],
+    ["tov", "TO%", "Turnovers per 100 plays (lower is better)", (t, s) => s && s.tov, 1],
+    ["orb", "OR%", "Share of available offensive rebounds taken", (t, s) => s && s.orb, 0],
+    ["ftr", "FTr", "Free throw attempts per field goal attempt", (t, s) => s && s.ftr, 0],
+    ["tpar", "3PAr", "Share of field goal attempts that are threes", (t, s) => s && s.tpar, 0],
+    ["d_efg", "deFG%", "Opponents' eFG% (lower is better)", (t, s) => s && s.d_efg, 1],
+    ["d_tov", "dTO%", "Opponents' turnovers per 100 plays (higher is better)", (t, s) => s && s.d_tov, 0],
+    ["drb", "DR%", "Share of available defensive rebounds taken", (t, s) => s && s.drb, 0],
+    ["d_ftr", "dFTr", "Opponents' free throw attempts per field goal attempt (lower is better)", (t, s) => s && s.d_ftr, 1],
+    ["adjo", "AdjO", "Barttorvik adjusted offense: points per 100 possessions vs an average opponent", (t) => t.tv && t.tv.adjoe, 0],
+    ["adjd", "AdjD", "Barttorvik adjusted defense (lower is better)", (t) => t.tv && t.tv.adjde, 1],
+    ["adjt", "AdjT", "Barttorvik adjusted tempo: possessions per 40 minutes", (t) => t.tv && t.tv.adjt, 0],
+    ["trank", "T-Rank", "Barttorvik overall rank", (t) => t.tv && t.tv.rank, 1],
+    ["ats", "ATS", "Against the spread in tracked games with a captured line: covered-failed-push", (t) => (t.ats ? t.ats[0] - t.ats[1] : null), 0],
+    ["ou", "O/U", "Over-under-push in tracked games with a captured line", (t) => (t.ou ? t.ou[0] - t.ou[1] : null), 0],
+  ];
+  const leanTxt = (gap, hi, lo) => (gap == null ? "—" : Math.abs(gap) < 0.05 ? "even" : `<span class="lean ${gap > 0 ? "hi" : "lo"}">${esc(gap > 0 ? hi : lo)} ${n1(Math.abs(gap))}</span>`);
+  const mvTag = (cur, old) => (cur != null && old != null && cur !== old ? ` <span class="mv ${cur > old ? "up" : "down"}">${cur > old ? "▲" : "▼"}${n1(Math.abs(cur - old))}</span>` : "");
+
+  function matchRow(m) {
+    const pr = m.proj;
+    const when = m.state === "in" ? `<span class="live">● ${esc(m.status || "Live")}</span>` : `${esc(fmtDate(m.date))} ${esc(fmtClock(m.start))}`;
+    return `<tr><td data-label="Game"><b>${esc(m.away)}</b> @ <b>${esc(m.home)}</b></td><td data-label="Tip" class="small">${when}</td>
+      <td class="num" data-label="Market spread">${m.sp != null ? `${esc(m.home)} ${sgn(m.sp)}${mvTag(m.sp, m.am_sp)}` : "—"}</td>
+      <td class="num" data-label="Model spread">${pr ? `${esc(m.home)} ${sgn(-pr.margin)}` : "—"}</td>
+      <td class="num" data-label="Spread lean">${leanTxt(m.gap_sp, m.home, m.away)}</td>
+      <td class="num" data-label="Market total">${m.tot != null ? n1(m.tot) + mvTag(m.tot, m.am_tot) : "—"}</td>
+      <td class="num" data-label="Model total">${pr ? n1(pr.total) : "—"}</td>
+      <td class="num" data-label="Total lean">${leanTxt(m.gap_tot, "Over", "Under")}</td>
+      <td class="num" data-label="Model pace">${pr ? n1(pr.poss) : "—"}</td></tr>`;
+  }
+
+  function viewTeams() {
+    const d = TD();
+    if (!d) return `<p class="muted pad">Team stats aren't available yet. They are built on each scheduled run — check the <a href="#/cbb/log">Log</a>.</p>`;
+    const tv = d.torvik || {};
+    const upcoming = (d.matchups || []).filter((m) => !m.final && (m.sp != null || m.tot != null));
+    const done = (d.matchups || []).filter((m) => m.final).slice(-12).reverse();
+    let h = `<div class="panel"><h3>Market vs model: upcoming games with a line</h3><div class="scroll">`;
+    if (upcoming.length) {
+      h += `<table class="ptable tmatch"><thead><tr><th>Game</th><th>Tip</th><th class="num" title="Latest DraftKings/FanDuel capture; arrow shows the move since 8 AM">Market spread</th><th class="num" title="Barttorvik adjusted ratings, tempo and an assumed home-court swing">Model spread</th>
+        <th class="num" title="Which side the model likes more than the market, and by how many points">Lean</th><th class="num">Market total</th><th class="num">Model total</th><th class="num">Lean</th><th class="num" title="Average of the two teams' adjusted tempos">Model pace</th></tr></thead><tbody>${upcoming.map(matchRow).join("")}</tbody></table>`;
+    } else h += `<div class="body muted">No upcoming Power 4 games with a captured spread or total right now.</div>`;
+    h += `</div><div class="body small muted">The model is Barttorvik's adjusted offense, defense and tempo with a ${d.params ? d.params.hca : 3.5}-point home-court swing (an assumption, not fitted). The lean is a difference from the market, not a pick: it has not been tested against results yet.
+      ${tv.asof ? `Ratings from ${esc(fmtDate(tv.asof))}.` : `<b>No Barttorvik ratings saved yet</b>, so there are no model numbers.`}</div></div>`;
+
+    const confs = ["", ...new Set((d.teams || []).map((t) => t.conf).filter(Boolean)), "Other"];
+    const teams = (d.teams || []).filter((t) => !T.conf || (T.conf === "Other" ? !t.conf : t.conf === T.conf));
+    const col = TCOLS.find((c) => c[0] === T.sort);
+    const val = (t) => { const v = col ? col[3](t, t[T.span]) : null; return v == null ? null : v; };
+    const rows = teams.map((t) => ({ t, v: val(t) })).sort((a, b) => T.sort === "name" ? String(a.t.name).localeCompare(String(b.t.name)) * T.dir : (a.v == null) - (b.v == null) || (a.v == null ? 0 : (a.v - b.v) * T.dir) || String(a.t.name).localeCompare(String(b.t.name)));
+    h += `<div class="panel"><h3>Team metrics</h3><div class="body"><div class="dayseg tspans">${SPANS.map(([k, l]) => `<button data-tspan="${k}" class="${T.span === k ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="gamebar">${confs.map((c) => `<button class="gchip ${T.conf === c ? "on" : ""}" data-tconf="${esc(c)}"><b>${esc(c || "All")}</b></button>`).join("")}</div></div>
+      <div class="scroll"><table class="ptable ttable"><thead><tr><th class="sortable" data-tsort="name">Team</th><th class="num">G</th>${TCOLS.map((c) => `<th class="num sortable ${T.sort === c[0] ? "sorted" : ""}" data-tsort="${c[0]}" title="${esc(c[2])}">${c[1]}${T.sort === c[0] ? (T.dir < 0 ? " ▼" : " ▲") : ""}</th>`).join("")}</tr></thead><tbody>`;
+    for (const { t } of rows) {
+      const s = t[T.span];
+      const cell = (c) => {
+        const v = c[3](t, s);
+        if (c[0] === "ats") return `<td class="num" data-label="${c[1]}">${recStr(t.ats)}</td>`;
+        if (c[0] === "ou") return `<td class="num" data-label="${c[1]}">${recStr(t.ou)}</td>`;
+        return `<td class="num ${["adjo", "adjd", "adjt", "trank"].includes(c[0]) ? "tvcol" : ""}" data-label="${c[1]}">${c[0] === "trank" ? (v == null ? "—" : Math.round(v)) : num(v)}</td>`;
+      };
+      h += `<tr><td data-label="Team"><b>${esc(t.abbr)}</b> <span class="muted small">${esc(t.conf || "")}</span></td><td class="num" data-label="G">${s ? s.g : t.season ? "—" : 0}</td>${TCOLS.map(cell).join("")}</tr>`;
+    }
+    h += `</tbody></table></div>`;
+    if (!rows.length) h += `<div class="body muted">No teams for that filter${T.span !== "season" ? ` (a team needs more than ${T.span === "l5" ? 5 : 10} games for that window)` : ""}.</div>`;
+    h += `<div class="body small muted">${d.team_games || 0} games of team box scores. The first columns are our own numbers from Power 4 games only (not opponent-adjusted; a mid-major's sample is small). AdjO, AdjD, AdjT and T-Rank (shaded) are Barttorvik's, adjusted for opponent and covering every Division I team.
+      ${tv.unmatched && tv.unmatched.length ? `Teams not matched to a Barttorvik name: ${esc(tv.unmatched.join(", "))}.` : ""}</div></div>`;
+
+    if (done.length) {
+      h += `<div class="panel"><h3>Recent finals against the line</h3><div class="scroll"><table class="ptable"><thead><tr><th>Game</th><th class="num">Score</th><th class="num">Spread</th><th class="num">ATS</th><th class="num">Total</th><th class="num">O/U</th></tr></thead><tbody>` +
+        done.map((m) => `<tr><td data-label="Game"><b>${esc(m.away)}</b> @ <b>${esc(m.home)}</b> <span class="muted small">${esc(fmtDate(m.date))}</span></td><td class="num" data-label="Score">${m.as ?? "—"}–${m.hs ?? "—"}</td>
+          <td class="num" data-label="Spread">${m.sp != null ? `${esc(m.home)} ${sgn(m.sp)}` : "—"}</td><td class="num" data-label="ATS">${m.ats === "home" ? esc(m.home) : m.ats === "away" ? esc(m.away) : m.ats ? "push" : "—"}</td>
+          <td class="num" data-label="Total">${m.tot != null ? n1(m.tot) : "—"}</td><td class="num" data-label="O/U">${m.ou ? m.ou[0].toUpperCase() + m.ou.slice(1) : "—"}</td></tr>`).join("") + `</tbody></table></div></div>`;
+    }
+    return h;
+  }
+  function bindTeams() {
+    document.querySelectorAll("[data-tspan]").forEach((b) => b.addEventListener("click", () => { T.span = b.dataset.tspan; render(); }));
+    document.querySelectorAll("[data-tconf]").forEach((b) => b.addEventListener("click", () => { T.conf = b.dataset.tconf; render(); }));
+    document.querySelectorAll("[data-tsort]").forEach((b) => b.addEventListener("click", () => {
+      const k = b.dataset.tsort;
+      if (T.sort === k) T.dir *= -1;
+      else { T.sort = k; const c = TCOLS.find((x) => x[0] === k); T.dir = k === "name" || (c && c[4]) ? 1 : -1; }
+      render();
+    }));
+  }
+
   // ---------- Log & sources ----------
   function viewLog() {
     const run = D.cbb_run;
     const label = { ok: ["ok", "OK"], failed: ["out", "Failed"], no_key: ["dtd", "Waiting for API key"], skipped: ["other", "Skipped"] };
-    const names = { results_yesterday: "yesterday's games", games_today: "today's games", games_tomorrow: "tomorrow's games", boxscores: "box scores", props: "points props" };
+    const names = { results_yesterday: "yesterday's games", games_today: "today's games", games_tomorrow: "tomorrow's games", boxscores: "box scores", teamstats: "team box scores", torvik: "Barttorvik ratings", props: "points props" };
     let h = `<div class="grid2"><div class="panel"><h3>Last college data pull</h3><div class="body">`;
     if (run) {
       h += `<div class="kv"><div>Finished</div><div>${fmtTime(run.finished_at)} (${ago(run.finished_at)})</div><div>Game date</div><div>${fmtDate(run.game_date)}</div>
@@ -162,7 +263,7 @@
       for (const [k, v] of Object.entries(run.sources || {})) {
         const [cls, txt] = label[v] || ["other", v];
         const f = D.cbb_run && D.cbb_run[k];
-        h += `<div>${esc(names[k] || k)}</div><div><span class="st ${cls}">${esc(txt)}</span>${k === "boxscores" && f && f.new_games != null ? ` <span class="muted small">${f.new_games} new games${f.queued > f.new_games ? `, ${f.queued - f.new_games} queued` : ""}</span>` : ""}</div>`;
+        h += `<div>${esc(names[k] || k)}</div><div><span class="st ${cls}">${esc(txt)}</span>${(k === "boxscores" || k === "teamstats") && f && f.new_games != null ? ` <span class="muted small">${f.new_games} new games${f.queued > f.new_games ? `, ${f.queued - f.new_games} queued` : ""}</span>` : ""}</div>`;
       }
       h += `</div>`;
       const pr = run.props;
@@ -179,6 +280,8 @@
       <div class="panel"><h3>Sources</h3><div class="body"><table class="stable"><thead><tr><th>Data</th><th>Source</th><th>Notes</th></tr></thead><tbody>
         <tr><td data-label="Data">Schedule, scores, rankings, conferences</td><td data-label="Source">ESPN men's college basketball scoreboard feed</td><td class="note">Unofficial, undocumented endpoint; may change without notice. Power 4 = the conference ESPN lists for each team.</td></tr>
         <tr><td data-label="Data">Box scores, rosters</td><td data-label="Source">ESPN game summary and roster feeds</td><td class="note">Same caveat. Disney's Terms of Use limit use to personal, noncommercial use and bar automated access.</td></tr>
+        <tr><td data-label="Data">Team pace and four factors</td><td data-label="Source">Computed here from ESPN's player box scores (shots, free throws, rebounds, turnovers summed per team)</td><td class="note">Same ESPN caveat. ESPN's separate "team turnovers" line is not included, so turnovers can read slightly low.</td></tr>
+        <tr><td data-label="Data">Opponent-adjusted offense, defense, tempo</td><td data-label="Source"><a href="https://barttorvik.com/">Barttorvik (T-Rank)</a> team results CSV, saved once a day</td><td class="note">Public file; no terms of use found, so confirm with the site before any use beyond personal. The file's format can change.</td></tr>
         <tr><td data-label="Data">Player points lines</td><td data-label="Source"><a href="https://the-odds-api.com/liveapi/guides/v4/">The Odds API v4</a></td><td class="note">DraftKings and FanDuel, points only (1 credit per game pulled; an empty answer is free). Shares the NBA's credits; the NBA pre-game pulls are never starved.</td></tr>
       </tbody></table></div></div>`;
     return h;
@@ -193,6 +296,8 @@
       <p><b>Grading.</b> Once the game is final, the player's actual points from ESPN's box score are compared with the line: over, under or push. A player with a line who didn't play is <i>void</i>. Results hides voids and pushes, like the NBA.</p>
       <p><b>AVG / L5 / HIT / Trend.</b> Same as the NBA tab (season average, last-5 average, how many of the last ${HIT_N} games went over <i>today's</i> line (not the lines he had in those games; games with no line are simply marked "no line" in the game log), last ${TREND.lastN} vs season ±${TREND.pct}%), but computed over the games Dime tracks: Power 4 games since opening night (Nov 2). A mid-major player's numbers only include his games against Power 4 teams, and a Power 4 player's games against other opponents (such as Division II exhibitions) aren't counted.</p>
       <p><b>Players with "no games yet"</b> have a line but no tracked box score (first game, a transfer or a freshman). They're matched to ESPN's roster; stats appear after their first game.</p>
+      <p><b>Teams tab.</b> <i>Our numbers</i> (Pace through dFTr) are summed from ESPN box scores over the Power 4 games Dime tracks, so they are raw, not opponent-adjusted. Possessions = FGA - OREB + TO + 0.475 x FTA, averaged across both teams; Pace is per 40 minutes (overtime is scaled out). ORtg and DRtg are points per 100 possessions; eFG%, TO%, OR% and FTr are the four factors, with the d-prefixed columns showing what opponents did against the team. Last 10 and Last 5 use only that team's most recent games. <i>Barttorvik's numbers</i> (AdjO, AdjD, AdjT, T-Rank) are adjusted for opponent quality across all Division I and are saved once a day.</p>
+      <p><b>Market vs model.</b> Model score = both teams' adjusted offense against the other's adjusted defense, scaled by the average of their adjusted tempos, with a home-court swing of ${(TD() && TD().params && TD().params.hca) || 3.5} points added to the home team (assumed, not fitted; neutral-site games are not detected). The lean is model minus market: for the spread, the side the model likes more than the market; for the total, over or under. It is a comparison for context, not a pick, and it has not been graded. ATS and O/U records use the latest captured line, DraftKings first.</p>
       <p class="muted">Data quality: ESPN's feeds are unofficial and can change. Team and player names are matched between ESPN and the sportsbooks by name; anything unmatched is listed in the Log tab. Research tool only — not betting advice.</p>
     </div></div>`;
   }
@@ -202,11 +307,12 @@
       if (tab !== "player") P.subFrom = "";
       if (tab === "player") return window.STIX_PROPS.render("player", arg, sub);
       if (!tab || tab === "board") return viewBoard();
+      if (tab === "teams") return viewTeams();
       if (tab === "results") return viewResults();
       if (tab === "log") return viewLog();
       if (tab === "guide") return viewGuide();
       return null;
     },
-    bind(tab, arg) { window.STIX_PROPS.bind(tab, arg); },
+    bind(tab, arg) { if (tab === "teams") bindTeams(); else window.STIX_PROPS.bind(tab, arg); },
   };
 })();

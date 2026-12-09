@@ -355,3 +355,10 @@ ul.nolines .gline { margin-left: 4px; }
 .rl-dkbtns { display: flex; flex-direction: column; gap: 8px; } .rl-dkbtns .betbtn { justify-content: center; white-space: normal; text-align: center; background: var(--panel); font: inherit; font-weight: 600; cursor: pointer; flex-wrap: wrap; }
 .rl-dkasof { flex-basis: 100%; font-weight: 400; } .rl-done { color: var(--over); font-weight: 600; } .rl-dkbtns .rl-both { border-color: var(--accent); border-width: 2px; }
 .sg-play .rlhead { align-items: center; }
+
+/* CBB Teams tab */
+th.sortable { cursor: pointer; white-space: nowrap; user-select: none; } th.sorted { color: var(--text, inherit); text-decoration: underline; }
+.ttable td.tvcol { background: rgba(120, 160, 220, .08); }
+.lean { font-weight: 650; white-space: nowrap; color: var(--accent); }   /* a difference from the market, not good or bad: one colour for both sides */
+.ttable th:first-child, .ttable td:first-child { position: sticky; left: 0; background: var(--panel); z-index: 1; }
+.tspans { margin-bottom: 8px; }

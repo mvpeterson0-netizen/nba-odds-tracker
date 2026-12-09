@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 from nba_tracker.__main__ import envelope, write
 
-from . import boxscores, espn, props
+from . import boxscores, espn, props, teamstats, torvik
 
 log = logging.getLogger("cbb_tracker")
 ET = ZoneInfo("America/New_York")
@@ -56,6 +56,16 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
         status["boxscores"] = "failed"
         extra["boxscores"] = {"error": f"{type(e).__name__}: {e}"[:500]}
         log.exception("boxscores failed")
+
+    for name, call in (("teamstats", lambda: teamstats.run(out)),
+                       ("torvik", lambda: torvik.run(out, datetime.now(timezone.utc)))):
+        try:
+            extra[name] = call()
+            status[name] = "ok"
+        except Exception as e:            # extras: a failure shows in the Log tab but never stops lines or props, or fails the run
+            status[name] = "failed"
+            extra[name] = {"error": f"{type(e).__name__}: {e}"[:500]}
+            log.exception("%s failed", name)
 
     keys = props.load_keys(dict(os.environ))
     if skip_odds:
