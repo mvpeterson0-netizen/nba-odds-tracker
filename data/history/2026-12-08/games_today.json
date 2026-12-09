@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T02:48:47+00:00",
+  "fetched_at": "2026-12-09T02:52:37+00:00",
   "source": "espn",
   "count": 2,
   "game_date": "2026-12-08",
@@ -12,7 +12,7 @@
       "status": "Final",
       "completed": true,
       "period": 4,
-      "clock": "12:00",
+      "clock": "0.0",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -81,10 +81,10 @@
       "start_utc": "2026-12-09T02:30Z",
       "short_name": "SA @ MEM",
       "state": "in",
-      "status": "11:57 - 1st",
+      "status": "9:09 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "11:57",
+      "clock": "9:09",
       "venue": "FedExForum",
       "neutral_site": false,
       "broadcasts": [
@@ -94,23 +94,53 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "16-8",
         "home_record": "5-5",
         "away_record": "11-3",
-        "leaders": null
+        "leaders": {
+          "points": {
+            "player": "Zach Edey",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Zach Edey",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Zach Edey",
+            "value": "2 PTS"
+          }
+        }
       },
       "away": {
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 0,
+        "score": 11,
         "winner": null,
         "record": "19-5",
         "home_record": "10-3",
         "away_record": "9-2",
-        "leaders": null
+        "leaders": {
+          "points": {
+            "player": "Victor Wembanyama",
+            "value": "8"
+          },
+          "rebounds": {
+            "player": "De'Aaron Fox",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Stephon Castle",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Victor Wembanyama",
+            "value": "8 PTS"
+          }
+        }
       },
       "espn_line": null
     }
