@@ -153,3 +153,30 @@ def test_build_teams_matchups_model_gap_and_ats_ou(tmp_path):
 def test_build_teams_without_ratings_or_box_scores_still_returns(tmp_path):
     out = tm.build_teams(tmp_path, {})
     assert out["teams"] == [] and out["matchups"] == [] and out["torvik"]["asof"] is None
+
+
+def test_torvik_fetch_does_not_retry_403_and_retries_503(monkeypatch):
+    import requests
+
+    calls = []
+
+    class R:
+        def __init__(self, code):
+            self.status_code, self.text = code, "ok"
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise requests.HTTPError(str(self.status_code))
+
+    codes = [403]
+    monkeypatch.setattr(requests, "get", lambda *a, **k: (calls.append(1), R(codes.pop(0)))[1])
+    monkeypatch.setattr(torvik.time, "sleep", lambda s: None)
+    try:
+        torvik.fetch_text("u")
+        assert False
+    except requests.HTTPError:
+        pass
+    assert len(calls) == 1
+    calls.clear()
+    codes[:] = [503, 200]
+    assert torvik.fetch_text("u") == "ok" and len(calls) == 2
