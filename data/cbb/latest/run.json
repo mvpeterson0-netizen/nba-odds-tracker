@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T16:00:41+00:00",
+  "finished_at": "2026-12-10T16:15:44+00:00",
   "game_date": "2026-12-10",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -34,9 +34,8 @@
     "errors": []
   },
   "torvik": {
-    "status": "ok",
-    "file": "2026-12-10.csv",
-    "rows": 365
+    "status": "have_today",
+    "file": "2026-12-10.csv"
   },
   "props": {
     "keys": 3,
@@ -45,25 +44,12 @@
       "ODDS_API_KEY_2": 171,
       "ODDS_API_KEY_20K": 18847
     },
-    "pulled": [
-      {
-        "matchup": "Maryland-Eastern Shore Hawks @ Virginia Tech Hokies",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "SE Louisiana Lions @ California Golden Bears",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 16,
     "p4_events": 3,
     "unmatched": [],
-    "due": 2,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
