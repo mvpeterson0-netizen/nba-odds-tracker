@@ -151,6 +151,33 @@ function drawTabs(active) {
   document.getElementById("tabs").innerHTML = TABS[MODE].map(([t, l]) => `<a href="${pre}${t}" data-tab="${t}" class="${t === active ? "on" : ""}">${l}</a>`).join("");
 }
 
+// One-time notice on the college side: the CBB model isn't validated yet. Shown the first time a
+// user opens CBB; "Got it" (or ✕ / backdrop / Esc) remembers it in localStorage so it never shows again.
+// Bump the key's version to show a reworded notice to everyone once more.
+const CBB_NOTICE_KEY = "dime-cbb-notice-v1";
+let cbbNoticeShown = false;                          // fallback when localStorage is blocked: once per page load
+function showCbbNotice() {
+  if (cbbNoticeShown || document.getElementById("cbb-notice")) return;
+  try { if (localStorage.getItem(CBB_NOTICE_KEY)) return; } catch { /* private mode: fall back to once per load */ }
+  cbbNoticeShown = true;
+  const ov = document.createElement("div");
+  ov.id = "cbb-notice"; ov.className = "share-ov";
+  ov.innerHTML = `<div class="share-box cbbn-box" role="dialog" aria-modal="true" aria-labelledby="cbbn-h">
+    <h3 id="cbbn-h">College model: still in testing</h3>
+    <p>The CBB spread and total model is <b>not validated</b>. It's still undergoing testing and refinements, so its numbers may change as it's tuned.</p>
+    <p class="muted small">Treat its projections as experimental. Research tool only; not betting advice.</p>
+    <button class="cbbn-ok on">Got it</button></div>`;
+  const close = () => {
+    try { localStorage.setItem(CBB_NOTICE_KEY, new Date().toISOString()); } catch { /* not remembered across visits */ }
+    ov.remove(); document.removeEventListener("keydown", onKey, true);
+  };
+  const onKey = (e) => { if (e.key === "Escape") close(); };
+  ov.addEventListener("click", (e) => { if (e.target === ov || e.target.closest(".cbbn-ok")) close(); });
+  document.addEventListener("keydown", onKey, true);
+  document.body.appendChild(ov);
+  ov.querySelector(".cbbn-ok").focus();
+}
+
 let cbbLoading = null;
 function render() {
   let parts = (location.hash || hashFor(savedMode())).split("/");          // ["#", "cbb", "board", ...]
@@ -160,6 +187,7 @@ function render() {
   if (mode === "nba" && ["games", "odds", "standings", "injuries"].includes(tab)) { location.replace("#/board"); return; }   // removed pages
   const modeChanged = mode !== MODE;
   setMode(mode);
+  if (mode === "cbb") showCbbNotice();
   const active = tab === "player" ? "board" : tab || "board";
   drawTabs(active);
   if (modeChanged) renderStatus();
