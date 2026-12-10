@@ -151,6 +151,42 @@ function drawTabs(active) {
   document.getElementById("tabs").innerHTML = TABS[MODE].map(([t, l]) => `<a href="${pre}${t}" data-tab="${t}" class="${t === active ? "on" : ""}">${l}</a>`).join("");
 }
 
+// One-time notice on the college side: the CBB model isn't validated yet. Shown the first time a
+// user opens CBB; "Got it" (or ✕ / backdrop / Esc) remembers it in localStorage so it never shows again.
+// Bump the key's version to show a reworded notice to everyone once more.
+const CBB_NOTICE_KEY = "dime-cbb-notice-v1";
+let cbbNoticeShown = false;                          // fallback when localStorage is blocked: once per page load
+function showCbbNotice() {
+  if (cbbNoticeShown || document.getElementById("cbb-notice")) return;
+  try { if (localStorage.getItem(CBB_NOTICE_KEY)) return; } catch { /* private mode: fall back to once per load */ }
+  cbbNoticeShown = true;
+  const ov = document.createElement("div");
+  ov.id = "cbb-notice"; ov.className = "share-ov";
+  const ver = (D.cbb_teams && D.cbb_teams.model_version) ? "v" + esc(D.cbb_teams.model_version) : "—";
+  ov.innerHTML = `<div class="share-box cbbn-box" role="alertdialog" aria-modal="true" aria-labelledby="cbbn-h" aria-describedby="cbbn-d">
+    <div class="cbbn-band"><span class="cbbn-ico" aria-hidden="true">!</span><span>Model status notice</span></div>
+    <div class="cbbn-body">
+      <h3 id="cbbn-h">CBB Spread &amp; Total Model</h3>
+      <dl class="cbbn-dl">
+        <dt>Status</dt><dd><span class="cbbn-pill">Not validated</span></dd>
+        <dt>Stage</dt><dd>Testing &amp; refinement</dd>
+        <dt>Version</dt><dd>${ver}</dd>
+      </dl>
+      <p id="cbbn-d">This model has not been validated. It is still undergoing testing and refinements, and its projections, methods and results may change without notice. Projections are experimental and should not be relied on as predictions.</p>
+      <p class="cbbn-fine">Dime is a research tool and does not provide betting advice.</p>
+      <button class="cbbn-ok">I understand</button>
+    </div></div>`;
+  const close = () => {
+    try { localStorage.setItem(CBB_NOTICE_KEY, new Date().toISOString()); } catch { /* not remembered across visits */ }
+    ov.remove(); document.removeEventListener("keydown", onKey, true);
+  };
+  const onKey = (e) => { if (e.key === "Escape") close(); };
+  ov.addEventListener("click", (e) => { if (e.target === ov || e.target.closest(".cbbn-ok")) close(); });
+  document.addEventListener("keydown", onKey, true);
+  document.body.appendChild(ov);
+  ov.querySelector(".cbbn-ok").focus();
+}
+
 let cbbLoading = null;
 function render() {
   let parts = (location.hash || hashFor(savedMode())).split("/");          // ["#", "cbb", "board", ...]
@@ -169,6 +205,7 @@ function render() {
     cbbLoading = cbbLoading || loadFiles(CBB_FILES).then(() => { cbbLoading = null; renderStatus(); render(); });
     return;
   }
+  if (mode === "cbb") showCbbNotice();                       // after the college files load, so the version is known
   const views = mode === "nba" ? { log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : {};
   const home = R("board");
   let propsView = false;
