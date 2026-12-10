@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T15:45:33+00:00",
+  "finished_at": "2026-12-10T16:00:41+00:00",
   "game_date": "2026-12-10",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,7 +34,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-10.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
@@ -43,12 +45,25 @@
       "ODDS_API_KEY_2": 171,
       "ODDS_API_KEY_20K": 18847
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Maryland-Eastern Shore Hawks @ Virginia Tech Hokies",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "SE Louisiana Lions @ California Golden Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 16,
     "p4_events": 3,
     "unmatched": [],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
@@ -60,7 +75,7 @@
   "projlog": {
     "status": "ok",
     "logged": 0,
-    "torvik_asof": "2026-12-09",
+    "torvik_asof": "2026-12-10",
     "unmatched": [
       "SE Louisiana Lions"
     ]
