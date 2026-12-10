@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T00:45:34+00:00",
+  "finished_at": "2026-12-10T01:00:41+00:00",
   "game_date": "2026-12-09",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -40,27 +40,43 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 213,
+      "ODDS_API_KEY": 211,
       "ODDS_API_KEY_2": 212,
       "ODDS_API_KEY_20K": 19114
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Northeastern Huskies @ Boston College Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Cal Baptist Lancers @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 50,
-    "p4_events": 8,
+    "p4_events": 7,
     "unmatched": [],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-09",
     "unmatched": []
   }
