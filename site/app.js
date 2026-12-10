@@ -162,11 +162,20 @@ function showCbbNotice() {
   cbbNoticeShown = true;
   const ov = document.createElement("div");
   ov.id = "cbb-notice"; ov.className = "share-ov";
-  ov.innerHTML = `<div class="share-box cbbn-box" role="dialog" aria-modal="true" aria-labelledby="cbbn-h">
-    <h3 id="cbbn-h">College model: still in testing</h3>
-    <p>The CBB spread and total model is <b>not validated</b>. It's still undergoing testing and refinements, so its numbers may change as it's tuned.</p>
-    <p class="muted small">Treat its projections as experimental. Research tool only; not betting advice.</p>
-    <button class="cbbn-ok on">Got it</button></div>`;
+  const ver = (D.cbb_teams && D.cbb_teams.model_version) ? "v" + esc(D.cbb_teams.model_version) : "—";
+  ov.innerHTML = `<div class="share-box cbbn-box" role="alertdialog" aria-modal="true" aria-labelledby="cbbn-h" aria-describedby="cbbn-d">
+    <div class="cbbn-band"><span class="cbbn-ico" aria-hidden="true">!</span><span>Model status notice</span></div>
+    <div class="cbbn-body">
+      <h3 id="cbbn-h">CBB Spread &amp; Total Model</h3>
+      <dl class="cbbn-dl">
+        <dt>Status</dt><dd><span class="cbbn-pill">Not validated</span></dd>
+        <dt>Stage</dt><dd>Testing &amp; refinement</dd>
+        <dt>Version</dt><dd>${ver}</dd>
+      </dl>
+      <p id="cbbn-d">This model has not been validated. It is still undergoing testing and refinements, and its projections, methods and results may change without notice. Projections are experimental and should not be relied on as predictions.</p>
+      <p class="cbbn-fine">Dime is a research tool and does not provide betting advice.</p>
+      <button class="cbbn-ok">I understand</button>
+    </div></div>`;
   const close = () => {
     try { localStorage.setItem(CBB_NOTICE_KEY, new Date().toISOString()); } catch { /* not remembered across visits */ }
     ov.remove(); document.removeEventListener("keydown", onKey, true);
@@ -187,7 +196,6 @@ function render() {
   if (mode === "nba" && ["games", "odds", "standings", "injuries"].includes(tab)) { location.replace("#/board"); return; }   // removed pages
   const modeChanged = mode !== MODE;
   setMode(mode);
-  if (mode === "cbb") showCbbNotice();
   const active = tab === "player" ? "board" : tab || "board";
   drawTabs(active);
   if (modeChanged) renderStatus();
@@ -197,6 +205,7 @@ function render() {
     cbbLoading = cbbLoading || loadFiles(CBB_FILES).then(() => { cbbLoading = null; renderStatus(); render(); });
     return;
   }
+  if (mode === "cbb") showCbbNotice();                       // after the college files load, so the version is known
   const views = mode === "nba" ? { log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : {};
   const home = R("board");
   let propsView = false;
