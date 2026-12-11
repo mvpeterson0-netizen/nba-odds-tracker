@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T01:58:25+00:00",
+  "finished_at": "2026-12-11T02:00:35+00:00",
   "game_date": "2026-12-10",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 30,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -40,31 +40,21 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 148,
-      "ODDS_API_KEY_2": 147,
-      "ODDS_API_KEY_20K": 18675
+      "ODDS_API_KEY": 140,
+      "ODDS_API_KEY_2": 143,
+      "ODDS_API_KEY_20K": 18577
     },
-    "pulled": [
-      {
-        "matchup": "SE Louisiana Lions @ California Golden Bears",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 30,
     "p4_events": 4,
     "unmatched": [],
-    "due": 1,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   },

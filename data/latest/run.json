@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T01:58:23+00:00",
+  "finished_at": "2026-12-11T02:00:33+00:00",
   "game_date": "2026-12-10",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,37 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 148,
-      "ODDS_API_KEY_2": 149,
-      "ODDS_API_KEY_20K": 18675
+      "ODDS_API_KEY": 140,
+      "ODDS_API_KEY_2": 143,
+      "ODDS_API_KEY_20K": 18591
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Denver Nuggets @ Golden State Warriors",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 186,
+        "markets": 4
+      },
+      {
+        "matchup": "Utah Jazz @ Los Angeles Lakers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 192,
+        "markets": 4
+      },
+      {
+        "matchup": "Minnesota Timberwolves @ Sacramento Kings",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 164,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 3,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
