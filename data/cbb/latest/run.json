@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:46:06+00:00",
+  "finished_at": "2026-12-11T00:00:49+00:00",
   "game_date": "2026-12-10",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -40,16 +40,23 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 156,
-      "ODDS_API_KEY_2": 157,
-      "ODDS_API_KEY_20K": 18696
+      "ODDS_API_KEY": 152,
+      "ODDS_API_KEY_2": 153,
+      "ODDS_API_KEY_20K": 18689
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "SE Louisiana Lions @ California Golden Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 30,
-    "p4_events": 6,
+    "p4_events": 4,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
