@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T05:15:22+00:00",
+  "fetched_at": "2026-12-11T05:30:21+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-10",
@@ -660,11 +660,11 @@
       "game_id": "401937114",
       "start_utc": "2026-12-11T03:00Z",
       "short_name": "DEN @ GS",
-      "state": "in",
-      "status": "6:24 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "6:24",
+      "clock": "0.0",
       "venue": "Chase Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -672,27 +672,27 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 116,
-        "winner": null,
-        "record": "12-10",
-        "home_record": "9-2",
+        "score": 142,
+        "winner": true,
+        "record": "13-10",
+        "home_record": "10-2",
         "away_record": "3-8",
         "leaders": {
           "points": {
             "player": "Yaxel Lendeborg",
-            "value": "23"
+            "value": "25"
           },
           "rebounds": {
-            "player": "Charles Bassey",
+            "player": "Yaxel Lendeborg",
             "value": "9"
           },
           "assists": {
             "player": "Yaxel Lendeborg",
-            "value": "7"
+            "value": "8"
           },
           "rating": {
             "player": "Yaxel Lendeborg",
-            "value": "23 PTS, 7 REB, 7 AST"
+            "value": "25 PTS, 9 REB, 8 AST"
           }
         }
       },
@@ -700,18 +700,18 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 101,
-        "winner": null,
-        "record": "12-9",
+        "score": 117,
+        "winner": false,
+        "record": "12-10",
         "home_record": "5-4",
-        "away_record": "6-5",
+        "away_record": "7-6",
         "leaders": {
           "points": {
             "player": "Nikola Jokic",
             "value": "18"
           },
           "rebounds": {
-            "player": "Julian Strawther",
+            "player": "Nikola Jokic",
             "value": "5"
           },
           "assists": {
@@ -719,8 +719,8 @@
             "value": "7"
           },
           "rating": {
-            "player": "Nikola Jokic",
-            "value": "18 PTS, 7 AST"
+            "player": "Jamal Murray",
+            "value": "17 PTS, 7 AST"
           }
         }
       },
@@ -731,10 +731,10 @@
       "start_utc": "2026-12-11T03:00Z",
       "short_name": "UTAH @ LAL",
       "state": "in",
-      "status": "7:09 - 4th",
+      "status": "3:42 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "7:09",
+      "clock": "3:42",
       "venue": "crypto.com Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -747,7 +747,7 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 106,
+        "score": 113,
         "winner": null,
         "record": "18-5",
         "home_record": "8-2",
@@ -755,7 +755,7 @@
         "leaders": {
           "points": {
             "player": "Austin Reaves",
-            "value": "27"
+            "value": "31"
           },
           "rebounds": {
             "player": "Walker Kessler",
@@ -767,7 +767,7 @@
           },
           "rating": {
             "player": "Austin Reaves",
-            "value": "27 PTS, 7 AST, 4 STL"
+            "value": "31 PTS, 7 AST, 4 STL"
           }
         }
       },
@@ -775,7 +775,7 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 99,
+        "score": 111,
         "winner": null,
         "record": "6-18",
         "home_record": "3-10",
@@ -783,19 +783,19 @@
         "leaders": {
           "points": {
             "player": "Keyonte George",
-            "value": "20"
+            "value": "23"
           },
           "rebounds": {
             "player": "Jusuf Nurkic",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Keyonte George",
-            "value": "11"
+            "value": "13"
           },
           "rating": {
             "player": "Keyonte George",
-            "value": "20 PTS, 11 AST"
+            "value": "23 PTS, 13 AST"
           }
         }
       },
@@ -806,10 +806,10 @@
       "start_utc": "2026-12-11T03:00Z",
       "short_name": "MIN @ SAC",
       "state": "in",
-      "status": "6:43 - 4th",
+      "status": "18.7 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "6:43",
+      "clock": "18.7",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -819,27 +819,27 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 85,
+        "score": 107,
         "winner": null,
         "record": "2-20",
         "home_record": "1-12",
         "away_record": "1-8",
         "leaders": {
           "points": {
-            "player": "De'Andre Hunter",
-            "value": "20"
+            "player": "Darius Acuff Jr.",
+            "value": "29"
           },
           "rebounds": {
             "player": "Domantas Sabonis",
-            "value": "11"
+            "value": "13"
           },
           "assists": {
             "player": "Darius Acuff Jr.",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
-            "player": "De'Andre Hunter",
-            "value": "20 PTS"
+            "player": "Darius Acuff Jr.",
+            "value": "29 PTS, 8 REB, 7 AST"
           }
         }
       },
@@ -847,7 +847,7 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 92,
+        "score": 104,
         "winner": null,
         "record": "18-6",
         "home_record": "10-4",
@@ -859,15 +859,15 @@
           },
           "rebounds": {
             "player": "Rudy Gobert",
-            "value": "10"
+            "value": "13"
           },
           "assists": {
             "player": "Jaden McDaniels",
             "value": "7"
           },
           "rating": {
-            "player": "Bones Hyland",
-            "value": "21 PTS"
+            "player": "Ayo Dosunmu",
+            "value": "19 PTS"
           }
         }
       },
@@ -878,10 +878,10 @@
       "start_utc": "2026-12-11T03:30Z",
       "short_name": "HOU @ LAC",
       "state": "in",
-      "status": "3:42 - 3rd",
+      "status": "10:40 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "3:42",
+      "period": 4,
+      "clock": "10:40",
       "venue": "Intuit Dome",
       "neutral_site": false,
       "broadcasts": [
@@ -891,7 +891,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 77,
+        "score": 85,
         "winner": null,
         "record": "5-17",
         "home_record": "4-6",
@@ -910,8 +910,8 @@
             "value": "7"
           },
           "rating": {
-            "player": "Brandon Ingram",
-            "value": "13 PTS, 7 AST"
+            "player": "Rui Hachimura",
+            "value": "16 PTS, 9 REB"
           }
         }
       },
@@ -919,7 +919,7 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 86,
+        "score": 95,
         "winner": null,
         "record": "18-5",
         "home_record": "13-1",
@@ -927,7 +927,7 @@
         "leaders": {
           "points": {
             "player": "Kevin Durant",
-            "value": "26"
+            "value": "28"
           },
           "rebounds": {
             "player": "Alperen Sengun",
@@ -935,11 +935,11 @@
           },
           "assists": {
             "player": "Alperen Sengun",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
             "player": "Kevin Durant",
-            "value": "26 PTS"
+            "value": "28 PTS, 6 AST"
           }
         }
       },
