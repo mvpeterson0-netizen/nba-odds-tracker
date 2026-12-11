@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T14:45:30+00:00",
+  "finished_at": "2026-12-11T15:00:48+00:00",
   "game_date": "2026-12-11",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,7 +34,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-11.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
@@ -43,12 +45,25 @@
       "ODDS_API_KEY_2": 136,
       "ODDS_API_KEY_20K": 18479
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "UNC Greensboro Spartans @ NC State Wolfpack",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Wichita St Shockers @ Kansas St Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 19,
     "p4_events": 7,
     "unmatched": [],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
@@ -60,7 +75,7 @@
   "projlog": {
     "status": "ok",
     "logged": 0,
-    "torvik_asof": "2026-12-10",
+    "torvik_asof": "2026-12-11",
     "unmatched": []
   }
 }
