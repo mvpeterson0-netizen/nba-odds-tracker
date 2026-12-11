@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T14:00:37+00:00",
+  "finished_at": "2026-12-11T14:15:35+00:00",
   "game_date": "2026-12-11",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -41,47 +41,25 @@
     "credits": {
       "ODDS_API_KEY": 133,
       "ODDS_API_KEY_2": 136,
-      "ODDS_API_KEY_20K": 18507
+      "ODDS_API_KEY_20K": 18479
     },
-    "pulled": [
-      {
-        "matchup": "UNC Greensboro Spartans @ NC State Wolfpack",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Tennessee Volunteers @ Purdue Boilermakers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Wichita St Shockers @ Kansas St Wildcats",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 19,
     "p4_events": 7,
     "unmatched": [],
-    "due": 3,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
-      "morning_due": true,
-      "pregame_due": 0,
-      "pull_type": "morning",
-      "rows": 56,
-      "credits_last": 2
+      "status": "not_due",
+      "morning_due": false,
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 7,
+    "logged": 0,
     "torvik_asof": "2026-12-10",
     "unmatched": []
   }
