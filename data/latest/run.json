@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T01:00:37+00:00",
+  "finished_at": "2026-12-11T01:15:34+00:00",
   "game_date": "2026-12-10",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,24 +26,18 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 152,
+      "ODDS_API_KEY": 148,
       "ODDS_API_KEY_2": 149,
       "ODDS_API_KEY_20K": 18675
     },
-    "pulled": [
-      {
-        "matchup": "Oklahoma City Thunder @ Phoenix Suns",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 192,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
-    "links_backfill": [],
+    "due": 0,
+    "pregame_pulled": false,
+    "links_backfill": [
+      "San Antonio Spurs @ Boston Celtics: 154 links"
+    ],
     "status": "ok"
   }
 }
