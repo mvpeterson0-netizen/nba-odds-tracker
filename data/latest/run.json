@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T12:45:34+00:00",
+  "finished_at": "2026-12-11T13:00:34+00:00",
   "game_date": "2026-12-11",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,14 +26,22 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 140,
+      "ODDS_API_KEY": 136,
       "ODDS_API_KEY_2": 139,
       "ODDS_API_KEY_20K": 18577
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Antonio Spurs @ Boston Celtics",
+        "type": "morning",
+        "status": "ok",
+        "rows": 182,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
