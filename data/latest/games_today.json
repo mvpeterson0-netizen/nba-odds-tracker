@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T00:15:23+00:00",
+  "fetched_at": "2026-12-11T00:30:27+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-10",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-11T00:00Z",
       "short_name": "NY @ CHA",
       "state": "in",
-      "status": "8:45 - 1st",
+      "status": "4:21 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "8:45",
+      "clock": "4:21",
       "venue": "Spectrum Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -20,27 +20,27 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 7,
+        "score": 20,
         "winner": null,
         "record": "5-16",
         "home_record": "4-7",
         "away_record": "1-9",
         "leaders": {
           "points": {
-            "player": "Coby White",
-            "value": "3"
+            "player": "Naz Reid",
+            "value": "6"
           },
           "rebounds": {
-            "player": "Moussa Diabate",
-            "value": "1"
-          },
-          "assists": {
             "player": "Brandon Miller",
             "value": "2"
           },
-          "rating": {
+          "assists": {
             "player": "Coby White",
-            "value": "3 PTS"
+            "value": "2"
+          },
+          "rating": {
+            "player": "Brandon Miller",
+            "value": "5 PTS"
           }
         }
       },
@@ -48,7 +48,7 @@
         "team_id": "18",
         "abbr": "NY",
         "name": "New York Knicks",
-        "score": 13,
+        "score": 17,
         "winner": null,
         "record": "12-11",
         "home_record": "7-6",
@@ -56,7 +56,7 @@
         "leaders": {
           "points": {
             "player": "Landry Shamet",
-            "value": "7"
+            "value": "9"
           },
           "rebounds": {
             "player": "Landry Shamet",
@@ -68,7 +68,7 @@
           },
           "rating": {
             "player": "Landry Shamet",
-            "value": "7 PTS"
+            "value": "9 PTS"
           }
         }
       },
@@ -79,10 +79,10 @@
       "start_utc": "2026-12-11T00:00Z",
       "short_name": "CHI @ ORL",
       "state": "in",
-      "status": "9:20 - 1st",
+      "status": "3:02 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "9:20",
+      "clock": "3:02",
       "venue": "Kia Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -90,7 +90,7 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 7,
+        "score": 14,
         "winner": null,
         "record": "11-10",
         "home_record": "1-6",
@@ -102,11 +102,11 @@
           },
           "rebounds": {
             "player": "Jalen Suggs",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
-            "player": "Franz Wagner",
-            "value": "1"
+            "player": "Desmond Bane",
+            "value": "2"
           },
           "rating": {
             "player": "Desmond Bane",
@@ -118,7 +118,7 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 5,
+        "score": 19,
         "winner": null,
         "record": "8-14",
         "home_record": "4-8",
@@ -126,15 +126,19 @@
         "leaders": {
           "points": {
             "player": "Josh Giddey",
-            "value": "3"
+            "value": "10"
+          },
+          "rebounds": {
+            "player": "Josh Giddey",
+            "value": "2"
           },
           "assists": {
             "player": "Matas Buzelis",
-            "value": "1"
+            "value": "2"
           },
           "rating": {
             "player": "Josh Giddey",
-            "value": "3 PTS"
+            "value": "10 PTS"
           }
         }
       },
@@ -145,10 +149,10 @@
       "start_utc": "2026-12-11T00:00Z",
       "short_name": "IND @ WSH",
       "state": "in",
-      "status": "10:46 - 1st",
+      "status": "2:43 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "10:46",
+      "clock": "2:43",
       "venue": "Capital One Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -159,7 +163,7 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 6,
+        "score": 13,
         "winner": null,
         "record": "8-15",
         "home_record": "3-7",
@@ -170,16 +174,16 @@
             "value": "4"
           },
           "rebounds": {
-            "player": "Trae Young",
-            "value": "1"
+            "player": "Anthony Davis",
+            "value": "5"
           },
           "assists": {
             "player": "Trae Young",
             "value": "1"
           },
           "rating": {
-            "player": "AJ Dybantsa",
-            "value": "4 PTS"
+            "player": "Anthony Davis",
+            "value": "3 BLK"
           }
         }
       },
@@ -187,15 +191,27 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 0,
+        "score": 21,
         "winner": null,
         "record": "9-14",
         "home_record": "4-6",
         "away_record": "5-7",
         "leaders": {
+          "points": {
+            "player": "Pascal Siakam",
+            "value": "8"
+          },
+          "rebounds": {
+            "player": "Ivica Zubac",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Tyrese Haliburton",
+            "value": "3"
+          },
           "rating": {
-            "player": "Andrew Nembhard",
-            "value": "1 STL"
+            "player": "Pascal Siakam",
+            "value": "8 PTS"
           }
         }
       },
@@ -206,10 +222,10 @@
       "start_utc": "2026-12-11T00:00Z",
       "short_name": "DET @ PHI",
       "state": "in",
-      "status": "8:25 - 1st",
+      "status": "3:58 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "8:25",
+      "clock": "3:58",
       "venue": "Xfinity Mobile Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -217,27 +233,27 @@
         "team_id": "20",
         "abbr": "PHI",
         "name": "Philadelphia 76ers",
-        "score": 8,
+        "score": 18,
         "winner": null,
         "record": "18-6",
         "home_record": "10-3",
         "away_record": "8-3",
         "leaders": {
           "points": {
-            "player": "Dominick Barlow",
-            "value": "4"
+            "player": "Joel Embiid",
+            "value": "8"
           },
           "rebounds": {
-            "player": "Dominick Barlow",
-            "value": "2"
+            "player": "Joel Embiid",
+            "value": "4"
           },
           "assists": {
             "player": "VJ Edgecombe",
             "value": "2"
           },
           "rating": {
-            "player": "Dominick Barlow",
-            "value": "4 PTS"
+            "player": "Joel Embiid",
+            "value": "8 PTS"
           }
         }
       },
@@ -245,27 +261,27 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 10,
+        "score": 22,
         "winner": null,
         "record": "14-8",
         "home_record": "6-5",
         "away_record": "8-3",
         "leaders": {
           "points": {
-            "player": "John Collins",
-            "value": "5"
+            "player": "Isaiah Joe",
+            "value": "10"
           },
           "rebounds": {
             "player": "John Collins",
-            "value": "1"
+            "value": "3"
           },
           "assists": {
             "player": "Isaiah Joe",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
-            "player": "John Collins",
-            "value": "5 PTS"
+            "player": "Isaiah Joe",
+            "value": "10 PTS"
           }
         }
       },
@@ -347,7 +363,7 @@
         "provider": "DraftKings",
         "details": "NO -1.5",
         "spread": 1.5,
-        "over_under": 227.5
+        "over_under": 226.5
       }
     },
     {
@@ -424,7 +440,7 @@
         "provider": "DraftKings",
         "details": "MIA -2.5",
         "spread": -2.5,
-        "over_under": 234.5
+        "over_under": 233.5
       }
     },
     {
@@ -735,8 +751,8 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "DEN -1.5",
-        "spread": 1.5,
+        "details": "DEN -2.5",
+        "spread": 2.5,
         "over_under": 233.5
       }
     },
@@ -817,7 +833,7 @@
         "provider": "DraftKings",
         "details": "LAL -6.5",
         "spread": -6.5,
-        "over_under": 222.5
+        "over_under": 223.5
       }
     },
     {
