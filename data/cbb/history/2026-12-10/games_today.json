@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-12-11T02:15:32+00:00",
+  "fetched_at": "2026-12-11T02:30:38+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-10",
   "division_i_games": 19,
   "rows": [
-    {
-      "game_id": "401909778",
-      "start_utc": "2026-12-11T00:00Z",
-      "short_name": "ISU @ IOWA",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Carver-Hawkeye Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "FS1"
-      ],
-      "home": {
-        "team_id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
-        "score": 61,
-        "winner": false,
-        "record": "6-4",
-        "home_record": "4-2",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Cooper Koch",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Isaia Howard",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Kael Combs",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Isaia Howard",
-            "value": "12 PTS, 9 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Iowa",
-        "nick": "Hawkeyes"
-      },
-      "away": {
-        "team_id": "66",
-        "abbr": "ISU",
-        "name": "Iowa State Cyclones",
-        "score": 73,
-        "winner": true,
-        "record": "7-3",
-        "home_record": "5-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Leon Bond III",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Tre Singleton",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Tamin Lipsey",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Tre Singleton",
-            "value": "13 PTS, 6 REB, 4 STL"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Iowa State",
-        "nick": "Cyclones"
-      },
-      "espn_line": null,
-      "date": "2026-12-10",
-      "p4": true
-    },
     {
       "game_id": "401920385",
       "start_utc": "2026-12-11T00:00Z",
@@ -174,6 +90,90 @@
       "p4": true
     },
     {
+      "game_id": "401909778",
+      "start_utc": "2026-12-11T00:00Z",
+      "short_name": "ISU @ IOWA",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Carver-Hawkeye Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "FS1"
+      ],
+      "home": {
+        "team_id": "2294",
+        "abbr": "IOWA",
+        "name": "Iowa Hawkeyes",
+        "score": 61,
+        "winner": false,
+        "record": "6-4",
+        "home_record": "4-2",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Cooper Koch",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "Isaia Howard",
+            "value": "9"
+          },
+          "assists": {
+            "player": "Kael Combs",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Isaia Howard",
+            "value": "12 PTS, 9 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Iowa",
+        "nick": "Hawkeyes"
+      },
+      "away": {
+        "team_id": "66",
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "score": 73,
+        "winner": true,
+        "record": "7-3",
+        "home_record": "5-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Leon Bond III",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "Tre Singleton",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Tamin Lipsey",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Tre Singleton",
+            "value": "13 PTS, 6 REB, 4 STL"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Iowa State",
+        "nick": "Cyclones"
+      },
+      "espn_line": null,
+      "date": "2026-12-10",
+      "p4": true
+    },
+    {
       "game_id": "401918060",
       "start_utc": "2026-12-11T03:00Z",
       "short_name": "SELA @ CAL",
@@ -246,7 +246,7 @@
         "nick": "Lions"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "CAL -18.5",
         "spread": -18.5,
         "over_under": 143.5
