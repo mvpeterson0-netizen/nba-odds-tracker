@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T21:45:35+00:00",
+  "finished_at": "2026-12-12T22:00:35+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 31,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 1,
+    "new_games": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": []
   },
   "torvik": {
@@ -44,14 +44,27 @@
       "ODDS_API_KEY_2": 84,
       "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Mississippi St Bulldogs @ Marquette Golden Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Central Arkansas Bears @ Colorado Buffaloes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 72,
-    "p4_events": 13,
+    "p4_events": 12,
     "unmatched": [
       "IUPUI Jaguars @ Loyola (Chi) Ramblers"
     ],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
