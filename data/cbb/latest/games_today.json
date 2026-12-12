@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T22:30:32+00:00",
+  "fetched_at": "2026-12-12T22:45:29+00:00",
   "source": "espn",
   "count": 29,
   "game_date": "2026-12-12",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-12T20:30Z",
       "short_name": "SJU VS ALA",
       "state": "in",
-      "status": "3:14 - 2nd",
+      "status": "0:00 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "3:14",
+      "clock": "0:00",
       "venue": "Legacy Arena at BJCC",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "333",
         "abbr": "ALA",
         "name": "Alabama Crimson Tide",
-        "score": 82,
+        "score": 90,
         "winner": null,
         "record": "6-4",
         "home_record": "5-0",
@@ -31,11 +31,11 @@
         "leaders": {
           "points": {
             "player": "Aden Holloway",
-            "value": "28"
+            "value": "30"
           },
           "rebounds": {
-            "player": "Amari Allen",
-            "value": "6"
+            "player": "Drew Fielder",
+            "value": "9"
           },
           "assists": {
             "player": "Aden Holloway",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Aden Holloway",
-            "value": "28 PTS"
+            "value": "30 PTS"
           }
         },
         "conf_id": "23",
@@ -56,7 +56,7 @@
         "team_id": "2599",
         "abbr": "SJU",
         "name": "St. John's Red Storm",
-        "score": 71,
+        "score": 83,
         "winner": null,
         "record": "10-1",
         "home_record": "8-0",
@@ -64,11 +64,11 @@
         "leaders": {
           "points": {
             "player": "Keyshawn Hall",
-            "value": "32"
+            "value": "40"
           },
           "rebounds": {
             "player": "Ruben Prey",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Quinn Ellis",
@@ -76,7 +76,7 @@
           },
           "rating": {
             "player": "Keyshawn Hall",
-            "value": "32 PTS, 8 REB"
+            "value": "40 PTS, 8 REB"
           }
         },
         "conf_id": "4",
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-12T21:00Z",
       "short_name": "LOU @ UK",
       "state": "in",
-      "status": "13:02 - 2nd",
+      "status": "8:30 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "13:02",
+      "clock": "8:30",
       "venue": "Rupp Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "96",
         "abbr": "UK",
         "name": "Kentucky Wildcats",
-        "score": 56,
+        "score": 60,
         "winner": null,
         "record": "7-3",
         "home_record": "6-1",
@@ -123,11 +123,11 @@
           },
           "assists": {
             "player": "Zoom Diallo",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
-            "player": "Milan Momcilovic",
-            "value": "18 PTS"
+            "player": "Zoom Diallo",
+            "value": "16 PTS"
           }
         },
         "conf_id": "23",
@@ -140,7 +140,7 @@
         "team_id": "97",
         "abbr": "LOU",
         "name": "Louisville Cardinals",
-        "score": 50,
+        "score": 53,
         "winner": null,
         "record": "7-3",
         "home_record": "3-1",
@@ -152,7 +152,7 @@
           },
           "rebounds": {
             "player": "Flory Bidunga",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Adrian Wooley",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Flory Bidunga",
-            "value": "17 PTS"
+            "value": "17 PTS, 6 REB"
           }
         },
         "conf_id": "2",
@@ -258,98 +258,14 @@
       "p4": true
     },
     {
-      "game_id": "401909701",
-      "start_utc": "2026-12-12T20:00Z",
-      "short_name": "FSU VS TA&M",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Toyota Center (Houston)",
-      "neutral_site": true,
-      "broadcasts": [
-        "ESPNU"
-      ],
-      "home": {
-        "team_id": "245",
-        "abbr": "TA&M",
-        "name": "Texas A&M Aggies",
-        "score": 95,
-        "winner": true,
-        "record": "10-1",
-        "home_record": "7-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "PJ Haggerty",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "Jalen Shelley",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Jalen Shelley",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Mackenzie Mgbako",
-            "value": "18 PTS"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Texas A&M",
-        "nick": "Aggies"
-      },
-      "away": {
-        "team_id": "52",
-        "abbr": "FSU",
-        "name": "Florida State Seminoles",
-        "score": 90,
-        "winner": false,
-        "record": "8-3",
-        "home_record": "6-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Sebastian Rancik",
-            "value": "31"
-          },
-          "rebounds": {
-            "player": "Sebastian Rancik",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Martay Barnes",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Sebastian Rancik",
-            "value": "31 PTS, 9 REB"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Florida State",
-        "nick": "Seminoles"
-      },
-      "espn_line": null,
-      "date": "2026-12-12",
-      "p4": true
-    },
-    {
       "game_id": "401926074",
       "start_utc": "2026-12-12T21:00Z",
       "short_name": "INST @ ORE",
       "state": "in",
-      "status": "12:27 - 2nd",
+      "status": "7:35 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "12:27",
+      "clock": "7:35",
       "venue": "Matthew Knight Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -359,7 +275,7 @@
         "team_id": "2483",
         "abbr": "ORE",
         "name": "Oregon Ducks",
-        "score": 55,
+        "score": 63,
         "winner": null,
         "record": "5-5",
         "home_record": "4-1",
@@ -367,7 +283,7 @@
         "leaders": {
           "points": {
             "player": "Malique Ewin",
-            "value": "18"
+            "value": "22"
           },
           "rebounds": {
             "player": "Malique Ewin",
@@ -375,11 +291,11 @@
           },
           "assists": {
             "player": "Fred Payne",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Malique Ewin",
-            "value": "18 PTS, 10 REB"
+            "value": "22 PTS, 10 REB"
           }
         },
         "conf_id": "7",
@@ -392,7 +308,7 @@
         "team_id": "282",
         "abbr": "INST",
         "name": "Indiana State Sycamores",
-        "score": 40,
+        "score": 52,
         "winner": null,
         "record": "5-5",
         "home_record": "3-3",
@@ -404,11 +320,11 @@
           },
           "rebounds": {
             "player": "Jackson Cooper",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
-            "player": "Karmani Gregory",
-            "value": "2"
+            "player": "Jackson Cooper",
+            "value": "3"
           },
           "rating": {
             "player": "Karmani Gregory",
@@ -430,10 +346,10 @@
       "start_utc": "2026-12-12T21:00Z",
       "short_name": "YSU @ SC",
       "state": "in",
-      "status": "10:02 - 2nd",
+      "status": "4:34 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "10:02",
+      "clock": "4:34",
       "venue": "Colonial Life Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -443,7 +359,7 @@
         "team_id": "2579",
         "abbr": "SC",
         "name": "South Carolina Gamecocks",
-        "score": 52,
+        "score": 66,
         "winner": null,
         "record": "8-1",
         "home_record": "6-0",
@@ -451,19 +367,19 @@
         "leaders": {
           "points": {
             "player": "Aleksas Bieliauskas",
-            "value": "11"
+            "value": "15"
           },
           "rebounds": {
             "player": "Juan Fernandez",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Juan Fernandez",
             "value": "3"
           },
           "rating": {
-            "player": "Juan Fernandez",
-            "value": "10 PTS, 9 REB"
+            "player": "Aleksas Bieliauskas",
+            "value": "15 PTS, 7 REB"
           }
         },
         "conf_id": "23",
@@ -476,27 +392,27 @@
         "team_id": "2754",
         "abbr": "YSU",
         "name": "Youngstown State Penguins",
-        "score": 45,
+        "score": 58,
         "winner": null,
         "record": "6-4",
         "home_record": "3-1",
         "away_record": "3-3",
         "leaders": {
           "points": {
-            "player": "Jaiden Haynes",
-            "value": "10"
+            "player": "Jeff Nwankwo",
+            "value": "14"
           },
           "rebounds": {
             "player": "Jeff Nwankwo",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Dom Aekins",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
-            "player": "Dom Aekins",
-            "value": "7 PTS"
+            "player": "Jeff Nwankwo",
+            "value": "14 PTS, 6 REB"
           }
         },
         "conf_id": "45",
@@ -514,10 +430,10 @@
       "start_utc": "2026-12-12T21:30Z",
       "short_name": "NU @ MICH",
       "state": "in",
-      "status": "Halftime",
+      "status": "16:42 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "16:42",
       "venue": "Crisler Center",
       "neutral_site": false,
       "broadcasts": [
@@ -527,7 +443,7 @@
         "team_id": "130",
         "abbr": "MICH",
         "name": "Michigan Wolverines",
-        "score": 44,
+        "score": 51,
         "winner": null,
         "record": "6-5",
         "home_record": "4-0",
@@ -535,19 +451,19 @@
         "leaders": {
           "points": {
             "player": "Elliot Cadeau",
-            "value": "15"
+            "value": "17"
           },
           "rebounds": {
             "player": "Trey McKenney",
             "value": "5"
           },
           "assists": {
-            "player": "Trey McKenney",
+            "player": "Elliot Cadeau",
             "value": "2"
           },
           "rating": {
             "player": "Elliot Cadeau",
-            "value": "15 PTS"
+            "value": "17 PTS"
           }
         },
         "conf_id": "7",
@@ -560,7 +476,7 @@
         "team_id": "77",
         "abbr": "NU",
         "name": "Northwestern Wildcats",
-        "score": 33,
+        "score": 41,
         "winner": null,
         "record": "5-5",
         "home_record": "4-3",
@@ -571,11 +487,11 @@
             "value": "11"
           },
           "rebounds": {
-            "player": "Jake West",
+            "player": "Jack Karasinski",
             "value": "3"
           },
           "assists": {
-            "player": "Okku Federiko",
+            "player": "Angelo Ciaravino",
             "value": "2"
           },
           "rating": {
@@ -598,10 +514,10 @@
       "start_utc": "2026-12-12T21:30Z",
       "short_name": "HALL @ RUTG",
       "state": "in",
-      "status": "Halftime",
+      "status": "15:37 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "15:37",
       "venue": "Jersey Mike’s Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -611,7 +527,7 @@
         "team_id": "164",
         "abbr": "RUTG",
         "name": "Rutgers Scarlet Knights",
-        "score": 25,
+        "score": 29,
         "winner": null,
         "record": "6-3",
         "home_record": "5-0",
@@ -619,11 +535,11 @@
         "leaders": {
           "points": {
             "player": "Tariq Francis",
-            "value": "6"
+            "value": "8"
           },
           "rebounds": {
             "player": "Christian Gurdak",
-            "value": "6"
+            "value": "8"
           },
           "assists": {
             "player": "Tariq Francis",
@@ -631,7 +547,7 @@
           },
           "rating": {
             "player": "Christian Gurdak",
-            "value": "6 REB"
+            "value": "6 PTS, 8 REB, 3 BLK"
           }
         },
         "conf_id": "7",
@@ -644,27 +560,27 @@
         "team_id": "2550",
         "abbr": "HALL",
         "name": "Seton Hall Pirates",
-        "score": 32,
+        "score": 40,
         "winner": null,
         "record": "9-1",
         "home_record": "6-0",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "Terry Copeland Jr.",
-            "value": "8"
+            "player": "Rodney Brown Jr.",
+            "value": "9"
           },
           "rebounds": {
             "player": "Devin Williams",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Mihailo Petrovic",
-            "value": "2"
+            "value": "4"
           },
           "rating": {
-            "player": "Terry Copeland Jr.",
-            "value": "8 PTS"
+            "player": "Rodney Brown Jr.",
+            "value": "9 PTS"
           }
         },
         "conf_id": "4",
@@ -682,10 +598,10 @@
       "start_utc": "2026-12-12T21:30Z",
       "short_name": "CLEM @ TCU",
       "state": "in",
-      "status": "Halftime",
+      "status": "18:23 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "18:23",
       "venue": "Schollmaier Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -695,15 +611,15 @@
         "team_id": "2628",
         "abbr": "TCU",
         "name": "TCU Horned Frogs",
-        "score": 29,
+        "score": 36,
         "winner": null,
         "record": "8-2",
         "home_record": "5-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Robbie Avila",
-            "value": "9"
+            "player": "Micah Robinson",
+            "value": "10"
           },
           "rebounds": {
             "player": "Xavier Edmonds",
@@ -711,11 +627,11 @@
           },
           "assists": {
             "player": "Brock Harding",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
-            "player": "Robbie Avila",
-            "value": "9 PTS"
+            "player": "Micah Robinson",
+            "value": "10 PTS"
           }
         },
         "conf_id": "8",
@@ -766,10 +682,10 @@
       "start_utc": "2026-12-12T22:00Z",
       "short_name": "MERC @ SYR",
       "state": "in",
-      "status": "7:48 - 1st",
+      "status": "1:11 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "7:48",
+      "clock": "1:11",
       "venue": "JMA Wireless Dome",
       "neutral_site": false,
       "broadcasts": [
@@ -779,7 +695,7 @@
         "team_id": "183",
         "abbr": "SYR",
         "name": "Syracuse Orange",
-        "score": 36,
+        "score": 45,
         "winner": null,
         "record": "7-2",
         "home_record": "6-0",
@@ -787,7 +703,7 @@
         "leaders": {
           "points": {
             "player": "Mark Morano",
-            "value": "12"
+            "value": "17"
           },
           "rebounds": {
             "player": "Luke Wilson",
@@ -795,11 +711,11 @@
           },
           "assists": {
             "player": "Ryan Moesch",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Mark Morano",
-            "value": "12 PTS"
+            "value": "17 PTS"
           }
         },
         "conf_id": "2",
@@ -812,26 +728,26 @@
         "team_id": "2385",
         "abbr": "MERC",
         "name": "Mercyhurst Lakers",
-        "score": 10,
+        "score": 17,
         "winner": null,
         "record": "6-6",
         "home_record": "2-0",
         "away_record": "2-6",
         "leaders": {
           "points": {
-            "player": "Geoff Sprouse",
+            "player": "Jake Lemelman",
             "value": "5"
           },
           "rebounds": {
             "player": "Jake Lemelman",
-            "value": "1"
+            "value": "3"
           },
           "assists": {
             "player": "Jake Lemelman",
             "value": "1"
           },
           "rating": {
-            "player": "Geoff Sprouse",
+            "player": "Jake Lemelman",
             "value": "5 PTS"
           }
         },
@@ -1988,11 +1904,95 @@
       "p4": true
     },
     {
+      "game_id": "401909701",
+      "start_utc": "2026-12-12T20:00Z",
+      "short_name": "FSU VS TA&M",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Toyota Center (Houston)",
+      "neutral_site": true,
+      "broadcasts": [
+        "ESPNU"
+      ],
+      "home": {
+        "team_id": "245",
+        "abbr": "TA&M",
+        "name": "Texas A&M Aggies",
+        "score": 95,
+        "winner": true,
+        "record": "10-1",
+        "home_record": "7-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "PJ Haggerty",
+            "value": "21"
+          },
+          "rebounds": {
+            "player": "Jalen Shelley",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Jalen Shelley",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Mackenzie Mgbako",
+            "value": "18 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Texas A&M",
+        "nick": "Aggies"
+      },
+      "away": {
+        "team_id": "52",
+        "abbr": "FSU",
+        "name": "Florida State Seminoles",
+        "score": 90,
+        "winner": false,
+        "record": "8-3",
+        "home_record": "6-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Sebastian Rancik",
+            "value": "31"
+          },
+          "rebounds": {
+            "player": "Sebastian Rancik",
+            "value": "9"
+          },
+          "assists": {
+            "player": "Martay Barnes",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Sebastian Rancik",
+            "value": "31 PTS, 9 REB"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Florida State",
+        "nick": "Seminoles"
+      },
+      "espn_line": null,
+      "date": "2026-12-12",
+      "p4": true
+    },
+    {
       "game_id": "401906872",
-      "start_utc": "2026-12-12T22:30Z",
+      "start_utc": "2026-12-12T22:50Z",
       "short_name": "MIA VS TEX",
       "state": "pre",
-      "status": "12/12 - 5:30 PM EST",
+      "status": "12/12 - 5:50 PM EST",
       "completed": false,
       "period": 0,
       "clock": "0:00",
