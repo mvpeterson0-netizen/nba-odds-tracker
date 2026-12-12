@@ -1,19 +1,103 @@
 {
-  "fetched_at": "2026-12-12T03:00:37+00:00",
+  "fetched_at": "2026-12-12T03:15:37+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-11",
   "division_i_games": 17,
   "rows": [
     {
+      "game_id": "401909803",
+      "start_utc": "2026-12-12T01:30Z",
+      "short_name": "WICH VS KSU",
+      "state": "in",
+      "status": "3:33 - 2nd",
+      "completed": false,
+      "period": 2,
+      "clock": "3:33",
+      "venue": "T-Mobile Center",
+      "neutral_site": true,
+      "broadcasts": [
+        "TNT"
+      ],
+      "home": {
+        "team_id": "2306",
+        "abbr": "KSU",
+        "name": "Kansas State Wildcats",
+        "score": 70,
+        "winner": null,
+        "record": "4-6",
+        "home_record": "4-2",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Brock Vice",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Brock Vice",
+            "value": "12"
+          },
+          "assists": {
+            "player": "Jaylen Alexander",
+            "value": "8"
+          },
+          "rating": {
+            "player": "Brandon Rechsteiner",
+            "value": "18 PTS, 7 AST"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Kansas State",
+        "nick": "Wildcats"
+      },
+      "away": {
+        "team_id": "2724",
+        "abbr": "WICH",
+        "name": "Wichita State Shockers",
+        "score": 68,
+        "winner": null,
+        "record": "9-1",
+        "home_record": "7-0",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Kenyon Giles",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "William Berg",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Michael Gray Jr.",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Jahari Long",
+            "value": "14 PTS"
+          }
+        },
+        "conf_id": "62",
+        "conf": null,
+        "rank": null,
+        "loc": "Wichita State",
+        "nick": "Shockers"
+      },
+      "espn_line": null,
+      "date": "2026-12-11",
+      "p4": true
+    },
+    {
       "game_id": "401906856",
       "start_utc": "2026-12-12T01:00Z",
       "short_name": "TENN @ PUR",
-      "state": "in",
-      "status": "1:36 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "1:36",
+      "clock": "0:00",
       "venue": "Mackey Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -23,10 +107,10 @@
         "team_id": "2509",
         "abbr": "PUR",
         "name": "Purdue Boilermakers",
-        "score": 89,
-        "winner": null,
-        "record": "5-6",
-        "home_record": "4-2",
+        "score": 90,
+        "winner": true,
+        "record": "6-6",
+        "home_record": "5-2",
         "away_record": "1-1",
         "leaders": {
           "points": {
@@ -56,15 +140,15 @@
         "team_id": "2633",
         "abbr": "TENN",
         "name": "Tennessee Volunteers",
-        "score": 59,
-        "winner": null,
-        "record": "8-2",
+        "score": 63,
+        "winner": false,
+        "record": "8-3",
         "home_record": "6-0",
-        "away_record": "0-0",
+        "away_record": "0-1",
         "leaders": {
           "points": {
             "player": "Juke Harris",
-            "value": "17"
+            "value": "19"
           },
           "rebounds": {
             "player": "Jalen Haralson",
@@ -72,11 +156,11 @@
           },
           "assists": {
             "player": "Terrence Hill Jr.",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Juke Harris",
-            "value": "17 PTS"
+            "value": "19 PTS"
           }
         },
         "conf_id": "23",
@@ -84,90 +168,6 @@
         "rank": 17,
         "loc": "Tennessee",
         "nick": "Volunteers"
-      },
-      "espn_line": null,
-      "date": "2026-12-11",
-      "p4": true
-    },
-    {
-      "game_id": "401909803",
-      "start_utc": "2026-12-12T01:30Z",
-      "short_name": "WICH VS KSU",
-      "state": "in",
-      "status": "9:15 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "9:15",
-      "venue": "T-Mobile Center",
-      "neutral_site": true,
-      "broadcasts": [
-        "TNT"
-      ],
-      "home": {
-        "team_id": "2306",
-        "abbr": "KSU",
-        "name": "Kansas State Wildcats",
-        "score": 61,
-        "winner": null,
-        "record": "4-6",
-        "home_record": "4-2",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Brock Vice",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Brock Vice",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Jaylen Alexander",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Brock Vice",
-            "value": "18 PTS, 10 REB"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Kansas State",
-        "nick": "Wildcats"
-      },
-      "away": {
-        "team_id": "2724",
-        "abbr": "WICH",
-        "name": "Wichita State Shockers",
-        "score": 55,
-        "winner": null,
-        "record": "9-1",
-        "home_record": "7-0",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Jahari Long",
-            "value": "12"
-          },
-          "rebounds": {
-            "player": "William Berg",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Kenyon Giles",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Kenyon Giles",
-            "value": "12 PTS"
-          }
-        },
-        "conf_id": "62",
-        "conf": null,
-        "rank": null,
-        "loc": "Wichita State",
-        "nick": "Shockers"
       },
       "espn_line": null,
       "date": "2026-12-11",
