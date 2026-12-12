@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T01:15:19+00:00",
+  "fetched_at": "2026-12-12T01:30:23+00:00",
   "source": "espn",
   "count": 1,
   "game_date": "2026-12-11",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-12T01:00Z",
       "short_name": "SA VS BOS",
       "state": "in",
-      "status": "11:37 - 1st",
+      "status": "3:25 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "11:37",
+      "clock": "3:25",
       "venue": "Hinkle Fieldhouse",
       "neutral_site": true,
       "broadcasts": [
@@ -22,23 +22,57 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 0,
+        "score": 19,
         "winner": null,
         "record": null,
         "home_record": null,
         "away_record": null,
-        "leaders": null
+        "leaders": {
+          "points": {
+            "player": "Baylor Scheierman",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Paul George",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Paul George",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Paul George",
+            "value": "2 PTS"
+          }
+        }
       },
       "away": {
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 3,
+        "score": 15,
         "winner": null,
         "record": null,
         "home_record": null,
         "away_record": null,
-        "leaders": null
+        "leaders": {
+          "points": {
+            "player": "Stephon Castle",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Stephon Castle",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Dylan Harper",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Stephon Castle",
+            "value": "6 PTS"
+          }
+        }
       },
       "espn_line": null
     }
