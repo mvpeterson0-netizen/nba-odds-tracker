@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T19:15:30+00:00",
+  "finished_at": "2026-12-12T19:30:34+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,19 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 3,
-    "player_rows": 93,
+    "new_games": 2,
+    "player_rows": 61,
     "unparsed": [],
-    "queued": 3,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 3,
-    "unparsed": [],
-    "queued": 3,
+    "new_games": 1,
+    "unparsed": [
+      "401920313"
+    ],
+    "queued": 2,
     "errors": []
   },
   "torvik": {
@@ -40,14 +42,14 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 91,
+      "ODDS_API_KEY": 89,
       "ODDS_API_KEY_2": 90,
       "ODDS_API_KEY_20K": 18185
     },
     "pulled": [],
     "errors": [],
-    "events": 91,
-    "p4_events": 19,
+    "events": 101,
+    "p4_events": 23,
     "unmatched": [
       "UMKC Kangaroos @ SE Missouri St Redhawks",
       "IUPUI Jaguars @ Loyola (Chi) Ramblers"
@@ -55,15 +57,18 @@
     "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-12",
     "unmatched": []
   }
