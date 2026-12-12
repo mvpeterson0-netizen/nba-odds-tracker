@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T03:30:25+00:00",
+  "fetched_at": "2026-12-12T03:45:20+00:00",
   "source": "espn",
   "count": 1,
   "game_date": "2026-12-11",
@@ -8,11 +8,11 @@
       "game_id": "401909456",
       "start_utc": "2026-12-12T01:00Z",
       "short_name": "SA VS BOS",
-      "state": "in",
-      "status": "1:49 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:49",
+      "clock": "0.0",
       "venue": "Hinkle Fieldhouse",
       "neutral_site": true,
       "broadcasts": [
@@ -22,19 +22,19 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 90,
-        "winner": null,
+        "score": 94,
+        "winner": true,
         "record": null,
         "home_record": null,
         "away_record": null,
         "leaders": {
           "points": {
             "player": "Paul George",
-            "value": "20"
+            "value": "22"
           },
           "rebounds": {
             "player": "Jayson Tatum",
-            "value": "17"
+            "value": "18"
           },
           "assists": {
             "player": "Jayson Tatum",
@@ -42,7 +42,7 @@
           },
           "rating": {
             "player": "Paul George",
-            "value": "20 PTS, 6 REB"
+            "value": "22 PTS, 6 REB"
           }
         }
       },
@@ -50,8 +50,8 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 78,
-        "winner": null,
+        "score": 84,
+        "winner": false,
         "record": null,
         "home_record": null,
         "away_record": null,
