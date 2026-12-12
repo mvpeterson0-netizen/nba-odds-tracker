@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-11T23:45:24+00:00",
+  "finished_at": "2026-12-12T00:00:42+00:00",
   "game_date": "2026-12-11",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -40,30 +40,40 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 133,
-      "ODDS_API_KEY_2": 133,
+      "ODDS_API_KEY": 129,
+      "ODDS_API_KEY_2": 131,
       "ODDS_API_KEY_20K": 18381
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Wichita St Shockers @ Kansas St Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 82,
-    "p4_events": 31,
+    "p4_events": 30,
     "unmatched": [
       "UMKC Kangaroos @ SE Missouri St Redhawks",
       "IUPUI Jaguars @ Loyola (Chi) Ramblers"
     ],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-11",
     "unmatched": []
   }
