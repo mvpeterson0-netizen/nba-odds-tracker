@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T19:45:36+00:00",
+  "finished_at": "2026-12-12T20:00:39+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -43,29 +43,81 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 89,
-      "ODDS_API_KEY_2": 90,
-      "ODDS_API_KEY_20K": 18185
+      "ODDS_API_KEY_2": 88,
+      "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Indiana St Sycamores @ Oregon Ducks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Youngstown St Penguins @ South Carolina Gamecocks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "CSU Fullerton Titans @ BYU Cougars",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Clemson Tigers @ TCU Horned Frogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Seton Hall Pirates @ Rutgers Scarlet Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Mercyhurst Lakers @ Syracuse Orange",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Mississippi St Bulldogs @ Marquette Golden Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Central Arkansas Bears @ Colorado Buffaloes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 99,
-    "p4_events": 23,
+    "p4_events": 21,
     "unmatched": [
       "UMKC Kangaroos @ SE Missouri St Redhawks",
       "IUPUI Jaguars @ Loyola (Chi) Ramblers"
     ],
-    "due": 0,
+    "due": 8,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 3,
+      "pull_type": "pregame",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 3,
     "torvik_asof": "2026-12-12",
     "unmatched": []
   }
