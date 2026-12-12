@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T01:00:28+00:00",
+  "fetched_at": "2026-12-12T01:15:19+00:00",
   "source": "espn",
   "count": 1,
   "game_date": "2026-12-11",
@@ -8,11 +8,11 @@
       "game_id": "401909456",
       "start_utc": "2026-12-12T01:00Z",
       "short_name": "SA VS BOS",
-      "state": "pre",
-      "status": "12/11 - 8:00 PM EST",
+      "state": "in",
+      "status": "11:37 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "11:37",
       "venue": "Hinkle Fieldhouse",
       "neutral_site": true,
       "broadcasts": [
@@ -27,59 +27,20 @@
         "record": null,
         "home_record": null,
         "away_record": null,
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "26.3"
-          },
-          "reboundsPerGame": {
-            "player": "Neemias Queta",
-            "value": "7.3"
-          },
-          "assistsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "6.7"
-          },
-          "rating": {
-            "player": "Jayson Tatum",
-            "value": "26.3 PPG, 7.2 RPG, 6.7 APG, 1.0 SPG, 0.7 BPG"
-          }
-        }
+        "leaders": null
       },
       "away": {
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 0,
+        "score": 3,
         "winner": null,
         "record": null,
         "home_record": null,
         "away_record": null,
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Victor Wembanyama",
-            "value": "31.6"
-          },
-          "reboundsPerGame": {
-            "player": "Victor Wembanyama",
-            "value": "12.3"
-          },
-          "assistsPerGame": {
-            "player": "Stephon Castle",
-            "value": "6.4"
-          },
-          "rating": {
-            "player": "Victor Wembanyama",
-            "value": "31.6 PPG, 12.3 RPG, 3.0 APG, 1.4 SPG, 3.7 BPG"
-          }
-        }
+        "leaders": null
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "SA -2.5",
-        "spread": 2.5,
-        "over_under": 213.5
-      }
+      "espn_line": null
     }
   ]
 }
