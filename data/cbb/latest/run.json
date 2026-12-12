@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T14:30:33+00:00",
+  "finished_at": "2026-12-12T14:45:37+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,7 +34,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-12.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
@@ -63,7 +65,7 @@
   "projlog": {
     "status": "ok",
     "logged": 0,
-    "torvik_asof": "2026-12-11",
+    "torvik_asof": "2026-12-12",
     "unmatched": [
       "UL Monroe Warhawks"
     ]
