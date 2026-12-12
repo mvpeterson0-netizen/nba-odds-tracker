@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T20:45:35+00:00",
+  "finished_at": "2026-12-12T21:00:41+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 3,
+    "player_rows": 92,
     "unparsed": [],
-    "queued": 0,
+    "queued": 3,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 3,
     "unparsed": [],
-    "queued": 0,
+    "queued": 3,
     "errors": []
   },
   "torvik": {
@@ -40,30 +40,70 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 87,
-      "ODDS_API_KEY_2": 88,
+      "ODDS_API_KEY": 85,
+      "ODDS_API_KEY_2": 84,
       "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "CSU Fullerton Titans @ BYU Cougars",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Clemson Tigers @ TCU Horned Frogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Seton Hall Pirates @ Rutgers Scarlet Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Mercyhurst Lakers @ Syracuse Orange",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Mississippi St Bulldogs @ Marquette Golden Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Central Arkansas Bears @ Colorado Buffaloes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 91,
-    "p4_events": 20,
+    "events": 90,
+    "p4_events": 18,
     "unmatched": [
       "UMKC Kangaroos @ SE Missouri St Redhawks",
       "IUPUI Jaguars @ Loyola (Chi) Ramblers"
     ],
-    "due": 0,
+    "due": 6,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-12",
     "unmatched": []
   }

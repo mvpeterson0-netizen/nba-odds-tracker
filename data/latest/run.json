@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T20:45:33+00:00",
+  "finished_at": "2026-12-12T21:00:37+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,14 +27,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 87,
-      "ODDS_API_KEY_2": 88,
+      "ODDS_API_KEY_2": 84,
       "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Milwaukee Bucks @ Memphis Grizzlies",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 170,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
