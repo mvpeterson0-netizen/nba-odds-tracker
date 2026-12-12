@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T00:00:39+00:00",
+  "finished_at": "2026-12-12T00:15:33+00:00",
   "game_date": "2026-12-11",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,23 +27,17 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 129,
-      "ODDS_API_KEY_2": 133,
+      "ODDS_API_KEY_2": 127,
       "ODDS_API_KEY_20K": 18381
     },
-    "pulled": [
-      {
-        "matchup": "San Antonio Spurs @ Boston Celtics",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 176,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
-    "links_backfill": [],
+    "due": 0,
+    "pregame_pulled": false,
+    "links_backfill": [
+      "Charlotte Hornets @ Washington Wizards: 30 links"
+    ],
     "status": "ok"
   }
 }
