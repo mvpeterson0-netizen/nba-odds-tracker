@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-13T22:45:34+00:00",
+  "fetched_at": "2026-12-13T23:00:35+00:00",
   "source": "espn",
   "count": 12,
   "game_date": "2026-12-13",
   "division_i_games": 36,
   "rows": [
     {
-      "game_id": "401921705",
-      "start_utc": "2026-12-13T20:30Z",
-      "short_name": "LSU VS HOU",
-      "state": "in",
-      "status": "1:15 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "1:15",
-      "venue": "Toyota Center (Houston)",
-      "neutral_site": true,
-      "broadcasts": [
-        "ESPN"
-      ],
-      "home": {
-        "team_id": "248",
-        "abbr": "HOU",
-        "name": "Houston Cougars",
-        "score": 61,
-        "winner": null,
-        "record": "11-0",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Mercy Miller",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Chendall Weaver",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Dedan Thomas Jr.",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Joseph Tugler",
-            "value": "12 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 1,
-        "loc": "Houston",
-        "nick": "Cougars"
-      },
-      "away": {
-        "team_id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": 76,
-        "winner": null,
-        "record": "10-0",
-        "home_record": "7-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Brice Dessert",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Michael Ruzic",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Donovan Dent",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Michael Ruzic",
-            "value": "16 PTS"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 14,
-        "loc": "LSU",
-        "nick": "Tigers"
-      },
-      "espn_line": null,
-      "date": "2026-12-13",
-      "p4": true
-    },
-    {
       "game_id": "401920801",
       "start_utc": "2026-12-13T21:00Z",
       "short_name": "ALST @ AUB",
       "state": "in",
-      "status": "7:00 - 2nd",
+      "status": "0:23 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "7:00",
+      "clock": "0:23",
       "venue": "Neville Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +23,7 @@
         "team_id": "2",
         "abbr": "AUB",
         "name": "Auburn Tigers",
-        "score": 70,
+        "score": 88,
         "winner": null,
         "record": "6-3",
         "home_record": "4-1",
@@ -119,11 +35,11 @@
           },
           "rebounds": {
             "player": "Thomas Dowd",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
-            "player": "Adam Olsen",
-            "value": "4"
+            "player": "Tahaad Pettiford",
+            "value": "5"
           },
           "rating": {
             "player": "Kevin Overton",
@@ -140,7 +56,7 @@
         "team_id": "2011",
         "abbr": "ALST",
         "name": "Alabama State Hornets",
-        "score": 35,
+        "score": 44,
         "winner": null,
         "record": "3-7",
         "home_record": "2-1",
@@ -152,7 +68,7 @@
           },
           "rebounds": {
             "player": "Mike James",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Paul McMillan IV",
@@ -160,7 +76,7 @@
           },
           "rating": {
             "player": "Mike James",
-            "value": "15 PTS, 6 REB"
+            "value": "15 PTS, 7 REB"
           }
         },
         "conf_id": "26",
@@ -178,10 +94,10 @@
       "start_utc": "2026-12-13T22:00Z",
       "short_name": "UTA @ ARK",
       "state": "in",
-      "status": "1:03 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "1:03",
+      "clock": "0:00",
       "venue": "Bud Walton Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +107,7 @@
         "team_id": "8",
         "abbr": "ARK",
         "name": "Arkansas Razorbacks",
-        "score": 46,
+        "score": 48,
         "winner": null,
         "record": "7-3",
         "home_record": "5-0",
@@ -224,7 +140,7 @@
         "team_id": "250",
         "abbr": "UTA",
         "name": "UT Arlington Mavericks",
-        "score": 23,
+        "score": 26,
         "winner": null,
         "record": "6-4",
         "home_record": "2-1",
@@ -252,6 +168,90 @@
         "rank": null,
         "loc": "UT Arlington",
         "nick": "Mavericks"
+      },
+      "espn_line": null,
+      "date": "2026-12-13",
+      "p4": true
+    },
+    {
+      "game_id": "401921705",
+      "start_utc": "2026-12-13T20:30Z",
+      "short_name": "LSU VS HOU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Toyota Center (Houston)",
+      "neutral_site": true,
+      "broadcasts": [
+        "ESPN"
+      ],
+      "home": {
+        "team_id": "248",
+        "abbr": "HOU",
+        "name": "Houston Cougars",
+        "score": 63,
+        "winner": false,
+        "record": "11-1",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Mercy Miller",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "Chendall Weaver",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Dedan Thomas Jr.",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Joseph Tugler",
+            "value": "12 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 1,
+        "loc": "Houston",
+        "nick": "Cougars"
+      },
+      "away": {
+        "team_id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": 76,
+        "winner": true,
+        "record": "11-0",
+        "home_record": "7-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Brice Dessert",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Mo Dioubate",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Donovan Dent",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Michael Ruzic",
+            "value": "16 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 14,
+        "loc": "LSU",
+        "nick": "Tigers"
       },
       "espn_line": null,
       "date": "2026-12-13",
@@ -837,7 +837,7 @@
         "provider": "DraftKings",
         "details": "IOWA -31.5",
         "spread": -31.5,
-        "over_under": 132.5
+        "over_under": 133.5
       },
       "date": "2026-12-13",
       "p4": true

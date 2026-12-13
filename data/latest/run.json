@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T22:45:34+00:00",
+  "finished_at": "2026-12-13T23:00:34+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -16,25 +16,33 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 26,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 34,
+      "ODDS_API_KEY": 30,
       "ODDS_API_KEY_2": 33,
-      "ODDS_API_KEY_20K": 17422
+      "ODDS_API_KEY_20K": 17415
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Los Angeles Clippers @ San Antonio Spurs",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 188,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
