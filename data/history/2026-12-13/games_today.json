@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T22:30:21+00:00",
+  "fetched_at": "2026-12-13T22:45:22+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-12-13",
@@ -8,11 +8,11 @@
       "game_id": "401910098",
       "start_utc": "2026-12-13T20:00Z",
       "short_name": "BOS @ BKN",
-      "state": "in",
-      "status": "1:05 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:05",
+      "clock": "0.0",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,10 +22,10 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 102,
-        "winner": null,
-        "record": "8-15",
-        "home_record": "2-7",
+        "score": 105,
+        "winner": false,
+        "record": "8-16",
+        "home_record": "2-8",
         "away_record": "6-8",
         "leaders": {
           "points": {
@@ -50,11 +50,11 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 111,
-        "winner": null,
-        "record": "16-8",
+        "score": 115,
+        "winner": true,
+        "record": "17-8",
         "home_record": "7-2",
-        "away_record": "9-6",
+        "away_record": "10-6",
         "leaders": {
           "points": {
             "player": "Jayson Tatum",
@@ -81,10 +81,10 @@
       "start_utc": "2026-12-13T20:30Z",
       "short_name": "TOR @ OKC",
       "state": "in",
-      "status": "10:53 - 4th",
+      "status": "4:40 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "10:53",
+      "clock": "4:40",
       "venue": "Paycom Center",
       "neutral_site": false,
       "broadcasts": [
@@ -95,7 +95,7 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 87,
+        "score": 102,
         "winner": null,
         "record": "12-12",
         "home_record": "6-4",
@@ -103,19 +103,19 @@
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "26"
+            "value": "28"
           },
           "rebounds": {
             "player": "Aday Mara",
-            "value": "6"
+            "value": "9"
           },
           "assists": {
-            "player": "Alex Caruso",
+            "player": "Aday Mara",
             "value": "4"
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "26 PTS"
+            "value": "28 PTS"
           }
         }
       },
@@ -123,7 +123,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 88,
+        "score": 99,
         "winner": null,
         "record": "10-13",
         "home_record": "5-7",
@@ -135,15 +135,15 @@
           },
           "rebounds": {
             "player": "Scottie Barnes",
-            "value": "8"
+            "value": "11"
           },
           "assists": {
             "player": "Immanuel Quickley",
             "value": "10"
           },
           "rating": {
-            "player": "Ja'Kobe Walter",
-            "value": "21 PTS"
+            "player": "Scottie Barnes",
+            "value": "18 PTS, 11 REB"
           }
         }
       },
@@ -154,10 +154,10 @@
       "start_utc": "2026-12-13T22:00Z",
       "short_name": "DET @ IND",
       "state": "in",
-      "status": "1:39 - 1st",
+      "status": "8:55 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "1:39",
+      "period": 2,
+      "clock": "8:55",
       "venue": "Gainbridge Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
@@ -167,27 +167,27 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 21,
+        "score": 34,
         "winner": null,
         "record": "9-15",
         "home_record": "4-6",
         "away_record": "5-8",
         "leaders": {
           "points": {
-            "player": "Ivica Zubac",
-            "value": "10"
+            "player": "Aaron Nesmith",
+            "value": "11"
           },
           "rebounds": {
             "player": "Ivica Zubac",
             "value": "6"
           },
           "assists": {
-            "player": "Pascal Siakam",
+            "player": "Andrew Nembhard",
             "value": "2"
           },
           "rating": {
-            "player": "Ivica Zubac",
-            "value": "10 PTS, 6 REB"
+            "player": "Aaron Nesmith",
+            "value": "11 PTS"
           }
         }
       },
@@ -195,22 +195,22 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 17,
+        "score": 31,
         "winner": null,
         "record": "15-8",
         "home_record": "6-5",
         "away_record": "9-3",
         "leaders": {
           "points": {
-            "player": "John Collins",
-            "value": "5"
+            "player": "Kevin Huerter",
+            "value": "7"
           },
           "rebounds": {
             "player": "John Collins",
-            "value": "3"
+            "value": "5"
           },
           "assists": {
-            "player": "Tolu Smith",
+            "player": "Ausar Thompson",
             "value": "2"
           },
           "rating": {
@@ -449,7 +449,7 @@
         "provider": "DraftKings",
         "details": "NO -4.5",
         "spread": 4.5,
-        "over_under": 229.5
+        "over_under": 230.5
       }
     }
   ]
