@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T17:00:34+00:00",
+  "fetched_at": "2026-12-13T17:15:34+00:00",
   "source": "espn",
   "count": 12,
   "game_date": "2026-12-13",
@@ -9,11 +9,11 @@
       "game_id": "401920432",
       "start_utc": "2026-12-13T17:00Z",
       "short_name": "WCU @ UVA",
-      "state": "pre",
-      "status": "12/13 - 12:00 PM EST",
+      "state": "in",
+      "status": "15:09 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "15:09",
       "venue": "John Paul Jones Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,23 @@
         "team_id": "258",
         "abbr": "UVA",
         "name": "Virginia Cavaliers",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "10-1",
         "home_record": "6-1",
         "away_record": "1-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Sam Lewis",
-            "value": "14.8"
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Thijs De Ridder",
-            "value": "8.0"
+          "rebounds": {
+            "player": "Sam Lewis",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Chance Mallory",
-            "value": "4.7"
+          "rating": {
+            "player": "Sam Lewis",
+            "value": "6 PTS"
           }
         },
         "conf_id": "2",
@@ -52,23 +52,23 @@
         "team_id": "2717",
         "abbr": "WCU",
         "name": "Western Carolina Catamounts",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "6-5",
         "home_record": "5-1",
         "away_record": "1-4",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
+            "player": "Isaiah Manning",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Tayeshaun Smith",
+            "value": "1"
+          },
+          "rating": {
             "player": "Jaeden Roberts",
-            "value": "14.2"
-          },
-          "reboundsPerGame": {
-            "player": "Samuel Dada",
-            "value": "6.9"
-          },
-          "assistsPerGame": {
-            "player": "Jacob Zhu",
-            "value": "3.1"
+            "value": "3 PTS"
           }
         },
         "conf_id": "24",
@@ -77,12 +77,7 @@
         "loc": "Western Carolina",
         "nick": "Catamounts"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "UVA -26.5",
-        "spread": -26.5,
-        "over_under": 147.5
-      },
+      "espn_line": null,
       "date": "2026-12-13",
       "p4": true
     },
