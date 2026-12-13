@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-12-13T04:00:36+00:00",
+  "fetched_at": "2026-12-13T04:08:55+00:00",
   "source": "espn",
   "count": 29,
   "game_date": "2026-12-12",
   "division_i_games": 102,
   "rows": [
-    {
-      "game_id": "401909766",
-      "start_utc": "2026-12-13T02:00Z",
-      "short_name": "CARK @ COLO",
-      "state": "in",
-      "status": "0:16 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:16",
-      "venue": "CU Events Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "38",
-        "abbr": "COLO",
-        "name": "Colorado Buffaloes",
-        "score": 65,
-        "winner": null,
-        "record": "5-4",
-        "home_record": "4-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Barrington Hargress",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Josiah Sanders",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Barrington Hargress",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Barrington Hargress",
-            "value": "20 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Colorado",
-        "nick": "Buffaloes"
-      },
-      "away": {
-        "team_id": "2110",
-        "abbr": "CARK",
-        "name": "Central Arkansas Bears",
-        "score": 70,
-        "winner": null,
-        "record": "6-4",
-        "home_record": "4-0",
-        "away_record": "2-4",
-        "leaders": {
-          "points": {
-            "player": "Ty Robinson",
-            "value": "30"
-          },
-          "rebounds": {
-            "player": "Malchiah Marable",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Ty Robinson",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Ty Robinson",
-            "value": "30 PTS"
-          }
-        },
-        "conf_id": "30",
-        "conf": null,
-        "rank": null,
-        "loc": "Central Arkansas",
-        "nick": "Bears"
-      },
-      "espn_line": null,
-      "date": "2026-12-12",
-      "p4": true
-    },
     {
       "game_id": "401921888",
       "start_utc": "2026-12-12T19:00Z",
@@ -2436,6 +2352,90 @@
         "rank": null,
         "loc": "Mississippi State",
         "nick": "Bulldogs"
+      },
+      "espn_line": null,
+      "date": "2026-12-12",
+      "p4": true
+    },
+    {
+      "game_id": "401909766",
+      "start_utc": "2026-12-13T02:00Z",
+      "short_name": "CARK @ COLO",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "CU Events Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "38",
+        "abbr": "COLO",
+        "name": "Colorado Buffaloes",
+        "score": 70,
+        "winner": false,
+        "record": "5-5",
+        "home_record": "4-2",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Barrington Hargress",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "Josiah Sanders",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Barrington Hargress",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Alex Dickeson",
+            "value": "17 PTS, 3 STL"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Colorado",
+        "nick": "Buffaloes"
+      },
+      "away": {
+        "team_id": "2110",
+        "abbr": "CARK",
+        "name": "Central Arkansas Bears",
+        "score": 72,
+        "winner": true,
+        "record": "7-4",
+        "home_record": "4-0",
+        "away_record": "3-4",
+        "leaders": {
+          "points": {
+            "player": "Ty Robinson",
+            "value": "30"
+          },
+          "rebounds": {
+            "player": "Malchiah Marable",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Ty Robinson",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Ty Robinson",
+            "value": "30 PTS"
+          }
+        },
+        "conf_id": "30",
+        "conf": null,
+        "rank": null,
+        "loc": "Central Arkansas",
+        "nick": "Bears"
       },
       "espn_line": null,
       "date": "2026-12-12",

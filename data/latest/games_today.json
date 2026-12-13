@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T04:00:30+00:00",
+  "fetched_at": "2026-12-13T04:08:47+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-12",
@@ -294,11 +294,11 @@
       "game_id": "401910094",
       "start_utc": "2026-12-13T01:30Z",
       "short_name": "NY @ MIA",
-      "state": "in",
-      "status": "59.9 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "59.9",
+      "clock": "0.0",
       "venue": "Kaseya Center",
       "neutral_site": false,
       "broadcasts": [
@@ -308,10 +308,10 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 100,
-        "winner": null,
-        "record": "15-8",
-        "home_record": "9-3",
+        "score": 104,
+        "winner": true,
+        "record": "16-8",
+        "home_record": "10-3",
         "away_record": "6-5",
         "leaders": {
           "points": {
@@ -320,7 +320,7 @@
           },
           "rebounds": {
             "player": "Giannis Antetokounmpo",
-            "value": "15"
+            "value": "16"
           },
           "assists": {
             "player": "Giannis Antetokounmpo",
@@ -328,7 +328,7 @@
           },
           "rating": {
             "player": "Giannis Antetokounmpo",
-            "value": "23 PTS, 15 REB, 7 AST"
+            "value": "23 PTS, 16 REB, 7 AST"
           }
         }
       },
@@ -336,15 +336,15 @@
         "team_id": "18",
         "abbr": "NY",
         "name": "New York Knicks",
-        "score": 93,
-        "winner": null,
-        "record": "13-11",
+        "score": 98,
+        "winner": false,
+        "record": "13-12",
         "home_record": "7-6",
-        "away_record": "6-5",
+        "away_record": "6-6",
         "leaders": {
           "points": {
             "player": "Jalen Brunson",
-            "value": "22"
+            "value": "24"
           },
           "rebounds": {
             "player": "Karl-Anthony Towns",
@@ -352,11 +352,11 @@
           },
           "assists": {
             "player": "Jalen Brunson",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
-            "player": "Karl-Anthony Towns",
-            "value": "15 PTS, 15 REB"
+            "player": "OG Anunoby",
+            "value": "21 PTS, 8 REB"
           }
         }
       },
@@ -367,10 +367,10 @@
       "start_utc": "2026-12-13T02:00Z",
       "short_name": "MIN @ PHX",
       "state": "in",
-      "status": "9:16 - 4th",
+      "status": "6:51 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "9:16",
+      "clock": "6:51",
       "venue": "Mortgage Matchup Center",
       "neutral_site": false,
       "broadcasts": [
@@ -382,7 +382,7 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 93,
+        "score": 97,
         "winner": null,
         "record": "10-13",
         "home_record": "6-7",
@@ -394,15 +394,15 @@
           },
           "rebounds": {
             "player": "Dejounte Murray",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Collin Gillespie",
             "value": "7"
           },
           "rating": {
-            "player": "Dillon Brooks",
-            "value": "26 PTS"
+            "player": "Miles Bridges",
+            "value": "19 PTS"
           }
         }
       },
@@ -410,7 +410,7 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 114,
+        "score": 120,
         "winner": null,
         "record": "18-7",
         "home_record": "10-4",
@@ -426,7 +426,7 @@
           },
           "assists": {
             "player": "Ayo Dosunmu",
-            "value": "7"
+            "value": "8"
           },
           "rating": {
             "player": "Bones Hyland",
@@ -441,10 +441,10 @@
       "start_utc": "2026-12-13T02:30Z",
       "short_name": "DEN @ UTAH",
       "state": "in",
-      "status": "11:06 - 3rd",
+      "status": "7:01 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "11:06",
+      "clock": "7:01",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -455,7 +455,7 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 69,
+        "score": 78,
         "winner": null,
         "record": "7-18",
         "home_record": "3-10",
@@ -466,12 +466,12 @@
             "value": "27"
           },
           "rebounds": {
-            "player": "Brice Sensabaugh",
-            "value": "5"
+            "player": "Jusuf Nurkic",
+            "value": "8"
           },
           "assists": {
             "player": "Keyonte George",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
             "player": "Brice Sensabaugh",
@@ -483,7 +483,7 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 72,
+        "score": 86,
         "winner": null,
         "record": "12-10",
         "home_record": "5-4",
@@ -491,7 +491,7 @@
         "leaders": {
           "points": {
             "player": "Jamal Murray",
-            "value": "19"
+            "value": "31"
           },
           "rebounds": {
             "player": "Jamal Murray",
@@ -499,11 +499,11 @@
           },
           "assists": {
             "player": "Cameron Johnson",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Jamal Murray",
-            "value": "19 PTS"
+            "value": "31 PTS"
           }
         }
       },
@@ -514,10 +514,10 @@
       "start_utc": "2026-12-13T03:00Z",
       "short_name": "ATL @ POR",
       "state": "in",
-      "status": "5:17 - 2nd",
+      "status": "2:08 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "5:17",
+      "clock": "2:08",
       "venue": "Moda Center",
       "neutral_site": false,
       "broadcasts": [
@@ -528,7 +528,7 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 49,
+        "score": 58,
         "winner": null,
         "record": "15-9",
         "home_record": "7-4",
@@ -543,12 +543,12 @@
             "value": "5"
           },
           "assists": {
-            "player": "Ja Morant",
+            "player": "Deni Avdija",
             "value": "4"
           },
           "rating": {
             "player": "Deni Avdija",
-            "value": "11 PTS"
+            "value": "13 PTS"
           }
         }
       },
@@ -556,7 +556,7 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 40,
+        "score": 57,
         "winner": null,
         "record": "14-9",
         "home_record": "6-5",
@@ -564,19 +564,19 @@
         "leaders": {
           "points": {
             "player": "Nickeil Alexander-Walker",
-            "value": "9"
+            "value": "16"
           },
           "rebounds": {
-            "player": "Onyeka Okongwu",
+            "player": "Jock Landale",
             "value": "3"
           },
           "assists": {
-            "player": "Onyeka Okongwu",
-            "value": "3"
+            "player": "Kingston Flemings",
+            "value": "4"
           },
           "rating": {
             "player": "Nickeil Alexander-Walker",
-            "value": "9 PTS"
+            "value": "16 PTS"
           }
         }
       },
