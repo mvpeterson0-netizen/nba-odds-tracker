@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T23:45:28+00:00",
+  "finished_at": "2026-12-13T00:00:40+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 3,
-    "player_rows": 95,
+    "new_games": 2,
+    "player_rows": 62,
     "unparsed": [],
-    "queued": 3,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 3,
+    "new_games": 2,
     "unparsed": [],
-    "queued": 3,
+    "queued": 2,
     "errors": []
   },
   "torvik": {
@@ -40,29 +40,39 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 79,
-      "ODDS_API_KEY_2": 76,
+      "ODDS_API_KEY": 75,
+      "ODDS_API_KEY_2": 74,
       "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Central Arkansas Bears @ Colorado Buffaloes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 50,
-    "p4_events": 10,
+    "events": 47,
+    "p4_events": 9,
     "unmatched": [
       "IUPUI Jaguars @ Loyola (Chi) Ramblers"
     ],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-12",
     "unmatched": []
   }

@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-12T23:45:26+00:00",
+  "finished_at": "2026-12-13T00:00:38+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,18 +26,24 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 79,
+      "ODDS_API_KEY": 75,
       "ODDS_API_KEY_2": 76,
       "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Golden State Warriors @ Cleveland Cavaliers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 182,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
-    "links_backfill": [
-      "Detroit Pistons @ Indiana Pacers: 0 links"
-    ],
+    "due": 1,
+    "pregame_pulled": true,
+    "links_backfill": [],
     "status": "ok"
   }
 }
