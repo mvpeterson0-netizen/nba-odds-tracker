@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T18:00:40+00:00",
+  "fetched_at": "2026-12-13T18:15:26+00:00",
   "source": "espn",
   "count": 12,
   "game_date": "2026-12-13",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-13T17:00Z",
       "short_name": "WCU @ UVA",
       "state": "in",
-      "status": "0:23 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "0:23",
+      "clock": "0:00",
       "venue": "John Paul Jones Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -56,7 +56,7 @@
         "team_id": "2717",
         "abbr": "WCU",
         "name": "Western Carolina Catamounts",
-        "score": 22,
+        "score": 23,
         "winner": null,
         "record": "6-5",
         "home_record": "5-1",
@@ -93,11 +93,11 @@
       "game_id": "401920386",
       "start_utc": "2026-12-13T18:00Z",
       "short_name": "RAD @ VT",
-      "state": "pre",
-      "status": "12/13 - 1:00 PM EST",
+      "state": "in",
+      "status": "13:44 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "13:44",
       "venue": "Cassell Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -107,23 +107,27 @@
         "team_id": "259",
         "abbr": "VT",
         "name": "Virginia Tech Hokies",
-        "score": 0,
+        "score": 11,
         "winner": null,
         "record": "8-3",
         "home_record": "6-1",
         "away_record": "0-1",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Ben Hammond",
-            "value": "18.9"
+          "points": {
+            "player": "Isaiah Elohim",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Tyler Johnson",
-            "value": "6.5"
+          "rebounds": {
+            "player": "Amani Hansberry",
+            "value": "3"
           },
-          "assistsPerGame": {
-            "player": "Ben Hammond",
-            "value": "4.9"
+          "assists": {
+            "player": "Butta Johnson",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Isaiah Elohim",
+            "value": "6 PTS"
           }
         },
         "conf_id": "2",
@@ -136,23 +140,27 @@
         "team_id": "2515",
         "abbr": "RAD",
         "name": "Radford Highlanders",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "5-6",
         "home_record": "2-1",
         "away_record": "1-5",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Mathieu Grujicic",
-            "value": "13.9"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Tristan Gross",
-            "value": "4.9"
+            "value": "6"
           },
-          "assistsPerGame": {
-            "player": "Warren Keel Jr.",
-            "value": "3.5"
+          "rebounds": {
+            "player": "Tristan Gross",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Ja'Corey Robinson",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Tristan Gross",
+            "value": "6 PTS"
           }
         },
         "conf_id": "6",
@@ -161,12 +169,7 @@
         "loc": "Radford",
         "nick": "Highlanders"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "VT -19.5",
-        "spread": -19.5,
-        "over_under": 140.5
-      },
+      "espn_line": null,
       "date": "2026-12-13",
       "p4": true
     },
