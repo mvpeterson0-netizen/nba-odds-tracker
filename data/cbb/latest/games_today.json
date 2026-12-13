@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T02:15:38+00:00",
+  "fetched_at": "2026-12-13T02:30:33+00:00",
   "source": "espn",
   "count": 29,
   "game_date": "2026-12-12",
@@ -93,11 +93,11 @@
       "game_id": "401921690",
       "start_utc": "2026-12-13T00:00Z",
       "short_name": "MIZ VS NEB",
-      "state": "in",
-      "status": "4:02 - OT",
-      "completed": false,
+      "state": "post",
+      "status": "Final/OT",
+      "completed": true,
       "period": 3,
-      "clock": "4:02",
+      "clock": "0:00",
       "venue": "T-Mobile Center",
       "neutral_site": true,
       "broadcasts": [
@@ -107,18 +107,18 @@
         "team_id": "158",
         "abbr": "NEB",
         "name": "Nebraska Cornhuskers",
-        "score": 72,
-        "winner": null,
-        "record": "9-1",
+        "score": 83,
+        "winner": true,
+        "record": "10-1",
         "home_record": "4-1",
         "away_record": "2-0",
         "leaders": {
           "points": {
-            "player": "Pryce Sandfort",
-            "value": "18"
+            "player": "Braden Frager",
+            "value": "22"
           },
           "rebounds": {
-            "player": "Damon Wilkinson",
+            "player": "Boden Kapke",
             "value": "8"
           },
           "assists": {
@@ -127,7 +127,7 @@
           },
           "rating": {
             "player": "Braden Frager",
-            "value": "16 PTS"
+            "value": "22 PTS"
           }
         },
         "conf_id": "7",
@@ -140,27 +140,27 @@
         "team_id": "142",
         "abbr": "MIZ",
         "name": "Missouri Tigers",
-        "score": 69,
-        "winner": null,
-        "record": "7-3",
+        "score": 75,
+        "winner": false,
+        "record": "7-4",
         "home_record": "6-1",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Trent Pierce",
+            "player": "Jamier Jones",
             "value": "13"
           },
           "rebounds": {
             "player": "Bryson Tiller",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
             "player": "Mark Mitchell Jr.",
             "value": "5"
           },
           "rating": {
-            "player": "Bryson Tiller",
-            "value": "10 PTS, 8 REB"
+            "player": "Jamier Jones",
+            "value": "13 PTS"
           }
         },
         "conf_id": "23",
@@ -178,10 +178,10 @@
       "start_utc": "2026-12-13T02:00Z",
       "short_name": "CARK @ COLO",
       "state": "in",
-      "status": "12:07 - 1st",
+      "status": "7:03 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "12:07",
+      "clock": "7:03",
       "venue": "CU Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +191,7 @@
         "team_id": "38",
         "abbr": "COLO",
         "name": "Colorado Buffaloes",
-        "score": 10,
+        "score": 15,
         "winner": null,
         "record": "5-4",
         "home_record": "4-1",
@@ -199,15 +199,15 @@
         "leaders": {
           "points": {
             "player": "Jalin Holland",
-            "value": "6"
+            "value": "8"
           },
           "rebounds": {
-            "player": "Josiah Sanders",
-            "value": "2"
+            "player": "Justin Neely",
+            "value": "3"
           },
           "rating": {
             "player": "Jalin Holland",
-            "value": "6 PTS"
+            "value": "8 PTS"
           }
         },
         "conf_id": "8",
@@ -220,27 +220,27 @@
         "team_id": "2110",
         "abbr": "CARK",
         "name": "Central Arkansas Bears",
-        "score": 15,
+        "score": 24,
         "winner": null,
         "record": "6-4",
         "home_record": "4-0",
         "away_record": "2-4",
         "leaders": {
           "points": {
-            "player": "Cole McCormick",
-            "value": "5"
+            "player": "Tucker Anderson",
+            "value": "9"
           },
           "rebounds": {
-            "player": "Malchiah Marable",
+            "player": "Simm-Marten Saadi",
             "value": "3"
           },
           "assists": {
             "player": "Luke Moore",
-            "value": "1"
+            "value": "2"
           },
           "rating": {
-            "player": "Cole McCormick",
-            "value": "5 PTS"
+            "player": "Tucker Anderson",
+            "value": "9 PTS"
           }
         },
         "conf_id": "30",
