@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T21:45:29+00:00",
+  "finished_at": "2026-12-13T22:00:43+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 31,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -40,27 +40,43 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 36,
-      "ODDS_API_KEY_2": 37,
-      "ODDS_API_KEY_20K": 17429
+      "ODDS_API_KEY": 34,
+      "ODDS_API_KEY_2": 33,
+      "ODDS_API_KEY_20K": 17422
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Western Illinois Leathernecks @ Iowa Hawkeyes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "North Carolina Central Eagles @ Iowa State Cyclones",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 29,
-    "p4_events": 7,
+    "p4_events": 6,
     "unmatched": [],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-13",
     "unmatched": []
   }

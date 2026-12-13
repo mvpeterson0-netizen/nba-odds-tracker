@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T21:45:27+00:00",
+  "finished_at": "2026-12-13T22:00:40+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,14 +27,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 36,
-      "ODDS_API_KEY_2": 37,
-      "ODDS_API_KEY_20K": 17429
+      "ODDS_API_KEY_2": 33,
+      "ODDS_API_KEY_20K": 17422
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Houston Rockets @ Chicago Bulls",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 188,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
