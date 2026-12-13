@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T23:00:27+00:00",
+  "fetched_at": "2026-12-13T23:15:20+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-12-13",
@@ -80,11 +80,11 @@
       "game_id": "401910099",
       "start_utc": "2026-12-13T20:30Z",
       "short_name": "TOR @ OKC",
-      "state": "in",
-      "status": "48.2 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "48.2",
+      "clock": "0.0",
       "venue": "Paycom Center",
       "neutral_site": false,
       "broadcasts": [
@@ -95,15 +95,15 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 111,
-        "winner": null,
-        "record": "12-12",
-        "home_record": "6-4",
+        "score": 116,
+        "winner": true,
+        "record": "13-12",
+        "home_record": "7-4",
         "away_record": "6-8",
         "leaders": {
           "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "28"
+            "value": "32"
           },
           "rebounds": {
             "player": "Aday Mara",
@@ -115,7 +115,7 @@
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "28 PTS"
+            "value": "32 PTS"
           }
         }
       },
@@ -123,19 +123,19 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 105,
-        "winner": null,
-        "record": "10-13",
+        "score": 110,
+        "winner": false,
+        "record": "10-14",
         "home_record": "5-7",
-        "away_record": "5-6",
+        "away_record": "5-7",
         "leaders": {
           "points": {
-            "player": "Ja'Kobe Walter",
-            "value": "21"
+            "player": "Scottie Barnes",
+            "value": "24"
           },
           "rebounds": {
             "player": "Scottie Barnes",
-            "value": "13"
+            "value": "14"
           },
           "assists": {
             "player": "Immanuel Quickley",
@@ -143,7 +143,7 @@
           },
           "rating": {
             "player": "Scottie Barnes",
-            "value": "20 PTS, 13 REB, 6 AST"
+            "value": "24 PTS, 14 REB, 6 AST"
           }
         }
       },
@@ -154,10 +154,10 @@
       "start_utc": "2026-12-13T22:00Z",
       "short_name": "DET @ IND",
       "state": "in",
-      "status": "2:22 - 2nd",
+      "status": "Halftime",
       "completed": false,
       "period": 2,
-      "clock": "2:22",
+      "clock": "0.4",
       "venue": "Gainbridge Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
@@ -167,7 +167,7 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 56,
+        "score": 64,
         "winner": null,
         "record": "9-15",
         "home_record": "4-6",
@@ -175,19 +175,19 @@
         "leaders": {
           "points": {
             "player": "Ivica Zubac",
-            "value": "18"
+            "value": "22"
           },
           "rebounds": {
             "player": "Ivica Zubac",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Andrew Nembhard",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Ivica Zubac",
-            "value": "18 PTS, 9 REB"
+            "value": "22 PTS, 10 REB"
           }
         }
       },
@@ -195,7 +195,7 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 45,
+        "score": 53,
         "winner": null,
         "record": "15-8",
         "home_record": "6-5",
@@ -206,16 +206,16 @@
             "value": "11"
           },
           "rebounds": {
-            "player": "Ausar Thompson",
+            "player": "John Collins",
             "value": "5"
           },
           "assists": {
-            "player": "Ausar Thompson",
+            "player": "Kevin Huerter",
             "value": "2"
           },
           "rating": {
-            "player": "Ebuka Okorie",
-            "value": "11 PTS"
+            "player": "John Collins",
+            "value": "9 PTS"
           }
         }
       },
@@ -225,11 +225,11 @@
       "game_id": "401910101",
       "start_utc": "2026-12-13T23:00Z",
       "short_name": "HOU @ CHI",
-      "state": "pre",
-      "status": "12/13 - 6:00 PM EST",
+      "state": "in",
+      "status": "8:08 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "8:08",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -237,27 +237,27 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "9-14",
         "home_record": "4-8",
         "away_record": "5-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Matas Buzelis",
-            "value": "15.8"
+          "points": {
+            "player": "Isaac Okoro",
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Jalen Smith",
-            "value": "7.5"
+          "rebounds": {
+            "player": "Buddy Hield",
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Josh Giddey",
-            "value": "8.9"
+            "value": "2"
           },
           "rating": {
-            "player": "Josh Giddey",
-            "value": "10.7 PPG, 6.4 RPG, 8.9 APG, 0.4 SPG, 0.6 BPG"
+            "player": "Isaac Okoro",
+            "value": "5 PTS"
           }
         }
       },
@@ -265,36 +265,31 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "19-5",
         "home_record": "13-1",
         "away_record": "6-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Alperen Sengun",
-            "value": "22.6"
+          "points": {
+            "player": "Amen Thompson",
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Alperen Sengun",
-            "value": "9.1"
+          "rebounds": {
+            "player": "Amen Thompson",
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Alperen Sengun",
-            "value": "7.4"
+            "value": "1"
           },
           "rating": {
-            "player": "Alperen Sengun",
-            "value": "22.6 PPG, 9.1 RPG, 7.4 APG, 0.8 SPG, 0.8 BPG"
+            "player": "Amen Thompson",
+            "value": "4 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "HOU -10.5",
-        "spread": 10.5,
-        "over_under": 227.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910102",
@@ -369,9 +364,9 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "SA -6.5",
-        "spread": -6.5,
-        "over_under": 220.5
+        "details": "SA -8.5",
+        "spread": -8.5,
+        "over_under": 219.5
       }
     },
     {
