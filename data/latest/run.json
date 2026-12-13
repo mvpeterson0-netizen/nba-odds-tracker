@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T19:15:32+00:00",
+  "finished_at": "2026-12-13T19:30:26+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,23 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 44,
+      "ODDS_API_KEY": 40,
       "ODDS_API_KEY_2": 43,
       "ODDS_API_KEY_20K": 17513
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Toronto Raptors @ Oklahoma City Thunder",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 156,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
