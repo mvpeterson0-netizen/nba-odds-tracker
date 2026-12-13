@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T20:00:36+00:00",
+  "fetched_at": "2026-12-13T20:15:27+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-12-13",
@@ -8,11 +8,11 @@
       "game_id": "401910098",
       "start_utc": "2026-12-13T20:00Z",
       "short_name": "BOS @ BKN",
-      "state": "pre",
-      "status": "12/13 - 3:00 PM EST",
+      "state": "in",
+      "status": "9:12 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:12",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,27 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "8-15",
         "home_record": "2-7",
         "away_record": "6-8",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Julius Randle",
-            "value": "22.4"
+          "points": {
+            "player": "Mikel Brown Jr.",
+            "value": "2"
           },
-          "reboundsPerGame": {
+          "rebounds": {
+            "player": "Mikel Brown Jr.",
+            "value": "1"
+          },
+          "assists": {
             "player": "Day'Ron Sharpe",
-            "value": "7.7"
-          },
-          "assistsPerGame": {
-            "player": "Julius Randle",
-            "value": "4.6"
+            "value": "1"
           },
           "rating": {
-            "player": "Julius Randle",
-            "value": "22.4 PPG, 6.0 RPG, 4.6 APG, 1.1 SPG, 0.1 BPG"
+            "player": "Day'Ron Sharpe",
+            "value": "2 PTS"
           }
         }
       },
@@ -50,36 +50,31 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 0,
+        "score": 4,
         "winner": null,
         "record": "16-8",
         "home_record": "7-2",
         "away_record": "9-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "26.3"
+          "points": {
+            "player": "Ron Harper Jr.",
+            "value": "3"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Jayson Tatum",
-            "value": "7.2"
+            "value": "1"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jayson Tatum",
-            "value": "6.7"
+            "value": "1"
           },
           "rating": {
-            "player": "Jayson Tatum",
-            "value": "26.3 PPG, 7.2 RPG, 6.7 APG, 1.0 SPG, 0.7 BPG"
+            "player": "Ron Harper Jr.",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "BOS -7.5",
-        "spread": 7.5,
-        "over_under": 214.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910099",
@@ -153,7 +148,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OKC -3.5",
         "spread": -3.5,
         "over_under": 222.5
@@ -230,7 +225,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "IND -2.5",
         "spread": -2.5,
         "over_under": 218.5
@@ -305,7 +300,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "HOU -10.5",
         "spread": 10.5,
         "over_under": 227.5
@@ -383,7 +378,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "SA -7.5",
         "spread": -7.5,
         "over_under": 220.5
@@ -461,7 +456,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "NO -4.5",
         "spread": 4.5,
         "over_under": 230.5
