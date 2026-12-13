@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T19:45:33+00:00",
+  "finished_at": "2026-12-13T20:00:45+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -41,26 +41,54 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 40,
-      "ODDS_API_KEY_2": 41,
-      "ODDS_API_KEY_20K": 17492
+      "ODDS_API_KEY_2": 39,
+      "ODDS_API_KEY_20K": 17478
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Alabama St Hornets @ Auburn Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "UT-Arlington Mavericks @ Arkansas Razorbacks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Western Illinois Leathernecks @ Iowa Hawkeyes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "North Carolina Central Eagles @ Iowa State Cyclones",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 37,
-    "p4_events": 11,
+    "p4_events": 9,
     "unmatched": [],
-    "due": 0,
+    "due": 4,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-13",
     "unmatched": []
   }
