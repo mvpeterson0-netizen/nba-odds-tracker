@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T01:15:37+00:00",
+  "fetched_at": "2026-12-13T01:30:31+00:00",
   "source": "espn",
   "count": 29,
   "game_date": "2026-12-12",
@@ -9,11 +9,11 @@
       "game_id": "401906872",
       "start_utc": "2026-12-12T22:50Z",
       "short_name": "MIA VS TEX",
-      "state": "in",
-      "status": "0:44 - OT",
-      "completed": false,
+      "state": "post",
+      "status": "Final/OT",
+      "completed": true,
       "period": 3,
-      "clock": "0:44",
+      "clock": "0:00",
       "venue": "Toyota Center (Houston)",
       "neutral_site": true,
       "broadcasts": [
@@ -23,15 +23,15 @@
         "team_id": "251",
         "abbr": "TEX",
         "name": "Texas Longhorns",
-        "score": 82,
-        "winner": null,
-        "record": "10-0",
+        "score": 85,
+        "winner": true,
+        "record": "11-0",
         "home_record": "6-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Elyjah Freeman",
-            "value": "19"
+            "player": "David Punch",
+            "value": "20"
           },
           "rebounds": {
             "player": "David Punch",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "David Punch",
-            "value": "18 PTS, 11 REB"
+            "value": "20 PTS, 11 REB"
           }
         },
         "conf_id": "23",
@@ -56,9 +56,9 @@
         "team_id": "2390",
         "abbr": "MIA",
         "name": "Miami Hurricanes",
-        "score": 75,
-        "winner": null,
-        "record": "9-2",
+        "score": 80,
+        "winner": false,
+        "record": "9-3",
         "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
@@ -90,14 +90,98 @@
       "p4": true
     },
     {
+      "game_id": "401909792",
+      "start_utc": "2026-12-13T01:00Z",
+      "short_name": "KU @ CONN",
+      "state": "in",
+      "status": "11:40 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "11:40",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "Fox"
+      ],
+      "home": {
+        "team_id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": 9,
+        "winner": null,
+        "record": "6-3",
+        "home_record": "5-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Braylon Mullins",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Colben Landrew",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Silas Demary Jr.",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Braylon Mullins",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "4",
+        "conf": null,
+        "rank": 20,
+        "loc": "UConn",
+        "nick": "Huskies"
+      },
+      "away": {
+        "team_id": "2305",
+        "abbr": "KU",
+        "name": "Kansas Jayhawks",
+        "score": 14,
+        "winner": null,
+        "record": "9-1",
+        "home_record": "5-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Taylen Kinney",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Trey Kaufman-Renn",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Tyran Stokes",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Tyran Stokes",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 5,
+        "loc": "Kansas",
+        "nick": "Jayhawks"
+      },
+      "espn_line": null,
+      "date": "2026-12-12",
+      "p4": true
+    },
+    {
       "game_id": "401921690",
       "start_utc": "2026-12-13T00:00Z",
       "short_name": "MIZ VS NEB",
       "state": "in",
-      "status": "17:44 - 2nd",
+      "status": "13:04 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "17:44",
+      "clock": "13:04",
       "venue": "T-Mobile Center",
       "neutral_site": true,
       "broadcasts": [
@@ -107,7 +191,7 @@
         "team_id": "158",
         "abbr": "NEB",
         "name": "Nebraska Cornhuskers",
-        "score": 33,
+        "score": 39,
         "winner": null,
         "record": "9-1",
         "home_record": "4-1",
@@ -118,11 +202,11 @@
             "value": "11"
           },
           "rebounds": {
-            "player": "Boden Kapke",
-            "value": "4"
+            "player": "Damon Wilkinson",
+            "value": "6"
           },
           "assists": {
-            "player": "Sam Orme",
+            "player": "Damon Wilkinson",
             "value": "2"
           },
           "rating": {
@@ -140,27 +224,27 @@
         "team_id": "142",
         "abbr": "MIZ",
         "name": "Missouri Tigers",
-        "score": 39,
+        "score": 53,
         "winner": null,
         "record": "7-3",
         "home_record": "6-1",
         "away_record": "0-0",
         "leaders": {
           "points": {
-            "player": "Cord Stansberry",
-            "value": "10"
+            "player": "Trent Pierce",
+            "value": "13"
           },
           "rebounds": {
             "player": "Bryson Tiller",
             "value": "5"
           },
           "assists": {
-            "player": "Aaron Rowe",
-            "value": "2"
+            "player": "Mark Mitchell Jr.",
+            "value": "5"
           },
           "rating": {
-            "player": "Bryson Tiller",
-            "value": "8 PTS"
+            "player": "Trent Pierce",
+            "value": "13 PTS"
           }
         },
         "conf_id": "23",
@@ -178,10 +262,10 @@
       "start_utc": "2026-12-12T23:30Z",
       "short_name": "MSST @ MARQ",
       "state": "in",
-      "status": "11:30 - 2nd",
+      "status": "6:26 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "11:30",
+      "clock": "6:26",
       "venue": "Fiserv Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -191,27 +275,27 @@
         "team_id": "269",
         "abbr": "MARQ",
         "name": "Marquette Golden Eagles",
-        "score": 59,
+        "score": 70,
         "winner": null,
         "record": "7-4",
         "home_record": "7-0",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "Royce Parham",
-            "value": "12"
+            "player": "Nolan Minessale",
+            "value": "19"
           },
           "rebounds": {
             "player": "Royce Parham",
-            "value": "12"
+            "value": "13"
           },
           "assists": {
             "player": "Nigel James Jr.",
-            "value": "7"
+            "value": "8"
           },
           "rating": {
-            "player": "Royce Parham",
-            "value": "12 PTS, 12 REB"
+            "player": "Nolan Minessale",
+            "value": "19 PTS"
           }
         },
         "conf_id": "4",
@@ -224,7 +308,7 @@
         "team_id": "344",
         "abbr": "MSST",
         "name": "Mississippi State Bulldogs",
-        "score": 37,
+        "score": 46,
         "winner": null,
         "record": "7-3",
         "home_record": "5-0",
@@ -232,19 +316,19 @@
         "leaders": {
           "points": {
             "player": "Josh Hubbard",
-            "value": "10"
+            "value": "15"
           },
           "rebounds": {
-            "player": "Tristan Reed",
+            "player": "King Grace",
             "value": "6"
           },
           "assists": {
             "player": "RJ Johnson",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
-            "player": "Thomas Bassong",
-            "value": "8 PTS"
+            "player": "King Grace",
+            "value": "7 PTS, 6 REB"
           }
         },
         "conf_id": "23",
@@ -2268,90 +2352,6 @@
         "rank": null,
         "loc": "Mercyhurst",
         "nick": "Lakers"
-      },
-      "espn_line": null,
-      "date": "2026-12-12",
-      "p4": true
-    },
-    {
-      "game_id": "401909792",
-      "start_utc": "2026-12-13T01:00Z",
-      "short_name": "KU @ CONN",
-      "state": "in",
-      "status": "16:43 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "16:43",
-      "venue": "M&T Bank Center at Gampel Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "Fox"
-      ],
-      "home": {
-        "team_id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": 2,
-        "winner": null,
-        "record": "6-3",
-        "home_record": "5-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Braylon Mullins",
-            "value": "2"
-          },
-          "rebounds": {
-            "player": "Colben Landrew",
-            "value": "2"
-          },
-          "assists": {
-            "player": "Silas Demary Jr.",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Braylon Mullins",
-            "value": "2 PTS"
-          }
-        },
-        "conf_id": "4",
-        "conf": null,
-        "rank": 20,
-        "loc": "UConn",
-        "nick": "Huskies"
-      },
-      "away": {
-        "team_id": "2305",
-        "abbr": "KU",
-        "name": "Kansas Jayhawks",
-        "score": 3,
-        "winner": null,
-        "record": "9-1",
-        "home_record": "5-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Leroy Blyden Jr.",
-            "value": "3"
-          },
-          "rebounds": {
-            "player": "Trey Kaufman-Renn",
-            "value": "2"
-          },
-          "assists": {
-            "player": "Trey Kaufman-Renn",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Leroy Blyden Jr.",
-            "value": "3 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 5,
-        "loc": "Kansas",
-        "nick": "Jayhawks"
       },
       "espn_line": null,
       "date": "2026-12-12",
