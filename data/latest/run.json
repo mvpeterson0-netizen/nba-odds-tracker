@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T01:45:33+00:00",
+  "finished_at": "2026-12-13T02:00:38+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -26,15 +26,23 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 69,
+      "ODDS_API_KEY": 65,
       "ODDS_API_KEY_2": 66,
-      "ODDS_API_KEY_20K": 18087
+      "ODDS_API_KEY_20K": 18073
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Atlanta Hawks @ Portland Trail Blazers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 196,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
