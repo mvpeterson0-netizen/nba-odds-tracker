@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T21:00:41+00:00",
+  "finished_at": "2026-12-13T21:15:35+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 2,
+    "player_rows": 59,
     "unparsed": [],
-    "queued": 0,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 2,
     "unparsed": [],
-    "queued": 0,
+    "queued": 2,
     "errors": []
   },
   "torvik": {
@@ -44,45 +44,23 @@
       "ODDS_API_KEY_2": 37,
       "ODDS_API_KEY_20K": 17436
     },
-    "pulled": [
-      {
-        "matchup": "UT-Arlington Mavericks @ Arkansas Razorbacks",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Western Illinois Leathernecks @ Iowa Hawkeyes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "North Carolina Central Eagles @ Iowa State Cyclones",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 33,
+    "events": 30,
     "p4_events": 7,
     "unmatched": [],
-    "due": 3,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 1,
+    "logged": 0,
     "torvik_asof": "2026-12-13",
     "unmatched": []
   }
