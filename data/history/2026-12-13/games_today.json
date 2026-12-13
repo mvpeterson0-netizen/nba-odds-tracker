@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T20:30:23+00:00",
+  "fetched_at": "2026-12-13T20:45:20+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-12-13",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-13T20:00Z",
       "short_name": "BOS @ BKN",
       "state": "in",
-      "status": "2:38 - 1st",
+      "status": "10:00 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:38",
+      "period": 2,
+      "clock": "10:00",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,15 +22,15 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 22,
+        "score": 31,
         "winner": null,
         "record": "8-15",
         "home_record": "2-7",
         "away_record": "6-8",
         "leaders": {
           "points": {
-            "player": "Mikel Brown Jr.",
-            "value": "7"
+            "player": "Egor Demin",
+            "value": "10"
           },
           "rebounds": {
             "player": "Day'Ron Sharpe",
@@ -41,8 +41,8 @@
             "value": "2"
           },
           "rating": {
-            "player": "Mikel Brown Jr.",
-            "value": "7 PTS"
+            "player": "Egor Demin",
+            "value": "10 PTS"
           }
         }
       },
@@ -50,7 +50,7 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 14,
+        "score": 28,
         "winner": null,
         "record": "16-8",
         "home_record": "7-2",
@@ -58,19 +58,19 @@
         "leaders": {
           "points": {
             "player": "Jayson Tatum",
-            "value": "5"
+            "value": "7"
           },
           "rebounds": {
             "player": "Jayson Tatum",
-            "value": "2"
+            "value": "4"
           },
           "assists": {
             "player": "Jayson Tatum",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Jayson Tatum",
-            "value": "5 PTS"
+            "value": "7 PTS"
           }
         }
       },
@@ -80,11 +80,11 @@
       "game_id": "401910099",
       "start_utc": "2026-12-13T20:30Z",
       "short_name": "TOR @ OKC",
-      "state": "pre",
-      "status": "12/13 - 3:30 PM EST",
+      "state": "in",
+      "status": "10:13 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "10:13",
       "venue": "Paycom Center",
       "neutral_site": false,
       "broadcasts": [
@@ -95,27 +95,23 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "12-12",
         "home_record": "6-4",
         "away_record": "6-8",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "31.3"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Aday Mara",
-            "value": "7.7"
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "5.3"
+          "assists": {
+            "player": "Alex Caruso",
+            "value": "1"
           },
           "rating": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "31.3 PPG, 4.3 RPG, 5.3 APG, 0.8 SPG, 0.9 BPG"
+            "player": "Aday Mara",
+            "value": "2 PTS"
           }
         }
       },
@@ -123,36 +119,31 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 0,
+        "score": 7,
         "winner": null,
         "record": "10-13",
         "home_record": "5-7",
         "away_record": "5-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Scottie Barnes",
-            "value": "29.0"
+          "points": {
+            "player": "Ja'Kobe Walter",
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Jakob Poeltl",
-            "value": "7.5"
+          "rebounds": {
+            "player": "Ja'Kobe Walter",
+            "value": "1"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Immanuel Quickley",
-            "value": "7.4"
+            "value": "1"
           },
           "rating": {
-            "player": "Scottie Barnes",
-            "value": "29.0 PPG, 6.6 RPG, 5.6 APG, 1.6 SPG, 1.2 BPG"
+            "player": "Ja'Kobe Walter",
+            "value": "3 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "OKC -3.5",
-        "spread": -3.5,
-        "over_under": 222.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910100",
@@ -226,9 +217,9 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "IND -2.5",
-        "spread": -2.5,
-        "over_under": 218.5
+        "details": "DET -1.5",
+        "spread": 1.5,
+        "over_under": 216.5
       }
     },
     {
@@ -379,8 +370,8 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "SA -7.5",
-        "spread": -7.5,
+        "details": "SA -6.5",
+        "spread": -6.5,
         "over_under": 220.5
       }
     },
