@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T18:45:32+00:00",
+  "finished_at": "2026-12-13T19:00:34+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,14 +27,22 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 46,
-      "ODDS_API_KEY_2": 47,
+      "ODDS_API_KEY_2": 43,
       "ODDS_API_KEY_20K": 17534
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Boston Celtics @ Brooklyn Nets",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 142,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
