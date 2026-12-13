@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T00:45:32+00:00",
+  "finished_at": "2026-12-13T01:00:36+00:00",
   "game_date": "2026-12-12",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -27,19 +27,23 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 71,
-      "ODDS_API_KEY_2": 74,
+      "ODDS_API_KEY_2": 70,
       "ODDS_API_KEY_20K": 18087
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Minnesota Timberwolves @ Phoenix Suns",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 164,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
-    "links_backfill": [
-      "Boston Celtics @ Brooklyn Nets: 0 links",
-      "Houston Rockets @ Chicago Bulls: 0 links",
-      "Los Angeles Clippers @ San Antonio Spurs: 0 links"
-    ],
+    "due": 1,
+    "pregame_pulled": true,
+    "links_backfill": [],
     "status": "ok"
   }
 }
