@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T16:45:32+00:00",
+  "finished_at": "2026-12-13T17:00:36+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -41,26 +41,84 @@
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 48,
-      "ODDS_API_KEY_2": 50,
-      "ODDS_API_KEY_20K": 17702
+      "ODDS_API_KEY_2": 47,
+      "ODDS_API_KEY_20K": 17646
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Radford Highlanders @ Virginia Tech Hokies",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Alabama A&M Bulldogs @ Georgia Bulldogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "USC Trojans @ Texas Tech Red Raiders",
+        "type": "morning",
+        "status": "ok",
+        "rows": 6
+      },
+      {
+        "matchup": "Abilene Christian Wildcats @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Coppin St Eagles @ West Virginia Mountaineers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Alabama St Hornets @ Auburn Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "UT-Arlington Mavericks @ Arkansas Razorbacks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Western Illinois Leathernecks @ Iowa Hawkeyes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "North Carolina Central Eagles @ Iowa State Cyclones",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 28,
-    "p4_events": 12,
+    "p4_events": 11,
     "unmatched": [],
-    "due": 0,
+    "due": 9,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-13",
     "unmatched": []
   }
