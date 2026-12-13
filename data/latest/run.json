@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-13T13:00:38+00:00",
+  "finished_at": "2026-12-13T13:15:31+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,57 +26,14 @@
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 53,
+      "ODDS_API_KEY": 50,
       "ODDS_API_KEY_2": 54,
       "ODDS_API_KEY_20K": 17989
     },
-    "pulled": [
-      {
-        "matchup": "Boston Celtics @ Brooklyn Nets",
-        "type": "morning",
-        "status": "ok",
-        "rows": 106,
-        "markets": 4
-      },
-      {
-        "matchup": "Toronto Raptors @ Oklahoma City Thunder",
-        "type": "morning",
-        "status": "ok",
-        "rows": 176,
-        "markets": 4
-      },
-      {
-        "matchup": "Detroit Pistons @ Indiana Pacers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 172,
-        "markets": 4
-      },
-      {
-        "matchup": "Houston Rockets @ Chicago Bulls",
-        "type": "morning",
-        "status": "ok",
-        "rows": 188,
-        "markets": 4
-      },
-      {
-        "matchup": "Los Angeles Clippers @ San Antonio Spurs",
-        "type": "morning",
-        "status": "ok",
-        "rows": 166,
-        "markets": 4
-      },
-      {
-        "matchup": "New Orleans Pelicans @ Sacramento Kings",
-        "type": "morning",
-        "status": "ok",
-        "rows": 148,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 6,
+    "due": 0,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
