@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-12-14T03:00:50+00:00",
+  "fetched_at": "2026-12-14T03:15:38+00:00",
   "source": "espn",
   "count": 12,
   "game_date": "2026-12-13",
   "division_i_games": 36,
   "rows": [
-    {
-      "game_id": "401921890",
-      "start_utc": "2026-12-14T01:00Z",
-      "short_name": "UCLA @ WASH",
-      "state": "in",
-      "status": "2:08 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "2:08",
-      "venue": "Alaska Airlines Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
-        "score": 68,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "6-0",
-        "away_record": "0-2",
-        "leaders": {
-          "points": {
-            "player": "LeJuan Watts",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Lathan Sommerville",
-            "value": "8"
-          },
-          "assists": {
-            "player": "LeJuan Watts",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Ryan Beasley",
-            "value": "18 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Washington",
-        "nick": "Huskies"
-      },
-      "away": {
-        "team_id": "26",
-        "abbr": "UCLA",
-        "name": "UCLA Bruins",
-        "score": 87,
-        "winner": null,
-        "record": "9-1",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Trent Perry",
-            "value": "29"
-          },
-          "rebounds": {
-            "player": "Nikola Kusturica",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Trent Perry",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Trent Perry",
-            "value": "29 PTS, 6 AST"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": 12,
-        "loc": "UCLA",
-        "nick": "Bruins"
-      },
-      "espn_line": null,
-      "date": "2026-12-13",
-      "p4": true
-    },
     {
       "game_id": "401921705",
       "start_utc": "2026-12-13T20:30Z",
@@ -336,6 +252,90 @@
         "rank": null,
         "loc": "Western Carolina",
         "nick": "Catamounts"
+      },
+      "espn_line": null,
+      "date": "2026-12-13",
+      "p4": true
+    },
+    {
+      "game_id": "401921890",
+      "start_utc": "2026-12-14T01:00Z",
+      "short_name": "UCLA @ WASH",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Alaska Airlines Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": 78,
+        "winner": false,
+        "record": "7-5",
+        "home_record": "6-1",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Steele Venters",
+            "value": "23"
+          },
+          "rebounds": {
+            "player": "LeJuan Watts",
+            "value": "8"
+          },
+          "assists": {
+            "player": "LeJuan Watts",
+            "value": "4"
+          },
+          "rating": {
+            "player": "LeJuan Watts",
+            "value": "22 PTS, 8 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Washington",
+        "nick": "Huskies"
+      },
+      "away": {
+        "team_id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
+        "score": 91,
+        "winner": true,
+        "record": "10-1",
+        "home_record": "6-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Trent Perry",
+            "value": "31"
+          },
+          "rebounds": {
+            "player": "Nikola Kusturica",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Trent Perry",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Trent Perry",
+            "value": "31 PTS, 6 AST"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 12,
+        "loc": "UCLA",
+        "nick": "Bruins"
       },
       "espn_line": null,
       "date": "2026-12-13",
