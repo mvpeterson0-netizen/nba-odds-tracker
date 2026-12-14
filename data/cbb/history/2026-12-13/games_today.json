@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-14T00:45:37+00:00",
+  "fetched_at": "2026-12-14T01:00:38+00:00",
   "source": "espn",
   "count": 12,
   "game_date": "2026-12-13",
   "division_i_games": 36,
   "rows": [
     {
-      "game_id": "401920729",
-      "start_utc": "2026-12-13T23:00Z",
-      "short_name": "WIU @ IOWA",
-      "state": "in",
-      "status": "0:35 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:35",
-      "venue": "Carver-Hawkeye Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
-        "score": 76,
-        "winner": null,
-        "record": "6-4",
-        "home_record": "4-2",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Trevin Jirak",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "Cooper Koch",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Ty'Reek Coleman",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Trevin Jirak",
-            "value": "21 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Iowa",
-        "nick": "Hawkeyes"
-      },
-      "away": {
-        "team_id": "2710",
-        "abbr": "WIU",
-        "name": "Western Illinois Leathernecks",
-        "score": 49,
-        "winner": null,
-        "record": "3-10",
-        "home_record": "2-2",
-        "away_record": "1-5",
-        "leaders": {
-          "points": {
-            "player": "Daivion Traylor",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Pierre Geneste Jr.",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Jack Riley",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Makai Kvamme",
-            "value": "11 PTS"
-          }
-        },
-        "conf_id": "20",
-        "conf": null,
-        "rank": null,
-        "loc": "Western Illinois",
-        "nick": "Leathernecks"
-      },
-      "espn_line": null,
-      "date": "2026-12-13",
-      "p4": true
-    },
-    {
       "game_id": "401909779",
       "start_utc": "2026-12-13T23:00Z",
       "short_name": "NCCU @ ISU",
-      "state": "in",
-      "status": "5:11 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "5:11",
+      "clock": "0:00",
       "venue": "Hilton Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -107,14 +23,14 @@
         "team_id": "66",
         "abbr": "ISU",
         "name": "Iowa State Cyclones",
-        "score": 80,
-        "winner": null,
-        "record": "7-3",
-        "home_record": "5-0",
+        "score": 93,
+        "winner": true,
+        "record": "8-3",
+        "home_record": "6-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Ryan Prather Jr.",
+            "player": "Blake Buchanan",
             "value": "17"
           },
           "rebounds": {
@@ -127,7 +43,7 @@
           },
           "rating": {
             "player": "Blake Buchanan",
-            "value": "15 PTS, 11 REB, 3 STL, 3 BLK"
+            "value": "17 PTS, 11 REB, 3 STL, 3 BLK"
           }
         },
         "conf_id": "8",
@@ -140,27 +56,27 @@
         "team_id": "2428",
         "abbr": "NCCU",
         "name": "North Carolina Central Eagles",
-        "score": 33,
-        "winner": null,
-        "record": "3-9",
+        "score": 42,
+        "winner": false,
+        "record": "3-10",
         "home_record": "3-1",
-        "away_record": "0-8",
+        "away_record": "0-9",
         "leaders": {
           "points": {
-            "player": "Tyler Mason",
+            "player": "Duor Duor",
             "value": "10"
           },
           "rebounds": {
             "player": "Duor Duor",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Trey Brown",
             "value": "5"
           },
           "rating": {
-            "player": "Tyler Mason",
-            "value": "10 PTS"
+            "player": "Duor Duor",
+            "value": "10 PTS, 6 REB"
           }
         },
         "conf_id": "16",
@@ -924,6 +840,90 @@
         "rank": null,
         "loc": "UT Arlington",
         "nick": "Mavericks"
+      },
+      "espn_line": null,
+      "date": "2026-12-13",
+      "p4": true
+    },
+    {
+      "game_id": "401920729",
+      "start_utc": "2026-12-13T23:00Z",
+      "short_name": "WIU @ IOWA",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Carver-Hawkeye Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "2294",
+        "abbr": "IOWA",
+        "name": "Iowa Hawkeyes",
+        "score": 76,
+        "winner": true,
+        "record": "7-4",
+        "home_record": "5-2",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Trevin Jirak",
+            "value": "21"
+          },
+          "rebounds": {
+            "player": "Cooper Koch",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Ty'Reek Coleman",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Trevin Jirak",
+            "value": "21 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Iowa",
+        "nick": "Hawkeyes"
+      },
+      "away": {
+        "team_id": "2710",
+        "abbr": "WIU",
+        "name": "Western Illinois Leathernecks",
+        "score": 49,
+        "winner": false,
+        "record": "3-11",
+        "home_record": "2-2",
+        "away_record": "1-6",
+        "leaders": {
+          "points": {
+            "player": "Daivion Traylor",
+            "value": "16"
+          },
+          "rebounds": {
+            "player": "Pierre Geneste Jr.",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Jack Riley",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Makai Kvamme",
+            "value": "11 PTS"
+          }
+        },
+        "conf_id": "20",
+        "conf": null,
+        "rank": null,
+        "loc": "Western Illinois",
+        "nick": "Leathernecks"
       },
       "espn_line": null,
       "date": "2026-12-13",
