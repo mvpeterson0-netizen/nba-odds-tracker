@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-14T01:00:37+00:00",
+  "finished_at": "2026-12-14T01:15:35+00:00",
   "game_date": "2026-12-13",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,22 +28,16 @@
     "credits": {
       "ODDS_API_KEY": 26,
       "ODDS_API_KEY_2": 27,
-      "ODDS_API_KEY_20K": 14561
+      "ODDS_API_KEY_20K": 14547
     },
-    "pulled": [
-      {
-        "matchup": "New Orleans Pelicans @ Sacramento Kings",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 152,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
-    "links_backfill": [],
+    "due": 0,
+    "pregame_pulled": false,
+    "links_backfill": [
+      "Golden State Warriors @ Memphis Grizzlies: 0 links"
+    ],
     "status": "ok"
   }
 }
