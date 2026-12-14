@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-14T23:26:33+00:00",
+  "finished_at": "2026-12-14T23:30:37+00:00",
   "game_date": "2026-12-14",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,13 +28,21 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 1,
-      "ODDS_API_KEY_20K": 8699
+      "ODDS_API_KEY_20K": 8686
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Washington Wizards @ Boston Celtics",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 170,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
