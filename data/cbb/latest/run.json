@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-14T13:45:37+00:00",
+  "finished_at": "2026-12-14T14:00:37+00:00",
   "game_date": "2026-12-14",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "ok",
+    "torvik": "failed",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,32 +34,54 @@
     "errors": []
   },
   "torvik": {
-    "status": "not_due"
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
   },
   "props": {
     "keys": 3,
     "credits": {
-      "ODDS_API_KEY": 3,
-      "ODDS_API_KEY_2": 3,
+      "ODDS_API_KEY": 2,
+      "ODDS_API_KEY_2": 1,
       "ODDS_API_KEY_20K": 14540
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Stetson Hatters @ Cincinnati Bearcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Arizona St Sun Devils @ Oregon St Beavers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 6
+      },
+      {
+        "matchup": "N Colorado Bears @ Stanford Cardinal",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 11,
     "p4_events": 3,
     "unmatched": [],
-    "due": 0,
+    "due": 3,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 3,
     "torvik_asof": "2026-12-13",
     "unmatched": []
   }
