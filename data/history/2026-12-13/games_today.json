@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T00:30:23+00:00",
+  "fetched_at": "2026-12-14T00:45:25+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2026-12-13",
@@ -153,11 +153,11 @@
       "game_id": "401910100",
       "start_utc": "2026-12-13T22:00Z",
       "short_name": "DET @ IND",
-      "state": "in",
-      "status": "14.9 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "14.9",
+      "clock": "0.0",
       "venue": "Gainbridge Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
@@ -168,9 +168,9 @@
         "abbr": "IND",
         "name": "Indiana Pacers",
         "score": 122,
-        "winner": null,
-        "record": "9-15",
-        "home_record": "4-6",
+        "winner": true,
+        "record": "10-15",
+        "home_record": "5-7",
         "away_record": "5-8",
         "leaders": {
           "points": {
@@ -196,10 +196,10 @@
         "abbr": "DET",
         "name": "Detroit Pistons",
         "score": 108,
-        "winner": null,
-        "record": "15-8",
+        "winner": false,
+        "record": "15-9",
         "home_record": "6-5",
-        "away_record": "9-3",
+        "away_record": "9-4",
         "leaders": {
           "points": {
             "player": "Daniss Jenkins",
@@ -226,10 +226,10 @@
       "start_utc": "2026-12-13T23:00Z",
       "short_name": "HOU @ CHI",
       "state": "in",
-      "status": "6:45 - 3rd",
+      "status": "9.1 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "6:45",
+      "clock": "9.1",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -237,15 +237,15 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 64,
+        "score": 90,
         "winner": null,
         "record": "9-14",
         "home_record": "4-8",
         "away_record": "5-6",
         "leaders": {
           "points": {
-            "player": "Isaac Okoro",
-            "value": "15"
+            "player": "Jordan Hawkins",
+            "value": "19"
           },
           "rebounds": {
             "player": "Jalen Smith",
@@ -256,8 +256,8 @@
             "value": "9"
           },
           "rating": {
-            "player": "Isaac Okoro",
-            "value": "15 PTS"
+            "player": "Jordan Hawkins",
+            "value": "19 PTS"
           }
         }
       },
@@ -265,7 +265,7 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 66,
+        "score": 87,
         "winner": null,
         "record": "19-5",
         "home_record": "13-1",
@@ -273,7 +273,7 @@
         "leaders": {
           "points": {
             "player": "Amen Thompson",
-            "value": "16"
+            "value": "23"
           },
           "rebounds": {
             "player": "Jabari Smith Jr.",
@@ -281,11 +281,11 @@
           },
           "assists": {
             "player": "Alperen Sengun",
-            "value": "7"
+            "value": "10"
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "14 PTS, 7 AST"
+            "value": "16 PTS, 6 REB, 10 AST"
           }
         }
       },
@@ -296,10 +296,10 @@
       "start_utc": "2026-12-14T00:00Z",
       "short_name": "LAC @ SA",
       "state": "in",
-      "status": "2:48 - 1st",
+      "status": "9:21 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:48",
+      "period": 2,
+      "clock": "9:21",
       "venue": "Frost Bank Center",
       "neutral_site": false,
       "broadcasts": [
@@ -310,27 +310,27 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 8,
+        "score": 24,
         "winner": null,
         "record": "20-5",
         "home_record": "10-3",
         "away_record": "10-2",
         "leaders": {
           "points": {
-            "player": "Tobias Harris",
-            "value": "3"
+            "player": "Victor Wembanyama",
+            "value": "11"
           },
           "rebounds": {
-            "player": "Devin Vassell",
-            "value": "2"
+            "player": "Victor Wembanyama",
+            "value": "5"
           },
           "assists": {
             "player": "Jordan McLaughlin",
-            "value": "1"
+            "value": "2"
           },
           "rating": {
-            "player": "Tobias Harris",
-            "value": "3 PTS"
+            "player": "Victor Wembanyama",
+            "value": "11 PTS"
           }
         }
       },
@@ -338,7 +338,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 28,
+        "score": 39,
         "winner": null,
         "record": "5-18",
         "home_record": "4-7",
@@ -349,8 +349,8 @@
             "value": "10"
           },
           "rebounds": {
-            "player": "Darius Garland",
-            "value": "2"
+            "player": "Max Strus",
+            "value": "4"
           },
           "assists": {
             "player": "Brandon Ingram",
@@ -436,7 +436,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "NO -5.5",
         "spread": 5.5,
         "over_under": 230.5
