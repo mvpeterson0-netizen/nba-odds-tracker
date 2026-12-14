@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-14T23:00:38+00:00",
+  "finished_at": "2026-12-14T23:15:38+00:00",
   "game_date": "2026-12-14",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,41 +42,25 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 1,
-      "ODDS_API_KEY_20K": 8706
+      "ODDS_API_KEY_20K": 8699
     },
-    "pulled": [
-      {
-        "matchup": "Stetson Hatters @ Cincinnati Bearcats",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "N Colorado Bears @ Stanford Cardinal",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 45,
     "p4_events": 16,
     "unmatched": [],
-    "due": 2,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 1,
+    "logged": 0,
     "torvik_asof": "2026-12-14",
     "unmatched": []
   }
