@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-15T16:00:40+00:00",
+  "finished_at": "2026-12-15T16:15:42+00:00",
   "game_date": "2026-12-15",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,7 +34,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-15.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
@@ -43,79 +45,12 @@
       "ODDS_API_KEY_2": 0,
       "ODDS_API_KEY_20K": 8621
     },
-    "pulled": [
-      {
-        "matchup": "Stony Brook Seawolves @ Ohio State Buckeyes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Drexel Dragons @ Pittsburgh Panthers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Youngstown St Penguins @ Ole Miss Rebels",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Incarnate Word Cardinals @ Texas Tech Red Raiders",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Miss Valley St Delta Devils @ Mississippi St Bulldogs",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Middle Tennessee Blue Raiders @ Auburn Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Morgan St Bears @ Maryland Terrapins",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Weber State Wildcats @ BYU Cougars",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Cal Poly Mustangs @ Colorado Buffaloes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Clemson Tigers @ South Carolina Gamecocks",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Gardner-Webb Bulldogs @ Wake Forest Demon Deacons",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 35,
     "p4_events": 13,
     "unmatched": [],
-    "due": 11,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
@@ -127,7 +62,7 @@
   "projlog": {
     "status": "ok",
     "logged": 0,
-    "torvik_asof": "2026-12-14",
+    "torvik_asof": "2026-12-15",
     "unmatched": []
   }
 }
