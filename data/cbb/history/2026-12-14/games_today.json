@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T02:00:33+00:00",
+  "fetched_at": "2026-12-15T02:15:38+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-14",
@@ -9,11 +9,11 @@
       "game_id": "401921750",
       "start_utc": "2026-12-15T00:00Z",
       "short_name": "STET @ CIN",
-      "state": "in",
-      "status": "1:40 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "1:40",
+      "clock": "0:00",
       "venue": "Fifth Third Arena (OH)",
       "neutral_site": false,
       "broadcasts": [
@@ -23,19 +23,19 @@
         "team_id": "2132",
         "abbr": "CIN",
         "name": "Cincinnati Bearcats",
-        "score": 79,
-        "winner": null,
-        "record": "9-1",
-        "home_record": "6-1",
+        "score": 89,
+        "winner": true,
+        "record": "10-1",
+        "home_record": "7-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
             "player": "MJ Collins Jr.",
-            "value": "15"
+            "value": "19"
           },
           "rebounds": {
             "player": "MJ Collins Jr.",
-            "value": "14"
+            "value": "15"
           },
           "assists": {
             "player": "Elijah Perryman",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "MJ Collins Jr.",
-            "value": "15 PTS, 14 REB"
+            "value": "19 PTS, 15 REB"
           }
         },
         "conf_id": "8",
@@ -56,11 +56,11 @@
         "team_id": "56",
         "abbr": "STET",
         "name": "Stetson Hatters",
-        "score": 60,
-        "winner": null,
-        "record": "3-7",
+        "score": 64,
+        "winner": false,
+        "record": "3-8",
         "home_record": "3-0",
-        "away_record": "0-7",
+        "away_record": "0-8",
         "leaders": {
           "points": {
             "player": "Magnus Entenmann",
@@ -162,7 +162,7 @@
         "nick": "Sun Devils"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ASU -1.5",
         "spread": 1.5,
         "over_under": 156.5
@@ -243,7 +243,7 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "STAN -21.5",
         "spread": -21.5,
         "over_under": 143.5
