@@ -1,10 +1,94 @@
 {
-  "fetched_at": "2026-12-15T03:00:39+00:00",
+  "fetched_at": "2026-12-15T03:15:35+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-14",
   "division_i_games": 16,
   "rows": [
+    {
+      "game_id": "401921730",
+      "start_utc": "2026-12-15T03:00Z",
+      "short_name": "UNCO @ STAN",
+      "state": "in",
+      "status": "13:47 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "13:47",
+      "venue": "Maples Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACCNX"
+      ],
+      "home": {
+        "team_id": "24",
+        "abbr": "STAN",
+        "name": "Stanford Cardinal",
+        "score": 13,
+        "winner": null,
+        "record": "7-4",
+        "home_record": "7-0",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Nick Townsend",
+            "value": "7"
+          },
+          "rebounds": {
+            "player": "Nick Townsend",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Nick Townsend",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Nick Townsend",
+            "value": "7 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Stanford",
+        "nick": "Cardinal"
+      },
+      "away": {
+        "team_id": "2458",
+        "abbr": "UNCO",
+        "name": "Northern Colorado Bears",
+        "score": 8,
+        "winner": null,
+        "record": "6-5",
+        "home_record": "5-0",
+        "away_record": "0-3",
+        "leaders": {
+          "points": {
+            "player": "Langston Reynolds",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Langston Reynolds",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Jeremiah Hammond",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Langston Reynolds",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "5",
+        "conf": null,
+        "rank": null,
+        "loc": "Northern Colorado",
+        "nick": "Bears"
+      },
+      "espn_line": null,
+      "date": "2026-12-14",
+      "p4": true
+    },
     {
       "game_id": "401921750",
       "start_utc": "2026-12-15T00:00Z",
@@ -93,11 +177,11 @@
       "game_id": "401921737",
       "start_utc": "2026-12-15T03:00Z",
       "short_name": "ASU @ ORST",
-      "state": "pre",
-      "status": "12/14 - 10:00 PM EST",
+      "state": "in",
+      "status": "15:28 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "15:28",
       "venue": "Gill Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -107,23 +191,23 @@
         "team_id": "204",
         "abbr": "ORST",
         "name": "Oregon State Beavers",
-        "score": 0,
+        "score": 10,
         "winner": null,
         "record": "11-0",
         "home_record": "8-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Daniel Freitag",
-            "value": "19.3"
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Xavion Staton",
-            "value": "6.5"
+          "rebounds": {
+            "player": "Daniel Freitag",
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Josiah Lake II",
-            "value": "5.2"
+          "rating": {
+            "player": "Daniel Freitag",
+            "value": "4 PTS"
           }
         },
         "conf_id": "21",
@@ -136,23 +220,27 @@
         "team_id": "9",
         "abbr": "ASU",
         "name": "Arizona State Sun Devils",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "8-2",
         "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Paulius Murauskas",
-            "value": "26.4"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Dillan Shaw",
-            "value": "9.7"
+            "value": "3"
           },
-          "assistsPerGame": {
+          "rebounds": {
+            "player": "Dillan Shaw",
+            "value": "1"
+          },
+          "assists": {
             "player": "Joel Foxwell",
-            "value": "6.7"
+            "value": "1"
+          },
+          "rating": {
+            "player": "Dillan Shaw",
+            "value": "3 PTS"
           }
         },
         "conf_id": "8",
@@ -161,93 +249,7 @@
         "loc": "Arizona State",
         "nick": "Sun Devils"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "ASU -1.5",
-        "spread": 1.5,
-        "over_under": 157.5
-      },
-      "date": "2026-12-14",
-      "p4": true
-    },
-    {
-      "game_id": "401921730",
-      "start_utc": "2026-12-15T03:00Z",
-      "short_name": "UNCO @ STAN",
-      "state": "pre",
-      "status": "12/14 - 10:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Maples Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home": {
-        "team_id": "24",
-        "abbr": "STAN",
-        "name": "Stanford Cardinal",
-        "score": 0,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "7-0",
-        "away_record": "0-2",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Julius Price",
-            "value": "16.4"
-          },
-          "reboundsPerGame": {
-            "player": "Nick Townsend",
-            "value": "7.0"
-          },
-          "assistsPerGame": {
-            "player": "Nick Townsend",
-            "value": "4.6"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Stanford",
-        "nick": "Cardinal"
-      },
-      "away": {
-        "team_id": "2458",
-        "abbr": "UNCO",
-        "name": "Northern Colorado Bears",
-        "score": 0,
-        "winner": null,
-        "record": "6-5",
-        "home_record": "5-0",
-        "away_record": "0-3",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Langston Reynolds",
-            "value": "12.1"
-          },
-          "reboundsPerGame": {
-            "player": "Andrew Crawford",
-            "value": "6.5"
-          },
-          "assistsPerGame": {
-            "player": "Langston Reynolds",
-            "value": "4.0"
-          }
-        },
-        "conf_id": "5",
-        "conf": null,
-        "rank": null,
-        "loc": "Northern Colorado",
-        "nick": "Bears"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "STAN -21.5",
-        "spread": -21.5,
-        "over_under": 145.5
-      },
+      "espn_line": null,
       "date": "2026-12-14",
       "p4": true
     }
