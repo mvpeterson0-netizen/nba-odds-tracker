@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T00:00:42+00:00",
+  "fetched_at": "2026-12-15T00:15:27+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-14",
@@ -9,11 +9,11 @@
       "game_id": "401921750",
       "start_utc": "2026-12-15T00:00Z",
       "short_name": "STET @ CIN",
-      "state": "pre",
-      "status": "12/14 - 7:00 PM EST",
+      "state": "in",
+      "status": "13:00 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "13:00",
       "venue": "Fifth Third Arena (OH)",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "2132",
         "abbr": "CIN",
         "name": "Cincinnati Bearcats",
-        "score": 0,
+        "score": 19,
         "winner": null,
         "record": "9-1",
         "home_record": "6-1",
         "away_record": "1-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Tyler Tejada",
-            "value": "16.1"
+          "points": {
+            "player": "Myles Colvin",
+            "value": "6"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Tyler Tejada",
-            "value": "4.6"
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "Elijah Perryman",
-            "value": "4.5"
+          "assists": {
+            "player": "Trevian Carson",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Tyler Tejada",
+            "value": "5 PTS"
           }
         },
         "conf_id": "8",
@@ -52,23 +56,27 @@
         "team_id": "56",
         "abbr": "STET",
         "name": "Stetson Hatters",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "3-7",
         "home_record": "3-0",
         "away_record": "0-7",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Collin Kuhl",
-            "value": "18.3"
+          "points": {
+            "player": "Magnus Entenmann",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Collin Kuhl",
-            "value": "6.3"
+          "rebounds": {
+            "player": "Magnus Entenmann",
+            "value": "5"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Thiago Sucatzky",
-            "value": "6.0"
+            "value": "1"
+          },
+          "rating": {
+            "player": "Magnus Entenmann",
+            "value": "6 PTS"
           }
         },
         "conf_id": "46",
@@ -77,12 +85,7 @@
         "loc": "Stetson",
         "nick": "Hatters"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "CIN -29.5",
-        "spread": -29.5,
-        "over_under": 147.5
-      },
+      "espn_line": null,
       "date": "2026-12-14",
       "p4": true
     },
@@ -159,7 +162,7 @@
         "nick": "Sun Devils"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ASU -1.5",
         "spread": 1.5,
         "over_under": 156.5
@@ -240,7 +243,7 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "STAN -21.5",
         "spread": -21.5,
         "over_under": 142.5

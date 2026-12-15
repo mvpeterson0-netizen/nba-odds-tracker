@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-15T00:00:42+00:00",
+  "finished_at": "2026-12-15T00:15:27+00:00",
   "game_date": "2026-12-14",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -30,33 +30,11 @@
       "ODDS_API_KEY_2": 1,
       "ODDS_API_KEY_20K": 8674
     },
-    "pulled": [
-      {
-        "matchup": "Miami Heat @ Chicago Bulls",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 180,
-        "markets": 4
-      },
-      {
-        "matchup": "Milwaukee Bucks @ Dallas Mavericks",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 166,
-        "markets": 4
-      },
-      {
-        "matchup": "Golden State Warriors @ Memphis Grizzlies",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 186,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 3,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
   }
