@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T02:30:23+00:00",
+  "fetched_at": "2026-12-15T02:45:22+00:00",
   "source": "espn",
   "count": 11,
   "game_date": "2026-12-14",
@@ -8,11 +8,11 @@
       "game_id": "401910104",
       "start_utc": "2026-12-15T00:00Z",
       "short_name": "TOR @ CHA",
-      "state": "in",
-      "status": "1:23 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:23",
+      "clock": "0.0",
       "venue": "Spectrum Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -20,10 +20,10 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 108,
-        "winner": null,
-        "record": "6-17",
-        "home_record": "4-8",
+        "score": 110,
+        "winner": true,
+        "record": "7-17",
+        "home_record": "5-8",
         "away_record": "2-9",
         "leaders": {
           "points": {
@@ -48,11 +48,11 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 96,
-        "winner": null,
-        "record": "10-14",
+        "score": 99,
+        "winner": false,
+        "record": "10-15",
         "home_record": "5-7",
-        "away_record": "5-7",
+        "away_record": "5-8",
         "leaders": {
           "points": {
             "player": "Scottie Barnes",
@@ -78,11 +78,11 @@
       "game_id": "401910105",
       "start_utc": "2026-12-15T00:00Z",
       "short_name": "BKN @ DET",
-      "state": "in",
-      "status": "1:17 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:17",
+      "clock": "0.0",
       "venue": "Little Caesars Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -92,15 +92,15 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 100,
-        "winner": null,
-        "record": "15-9",
-        "home_record": "6-5",
+        "score": 106,
+        "winner": false,
+        "record": "15-10",
+        "home_record": "6-6",
         "away_record": "9-4",
         "leaders": {
           "points": {
             "player": "Daniss Jenkins",
-            "value": "18"
+            "value": "21"
           },
           "rebounds": {
             "player": "Ausar Thompson",
@@ -112,7 +112,7 @@
           },
           "rating": {
             "player": "Ausar Thompson",
-            "value": "12 PTS, 9 REB"
+            "value": "12 PTS, 9 REB, 6 AST"
           }
         }
       },
@@ -120,19 +120,19 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 104,
-        "winner": null,
-        "record": "8-16",
+        "score": 108,
+        "winner": true,
+        "record": "9-16",
         "home_record": "2-8",
-        "away_record": "6-8",
+        "away_record": "7-8",
         "leaders": {
           "points": {
             "player": "Julius Randle",
-            "value": "23"
+            "value": "25"
           },
           "rebounds": {
             "player": "Julius Randle",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Mikel Brown Jr.",
@@ -154,7 +154,7 @@
       "status": "Final",
       "completed": true,
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "venue": "Kia Center",
       "neutral_site": false,
       "broadcasts": [
@@ -223,10 +223,10 @@
       "start_utc": "2026-12-15T00:30Z",
       "short_name": "WSH @ BOS",
       "state": "in",
-      "status": "12.0 - 3rd",
+      "status": "5:40 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "12.0",
+      "period": 4,
+      "clock": "5:40",
       "venue": "TD Garden",
       "neutral_site": false,
       "broadcasts": [
@@ -236,7 +236,7 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 104,
+        "score": 121,
         "winner": null,
         "record": "17-8",
         "home_record": "7-2",
@@ -244,19 +244,19 @@
         "leaders": {
           "points": {
             "player": "Derrick White",
-            "value": "21"
+            "value": "23"
           },
           "rebounds": {
             "player": "Baylor Scheierman",
-            "value": "12"
+            "value": "13"
           },
           "assists": {
-            "player": "Paul George",
-            "value": "6"
+            "player": "Derrick White",
+            "value": "9"
           },
           "rating": {
             "player": "Baylor Scheierman",
-            "value": "15 PTS, 12 REB"
+            "value": "21 PTS, 13 REB"
           }
         }
       },
@@ -264,7 +264,7 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 75,
+        "score": 91,
         "winner": null,
         "record": "9-16",
         "home_record": "4-8",
@@ -272,19 +272,19 @@
         "leaders": {
           "points": {
             "player": "Anthony Davis",
-            "value": "21"
+            "value": "23"
           },
           "rebounds": {
             "player": "Anthony Davis",
-            "value": "11"
+            "value": "12"
           },
           "assists": {
             "player": "Trae Young",
-            "value": "4"
+            "value": "6"
           },
           "rating": {
             "player": "Anthony Davis",
-            "value": "21 PTS, 11 REB"
+            "value": "23 PTS, 12 REB"
           }
         }
       },
@@ -295,10 +295,10 @@
       "start_utc": "2026-12-15T01:00Z",
       "short_name": "MIA @ CHI",
       "state": "in",
-      "status": "10:15 - 3rd",
+      "status": "5:55 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "10:15",
+      "clock": "5:55",
       "venue": "United Center",
       "neutral_site": false,
       "broadcasts": null,
@@ -306,7 +306,7 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 59,
+        "score": 71,
         "winner": null,
         "record": "10-14",
         "home_record": "5-8",
@@ -314,7 +314,7 @@
         "leaders": {
           "points": {
             "player": "Norman Powell",
-            "value": "13"
+            "value": "21"
           },
           "rebounds": {
             "player": "Josh Giddey",
@@ -325,8 +325,8 @@
             "value": "5"
           },
           "rating": {
-            "player": "Josh Giddey",
-            "value": "9 PTS"
+            "player": "Norman Powell",
+            "value": "21 PTS"
           }
         }
       },
@@ -334,7 +334,7 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 76,
+        "score": 89,
         "winner": null,
         "record": "16-8",
         "home_record": "10-3",
@@ -342,7 +342,7 @@
         "leaders": {
           "points": {
             "player": "Bam Adebayo",
-            "value": "19"
+            "value": "21"
           },
           "rebounds": {
             "player": "Giannis Antetokounmpo",
@@ -350,11 +350,11 @@
           },
           "assists": {
             "player": "Giannis Antetokounmpo",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Giannis Antetokounmpo",
-            "value": "17 PTS, 9 REB, 8 AST"
+            "value": "19 PTS, 9 REB, 9 AST"
           }
         }
       },
@@ -365,10 +365,10 @@
       "start_utc": "2026-12-15T01:00Z",
       "short_name": "MIL @ DAL",
       "state": "in",
-      "status": "6:03 - 3rd",
+      "status": "33.2 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "6:03",
+      "clock": "33.2",
       "venue": "American Airlines Center",
       "neutral_site": false,
       "broadcasts": [
@@ -381,7 +381,7 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 66,
+        "score": 86,
         "winner": null,
         "record": "13-10",
         "home_record": "8-5",
@@ -389,19 +389,19 @@
         "leaders": {
           "points": {
             "player": "Cooper Flagg",
-            "value": "20"
+            "value": "29"
           },
           "rebounds": {
             "player": "Daniel Gafford",
-            "value": "7"
+            "value": "9"
           },
           "assists": {
             "player": "Cooper Flagg",
-            "value": "7"
+            "value": "9"
           },
           "rating": {
             "player": "Cooper Flagg",
-            "value": "20 PTS, 7 AST"
+            "value": "29 PTS, 7 REB, 9 AST"
           }
         }
       },
@@ -409,7 +409,7 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 59,
+        "score": 74,
         "winner": null,
         "record": "5-21",
         "home_record": "4-10",
@@ -417,7 +417,7 @@
         "leaders": {
           "points": {
             "player": "Nate Ament",
-            "value": "15"
+            "value": "17"
           },
           "rebounds": {
             "player": "Kel'el Ware",
@@ -440,10 +440,10 @@
       "start_utc": "2026-12-15T01:00Z",
       "short_name": "GS @ MEM",
       "state": "in",
-      "status": "8:13 - 3rd",
+      "status": "4:35 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "8:13",
+      "clock": "4:35",
       "venue": "FedExForum",
       "neutral_site": false,
       "broadcasts": [
@@ -453,7 +453,7 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 75,
+        "score": 90,
         "winner": null,
         "record": "17-9",
         "home_record": "6-6",
@@ -468,8 +468,8 @@
             "value": "5"
           },
           "assists": {
-            "player": "Cedric Coward",
-            "value": "3"
+            "player": "Javon Small",
+            "value": "4"
           },
           "rating": {
             "player": "Cedric Coward",
@@ -481,7 +481,7 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 72,
+        "score": 87,
         "winner": null,
         "record": "14-10",
         "home_record": "10-2",
@@ -489,7 +489,7 @@
         "leaders": {
           "points": {
             "player": "Stephen Curry",
-            "value": "24"
+            "value": "32"
           },
           "rebounds": {
             "player": "Yaxel Lendeborg",
@@ -497,11 +497,11 @@
           },
           "assists": {
             "player": "Draymond Green",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Stephen Curry",
-            "value": "24 PTS"
+            "value": "32 PTS"
           }
         }
       },
@@ -512,10 +512,10 @@
       "start_utc": "2026-12-15T01:30Z",
       "short_name": "NY @ HOU",
       "state": "in",
-      "status": "5:26 - 2nd",
+      "status": "0.1 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "5:26",
+      "clock": "0.1",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": null,
@@ -523,7 +523,7 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 41,
+        "score": 56,
         "winner": null,
         "record": "19-6",
         "home_record": "13-1",
@@ -531,19 +531,19 @@
         "leaders": {
           "points": {
             "player": "Amen Thompson",
-            "value": "11"
+            "value": "16"
           },
           "rebounds": {
             "player": "Amen Thompson",
-            "value": "6"
+            "value": "10"
           },
           "assists": {
             "player": "Amen Thompson",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
             "player": "Amen Thompson",
-            "value": "11 PTS, 6 REB"
+            "value": "16 PTS, 10 REB"
           }
         }
       },
@@ -551,7 +551,7 @@
         "team_id": "18",
         "abbr": "NY",
         "name": "New York Knicks",
-        "score": 51,
+        "score": 55,
         "winner": null,
         "record": "13-12",
         "home_record": "7-6",
@@ -559,7 +559,7 @@
         "leaders": {
           "points": {
             "player": "Landry Shamet",
-            "value": "11"
+            "value": "13"
           },
           "rebounds": {
             "player": "Karl-Anthony Towns",
@@ -570,8 +570,8 @@
             "value": "3"
           },
           "rating": {
-            "player": "OG Anunoby",
-            "value": "10 PTS"
+            "player": "Landry Shamet",
+            "value": "13 PTS"
           }
         }
       },
@@ -582,10 +582,10 @@
       "start_utc": "2026-12-15T02:00Z",
       "short_name": "ATL @ PHX",
       "state": "in",
-      "status": "3:01 - 1st",
+      "status": "10:34 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "3:01",
+      "period": 2,
+      "clock": "10:34",
       "venue": "Mortgage Matchup Center",
       "neutral_site": false,
       "broadcasts": [
@@ -596,7 +596,7 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 27,
+        "score": 30,
         "winner": null,
         "record": "10-14",
         "home_record": "6-8",
@@ -608,7 +608,7 @@
           },
           "rebounds": {
             "player": "Khaman Maluach",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
             "player": "Miles Bridges",
@@ -624,27 +624,27 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 19,
+        "score": 36,
         "winner": null,
         "record": "15-9",
         "home_record": "6-5",
         "away_record": "9-4",
         "leaders": {
           "points": {
-            "player": "Kingston Flemings",
-            "value": "6"
+            "player": "Aaron Wiggins",
+            "value": "11"
           },
           "rebounds": {
             "player": "Dyson Daniels",
-            "value": "3"
+            "value": "6"
           },
           "assists": {
-            "player": "Kingston Flemings",
-            "value": "1"
+            "player": "Dyson Daniels",
+            "value": "3"
           },
           "rating": {
-            "player": "Kingston Flemings",
-            "value": "6 PTS"
+            "player": "Dyson Daniels",
+            "value": "6 REB"
           }
         }
       },
@@ -655,10 +655,10 @@
       "start_utc": "2026-12-15T02:00Z",
       "short_name": "MIN @ UTAH",
       "state": "in",
-      "status": "3:57 - 1st",
+      "status": "12:00 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "3:57",
+      "period": 2,
+      "clock": "12:00",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -670,7 +670,7 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 16,
+        "score": 23,
         "winner": null,
         "record": "7-19",
         "home_record": "3-11",
@@ -678,11 +678,11 @@
         "leaders": {
           "points": {
             "player": "Keyonte George",
-            "value": "6"
+            "value": "8"
           },
           "rebounds": {
             "player": "Jusuf Nurkic",
-            "value": "3"
+            "value": "5"
           },
           "assists": {
             "player": "Jusuf Nurkic",
@@ -690,7 +690,7 @@
           },
           "rating": {
             "player": "Keyonte George",
-            "value": "6 PTS"
+            "value": "8 PTS"
           }
         }
       },
@@ -698,19 +698,19 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 19,
+        "score": 35,
         "winner": null,
         "record": "19-7",
         "home_record": "10-4",
         "away_record": "9-3",
         "leaders": {
           "points": {
-            "player": "LaMelo Ball",
-            "value": "11"
+            "player": "Bones Hyland",
+            "value": "12"
           },
           "rebounds": {
             "player": "Rudy Gobert",
-            "value": "3"
+            "value": "4"
           },
           "assists": {
             "player": "LaMelo Ball",
@@ -799,7 +799,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LAL -7.5",
         "spread": -7.5,
         "over_under": 225.5
