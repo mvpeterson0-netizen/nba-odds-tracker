@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T23:00:36+00:00",
+  "fetched_at": "2026-12-16T23:15:30+00:00",
   "source": "espn",
   "count": 17,
   "game_date": "2026-12-16",
@@ -9,11 +9,11 @@
       "game_id": "401906788",
       "start_utc": "2026-12-16T23:00Z",
       "short_name": "WGA @ UGA",
-      "state": "pre",
-      "status": "12/16 - 6:00 PM EST",
+      "state": "in",
+      "status": "14:14 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "14:14",
       "venue": "Stegeman Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "61",
         "abbr": "UGA",
         "name": "Georgia Bulldogs",
-        "score": 0,
+        "score": 12,
         "winner": null,
         "record": "8-3",
         "home_record": "6-0",
         "away_record": "2-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Kanon Catchings",
-            "value": "15.9"
+          "points": {
+            "player": "Kareem Stagg",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Kanon Catchings",
-            "value": "6.3"
+          "rebounds": {
+            "player": "James Scott",
+            "value": "4"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Marcus Millender",
-            "value": "3.1"
+            "value": "1"
+          },
+          "rating": {
+            "player": "Kareem Stagg",
+            "value": "6 PTS"
           }
         },
         "conf_id": "23",
@@ -52,23 +56,27 @@
         "team_id": "2698",
         "abbr": "WGA",
         "name": "West Georgia Wolves",
-        "score": 0,
+        "score": 13,
         "winner": null,
         "record": "4-7",
         "home_record": "4-1",
         "away_record": "0-6",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Chas Lewless",
-            "value": "14.0"
+            "value": "6"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Kenneth Chime",
-            "value": "9.5"
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Chas Lewless",
-            "value": "3.4"
+            "value": "1"
+          },
+          "rating": {
+            "player": "Kenneth Chime",
+            "value": "4 PTS"
           }
         },
         "conf_id": "30",
@@ -77,12 +85,7 @@
         "loc": "West Georgia",
         "nick": "Wolves"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "UGA -28.5",
-        "spread": -28.5,
-        "over_under": 163.5
-      },
+      "espn_line": null,
       "date": "2026-12-16",
       "p4": true
     },
@@ -159,10 +162,10 @@
         "nick": "Peacocks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "RUTG -21.5",
         "spread": -21.5,
-        "over_under": 136.5
+        "over_under": 135.5
       },
       "date": "2026-12-16",
       "p4": true
@@ -240,7 +243,7 @@
         "nick": "Skyhawks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PSU -9.5",
         "spread": -9.5,
         "over_under": 148.5
@@ -321,10 +324,10 @@
         "nick": "Braves"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MIA -47.5",
         "spread": -47.5,
-        "over_under": 159.5
+        "over_under": 161.5
       },
       "date": "2026-12-16",
       "p4": true
@@ -402,7 +405,7 @@
         "nick": "Lumberjacks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "WVU -29.5",
         "spread": -29.5,
         "over_under": 133.5
@@ -483,7 +486,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UCF -16.5",
         "spread": -16.5,
         "over_under": 169.5
@@ -564,7 +567,7 @@
         "nick": "Golden Griffins"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "SYR -33.5",
         "spread": -33.5,
         "over_under": 142.5
@@ -645,7 +648,7 @@
         "nick": "Dolphins"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "FSU -22.5",
         "spread": -22.5,
         "over_under": 155.5
@@ -726,7 +729,7 @@
         "nick": "Crimson Tide"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ALA -8.5",
         "spread": 8.5,
         "over_under": 176.5
@@ -807,7 +810,7 @@
         "nick": "Eagles"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TENN -31.5",
         "spread": -31.5,
         "over_under": 143.5
@@ -888,7 +891,7 @@
         "nick": "Lakers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "NU -15.5",
         "spread": -15.5,
         "over_under": 134.5
@@ -969,7 +972,7 @@
         "nick": "Golden Eagles"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "OKST -24.5",
         "spread": -24.5,
         "over_under": 158.5
@@ -1050,7 +1053,7 @@
         "nick": "Tigers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MINN -29.5",
         "spread": -29.5,
         "over_under": 144.5
@@ -1131,7 +1134,7 @@
         "nick": "Tigers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TEX -15.5",
         "spread": -15.5,
         "over_under": 159.5
@@ -1212,7 +1215,7 @@
         "nick": "Sharks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "LOU -34.5",
         "spread": -34.5,
         "over_under": 148.5
@@ -1293,7 +1296,7 @@
         "nick": "Pilots"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UTAH -11.5",
         "spread": -11.5,
         "over_under": 151.5
@@ -1374,7 +1377,7 @@
         "nick": "Jaguars"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ORE -26.5",
         "spread": -26.5,
         "over_under": 153.5
