@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-16T13:45:39+00:00",
+  "finished_at": "2026-12-16T14:00:46+00:00",
   "game_date": "2026-12-16",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -34,33 +34,144 @@
     "errors": []
   },
   "torvik": {
-    "status": "not_due"
+    "status": "ok",
+    "file": "2026-12-16.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 8456
+      "ODDS_API_KEY_20K": 8452
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "West Georgia Wolves @ Georgia Bulldogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Tenn-Martin Skyhawks @ Penn State Nittany Lions",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Saint Peter's Peacocks @ Rutgers Scarlet Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Alabama Crimson Tide @ South Florida Bulls",
+        "type": "morning",
+        "status": "ok",
+        "rows": 10
+      },
+      {
+        "matchup": "Alcorn St Braves @ Miami Hurricanes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Canisius Golden Griffins @ Syracuse Orange",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Florida Int'l Golden Panthers @ UCF Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Jacksonville Dolphins @ Florida St Seminoles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Northern Arizona Lumberjacks @ West Virginia Mountaineers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Mercyhurst Lakers @ Northwestern Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Morehead St Eagles @ Tennessee Volunteers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Oral Roberts Golden Eagles @ Oklahoma St Cowboys",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Texas Southern Tigers @ Minnesota Golden Gophers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "LIU Sharks @ Louisville Cardinals",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Memphis Tigers @ Texas Longhorns",
+        "type": "morning",
+        "status": "ok",
+        "rows": 8
+      },
+      {
+        "matchup": "Portland Pilots @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Southern Jaguars @ Oregon Ducks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 44,
     "p4_events": 17,
     "unmatched": [],
-    "due": 0,
+    "due": 17,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 136,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
-    "torvik_asof": "2026-12-15",
-    "unmatched": []
+    "logged": 15,
+    "torvik_asof": "2026-12-16",
+    "unmatched": [
+      "Long Island University Sharks",
+      "UT Martin Skyhawks"
+    ]
   }
 }
