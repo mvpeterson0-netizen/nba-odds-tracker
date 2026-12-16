@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T03:45:23+00:00",
+  "fetched_at": "2026-12-16T04:00:27+00:00",
   "source": "espn",
   "count": 2,
   "game_date": "2026-12-15",
@@ -8,11 +8,11 @@
       "game_id": "401910115",
       "start_utc": "2026-12-16T01:00Z",
       "short_name": "SA @ CLE",
-      "state": "in",
-      "status": "40.8 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "40.8",
+      "clock": "0.0",
       "venue": "Rocket Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -22,15 +22,15 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 111,
-        "winner": null,
-        "record": "10-15",
-        "home_record": "7-7",
+        "score": 113,
+        "winner": false,
+        "record": "10-16",
+        "home_record": "7-8",
         "away_record": "3-8",
         "leaders": {
           "points": {
-            "player": "Donovan Mitchell",
-            "value": "23"
+            "player": "James Harden",
+            "value": "24"
           },
           "rebounds": {
             "player": "Jarrett Allen",
@@ -41,8 +41,8 @@
             "value": "9"
           },
           "rating": {
-            "player": "Donovan Mitchell",
-            "value": "23 PTS, 6 REB, 7 AST, 4 STL"
+            "player": "James Harden",
+            "value": "24 PTS, 9 AST"
           }
         }
       },
@@ -50,11 +50,11 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 116,
-        "winner": null,
-        "record": "21-5",
+        "score": 117,
+        "winner": true,
+        "record": "22-5",
         "home_record": "11-3",
-        "away_record": "10-2",
+        "away_record": "11-2",
         "leaders": {
           "points": {
             "player": "Victor Wembanyama",
@@ -147,7 +147,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DEN -2.5",
         "spread": 2.5,
         "over_under": 234.5
