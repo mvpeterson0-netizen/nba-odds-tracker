@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T01:00:27+00:00",
+  "fetched_at": "2026-12-16T01:15:22+00:00",
   "source": "espn",
   "count": 2,
   "game_date": "2026-12-15",
@@ -8,11 +8,11 @@
       "game_id": "401910115",
       "start_utc": "2026-12-16T01:00Z",
       "short_name": "SA @ CLE",
-      "state": "pre",
-      "status": "12/15 - 8:00 PM EST",
+      "state": "in",
+      "status": "10:29 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "10:29",
       "venue": "Rocket Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,27 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 3,
         "winner": null,
         "record": "10-15",
         "home_record": "7-7",
         "away_record": "3-8",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Donovan Mitchell",
-            "value": "25.6"
-          },
-          "reboundsPerGame": {
-            "player": "Jarrett Allen",
-            "value": "8.3"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "James Harden",
-            "value": "6.3"
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "James Harden",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Donovan Mitchell",
+            "value": "1"
           },
           "rating": {
-            "player": "Donovan Mitchell",
-            "value": "25.6 PPG, 4.5 RPG, 5.1 APG, 1.5 SPG, 0.5 BPG"
+            "player": "James Harden",
+            "value": "3 PTS"
           }
         }
       },
@@ -50,36 +50,31 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 0,
+        "score": 4,
         "winner": null,
         "record": "21-5",
         "home_record": "11-3",
         "away_record": "10-2",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Victor Wembanyama",
-            "value": "32.2"
+            "value": "2"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Victor Wembanyama",
-            "value": "12.4"
+            "value": "1"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Stephon Castle",
-            "value": "6.4"
+            "value": "2"
           },
           "rating": {
             "player": "Victor Wembanyama",
-            "value": "32.2 PPG, 12.4 RPG, 3.2 APG, 1.5 SPG, 3.7 BPG"
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "SA -3.5",
-        "spread": 3.5,
-        "over_under": 223.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910116",
@@ -152,10 +147,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DEN -2.5",
         "spread": 2.5,
-        "over_under": 234.5
+        "over_under": 235.5
       }
     }
   ]
