@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-16T23:45:35+00:00",
+  "finished_at": "2026-12-17T00:00:31+00:00",
   "game_date": "2026-12-16",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,25 +42,71 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 8295
+      "ODDS_API_KEY_20K": 8277
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Mercyhurst Lakers @ Northwestern Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Morehead St Eagles @ Tennessee Volunteers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Oral Roberts Golden Eagles @ Oklahoma St Cowboys",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Texas Southern Tigers @ Minnesota Golden Gophers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "LIU Sharks @ Louisville Cardinals",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Portland Pilots @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Southern Jaguars @ Oregon Ducks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 58,
-    "p4_events": 19,
+    "p4_events": 13,
     "unmatched": [],
-    "due": 0,
+    "due": 7,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 3,
+      "pull_type": "pregame",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 3,
     "torvik_asof": "2026-12-16",
     "unmatched": [
       "Long Island University Sharks"
