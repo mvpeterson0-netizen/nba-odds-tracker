@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-17T14:00:40+00:00",
+  "finished_at": "2026-12-17T14:15:46+00:00",
   "game_date": "2026-12-17",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -43,57 +43,23 @@
       "ODDS_API_KEY_2": 0,
       "ODDS_API_KEY_20K": 8234
     },
-    "pulled": [
-      {
-        "matchup": "Holy Cross Crusaders @ Texas A&M Aggies",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Mt. St. Mary's Mountaineers @ Nebraska Cornhuskers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Grambling St Tigers @ Duke Blue Devils",
-        "type": "morning",
-        "status": "ok",
-        "rows": 6
-      },
-      {
-        "matchup": "Bethune-Cookman Wildcats @ Iowa Hawkeyes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Jackson St Tigers @ Oklahoma Sooners",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "events": 14,
     "p4_events": 5,
     "unmatched": [],
-    "due": 5,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
-      "morning_due": true,
-      "pregame_due": 0,
-      "pull_type": "morning",
-      "rows": 40,
-      "credits_last": 2
+      "status": "not_due",
+      "morning_due": false,
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 4,
+    "logged": 0,
     "torvik_asof": "2026-12-16",
     "unmatched": [
       "Grambling Tigers"
