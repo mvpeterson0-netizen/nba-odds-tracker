@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-12-17T05:30:35+00:00",
+  "fetched_at": "2026-12-17T05:45:26+00:00",
   "source": "espn",
   "count": 17,
   "game_date": "2026-12-16",
   "division_i_games": 53,
   "rows": [
-    {
-      "game_id": "401926075",
-      "start_utc": "2026-12-17T03:30Z",
-      "short_name": "SOU @ ORE",
-      "state": "in",
-      "status": "4:13 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "4:13",
-      "venue": "Matthew Knight Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "2483",
-        "abbr": "ORE",
-        "name": "Oregon Ducks",
-        "score": 92,
-        "winner": null,
-        "record": "6-5",
-        "home_record": "5-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Fred Payne",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Malique Ewin",
-            "value": "13"
-          },
-          "assists": {
-            "player": "Malique Ewin",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Malique Ewin",
-            "value": "13 PTS, 13 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Oregon",
-        "nick": "Ducks"
-      },
-      "away": {
-        "team_id": "2582",
-        "abbr": "SOU",
-        "name": "Southern Jaguars",
-        "score": 75,
-        "winner": null,
-        "record": "2-8",
-        "home_record": "2-0",
-        "away_record": "0-8",
-        "leaders": {
-          "points": {
-            "player": "Sean Van Dorn Jr.",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Sean Van Dorn Jr.",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Cam Amboree",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Cam Amboree",
-            "value": "15 PTS, 7 AST"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Southern",
-        "nick": "Jaguars"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
     {
       "game_id": "401906873",
       "start_utc": "2026-12-17T02:10Z",
@@ -1428,6 +1344,90 @@
         "rank": null,
         "loc": "Portland",
         "nick": "Pilots"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401926075",
+      "start_utc": "2026-12-17T03:30Z",
+      "short_name": "SOU @ ORE",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Matthew Knight Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "2483",
+        "abbr": "ORE",
+        "name": "Oregon Ducks",
+        "score": 100,
+        "winner": true,
+        "record": "7-5",
+        "home_record": "6-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Fred Payne",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Malique Ewin",
+            "value": "13"
+          },
+          "assists": {
+            "player": "Malique Ewin",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Malique Ewin",
+            "value": "13 PTS, 13 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Oregon",
+        "nick": "Ducks"
+      },
+      "away": {
+        "team_id": "2582",
+        "abbr": "SOU",
+        "name": "Southern Jaguars",
+        "score": 85,
+        "winner": false,
+        "record": "2-9",
+        "home_record": "2-0",
+        "away_record": "0-9",
+        "leaders": {
+          "points": {
+            "player": "Sean Van Dorn Jr.",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Sean Van Dorn Jr.",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Cam Amboree",
+            "value": "7"
+          },
+          "rating": {
+            "player": "Cam Amboree",
+            "value": "15 PTS, 7 AST"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Southern",
+        "nick": "Jaguars"
       },
       "espn_line": null,
       "date": "2026-12-16",
