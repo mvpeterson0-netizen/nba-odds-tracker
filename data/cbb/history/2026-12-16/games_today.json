@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T04:15:37+00:00",
+  "fetched_at": "2026-12-17T04:30:46+00:00",
   "source": "espn",
   "count": 17,
   "game_date": "2026-12-16",
@@ -9,11 +9,11 @@
       "game_id": "401906873",
       "start_utc": "2026-12-17T02:10Z",
       "short_name": "MEM @ TEX",
-      "state": "in",
-      "status": "3:09 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:09",
+      "clock": "0:00",
       "venue": "Moody Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "251",
         "abbr": "TEX",
         "name": "Texas Longhorns",
-        "score": 75,
-        "winner": null,
-        "record": "11-0",
-        "home_record": "6-0",
+        "score": 88,
+        "winner": true,
+        "record": "12-0",
+        "home_record": "7-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
             "player": "Matas Vokietaitis",
-            "value": "19"
+            "value": "27"
           },
           "rebounds": {
             "player": "Matas Vokietaitis",
-            "value": "10"
+            "value": "13"
           },
           "assists": {
-            "player": "Elyjah Freeman",
-            "value": "4"
+            "player": "Austin Goosby",
+            "value": "5"
           },
           "rating": {
             "player": "Matas Vokietaitis",
-            "value": "19 PTS, 10 REB, 3 STL"
+            "value": "27 PTS, 13 REB, 3 STL"
           }
         },
         "conf_id": "23",
@@ -56,19 +56,19 @@
         "team_id": "235",
         "abbr": "MEM",
         "name": "Memphis Tigers",
-        "score": 69,
-        "winner": null,
-        "record": "7-4",
+        "score": 76,
+        "winner": false,
+        "record": "7-5",
         "home_record": "4-1",
-        "away_record": "0-2",
+        "away_record": "0-3",
         "leaders": {
           "points": {
-            "player": "Tylik Weeks",
-            "value": "18"
+            "player": "Luke Almodovar",
+            "value": "22"
           },
           "rebounds": {
             "player": "Tylik Weeks",
-            "value": "11"
+            "value": "12"
           },
           "assists": {
             "player": "Tylik Weeks",
@@ -76,7 +76,7 @@
           },
           "rating": {
             "player": "Tylik Weeks",
-            "value": "18 PTS, 11 REB, 3 STL"
+            "value": "18 PTS, 12 REB, 4 STL"
           }
         },
         "conf_id": "62",
@@ -90,98 +90,14 @@
       "p4": true
     },
     {
-      "game_id": "401917576",
-      "start_utc": "2026-12-17T02:00Z",
-      "short_name": "PORT @ UTAH",
-      "state": "in",
-      "status": "0:00 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Jon M. Huntsman Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "254",
-        "abbr": "UTAH",
-        "name": "Utah Utes",
-        "score": 75,
-        "winner": null,
-        "record": "5-5",
-        "home_record": "5-3",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Trey Campbell",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Fynn Schott",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Trey Campbell",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Trey Campbell",
-            "value": "18 PTS, 6 AST, 4 STL"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Utah",
-        "nick": "Utes"
-      },
-      "away": {
-        "team_id": "2501",
-        "abbr": "PORT",
-        "name": "Portland Pilots",
-        "score": 68,
-        "winner": null,
-        "record": "6-6",
-        "home_record": "2-2",
-        "away_record": "3-1",
-        "leaders": {
-          "points": {
-            "player": "RJ Nance Jr.",
-            "value": "24"
-          },
-          "rebounds": {
-            "player": "Timo George",
-            "value": "8"
-          },
-          "assists": {
-            "player": "Jaxon Olvera",
-            "value": "5"
-          },
-          "rating": {
-            "player": "RJ Nance Jr.",
-            "value": "24 PTS"
-          }
-        },
-        "conf_id": "29",
-        "conf": null,
-        "rank": null,
-        "loc": "Portland",
-        "nick": "Pilots"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
       "game_id": "401926075",
       "start_utc": "2026-12-17T03:30Z",
       "short_name": "SOU @ ORE",
       "state": "in",
-      "status": "5:42 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "5:42",
+      "clock": "0:00",
       "venue": "Matthew Knight Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +107,7 @@
         "team_id": "2483",
         "abbr": "ORE",
         "name": "Oregon Ducks",
-        "score": 37,
+        "score": 49,
         "winner": null,
         "record": "6-5",
         "home_record": "5-1",
@@ -199,19 +115,19 @@
         "leaders": {
           "points": {
             "player": "Wei Lin",
-            "value": "10"
+            "value": "16"
           },
           "rebounds": {
-            "player": "Sean Stewart",
-            "value": "6"
+            "player": "Malique Ewin",
+            "value": "10"
           },
           "assists": {
             "player": "Malique Ewin",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Wei Lin",
-            "value": "10 PTS"
+            "value": "16 PTS"
           }
         },
         "conf_id": "7",
@@ -224,7 +140,7 @@
         "team_id": "2582",
         "abbr": "SOU",
         "name": "Southern Jaguars",
-        "score": 34,
+        "score": 39,
         "winner": null,
         "record": "2-8",
         "home_record": "2-0",
@@ -236,7 +152,7 @@
           },
           "rebounds": {
             "player": "Cam Amboree",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
             "player": "Cam Amboree",
@@ -1428,6 +1344,90 @@
         "rank": null,
         "loc": "Long Island University",
         "nick": "Sharks"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401917576",
+      "start_utc": "2026-12-17T02:00Z",
+      "short_name": "PORT @ UTAH",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Jon M. Huntsman Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "254",
+        "abbr": "UTAH",
+        "name": "Utah Utes",
+        "score": 75,
+        "winner": true,
+        "record": "6-5",
+        "home_record": "6-3",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Trey Campbell",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Fynn Schott",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Trey Campbell",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Trey Campbell",
+            "value": "18 PTS, 6 AST, 4 STL"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Utah",
+        "nick": "Utes"
+      },
+      "away": {
+        "team_id": "2501",
+        "abbr": "PORT",
+        "name": "Portland Pilots",
+        "score": 68,
+        "winner": false,
+        "record": "6-7",
+        "home_record": "2-2",
+        "away_record": "3-2",
+        "leaders": {
+          "points": {
+            "player": "RJ Nance Jr.",
+            "value": "24"
+          },
+          "rebounds": {
+            "player": "Timo George",
+            "value": "8"
+          },
+          "assists": {
+            "player": "Jaxon Olvera",
+            "value": "5"
+          },
+          "rating": {
+            "player": "RJ Nance Jr.",
+            "value": "24 PTS"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "Portland",
+        "nick": "Pilots"
       },
       "espn_line": null,
       "date": "2026-12-16",
