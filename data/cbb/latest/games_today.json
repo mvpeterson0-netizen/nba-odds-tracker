@@ -1,19 +1,103 @@
 {
-  "fetched_at": "2026-12-17T02:00:34+00:00",
+  "fetched_at": "2026-12-17T02:15:41+00:00",
   "source": "espn",
   "count": 17,
   "game_date": "2026-12-16",
   "division_i_games": 53,
   "rows": [
     {
+      "game_id": "401906873",
+      "start_utc": "2026-12-17T02:10Z",
+      "short_name": "MEM @ TEX",
+      "state": "in",
+      "status": "18:10 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "18:10",
+      "venue": "Moody Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN2"
+      ],
+      "home": {
+        "team_id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": 3,
+        "winner": null,
+        "record": "11-0",
+        "home_record": "6-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Matas Vokietaitis",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Elyjah Freeman",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Elyjah Freeman",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Matas Vokietaitis",
+            "value": "3 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 2,
+        "loc": "Texas",
+        "nick": "Longhorns"
+      },
+      "away": {
+        "team_id": "235",
+        "abbr": "MEM",
+        "name": "Memphis Tigers",
+        "score": 3,
+        "winner": null,
+        "record": "7-4",
+        "home_record": "4-1",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Rihards Vavers",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Maxim Logue",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Jayden Reid",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Rihards Vavers",
+            "value": "3 PTS"
+          }
+        },
+        "conf_id": "62",
+        "conf": null,
+        "rank": null,
+        "loc": "Memphis",
+        "nick": "Tigers"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
       "game_id": "401921725",
       "start_utc": "2026-12-17T00:00Z",
       "short_name": "ALCN @ MIA",
       "state": "in",
-      "status": "7:26 - 2nd",
+      "status": "2:34 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "7:26",
+      "clock": "2:34",
       "venue": "Watsco Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +107,7 @@
         "team_id": "2390",
         "abbr": "MIA",
         "name": "Miami Hurricanes",
-        "score": 95,
+        "score": 114,
         "winner": null,
         "record": "9-3",
         "home_record": "7-0",
@@ -56,7 +140,7 @@
         "team_id": "2016",
         "abbr": "ALCN",
         "name": "Alcorn State Braves",
-        "score": 41,
+        "score": 51,
         "winner": null,
         "record": "0-11",
         "home_record": "0-1",
@@ -64,19 +148,19 @@
         "leaders": {
           "points": {
             "player": "Ma'Kye Taylor",
-            "value": "8"
+            "value": "11"
           },
           "rebounds": {
-            "player": "Christian Richardson",
+            "player": "Ma'Kye Taylor",
             "value": "6"
           },
           "assists": {
-            "player": "Jaylin Craine",
+            "player": "Ma'Kye Taylor",
             "value": "2"
           },
           "rating": {
             "player": "Ma'Kye Taylor",
-            "value": "8 PTS"
+            "value": "11 PTS, 6 REB"
           }
         },
         "conf_id": "26",
@@ -90,14 +174,514 @@
       "p4": true
     },
     {
+      "game_id": "401906857",
+      "start_utc": "2026-12-17T01:00Z",
+      "short_name": "MORE @ TENN",
+      "state": "in",
+      "status": "15:38 - 2nd",
+      "completed": false,
+      "period": 2,
+      "clock": "15:38",
+      "venue": "Food City Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "2633",
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
+        "score": 57,
+        "winner": null,
+        "record": "8-3",
+        "home_record": "6-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Terrence Hill Jr.",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "DeWayne Brown II",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Terrence Hill Jr.",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Terrence Hill Jr.",
+            "value": "15 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 25,
+        "loc": "Tennessee",
+        "nick": "Volunteers"
+      },
+      "away": {
+        "team_id": "2413",
+        "abbr": "MORE",
+        "name": "Morehead State Eagles",
+        "score": 21,
+        "winner": null,
+        "record": "5-7",
+        "home_record": "5-1",
+        "away_record": "0-5",
+        "leaders": {
+          "points": {
+            "player": "Kyrell Shaw",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Clayton Parker",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Clayton Parker",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Kyrell Shaw",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "20",
+        "conf": null,
+        "rank": null,
+        "loc": "Morehead State",
+        "nick": "Eagles"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401919834",
+      "start_utc": "2026-12-17T01:00Z",
+      "short_name": "MERC @ NU",
+      "state": "in",
+      "status": "14:55 - 2nd",
+      "completed": false,
+      "period": 2,
+      "clock": "14:55",
+      "venue": "Welsh-Ryan Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "B1G+"
+      ],
+      "home": {
+        "team_id": "77",
+        "abbr": "NU",
+        "name": "Northwestern Wildcats",
+        "score": 44,
+        "winner": null,
+        "record": "5-6",
+        "home_record": "4-3",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Jack Karasinski",
+            "value": "12"
+          },
+          "rebounds": {
+            "player": "Jack Karasinski",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Jack Karasinski",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Jack Karasinski",
+            "value": "12 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Northwestern",
+        "nick": "Wildcats"
+      },
+      "away": {
+        "team_id": "2385",
+        "abbr": "MERC",
+        "name": "Mercyhurst Lakers",
+        "score": 30,
+        "winner": null,
+        "record": "7-7",
+        "home_record": "3-0",
+        "away_record": "2-7",
+        "leaders": {
+          "points": {
+            "player": "Geoff Sprouse",
+            "value": "9"
+          },
+          "rebounds": {
+            "player": "Marcus Jackson",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Marcus Jackson",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Marcus Jackson",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "19",
+        "conf": null,
+        "rank": null,
+        "loc": "Mercyhurst",
+        "nick": "Lakers"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401919044",
+      "start_utc": "2026-12-17T01:00Z",
+      "short_name": "ORU @ OKST",
+      "state": "in",
+      "status": "14:19 - 2nd",
+      "completed": false,
+      "period": 2,
+      "clock": "14:19",
+      "venue": "Gallagher-Iba Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "197",
+        "abbr": "OKST",
+        "name": "Oklahoma State Cowboys",
+        "score": 55,
+        "winner": null,
+        "record": "8-3",
+        "home_record": "7-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Julius Halaifonua",
+            "value": "13"
+          },
+          "rebounds": {
+            "player": "Latrell Allmond",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Julius Halaifonua",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Julius Halaifonua",
+            "value": "13 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Oklahoma State",
+        "nick": "Cowboys"
+      },
+      "away": {
+        "team_id": "198",
+        "abbr": "ORU",
+        "name": "Oral Roberts Golden Eagles",
+        "score": 43,
+        "winner": null,
+        "record": "6-4",
+        "home_record": "5-0",
+        "away_record": "1-3",
+        "leaders": {
+          "points": {
+            "player": "Luke Gray",
+            "value": "12"
+          },
+          "rebounds": {
+            "player": "Luke Gray",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Boden Williams",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Luke Gray",
+            "value": "12 PTS"
+          }
+        },
+        "conf_id": "49",
+        "conf": null,
+        "rank": null,
+        "loc": "Oral Roberts",
+        "nick": "Golden Eagles"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401916310",
+      "start_utc": "2026-12-17T01:30Z",
+      "short_name": "TXSO @ MINN",
+      "state": "in",
+      "status": "3:36 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "3:36",
+      "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "135",
+        "abbr": "MINN",
+        "name": "Minnesota Golden Gophers",
+        "score": 23,
+        "winner": null,
+        "record": "7-4",
+        "home_record": "4-1",
+        "away_record": "1-1",
+        "leaders": {
+          "points": {
+            "player": "Jaylen Crocker-Johnson",
+            "value": "8"
+          },
+          "rebounds": {
+            "player": "Jaylen Crocker-Johnson",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Bobby Durkin",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Jaylen Crocker-Johnson",
+            "value": "8 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Minnesota",
+        "nick": "Golden Gophers"
+      },
+      "away": {
+        "team_id": "2640",
+        "abbr": "TXSO",
+        "name": "Texas Southern Tigers",
+        "score": 27,
+        "winner": null,
+        "record": "1-9",
+        "home_record": "1-2",
+        "away_record": "0-7",
+        "leaders": {
+          "points": {
+            "player": "Jason Kimbrough",
+            "value": "10"
+          },
+          "rebounds": {
+            "player": "Ben Vungo",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Jason Kimbrough",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Jason Kimbrough",
+            "value": "10 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Texas Southern",
+        "nick": "Tigers"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401918953",
+      "start_utc": "2026-12-17T02:00Z",
+      "short_name": "LIU @ LOU",
+      "state": "in",
+      "status": "15:03 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "15:03",
+      "venue": "KFC Yum! Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACC Network"
+      ],
+      "home": {
+        "team_id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "score": 8,
+        "winner": null,
+        "record": "7-4",
+        "home_record": "3-1",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Adrian Wooley",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Adrian Wooley",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Flory Bidunga",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Adrian Wooley",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Louisville",
+        "nick": "Cardinals"
+      },
+      "away": {
+        "team_id": "112358",
+        "abbr": "LIU",
+        "name": "Long Island University Sharks",
+        "score": 5,
+        "winner": null,
+        "record": "2-10",
+        "home_record": "2-3",
+        "away_record": "0-7",
+        "leaders": {
+          "points": {
+            "player": "Jahki Howard",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Jahki Howard",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Joshua Skinner",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Jahki Howard",
+            "value": "3 PTS"
+          }
+        },
+        "conf_id": "19",
+        "conf": null,
+        "rank": null,
+        "loc": "Long Island University",
+        "nick": "Sharks"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
+      "game_id": "401917576",
+      "start_utc": "2026-12-17T02:00Z",
+      "short_name": "PORT @ UTAH",
+      "state": "in",
+      "status": "14:06 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "14:06",
+      "venue": "Jon M. Huntsman Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "254",
+        "abbr": "UTAH",
+        "name": "Utah Utes",
+        "score": 10,
+        "winner": null,
+        "record": "5-5",
+        "home_record": "5-3",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Taison Chatman",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Taison Chatman",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Trey Campbell",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Taison Chatman",
+            "value": "3 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Utah",
+        "nick": "Utes"
+      },
+      "away": {
+        "team_id": "2501",
+        "abbr": "PORT",
+        "name": "Portland Pilots",
+        "score": 3,
+        "winner": null,
+        "record": "6-6",
+        "home_record": "2-2",
+        "away_record": "3-1",
+        "leaders": {
+          "points": {
+            "player": "Timo George",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Kaia Isaac",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Timo George",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "Portland",
+        "nick": "Pilots"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
       "game_id": "401921770",
       "start_utc": "2026-12-17T00:00Z",
       "short_name": "NAU @ WVU",
-      "state": "in",
-      "status": "0:37 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:37",
+      "clock": "0:00",
       "venue": "Hope Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -108,9 +692,9 @@
         "abbr": "WVU",
         "name": "West Virginia Mountaineers",
         "score": 82,
-        "winner": null,
-        "record": "9-2",
-        "home_record": "6-0",
+        "winner": true,
+        "record": "10-2",
+        "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -141,10 +725,10 @@
         "abbr": "NAU",
         "name": "Northern Arizona Lumberjacks",
         "score": 65,
-        "winner": null,
-        "record": "5-6",
+        "winner": false,
+        "record": "5-7",
         "home_record": "4-1",
-        "away_record": "1-5",
+        "away_record": "1-6",
         "leaders": {
           "points": {
             "player": "Lucas Toukam",
@@ -168,594 +752,6 @@
         "rank": null,
         "loc": "Northern Arizona",
         "nick": "Lumberjacks"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401906857",
-      "start_utc": "2026-12-17T01:00Z",
-      "short_name": "MORE @ TENN",
-      "state": "in",
-      "status": "Halftime",
-      "completed": false,
-      "period": 1,
-      "clock": "0:00",
-      "venue": "Food City Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
-        "score": 47,
-        "winner": null,
-        "record": "8-3",
-        "home_record": "6-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Terrence Hill Jr.",
-            "value": "13"
-          },
-          "rebounds": {
-            "player": "DeWayne Brown II",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Troy Henderson",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Terrence Hill Jr.",
-            "value": "13 PTS"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 25,
-        "loc": "Tennessee",
-        "nick": "Volunteers"
-      },
-      "away": {
-        "team_id": "2413",
-        "abbr": "MORE",
-        "name": "Morehead State Eagles",
-        "score": 16,
-        "winner": null,
-        "record": "5-7",
-        "home_record": "5-1",
-        "away_record": "0-5",
-        "leaders": {
-          "points": {
-            "player": "Clayton Parker",
-            "value": "5"
-          },
-          "rebounds": {
-            "player": "Clayton Parker",
-            "value": "3"
-          },
-          "assists": {
-            "player": "Clayton Parker",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Clayton Parker",
-            "value": "5 PTS"
-          }
-        },
-        "conf_id": "20",
-        "conf": null,
-        "rank": null,
-        "loc": "Morehead State",
-        "nick": "Eagles"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401921758",
-      "start_utc": "2026-12-17T00:00Z",
-      "short_name": "FIU @ UCF",
-      "state": "in",
-      "status": "1:33 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "1:33",
-      "venue": "Addition Financial Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "2116",
-        "abbr": "UCF",
-        "name": "UCF Knights",
-        "score": 76,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "6-1",
-        "away_record": "0-2",
-        "leaders": {
-          "points": {
-            "player": "Dior Johnson",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "John Bol",
-            "value": "14"
-          },
-          "assists": {
-            "player": "Arturo Dean",
-            "value": "4"
-          },
-          "rating": {
-            "player": "John Bol",
-            "value": "13 PTS, 14 REB"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "UCF",
-        "nick": "Knights"
-      },
-      "away": {
-        "team_id": "2229",
-        "abbr": "FIU",
-        "name": "Florida International Panthers",
-        "score": 81,
-        "winner": null,
-        "record": "6-4",
-        "home_record": "4-2",
-        "away_record": "2-2",
-        "leaders": {
-          "points": {
-            "player": "Trey Beamer",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Jerald Colonel",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Trey Beamer",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Jerald Colonel",
-            "value": "12 PTS, 9 REB, 6 BLK"
-          }
-        },
-        "conf_id": "11",
-        "conf": null,
-        "rank": null,
-        "loc": "Florida International",
-        "nick": "Panthers"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401909702",
-      "start_utc": "2026-12-17T00:00Z",
-      "short_name": "JAX @ FSU",
-      "state": "in",
-      "status": "3:04 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "3:04",
-      "venue": "Donald L. Tucker Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACC Network"
-      ],
-      "home": {
-        "team_id": "52",
-        "abbr": "FSU",
-        "name": "Florida State Seminoles",
-        "score": 75,
-        "winner": null,
-        "record": "8-3",
-        "home_record": "6-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Sebastian Rancik",
-            "value": "19"
-          },
-          "rebounds": {
-            "player": "Marcis Ponder",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Kam Taylor",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Sebastian Rancik",
-            "value": "19 PTS, 8 REB"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Florida State",
-        "nick": "Seminoles"
-      },
-      "away": {
-        "team_id": "294",
-        "abbr": "JAX",
-        "name": "Jacksonville Dolphins",
-        "score": 64,
-        "winner": null,
-        "record": "4-8",
-        "home_record": "4-3",
-        "away_record": "0-5",
-        "leaders": {
-          "points": {
-            "player": "Hayden Wood",
-            "value": "19"
-          },
-          "rebounds": {
-            "player": "Nehemiah Turner",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Jamie Phillips Jr.",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Hayden Wood",
-            "value": "19 PTS"
-          }
-        },
-        "conf_id": "46",
-        "conf": null,
-        "rank": null,
-        "loc": "Jacksonville",
-        "nick": "Dolphins"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401906766",
-      "start_utc": "2026-12-17T00:00Z",
-      "short_name": "ALA @ USF",
-      "state": "in",
-      "status": "3:00 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "3:00",
-      "venue": "Yuengling Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN2"
-      ],
-      "home": {
-        "team_id": "58",
-        "abbr": "USF",
-        "name": "South Florida Bulls",
-        "score": 83,
-        "winner": null,
-        "record": "8-3",
-        "home_record": "6-0",
-        "away_record": "1-2",
-        "leaders": {
-          "points": {
-            "player": "Chris Davis Jr.",
-            "value": "24"
-          },
-          "rebounds": {
-            "player": "Zayden High",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Zayden High",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Zayden High",
-            "value": "22 PTS, 10 REB"
-          }
-        },
-        "conf_id": "62",
-        "conf": null,
-        "rank": null,
-        "loc": "South Florida",
-        "nick": "Bulls"
-      },
-      "away": {
-        "team_id": "333",
-        "abbr": "ALA",
-        "name": "Alabama Crimson Tide",
-        "score": 92,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "5-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Aden Holloway",
-            "value": "22"
-          },
-          "rebounds": {
-            "player": "Qayden Samuels",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Amari Allen",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Drew Fielder",
-            "value": "21 PTS, 6 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Alabama",
-        "nick": "Crimson Tide"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401919834",
-      "start_utc": "2026-12-17T01:00Z",
-      "short_name": "MERC @ NU",
-      "state": "in",
-      "status": "Halftime",
-      "completed": false,
-      "period": 1,
-      "clock": "0:00",
-      "venue": "Welsh-Ryan Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "B1G+"
-      ],
-      "home": {
-        "team_id": "77",
-        "abbr": "NU",
-        "name": "Northwestern Wildcats",
-        "score": 32,
-        "winner": null,
-        "record": "5-6",
-        "home_record": "4-3",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "LA Pratt",
-            "value": "10"
-          },
-          "rebounds": {
-            "player": "Jack Karasinski",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Jack Karasinski",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Jack Karasinski",
-            "value": "7 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Northwestern",
-        "nick": "Wildcats"
-      },
-      "away": {
-        "team_id": "2385",
-        "abbr": "MERC",
-        "name": "Mercyhurst Lakers",
-        "score": 23,
-        "winner": null,
-        "record": "7-7",
-        "home_record": "3-0",
-        "away_record": "2-7",
-        "leaders": {
-          "points": {
-            "player": "Geoff Sprouse",
-            "value": "9"
-          },
-          "rebounds": {
-            "player": "Deraje Agbaosi",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Marcus Jackson",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Geoff Sprouse",
-            "value": "9 PTS"
-          }
-        },
-        "conf_id": "19",
-        "conf": null,
-        "rank": null,
-        "loc": "Mercyhurst",
-        "nick": "Lakers"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401919044",
-      "start_utc": "2026-12-17T01:00Z",
-      "short_name": "ORU @ OKST",
-      "state": "in",
-      "status": "Halftime",
-      "completed": false,
-      "period": 1,
-      "clock": "0:00",
-      "venue": "Gallagher-Iba Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "197",
-        "abbr": "OKST",
-        "name": "Oklahoma State Cowboys",
-        "score": 37,
-        "winner": null,
-        "record": "8-3",
-        "home_record": "7-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Julius Halaifonua",
-            "value": "13"
-          },
-          "rebounds": {
-            "player": "Latrell Allmond",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Julius Halaifonua",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Julius Halaifonua",
-            "value": "13 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Oklahoma State",
-        "nick": "Cowboys"
-      },
-      "away": {
-        "team_id": "198",
-        "abbr": "ORU",
-        "name": "Oral Roberts Golden Eagles",
-        "score": 39,
-        "winner": null,
-        "record": "6-4",
-        "home_record": "5-0",
-        "away_record": "1-3",
-        "leaders": {
-          "points": {
-            "player": "Luke Gray",
-            "value": "11"
-          },
-          "rebounds": {
-            "player": "Luke Gray",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Boden Williams",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Luke Gray",
-            "value": "11 PTS"
-          }
-        },
-        "conf_id": "49",
-        "conf": null,
-        "rank": null,
-        "loc": "Oral Roberts",
-        "nick": "Golden Eagles"
-      },
-      "espn_line": null,
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401916310",
-      "start_utc": "2026-12-17T01:30Z",
-      "short_name": "TXSO @ MINN",
-      "state": "in",
-      "status": "9:49 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "9:49",
-      "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "135",
-        "abbr": "MINN",
-        "name": "Minnesota Golden Gophers",
-        "score": 16,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "4-1",
-        "away_record": "1-1",
-        "leaders": {
-          "points": {
-            "player": "Jaylen Crocker-Johnson",
-            "value": "8"
-          },
-          "rebounds": {
-            "player": "Malick Kordel",
-            "value": "2"
-          },
-          "assists": {
-            "player": "Bobby Durkin",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Jaylen Crocker-Johnson",
-            "value": "8 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Minnesota",
-        "nick": "Golden Gophers"
-      },
-      "away": {
-        "team_id": "2640",
-        "abbr": "TXSO",
-        "name": "Texas Southern Tigers",
-        "score": 16,
-        "winner": null,
-        "record": "1-9",
-        "home_record": "1-2",
-        "away_record": "0-7",
-        "leaders": {
-          "points": {
-            "player": "Jason Kimbrough",
-            "value": "7"
-          },
-          "rebounds": {
-            "player": "Kehlin Farooq",
-            "value": "2"
-          },
-          "assists": {
-            "player": "Karris Bilal",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Jason Kimbrough",
-            "value": "7 PTS"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Texas Southern",
-        "nick": "Tigers"
       },
       "espn_line": null,
       "date": "2026-12-16",
@@ -1014,6 +1010,90 @@
       "p4": true
     },
     {
+      "game_id": "401921758",
+      "start_utc": "2026-12-17T00:00Z",
+      "short_name": "FIU @ UCF",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Addition Financial Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "2116",
+        "abbr": "UCF",
+        "name": "UCF Knights",
+        "score": 76,
+        "winner": false,
+        "record": "7-5",
+        "home_record": "6-2",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Dior Johnson",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "John Bol",
+            "value": "14"
+          },
+          "assists": {
+            "player": "Arturo Dean",
+            "value": "4"
+          },
+          "rating": {
+            "player": "John Bol",
+            "value": "13 PTS, 14 REB"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "UCF",
+        "nick": "Knights"
+      },
+      "away": {
+        "team_id": "2229",
+        "abbr": "FIU",
+        "name": "Florida International Panthers",
+        "score": 85,
+        "winner": true,
+        "record": "7-4",
+        "home_record": "4-2",
+        "away_record": "3-2",
+        "leaders": {
+          "points": {
+            "player": "Trey Beamer",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "Jerald Colonel",
+            "value": "9"
+          },
+          "assists": {
+            "player": "Trey Beamer",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Jerald Colonel",
+            "value": "12 PTS, 9 REB, 6 BLK"
+          }
+        },
+        "conf_id": "11",
+        "conf": null,
+        "rank": null,
+        "loc": "Florida International",
+        "nick": "Panthers"
+      },
+      "espn_line": null,
+      "date": "2026-12-16",
+      "p4": true
+    },
+    {
       "game_id": "401909723",
       "start_utc": "2026-12-17T00:00Z",
       "short_name": "CAN @ SYR",
@@ -1098,245 +1178,170 @@
       "p4": true
     },
     {
-      "game_id": "401918953",
-      "start_utc": "2026-12-17T02:00Z",
-      "short_name": "LIU @ LOU",
-      "state": "pre",
-      "status": "12/16 - 9:00 PM EST",
-      "completed": false,
-      "period": 0,
+      "game_id": "401909702",
+      "start_utc": "2026-12-17T00:00Z",
+      "short_name": "JAX @ FSU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
       "clock": "0:00",
-      "venue": "KFC Yum! Center",
+      "venue": "Donald L. Tucker Center",
       "neutral_site": false,
       "broadcasts": [
         "ACC Network"
       ],
       "home": {
-        "team_id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": 0,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "3-1",
-        "away_record": "0-2",
+        "team_id": "52",
+        "abbr": "FSU",
+        "name": "Florida State Seminoles",
+        "score": 84,
+        "winner": true,
+        "record": "9-3",
+        "home_record": "7-1",
+        "away_record": "0-1",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Seth Trimble",
-            "value": "15.7"
+          "points": {
+            "player": "Sebastian Rancik",
+            "value": "19"
           },
-          "reboundsPerGame": {
-            "player": "Flory Bidunga",
-            "value": "8.3"
+          "rebounds": {
+            "player": "Marcis Ponder",
+            "value": "10"
           },
-          "assistsPerGame": {
-            "player": "Seth Trimble",
-            "value": "3.4"
+          "assists": {
+            "player": "Kam Taylor",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Jasen Lopez",
+            "value": "18 PTS, 5 STL"
           }
         },
         "conf_id": "2",
         "conf": "ACC",
         "rank": null,
-        "loc": "Louisville",
-        "nick": "Cardinals"
+        "loc": "Florida State",
+        "nick": "Seminoles"
       },
       "away": {
-        "team_id": "112358",
-        "abbr": "LIU",
-        "name": "Long Island University Sharks",
-        "score": 0,
-        "winner": null,
-        "record": "2-10",
-        "home_record": "2-3",
-        "away_record": "0-7",
+        "team_id": "294",
+        "abbr": "JAX",
+        "name": "Jacksonville Dolphins",
+        "score": 71,
+        "winner": false,
+        "record": "4-9",
+        "home_record": "4-3",
+        "away_record": "0-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Daquan Davis",
-            "value": "15.2"
+          "points": {
+            "player": "Hayden Wood",
+            "value": "24"
           },
-          "reboundsPerGame": {
-            "player": "Tyrell Bowles",
-            "value": "4.9"
+          "rebounds": {
+            "player": "Nehemiah Turner",
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "Daquan Davis",
-            "value": "2.8"
+          "assists": {
+            "player": "Jamie Phillips Jr.",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Hayden Wood",
+            "value": "24 PTS"
           }
         },
-        "conf_id": "19",
+        "conf_id": "46",
         "conf": null,
         "rank": null,
-        "loc": "Long Island University",
-        "nick": "Sharks"
+        "loc": "Jacksonville",
+        "nick": "Dolphins"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "LOU -34.5",
-        "spread": -34.5,
-        "over_under": 148.5
-      },
+      "espn_line": null,
       "date": "2026-12-16",
       "p4": true
     },
     {
-      "game_id": "401917576",
-      "start_utc": "2026-12-17T02:00Z",
-      "short_name": "PORT @ UTAH",
-      "state": "pre",
-      "status": "12/16 - 9:00 PM EST",
-      "completed": false,
-      "period": 0,
+      "game_id": "401906766",
+      "start_utc": "2026-12-17T00:00Z",
+      "short_name": "ALA @ USF",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
       "clock": "0:00",
-      "venue": "Jon M. Huntsman Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "254",
-        "abbr": "UTAH",
-        "name": "Utah Utes",
-        "score": 0,
-        "winner": null,
-        "record": "5-5",
-        "home_record": "5-3",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Trey Campbell",
-            "value": "15.4"
-          },
-          "reboundsPerGame": {
-            "player": "Jackson Holcombe",
-            "value": "5.8"
-          },
-          "assistsPerGame": {
-            "player": "Trey Campbell",
-            "value": "5.3"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Utah",
-        "nick": "Utes"
-      },
-      "away": {
-        "team_id": "2501",
-        "abbr": "PORT",
-        "name": "Portland Pilots",
-        "score": 0,
-        "winner": null,
-        "record": "6-6",
-        "home_record": "2-2",
-        "away_record": "3-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jaxon Olvera",
-            "value": "16.8"
-          },
-          "reboundsPerGame": {
-            "player": "Timo George",
-            "value": "5.6"
-          },
-          "assistsPerGame": {
-            "player": "Kaia Isaac",
-            "value": "3.6"
-          }
-        },
-        "conf_id": "29",
-        "conf": null,
-        "rank": null,
-        "loc": "Portland",
-        "nick": "Pilots"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "UTAH -11.5",
-        "spread": -11.5,
-        "over_under": 151.5
-      },
-      "date": "2026-12-16",
-      "p4": true
-    },
-    {
-      "game_id": "401906873",
-      "start_utc": "2026-12-17T02:10Z",
-      "short_name": "MEM @ TEX",
-      "state": "pre",
-      "status": "12/16 - 9:10 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Moody Center",
+      "venue": "Yuengling Center",
       "neutral_site": false,
       "broadcasts": [
         "ESPN2"
       ],
       "home": {
-        "team_id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "score": 0,
-        "winner": null,
-        "record": "11-0",
-        "home_record": "6-0",
-        "away_record": "1-0",
+        "team_id": "58",
+        "abbr": "USF",
+        "name": "South Florida Bulls",
+        "score": 91,
+        "winner": false,
+        "record": "8-4",
+        "home_record": "6-1",
+        "away_record": "1-2",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Matas Vokietaitis",
-            "value": "18.6"
+          "points": {
+            "player": "Zayden High",
+            "value": "25"
           },
-          "reboundsPerGame": {
-            "player": "Matas Vokietaitis",
-            "value": "9.2"
+          "rebounds": {
+            "player": "Zayden High",
+            "value": "11"
           },
-          "assistsPerGame": {
-            "player": "Austin Goosby",
-            "value": "4.0"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 2,
-        "loc": "Texas",
-        "nick": "Longhorns"
-      },
-      "away": {
-        "team_id": "235",
-        "abbr": "MEM",
-        "name": "Memphis Tigers",
-        "score": 0,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "4-1",
-        "away_record": "0-2",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jayden Reid",
-            "value": "21.5"
+          "assists": {
+            "player": "Zayden High",
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Corneilous Williams",
-            "value": "4.5"
-          },
-          "assistsPerGame": {
-            "player": "Jayden Reid",
-            "value": "5.7"
+          "rating": {
+            "player": "Zayden High",
+            "value": "25 PTS, 11 REB"
           }
         },
         "conf_id": "62",
         "conf": null,
         "rank": null,
-        "loc": "Memphis",
-        "nick": "Tigers"
+        "loc": "South Florida",
+        "nick": "Bulls"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "TEX -16.5",
-        "spread": -16.5,
-        "over_under": 160.5
+      "away": {
+        "team_id": "333",
+        "abbr": "ALA",
+        "name": "Alabama Crimson Tide",
+        "score": 102,
+        "winner": true,
+        "record": "8-4",
+        "home_record": "5-0",
+        "away_record": "1-1",
+        "leaders": {
+          "points": {
+            "player": "Drew Fielder",
+            "value": "24"
+          },
+          "rebounds": {
+            "player": "Qayden Samuels",
+            "value": "11"
+          },
+          "assists": {
+            "player": "Amari Allen",
+            "value": "7"
+          },
+          "rating": {
+            "player": "Amari Allen",
+            "value": "22 PTS, 8 REB, 7 AST"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Alabama",
+        "nick": "Crimson Tide"
       },
+      "espn_line": null,
       "date": "2026-12-16",
       "p4": true
     },
@@ -1413,7 +1418,7 @@
         "nick": "Jaguars"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ORE -26.5",
         "spread": -26.5,
         "over_under": 153.5
