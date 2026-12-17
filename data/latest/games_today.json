@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T04:00:25+00:00",
+  "fetched_at": "2026-12-17T04:15:22+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-16",
@@ -805,11 +805,11 @@
       "game_id": "401910128",
       "start_utc": "2026-12-17T01:30Z",
       "short_name": "MIL @ HOU",
-      "state": "in",
-      "status": "30.8 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "30.8",
+      "clock": "0.0",
       "venue": "Toyota Center (Houston)",
       "neutral_site": false,
       "broadcasts": [
@@ -820,10 +820,10 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 120,
-        "winner": null,
-        "record": "19-7",
-        "home_record": "13-2",
+        "score": 122,
+        "winner": true,
+        "record": "20-7",
+        "home_record": "14-2",
         "away_record": "6-5",
         "leaders": {
           "points": {
@@ -848,11 +848,11 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 107,
-        "winner": null,
-        "record": "5-22",
+        "score": 111,
+        "winner": false,
+        "record": "5-23",
         "home_record": "4-10",
-        "away_record": "1-12",
+        "away_record": "1-13",
         "leaders": {
           "points": {
             "player": "Brayden Burries",
@@ -864,11 +864,11 @@
           },
           "assists": {
             "player": "Brayden Burries",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Brayden Burries",
-            "value": "18 PTS, 3 STL"
+            "value": "18 PTS, 6 AST, 3 STL"
           }
         }
       },
@@ -879,10 +879,10 @@
       "start_utc": "2026-12-17T02:47Z",
       "short_name": "LAL @ MIN",
       "state": "in",
-      "status": "Halftime",
+      "status": "7:30 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "7:30",
       "venue": "Target Center",
       "neutral_site": false,
       "broadcasts": [
@@ -895,7 +895,7 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 57,
+        "score": 73,
         "winner": null,
         "record": "20-7",
         "home_record": "10-4",
@@ -903,19 +903,19 @@
         "leaders": {
           "points": {
             "player": "Ayo Dosunmu",
-            "value": "22"
+            "value": "24"
           },
           "rebounds": {
-            "player": "Jonathan Kuminga",
-            "value": "4"
+            "player": "Ayo Dosunmu",
+            "value": "5"
           },
           "assists": {
             "player": "LaMelo Ball",
-            "value": "8"
+            "value": "10"
           },
           "rating": {
             "player": "Ayo Dosunmu",
-            "value": "22 PTS"
+            "value": "24 PTS"
           }
         }
       },
@@ -923,7 +923,7 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 67,
+        "score": 77,
         "winner": null,
         "record": "19-6",
         "home_record": "9-3",
@@ -931,7 +931,7 @@
         "leaders": {
           "points": {
             "player": "Luka Doncic",
-            "value": "34"
+            "value": "37"
           },
           "rebounds": {
             "player": "Austin Reaves",
@@ -939,11 +939,11 @@
           },
           "assists": {
             "player": "Walker Kessler",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Luka Doncic",
-            "value": "34 PTS"
+            "value": "37 PTS"
           }
         }
       },
