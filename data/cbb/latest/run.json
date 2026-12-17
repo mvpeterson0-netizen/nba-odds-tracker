@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-17T01:45:32+00:00",
+  "finished_at": "2026-12-17T02:00:35+00:00",
   "game_date": "2026-12-16",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -21,7 +21,7 @@
   },
   "boxscores": {
     "new_games": 1,
-    "player_rows": 30,
+    "player_rows": 31,
     "unparsed": [],
     "queued": 1,
     "errors": [],
@@ -44,12 +44,19 @@
       "ODDS_API_KEY_2": 0,
       "ODDS_API_KEY_20K": 8265
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Southern Jaguars @ Oregon Ducks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 53,
-    "p4_events": 9,
+    "events": 50,
+    "p4_events": 6,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
@@ -62,8 +69,6 @@
     "status": "ok",
     "logged": 0,
     "torvik_asof": "2026-12-16",
-    "unmatched": [
-      "Long Island University Sharks"
-    ]
+    "unmatched": []
   }
 }
