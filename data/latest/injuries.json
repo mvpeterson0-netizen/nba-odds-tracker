@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T22:00:23+00:00",
+  "fetched_at": "2026-12-17T22:15:27+00:00",
   "source": "espn",
   "count": 114,
   "rows": [
@@ -95,8 +95,8 @@
       "player": "Paul George",
       "position": "F",
       "status": "Day-To-Day",
-      "injury": "Knee",
-      "return_date": "2026-12-18",
+      "injury": "INJURY_STATUS_DAYTODAY",
+      "return_date": null,
       "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
       "updated": "2026-12-17T14:47Z",
       "url": "https://www.espn.com/nba/player/news/_/id/4251/paul-george"
@@ -431,11 +431,25 @@
       "player": "Draymond Green",
       "position": "F",
       "status": "Day-To-Day",
-      "injury": "Shoulder",
+      "injury": "Abdomen",
       "return_date": "2026-12-18",
-      "comment": "Green (shoulder) is available for Wednesday's game in Indiana.",
-      "updated": "2026-12-17T21:44Z",
+      "comment": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "updated": "2026-12-17T21:51Z",
       "url": "https://www.espn.com/nba/player/news/_/id/6589/draymond-green"
+    },
+    {
+      "team_id": "9",
+      "team": "Golden State Warriors",
+      "team_abbr": "GS",
+      "player_id": "4066436",
+      "player": "De'Anthony Melton",
+      "position": "G",
+      "status": "Day-To-Day",
+      "injury": "Knee",
+      "return_date": "2026-12-18",
+      "comment": "Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
+      "updated": "2026-12-17T21:48Z",
+      "url": "https://www.espn.com/nba/player/news/_/id/4066436/deanthony-melton"
     },
     {
       "team_id": "9",
@@ -450,20 +464,6 @@
       "comment": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
       "updated": "2026-12-17T21:35Z",
       "url": "https://www.espn.com/nba/player/news/_/id/3975/stephen-curry"
-    },
-    {
-      "team_id": "9",
-      "team": "Golden State Warriors",
-      "team_abbr": "GS",
-      "player_id": "4066436",
-      "player": "De'Anthony Melton",
-      "position": "G",
-      "status": "Day-To-Day",
-      "injury": "Knee",
-      "return_date": "2026-12-18",
-      "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
-      "updated": "2026-12-17T14:50Z",
-      "url": "https://www.espn.com/nba/player/news/_/id/4066436/deanthony-melton"
     },
     {
       "team_id": "9",
@@ -1246,7 +1246,7 @@
       "injury": "Back",
       "return_date": "2026-12-18",
       "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-      "updated": "2026-12-17T21:52Z",
+      "updated": "2026-12-17T22:14Z",
       "url": "https://www.espn.com/nba/player/news/_/id/3913174/luke-kennard"
     },
     {
