@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-17T00:45:31+00:00",
+  "finished_at": "2026-12-17T01:00:40+00:00",
   "game_date": "2026-12-16",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 31,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -42,25 +42,53 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 8271
+      "ODDS_API_KEY_20K": 8269
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Texas Southern Tigers @ Minnesota Golden Gophers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "LIU Sharks @ Louisville Cardinals",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Portland Pilots @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Southern Jaguars @ Oregon Ducks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 58,
-    "p4_events": 13,
+    "events": 57,
+    "p4_events": 10,
     "unmatched": [],
-    "due": 0,
+    "due": 4,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 3,
+      "pull_type": "pregame",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-16",
     "unmatched": [
       "Long Island University Sharks"
