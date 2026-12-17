@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-17T02:15:44+00:00",
+  "finished_at": "2026-12-17T02:30:37+00:00",
   "game_date": "2026-12-16",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 4,
-    "player_rows": 124,
+    "new_games": 1,
+    "player_rows": 30,
     "unparsed": [],
-    "queued": 4,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 4,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 4,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -42,25 +42,28 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 8265
+      "ODDS_API_KEY_20K": 8263
     },
     "pulled": [],
     "errors": [],
-    "events": 41,
+    "events": 32,
     "p4_events": 6,
     "unmatched": [],
     "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-16",
     "unmatched": []
   }
