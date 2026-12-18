@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T01:15:25+00:00",
+  "fetched_at": "2026-12-18T01:30:28+00:00",
   "source": "espn",
   "count": 3,
   "game_date": "2026-12-17",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-18T00:00Z",
       "short_name": "POR @ IND",
       "state": "in",
-      "status": "Halftime",
+      "status": "9:16 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "9:16",
       "venue": "Gainbridge Fieldhouse",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,27 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 47,
+        "score": 57,
         "winner": null,
         "record": "11-15",
         "home_record": "6-6",
         "away_record": "5-8",
         "leaders": {
           "points": {
-            "player": "Ivica Zubac",
-            "value": "10"
+            "player": "Aaron Nesmith",
+            "value": "12"
           },
           "rebounds": {
             "player": "Jalen Slawson",
-            "value": "5"
+            "value": "7"
           },
           "assists": {
             "player": "Andrew Nembhard",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
-            "player": "Ivica Zubac",
-            "value": "10 PTS"
+            "player": "Jalen Slawson",
+            "value": "7 PTS, 7 REB"
           }
         }
       },
@@ -50,7 +50,7 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 62,
+        "score": 65,
         "winner": null,
         "record": "15-11",
         "home_record": "7-6",
@@ -62,15 +62,15 @@
           },
           "rebounds": {
             "player": "Deni Avdija",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Ja Morant",
-            "value": "8"
+            "value": "9"
           },
           "rating": {
             "player": "Ja Morant",
-            "value": "12 PTS, 8 AST"
+            "value": "12 PTS, 9 AST"
           }
         }
       },
@@ -81,10 +81,10 @@
       "start_utc": "2026-12-18T00:00Z",
       "short_name": "DAL @ PHI",
       "state": "in",
-      "status": "Halftime",
+      "status": "7:21 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "7:21",
       "venue": "Xfinity Mobile Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -96,7 +96,7 @@
         "team_id": "20",
         "abbr": "PHI",
         "name": "Philadelphia 76ers",
-        "score": 59,
+        "score": 66,
         "winner": null,
         "record": "18-9",
         "home_record": "10-5",
@@ -104,7 +104,7 @@
         "leaders": {
           "points": {
             "player": "Joel Embiid",
-            "value": "18"
+            "value": "22"
           },
           "rebounds": {
             "player": "LeBron James",
@@ -112,7 +112,7 @@
           },
           "assists": {
             "player": "LeBron James",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
             "player": "LeBron James",
@@ -124,7 +124,7 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 55,
+        "score": 72,
         "winner": null,
         "record": "15-10",
         "home_record": "9-5",
@@ -132,19 +132,19 @@
         "leaders": {
           "points": {
             "player": "Santi Aldama",
-            "value": "12"
+            "value": "14"
           },
           "rebounds": {
             "player": "Cooper Flagg",
-            "value": "6"
+            "value": "8"
           },
           "assists": {
             "player": "Cooper Flagg",
-            "value": "5"
+            "value": "9"
           },
           "rating": {
             "player": "Cooper Flagg",
-            "value": "11 PTS, 6 REB"
+            "value": "13 PTS, 8 REB, 9 AST"
           }
         }
       },
@@ -222,7 +222,7 @@
         "provider": "DraftKings",
         "details": "DEN -4.5",
         "spread": -4.5,
-        "over_under": 234.5
+        "over_under": 233.5
       }
     }
   ]
