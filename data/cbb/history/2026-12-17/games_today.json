@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T02:00:42+00:00",
+  "fetched_at": "2026-12-18T02:15:26+00:00",
   "source": "espn",
   "count": 5,
   "game_date": "2026-12-17",
@@ -90,90 +90,6 @@
       "p4": true
     },
     {
-      "game_id": "401920813",
-      "start_utc": "2026-12-18T00:00Z",
-      "short_name": "HC @ TA&M",
-      "state": "in",
-      "status": "0:00 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Reed Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "245",
-        "abbr": "TA&M",
-        "name": "Texas A&M Aggies",
-        "score": 86,
-        "winner": null,
-        "record": "10-1",
-        "home_record": "7-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Mackenzie Mgbako",
-            "value": "30"
-          },
-          "rebounds": {
-            "player": "Mackenzie Mgbako",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Tyshawn Archie",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Mackenzie Mgbako",
-            "value": "30 PTS, 10 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 23,
-        "loc": "Texas A&M",
-        "nick": "Aggies"
-      },
-      "away": {
-        "team_id": "107",
-        "abbr": "HC",
-        "name": "Holy Cross Crusaders",
-        "score": 70,
-        "winner": null,
-        "record": "3-9",
-        "home_record": "2-5",
-        "away_record": "1-4",
-        "leaders": {
-          "points": {
-            "player": "Joe Nugent",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Joe Nugent",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Tristen Wilson",
-            "value": "7"
-          },
-          "rating": {
-            "player": "Joe Nugent",
-            "value": "16 PTS"
-          }
-        },
-        "conf_id": "22",
-        "conf": null,
-        "rank": null,
-        "loc": "Holy Cross",
-        "nick": "Crusaders"
-      },
-      "espn_line": null,
-      "date": "2026-12-17",
-      "p4": true
-    },
-    {
       "game_id": "401920927",
       "start_utc": "2026-12-18T00:00Z",
       "short_name": "MSM @ NEB",
@@ -258,14 +174,98 @@
       "p4": true
     },
     {
+      "game_id": "401920813",
+      "start_utc": "2026-12-18T00:00Z",
+      "short_name": "HC @ TA&M",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Reed Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "245",
+        "abbr": "TA&M",
+        "name": "Texas A&M Aggies",
+        "score": 86,
+        "winner": true,
+        "record": "11-1",
+        "home_record": "8-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Mackenzie Mgbako",
+            "value": "30"
+          },
+          "rebounds": {
+            "player": "Mackenzie Mgbako",
+            "value": "10"
+          },
+          "assists": {
+            "player": "Tyshawn Archie",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Mackenzie Mgbako",
+            "value": "30 PTS, 10 REB"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 23,
+        "loc": "Texas A&M",
+        "nick": "Aggies"
+      },
+      "away": {
+        "team_id": "107",
+        "abbr": "HC",
+        "name": "Holy Cross Crusaders",
+        "score": 70,
+        "winner": false,
+        "record": "3-10",
+        "home_record": "2-5",
+        "away_record": "1-5",
+        "leaders": {
+          "points": {
+            "player": "Joe Nugent",
+            "value": "16"
+          },
+          "rebounds": {
+            "player": "Joe Nugent",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Tristen Wilson",
+            "value": "7"
+          },
+          "rating": {
+            "player": "Joe Nugent",
+            "value": "16 PTS"
+          }
+        },
+        "conf_id": "22",
+        "conf": null,
+        "rank": null,
+        "loc": "Holy Cross",
+        "nick": "Crusaders"
+      },
+      "espn_line": null,
+      "date": "2026-12-17",
+      "p4": true
+    },
+    {
       "game_id": "401920730",
       "start_utc": "2026-12-18T02:00Z",
       "short_name": "BCU @ IOWA",
-      "state": "pre",
-      "status": "12/17 - 9:00 PM EST",
+      "state": "in",
+      "status": "14:59 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "14:59",
       "venue": "Carver-Hawkeye Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -275,23 +275,27 @@
         "team_id": "2294",
         "abbr": "IOWA",
         "name": "Iowa Hawkeyes",
-        "score": 0,
+        "score": 9,
         "winner": null,
         "record": "7-4",
         "home_record": "5-2",
         "away_record": "2-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Cooper Koch",
-            "value": "13.5"
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Isaia Howard",
-            "value": "5.7"
+          "rebounds": {
+            "player": "Tate Sage",
+            "value": "3"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Trevin Jirak",
-            "value": "3.5"
+            "value": "2"
+          },
+          "rating": {
+            "player": "Tate Sage",
+            "value": "2 PTS"
           }
         },
         "conf_id": "7",
@@ -310,17 +314,13 @@
         "home_record": "1-0",
         "away_record": "0-8",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Mari Jordan",
-            "value": "11.4"
+          "rebounds": {
+            "player": "Daniel Johnson",
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Kevin Patton Jr.",
-            "value": "4.9"
-          },
-          "assistsPerGame": {
-            "player": "Jaylen Jones",
-            "value": "4.0"
+          "rating": {
+            "player": "Daniel Johnson",
+            "value": "2 REB"
           }
         },
         "conf_id": "26",
@@ -329,12 +329,7 @@
         "loc": "Bethune-Cookman",
         "nick": "Wildcats"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "IOWA -24.5",
-        "spread": -24.5,
-        "over_under": 139.5
-      },
+      "espn_line": null,
       "date": "2026-12-17",
       "p4": true
     },
@@ -342,11 +337,11 @@
       "game_id": "401906812",
       "start_utc": "2026-12-18T02:00Z",
       "short_name": "JKST @ OU",
-      "state": "pre",
-      "status": "12/17 - 9:00 PM EST",
+      "state": "in",
+      "status": "14:52 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "14:52",
       "venue": "Lloyd Noble Center",
       "neutral_site": false,
       "broadcasts": [
@@ -356,23 +351,27 @@
         "team_id": "201",
         "abbr": "OU",
         "name": "Oklahoma Sooners",
-        "score": 0,
+        "score": 15,
         "winner": null,
         "record": "7-4",
         "home_record": "5-2",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Xzayvier Brown",
-            "value": "15.1"
+          "points": {
+            "player": "B.J. Edwards",
+            "value": "7"
           },
-          "reboundsPerGame": {
-            "player": "Derrion Reid",
-            "value": "5.6"
+          "rebounds": {
+            "player": "Kai Rogers",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Xzayvier Brown",
-            "value": "4.9"
+          "assists": {
+            "player": "Kai Rogers",
+            "value": "2"
+          },
+          "rating": {
+            "player": "B.J. Edwards",
+            "value": "7 PTS"
           }
         },
         "conf_id": "23",
@@ -385,23 +384,23 @@
         "team_id": "2296",
         "abbr": "JKST",
         "name": "Jackson State Tigers",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "2-8",
         "home_record": "0-0",
         "away_record": "2-8",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Mike Williams",
-            "value": "14.5"
+          "points": {
+            "player": "Daeshun Ruffin",
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Nikk Williams",
-            "value": "4.5"
+          "assists": {
+            "player": "Dorian McMillian",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Blake Nettles",
-            "value": "2.6"
+          "rating": {
+            "player": "Dorian McMillian",
+            "value": "2 PTS"
           }
         },
         "conf_id": "26",
@@ -410,12 +409,7 @@
         "loc": "Jackson State",
         "nick": "Tigers"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "OU -25.5",
-        "spread": -25.5,
-        "over_under": 141.5
-      },
+      "espn_line": null,
       "date": "2026-12-17",
       "p4": true
     }
