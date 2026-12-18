@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T22:00:41+00:00",
+  "fetched_at": "2026-12-18T22:15:37+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-18",
@@ -9,11 +9,11 @@
       "game_id": "401921828",
       "start_utc": "2026-12-18T22:00Z",
       "short_name": "USI @ VAN",
-      "state": "pre",
-      "status": "12/18 - 5:00 PM EST",
+      "state": "in",
+      "status": "13:03 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "13:03",
       "venue": "Memorial Gymnasium (TN)",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "238",
         "abbr": "VAN",
         "name": "Vanderbilt Commodores",
-        "score": 0,
+        "score": 15,
         "winner": null,
         "record": "11-0",
         "home_record": "8-0",
         "away_record": "3-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Tyler Tanner",
-            "value": "18.0"
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Berke Buyuktuncel",
-            "value": "5.5"
+          "rebounds": {
+            "player": "Chandler Bing",
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
+            "player": "Ace Glass",
+            "value": "3"
+          },
+          "rating": {
             "player": "Tyler Tanner",
-            "value": "3.8"
+            "value": "5 PTS"
           }
         },
         "conf_id": "23",
@@ -52,23 +56,27 @@
         "team_id": "88",
         "abbr": "USI",
         "name": "Southern Indiana Screaming Eagles",
-        "score": 0,
+        "score": 12,
         "winner": null,
         "record": "4-8",
         "home_record": "3-2",
         "away_record": "1-6",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Kaden Brown",
-            "value": "9.9"
+            "value": "8"
           },
-          "reboundsPerGame": {
-            "player": "Fredy-Salam Sylla",
-            "value": "4.8"
+          "rebounds": {
+            "player": "Johann Pautsch",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Afan Trnka",
-            "value": "2.7"
+          "assists": {
+            "player": "Yesan Warren",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Kaden Brown",
+            "value": "8 PTS"
           }
         },
         "conf_id": "20",
@@ -77,12 +85,7 @@
         "loc": "Southern Indiana",
         "nick": "Screaming Eagles"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "VAN -38.5",
-        "spread": -38.5,
-        "over_under": 148.5
-      },
+      "espn_line": null,
       "date": "2026-12-18",
       "p4": true
     },
@@ -159,7 +162,7 @@
         "nick": "Tigers"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "IU -9.5",
         "spread": -9.5,
         "over_under": 149.5
@@ -240,7 +243,7 @@
         "nick": "Lopes"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "FLA -11.5",
         "spread": -11.5,
         "over_under": 148.5
@@ -321,7 +324,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "PITT -20.5",
         "spread": -20.5,
         "over_under": 148.5
@@ -402,7 +405,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LSU -7.5",
         "spread": -7.5,
         "over_under": 154.5
@@ -483,7 +486,7 @@
         "nick": "Trojans"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "KSU -13.5",
         "spread": -13.5,
         "over_under": 156.5
@@ -564,7 +567,7 @@
         "nick": "Cyclones"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ISU -29.5",
         "spread": 29.5,
         "over_under": 132.5
@@ -645,7 +648,7 @@
         "nick": "Spartans"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "STAN -11.5",
         "spread": -11.5,
         "over_under": 143.5
