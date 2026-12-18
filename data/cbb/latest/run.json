@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-18T00:45:36+00:00",
+  "finished_at": "2026-12-18T01:00:42+00:00",
   "game_date": "2026-12-17",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,28 +42,42 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 8059
+      "ODDS_API_KEY_20K": 8039
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Bethune-Cookman Wildcats @ Iowa Hawkeyes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Jackson St Tigers @ Oklahoma Sooners",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 38,
-    "p4_events": 11,
+    "p4_events": 10,
     "unmatched": [],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-17",
-    "unmatched": [
-      "Grambling Tigers"
-    ]
+    "unmatched": []
   }
 }
