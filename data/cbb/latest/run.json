@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-18T19:45:34+00:00",
+  "finished_at": "2026-12-18T20:01:00+00:00",
   "game_date": "2026-12-18",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,14 +42,45 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7975
+      "ODDS_API_KEY_20K": 7974
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Southern Indiana Screaming Eagles @ Vanderbilt Commodores",
+        "type": "morning",
+        "status": "ok",
+        "rows": 6
+      },
+      {
+        "matchup": "Georgia St Panthers @ Pittsburgh Panthers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Arkansas-Little Rock Trojans @ Kansas St Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Iowa State Cyclones @ Missouri St Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "San Jos\u00e9 St Spartans @ Stanford Cardinal",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 110,
     "p4_events": 31,
     "unmatched": [],
-    "due": 0,
+    "due": 5,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
