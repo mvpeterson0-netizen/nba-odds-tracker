@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T01:45:13+00:00",
+  "fetched_at": "2026-12-18T02:00:42+00:00",
   "source": "espn",
   "count": 5,
   "game_date": "2026-12-17",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-18T01:00Z",
       "short_name": "GRAM @ DUKE",
       "state": "in",
-      "status": "5:15 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "5:15",
+      "clock": "0:00",
       "venue": "Cameron Indoor Stadium",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "150",
         "abbr": "DUKE",
         "name": "Duke Blue Devils",
-        "score": 30,
+        "score": 49,
         "winner": null,
         "record": "9-2",
         "home_record": "5-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Caleb Foster",
-            "value": "7"
+            "player": "Cayden Boozer",
+            "value": "10"
           },
           "rebounds": {
             "player": "Cayden Boozer",
-            "value": "3"
+            "value": "5"
           },
           "assists": {
-            "player": "Cameron Williams",
-            "value": "1"
+            "player": "John Blackwell",
+            "value": "2"
           },
           "rating": {
-            "player": "Cayden Boozer",
-            "value": "6 PTS"
+            "player": "Cameron Williams",
+            "value": "10 PTS"
           }
         },
         "conf_id": "2",
@@ -56,7 +56,7 @@
         "team_id": "2755",
         "abbr": "GRAM",
         "name": "Grambling Tigers",
-        "score": 25,
+        "score": 32,
         "winner": null,
         "record": "6-5",
         "home_record": "3-1",
@@ -68,11 +68,11 @@
           },
           "rebounds": {
             "player": "Mekhi Fitts",
-            "value": "3"
+            "value": "4"
           },
           "assists": {
             "player": "Isaiah Howard",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Isaiah Howard",
@@ -90,14 +90,98 @@
       "p4": true
     },
     {
+      "game_id": "401920813",
+      "start_utc": "2026-12-18T00:00Z",
+      "short_name": "HC @ TA&M",
+      "state": "in",
+      "status": "0:00 - 2nd",
+      "completed": false,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Reed Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "245",
+        "abbr": "TA&M",
+        "name": "Texas A&M Aggies",
+        "score": 86,
+        "winner": null,
+        "record": "10-1",
+        "home_record": "7-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Mackenzie Mgbako",
+            "value": "30"
+          },
+          "rebounds": {
+            "player": "Mackenzie Mgbako",
+            "value": "10"
+          },
+          "assists": {
+            "player": "Tyshawn Archie",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Mackenzie Mgbako",
+            "value": "30 PTS, 10 REB"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 23,
+        "loc": "Texas A&M",
+        "nick": "Aggies"
+      },
+      "away": {
+        "team_id": "107",
+        "abbr": "HC",
+        "name": "Holy Cross Crusaders",
+        "score": 70,
+        "winner": null,
+        "record": "3-9",
+        "home_record": "2-5",
+        "away_record": "1-4",
+        "leaders": {
+          "points": {
+            "player": "Joe Nugent",
+            "value": "16"
+          },
+          "rebounds": {
+            "player": "Joe Nugent",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Tristen Wilson",
+            "value": "7"
+          },
+          "rating": {
+            "player": "Joe Nugent",
+            "value": "16 PTS"
+          }
+        },
+        "conf_id": "22",
+        "conf": null,
+        "rank": null,
+        "loc": "Holy Cross",
+        "nick": "Crusaders"
+      },
+      "espn_line": null,
+      "date": "2026-12-17",
+      "p4": true
+    },
+    {
       "game_id": "401920927",
       "start_utc": "2026-12-18T00:00Z",
       "short_name": "MSM @ NEB",
-      "state": "in",
-      "status": "0:05 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:05",
+      "clock": "0:00",
       "venue": "Pinnacle Bank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -108,9 +192,9 @@
         "abbr": "NEB",
         "name": "Nebraska Cornhuskers",
         "score": 105,
-        "winner": null,
-        "record": "10-1",
-        "home_record": "4-1",
+        "winner": true,
+        "record": "11-1",
+        "home_record": "5-1",
         "away_record": "2-0",
         "leaders": {
           "points": {
@@ -141,10 +225,10 @@
         "abbr": "MSM",
         "name": "Mount St. Mary's Mountaineers",
         "score": 47,
-        "winner": null,
-        "record": "3-8",
+        "winner": false,
+        "record": "3-9",
         "home_record": "1-3",
-        "away_record": "2-5",
+        "away_record": "2-6",
         "leaders": {
           "points": {
             "player": "Redd Thompson Jr.",
@@ -168,90 +252,6 @@
         "rank": null,
         "loc": "Mount St. Mary's",
         "nick": "Mountaineers"
-      },
-      "espn_line": null,
-      "date": "2026-12-17",
-      "p4": true
-    },
-    {
-      "game_id": "401920813",
-      "start_utc": "2026-12-18T00:00Z",
-      "short_name": "HC @ TA&M",
-      "state": "in",
-      "status": "4:50 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "4:50",
-      "venue": "Reed Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "245",
-        "abbr": "TA&M",
-        "name": "Texas A&M Aggies",
-        "score": 73,
-        "winner": null,
-        "record": "10-1",
-        "home_record": "7-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Mackenzie Mgbako",
-            "value": "27"
-          },
-          "rebounds": {
-            "player": "Mackenzie Mgbako",
-            "value": "8"
-          },
-          "assists": {
-            "player": "Jordan Pope",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Mackenzie Mgbako",
-            "value": "27 PTS, 8 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 23,
-        "loc": "Texas A&M",
-        "nick": "Aggies"
-      },
-      "away": {
-        "team_id": "107",
-        "abbr": "HC",
-        "name": "Holy Cross Crusaders",
-        "score": 58,
-        "winner": null,
-        "record": "3-9",
-        "home_record": "2-5",
-        "away_record": "1-4",
-        "leaders": {
-          "points": {
-            "player": "Joe Nugent",
-            "value": "13"
-          },
-          "rebounds": {
-            "player": "Joe Nugent",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Tristen Wilson",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Joe Nugent",
-            "value": "13 PTS"
-          }
-        },
-        "conf_id": "22",
-        "conf": null,
-        "rank": null,
-        "loc": "Holy Cross",
-        "nick": "Crusaders"
       },
       "espn_line": null,
       "date": "2026-12-17",
@@ -333,7 +333,7 @@
         "provider": "Draft Kings",
         "details": "IOWA -24.5",
         "spread": -24.5,
-        "over_under": 140.5
+        "over_under": 139.5
       },
       "date": "2026-12-17",
       "p4": true
