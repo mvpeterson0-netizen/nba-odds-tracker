@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T02:15:26+00:00",
+  "fetched_at": "2026-12-18T02:30:31+00:00",
   "source": "espn",
   "count": 5,
   "game_date": "2026-12-17",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-18T01:00Z",
       "short_name": "GRAM @ DUKE",
       "state": "in",
-      "status": "Halftime",
+      "status": "13:53 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "13:53",
       "venue": "Cameron Indoor Stadium",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "150",
         "abbr": "DUKE",
         "name": "Duke Blue Devils",
-        "score": 49,
+        "score": 60,
         "winner": null,
         "record": "9-2",
         "home_record": "5-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Cayden Boozer",
-            "value": "10"
+            "player": "John Blackwell",
+            "value": "18"
           },
           "rebounds": {
-            "player": "Cayden Boozer",
-            "value": "5"
+            "player": "Cameron Williams",
+            "value": "6"
           },
           "assists": {
-            "player": "John Blackwell",
-            "value": "2"
+            "player": "Cayden Boozer",
+            "value": "3"
           },
           "rating": {
-            "player": "Cameron Williams",
-            "value": "10 PTS"
+            "player": "John Blackwell",
+            "value": "18 PTS"
           }
         },
         "conf_id": "2",
@@ -56,33 +56,197 @@
         "team_id": "2755",
         "abbr": "GRAM",
         "name": "Grambling Tigers",
-        "score": 32,
+        "score": 44,
         "winner": null,
         "record": "6-5",
         "home_record": "3-1",
         "away_record": "2-3",
         "leaders": {
           "points": {
-            "player": "Mekhi Fitts",
-            "value": "7"
+            "player": "Isaiah Howard",
+            "value": "12"
           },
           "rebounds": {
             "player": "Mekhi Fitts",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Isaiah Howard",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Isaiah Howard",
-            "value": "5 PTS"
+            "value": "12 PTS"
           }
         },
         "conf_id": "26",
         "conf": null,
         "rank": null,
         "loc": "Grambling",
+        "nick": "Tigers"
+      },
+      "espn_line": null,
+      "date": "2026-12-17",
+      "p4": true
+    },
+    {
+      "game_id": "401920730",
+      "start_utc": "2026-12-18T02:00Z",
+      "short_name": "BCU @ IOWA",
+      "state": "in",
+      "status": "7:00 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "7:00",
+      "venue": "Carver-Hawkeye Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "2294",
+        "abbr": "IOWA",
+        "name": "Iowa Hawkeyes",
+        "score": 19,
+        "winner": null,
+        "record": "7-4",
+        "home_record": "5-2",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Cooper Koch",
+            "value": "7"
+          },
+          "rebounds": {
+            "player": "Tate Sage",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Trevin Jirak",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Cooper Koch",
+            "value": "7 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Iowa",
+        "nick": "Hawkeyes"
+      },
+      "away": {
+        "team_id": "2065",
+        "abbr": "BCU",
+        "name": "Bethune-Cookman Wildcats",
+        "score": 6,
+        "winner": null,
+        "record": "1-9",
+        "home_record": "1-0",
+        "away_record": "0-8",
+        "leaders": {
+          "points": {
+            "player": "Mari Jordan",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Mari Jordan",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Mari Jordan",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Bethune-Cookman",
+        "nick": "Wildcats"
+      },
+      "espn_line": null,
+      "date": "2026-12-17",
+      "p4": true
+    },
+    {
+      "game_id": "401906812",
+      "start_utc": "2026-12-18T02:00Z",
+      "short_name": "JKST @ OU",
+      "state": "in",
+      "status": "7:11 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "7:11",
+      "venue": "Lloyd Noble Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "201",
+        "abbr": "OU",
+        "name": "Oklahoma Sooners",
+        "score": 32,
+        "winner": null,
+        "record": "7-4",
+        "home_record": "5-2",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "B.J. Edwards",
+            "value": "12"
+          },
+          "rebounds": {
+            "player": "Derrion Reid",
+            "value": "2"
+          },
+          "assists": {
+            "player": "B.J. Edwards",
+            "value": "2"
+          },
+          "rating": {
+            "player": "B.J. Edwards",
+            "value": "12 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Oklahoma",
+        "nick": "Sooners"
+      },
+      "away": {
+        "team_id": "2296",
+        "abbr": "JKST",
+        "name": "Jackson State Tigers",
+        "score": 15,
+        "winner": null,
+        "record": "2-8",
+        "home_record": "0-0",
+        "away_record": "2-8",
+        "leaders": {
+          "points": {
+            "player": "Daeshun Ruffin",
+            "value": "7"
+          },
+          "rebounds": {
+            "player": "Blake Nettles",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Daeshun Ruffin",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Daeshun Ruffin",
+            "value": "7 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Jackson State",
         "nick": "Tigers"
       },
       "espn_line": null,
@@ -252,162 +416,6 @@
         "rank": null,
         "loc": "Holy Cross",
         "nick": "Crusaders"
-      },
-      "espn_line": null,
-      "date": "2026-12-17",
-      "p4": true
-    },
-    {
-      "game_id": "401920730",
-      "start_utc": "2026-12-18T02:00Z",
-      "short_name": "BCU @ IOWA",
-      "state": "in",
-      "status": "14:59 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "14:59",
-      "venue": "Carver-Hawkeye Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
-        "score": 9,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "5-2",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Cooper Koch",
-            "value": "4"
-          },
-          "rebounds": {
-            "player": "Tate Sage",
-            "value": "3"
-          },
-          "assists": {
-            "player": "Trevin Jirak",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Tate Sage",
-            "value": "2 PTS"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Iowa",
-        "nick": "Hawkeyes"
-      },
-      "away": {
-        "team_id": "2065",
-        "abbr": "BCU",
-        "name": "Bethune-Cookman Wildcats",
-        "score": 0,
-        "winner": null,
-        "record": "1-9",
-        "home_record": "1-0",
-        "away_record": "0-8",
-        "leaders": {
-          "rebounds": {
-            "player": "Daniel Johnson",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Daniel Johnson",
-            "value": "2 REB"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Bethune-Cookman",
-        "nick": "Wildcats"
-      },
-      "espn_line": null,
-      "date": "2026-12-17",
-      "p4": true
-    },
-    {
-      "game_id": "401906812",
-      "start_utc": "2026-12-18T02:00Z",
-      "short_name": "JKST @ OU",
-      "state": "in",
-      "status": "14:52 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "14:52",
-      "venue": "Lloyd Noble Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "201",
-        "abbr": "OU",
-        "name": "Oklahoma Sooners",
-        "score": 15,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "5-2",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "B.J. Edwards",
-            "value": "7"
-          },
-          "rebounds": {
-            "player": "Kai Rogers",
-            "value": "1"
-          },
-          "assists": {
-            "player": "Kai Rogers",
-            "value": "2"
-          },
-          "rating": {
-            "player": "B.J. Edwards",
-            "value": "7 PTS"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Oklahoma",
-        "nick": "Sooners"
-      },
-      "away": {
-        "team_id": "2296",
-        "abbr": "JKST",
-        "name": "Jackson State Tigers",
-        "score": 5,
-        "winner": null,
-        "record": "2-8",
-        "home_record": "0-0",
-        "away_record": "2-8",
-        "leaders": {
-          "points": {
-            "player": "Daeshun Ruffin",
-            "value": "3"
-          },
-          "assists": {
-            "player": "Dorian McMillian",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Dorian McMillian",
-            "value": "2 PTS"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Jackson State",
-        "nick": "Tigers"
       },
       "espn_line": null,
       "date": "2026-12-17",
