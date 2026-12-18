@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-18T13:45:45+00:00",
+  "finished_at": "2026-12-18T14:00:42+00:00",
   "game_date": "2026-12-18",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "ok",
+    "torvik": "failed",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,32 +34,84 @@
     "errors": []
   },
   "torvik": {
-    "status": "not_due"
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
   },
   "props": {
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7984
+      "ODDS_API_KEY_20K": 7981
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Southern Indiana Screaming Eagles @ Vanderbilt Commodores",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Missouri Tigers @ Indiana Hoosiers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 10
+      },
+      {
+        "matchup": "Grand Canyon Antelopes @ Florida Gators",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Georgia St Panthers @ Pittsburgh Panthers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Arkansas-Little Rock Trojans @ Kansas St Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "High Point Panthers @ LSU Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Iowa State Cyclones @ Missouri St Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "San Jos\u00e9 St Spartans @ Stanford Cardinal",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 32,
     "p4_events": 8,
     "unmatched": [],
-    "due": 0,
+    "due": 8,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 64,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 8,
     "torvik_asof": "2026-12-17",
     "unmatched": []
   }
