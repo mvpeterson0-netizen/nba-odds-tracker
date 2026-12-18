@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-18T23:15:37+00:00",
+  "finished_at": "2026-12-18T23:30:36+00:00",
   "game_date": "2026-12-18",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,13 +28,35 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7848
+      "ODDS_API_KEY_20K": 7836
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Utah Jazz @ Boston Celtics",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 176,
+        "markets": 4
+      },
+      {
+        "matchup": "Orlando Magic @ Brooklyn Nets",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 168,
+        "markets": 4
+      },
+      {
+        "matchup": "Cleveland Cavaliers @ Detroit Pistons",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 182,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 3,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
