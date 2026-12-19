@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-18T23:45:39+00:00",
+  "finished_at": "2026-12-19T00:00:44+00:00",
   "game_date": "2026-12-18",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 30,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -42,25 +42,47 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7836
+      "ODDS_API_KEY_20K": 7807
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Arkansas-Little Rock Trojans @ Kansas St Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Iowa State Cyclones @ Missouri St Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "San Jos\u00e9 St Spartans @ Stanford Cardinal",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 112,
-    "p4_events": 28,
+    "p4_events": 27,
     "unmatched": [],
-    "due": 0,
+    "due": 3,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-18",
     "unmatched": []
   }
