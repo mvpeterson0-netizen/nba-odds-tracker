@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-19T13:45:58+00:00",
+  "finished_at": "2026-12-19T14:00:46+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -34,33 +34,179 @@
     "errors": []
   },
   "torvik": {
-    "status": "not_due"
+    "status": "ok",
+    "file": "2026-12-19.csv",
+    "rows": 365
   },
   "props": {
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7781
+      "ODDS_API_KEY_20K": 7761
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Ohio State Buckeyes @ Kansas Jayhawks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "Syracuse Orange @ Providence Friars",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "South Carolina Gamecocks @ Maryland Terrapins",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Eastern Michigan Eagles @ Louisville Cardinals",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Kentucky Wildcats @ North Carolina Tar Heels",
+        "type": "morning",
+        "status": "ok",
+        "rows": 10
+      },
+      {
+        "matchup": "Lafayette Leopards @ Penn State Nittany Lions",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Butler Bulldogs @ Georgia Tech Yellow Jackets",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "VCU Rams @ Mississippi St Bulldogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "UNLV Rebels @ SMU Mustangs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "West Virginia Mountaineers @ Wake Forest Demon Deacons",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "Wisconsin Badgers @ Auburn Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Jacksonville Dolphins @ USC Trojans",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Quinnipiac Bobcats @ UCLA Bruins",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Virginia Tech Hokies @ UCF Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Gonzaga Bulldogs @ Michigan St Spartans",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Holy Cross Crusaders @ TCU Horned Frogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Colorado Buffaloes @ Purdue Boilermakers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Arkansas Razorbacks @ Arizona Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "NC State Wolfpack @ Ole Miss Rebels",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Sam Houston St Bearkats @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Cincinnati Bearcats @ Clemson Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "BYU Cougars @ San Diego St Aztecs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Baylor Bears @ Washington Huskies",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 83,
     "p4_events": 23,
     "unmatched": [],
-    "due": 0,
+    "due": 23,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 184,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
-    "torvik_asof": "2026-12-18",
-    "unmatched": []
+    "logged": 22,
+    "torvik_asof": "2026-12-19",
+    "unmatched": [
+      "Sam Houston Bearkats"
+    ]
   }
 }
