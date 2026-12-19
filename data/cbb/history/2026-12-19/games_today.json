@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T19:30:37+00:00",
+  "fetched_at": "2026-12-19T19:45:48+00:00",
   "source": "espn",
   "count": 23,
   "game_date": "2026-12-19",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-19T18:00Z",
       "short_name": "SC VS MD",
       "state": "in",
-      "status": "9:58 - 2nd",
+      "status": "5:20 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "9:58",
+      "clock": "5:20",
       "venue": "CFG Bank Arena",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "120",
         "abbr": "MD",
         "name": "Maryland Terrapins",
-        "score": 47,
+        "score": 56,
         "winner": null,
         "record": "6-6",
         "home_record": "5-2",
@@ -56,19 +56,19 @@
         "team_id": "2579",
         "abbr": "SC",
         "name": "South Carolina Gamecocks",
-        "score": 57,
+        "score": 66,
         "winner": null,
         "record": "9-2",
         "home_record": "7-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Kory Mincy",
-            "value": "14"
+            "player": "Marcus Johnson",
+            "value": "19"
           },
           "rebounds": {
             "player": "Aleksas Bieliauskas",
-            "value": "8"
+            "value": "10"
           },
           "assists": {
             "player": "Marcus Johnson",
@@ -76,7 +76,7 @@
           },
           "rating": {
             "player": "Marcus Johnson",
-            "value": "12 PTS"
+            "value": "19 PTS"
           }
         },
         "conf_id": "23",
@@ -168,6 +168,86 @@
         "rank": null,
         "loc": "Eastern Michigan",
         "nick": "Eagles"
+      },
+      "espn_line": null,
+      "date": "2026-12-19",
+      "p4": true
+    },
+    {
+      "game_id": "401917174",
+      "start_utc": "2026-12-19T19:30Z",
+      "short_name": "LAF @ PSU",
+      "state": "in",
+      "status": "12:39 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "12:39",
+      "venue": "Rec Hall",
+      "neutral_site": false,
+      "broadcasts": [
+        "Peacock"
+      ],
+      "home": {
+        "team_id": "213",
+        "abbr": "PSU",
+        "name": "Penn State Nittany Lions",
+        "score": 12,
+        "winner": null,
+        "record": "8-4",
+        "home_record": "7-1",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Roberts Blums",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Brant Byers",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Dasonte Bowen",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Roberts Blums",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Penn State",
+        "nick": "Nittany Lions"
+      },
+      "away": {
+        "team_id": "322",
+        "abbr": "LAF",
+        "name": "Lafayette Leopards",
+        "score": 7,
+        "winner": null,
+        "record": "5-7",
+        "home_record": "5-2",
+        "away_record": "0-5",
+        "leaders": {
+          "points": {
+            "player": "Owen Kelly",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Owen Kelly",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Owen Kelly",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "22",
+        "conf": null,
+        "rank": null,
+        "loc": "Lafayette",
+        "nick": "Leopards"
       },
       "espn_line": null,
       "date": "2026-12-19",
@@ -342,92 +422,11 @@
       "p4": true
     },
     {
-      "game_id": "401917174",
-      "start_utc": "2026-12-19T19:30Z",
-      "short_name": "LAF @ PSU",
-      "state": "pre",
-      "status": "12/19 - 2:30 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Rec Hall",
-      "neutral_site": false,
-      "broadcasts": [
-        "Peacock"
-      ],
-      "home": {
-        "team_id": "213",
-        "abbr": "PSU",
-        "name": "Penn State Nittany Lions",
-        "score": 0,
-        "winner": null,
-        "record": "8-4",
-        "home_record": "7-1",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Ivan Juric",
-            "value": "14.8"
-          },
-          "reboundsPerGame": {
-            "player": "Ivan Juric",
-            "value": "11.4"
-          },
-          "assistsPerGame": {
-            "player": "Dasonte Bowen",
-            "value": "4.8"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Penn State",
-        "nick": "Nittany Lions"
-      },
-      "away": {
-        "team_id": "322",
-        "abbr": "LAF",
-        "name": "Lafayette Leopards",
-        "score": 0,
-        "winner": null,
-        "record": "5-7",
-        "home_record": "5-2",
-        "away_record": "0-5",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Cooper Kesler",
-            "value": "16.0"
-          },
-          "reboundsPerGame": {
-            "player": "Jasraj Gill",
-            "value": "7.2"
-          },
-          "assistsPerGame": {
-            "player": "Cooper Kesler",
-            "value": "3.3"
-          }
-        },
-        "conf_id": "22",
-        "conf": null,
-        "rank": null,
-        "loc": "Lafayette",
-        "nick": "Leopards"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "PSU -14.5",
-        "spread": -14.5,
-        "over_under": 151.5
-      },
-      "date": "2026-12-19",
-      "p4": true
-    },
-    {
       "game_id": "401912714",
-      "start_utc": "2026-12-19T19:30Z",
+      "start_utc": "2026-12-19T19:45Z",
       "short_name": "UK VS UNC",
       "state": "pre",
-      "status": "12/19 - 2:30 PM EST",
+      "status": "12/19 - 2:45 PM EST",
       "completed": false,
       "period": 0,
       "clock": "0:00",
@@ -495,10 +494,10 @@
         "nick": "Wildcats"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UK -1.5",
-        "spread": -1.5,
-        "over_under": 151.5
+        "spread": 1.5,
+        "over_under": 152.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -576,10 +575,10 @@
         "nick": "Rams"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VCU -1.5",
         "spread": 1.5,
-        "over_under": 146.5
+        "over_under": 149.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -587,7 +586,7 @@
     {
       "game_id": "401902286",
       "start_utc": "2026-12-19T20:00Z",
-      "short_name": "BTLR VS GT",
+      "short_name": "GT VS BTLR",
       "state": "pre",
       "status": "12/19 - 3:00 PM EST",
       "completed": false,
@@ -599,35 +598,6 @@
         "FS1"
       ],
       "home": {
-        "team_id": "59",
-        "abbr": "GT",
-        "name": "Georgia Tech Yellow Jackets",
-        "score": 0,
-        "winner": null,
-        "record": "7-5",
-        "home_record": "7-2",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Tylis Jordan",
-            "value": "14.3"
-          },
-          "reboundsPerGame": {
-            "player": "Jackson Fields",
-            "value": "6.8"
-          },
-          "assistsPerGame": {
-            "player": "Victor Valdes",
-            "value": "3.4"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Georgia Tech",
-        "nick": "Yellow Jackets"
-      },
-      "away": {
         "team_id": "2086",
         "abbr": "BTLR",
         "name": "Butler Bulldogs",
@@ -656,11 +626,40 @@
         "loc": "Butler",
         "nick": "Bulldogs"
       },
+      "away": {
+        "team_id": "59",
+        "abbr": "GT",
+        "name": "Georgia Tech Yellow Jackets",
+        "score": 0,
+        "winner": null,
+        "record": "7-5",
+        "home_record": "7-2",
+        "away_record": "0-1",
+        "leaders": {
+          "pointsPerGame": {
+            "player": "Tylis Jordan",
+            "value": "14.3"
+          },
+          "reboundsPerGame": {
+            "player": "Jackson Fields",
+            "value": "6.8"
+          },
+          "assistsPerGame": {
+            "player": "Victor Valdes",
+            "value": "3.4"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Georgia Tech",
+        "nick": "Yellow Jackets"
+      },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BTLR -7.5",
         "spread": 7.5,
-        "over_under": 163.5
+        "over_under": 162.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -738,10 +737,10 @@
         "nick": "Mustangs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "SMU -6.5",
         "spread": 6.5,
-        "over_under": 156.5
+        "over_under": 157.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -819,10 +818,10 @@
         "nick": "Mountaineers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "WVU -6.5",
         "spread": 6.5,
-        "over_under": 140.5
+        "over_under": 141.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -900,7 +899,7 @@
         "nick": "Badgers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "AUB -6.5",
         "spread": -6.5,
         "over_under": 144.5
@@ -981,7 +980,7 @@
         "nick": "Bobcats"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UCLA -33.5",
         "spread": -33.5,
         "over_under": 145.5
@@ -1062,7 +1061,7 @@
         "nick": "Dolphins"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "USC -27.5",
         "spread": -27.5,
         "over_under": 150.5
@@ -1143,7 +1142,7 @@
         "nick": "Hokies"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VT -2.5",
         "spread": 2.5,
         "over_under": 152.5
@@ -1224,7 +1223,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "GONZ -1.5",
         "spread": 1.5,
         "over_under": 150.5
@@ -1305,7 +1304,7 @@
         "nick": "Crusaders"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TCU -36.5",
         "spread": -36.5,
         "over_under": 148.5
@@ -1386,7 +1385,7 @@
         "nick": "Buffaloes"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PUR -6.5",
         "spread": -6.5,
         "over_under": 139.5
@@ -1467,7 +1466,7 @@
         "nick": "Razorbacks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ARIZ -6.5",
         "spread": -6.5,
         "over_under": 158.5
@@ -1548,7 +1547,7 @@
         "nick": "Wolfpack"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MISS -5.5",
         "spread": -5.5,
         "over_under": 144.5
@@ -1629,7 +1628,7 @@
         "nick": "Bearkats"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UTAH -5.5",
         "spread": -5.5,
         "over_under": 149.5
@@ -1710,10 +1709,10 @@
         "nick": "Tigers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "CIN -7.5",
         "spread": -7.5,
-        "over_under": 139.5
+        "over_under": 140.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -1791,7 +1790,7 @@
         "nick": "Cougars"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BYU -5.5",
         "spread": 5.5,
         "over_under": 157.5
@@ -1872,7 +1871,7 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BAY -7.5",
         "spread": 7.5,
         "over_under": 148.5
