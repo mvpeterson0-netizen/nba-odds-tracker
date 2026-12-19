@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-19T20:15:39+00:00",
+  "finished_at": "2026-12-19T20:30:47+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 31,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 1,
+    "new_games": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": []
   },
   "torvik": {
@@ -42,25 +42,28 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7609
+      "ODDS_API_KEY_20K": 7607
     },
     "pulled": [],
     "errors": [],
-    "events": 92,
-    "p4_events": 22,
+    "events": 88,
+    "p4_events": 21,
     "unmatched": [],
     "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 3,
+      "pull_type": "pregame",
+      "rows": 24,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 3,
     "torvik_asof": "2026-12-19",
     "unmatched": [
       "Sam Houston Bearkats"
