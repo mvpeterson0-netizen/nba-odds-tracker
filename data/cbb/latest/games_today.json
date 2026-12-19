@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T04:30:38+00:00",
+  "fetched_at": "2026-12-19T04:45:35+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-18",
@@ -9,11 +9,11 @@
       "game_id": "401909780",
       "start_utc": "2026-12-19T02:30Z",
       "short_name": "MOST VS ISU",
-      "state": "in",
-      "status": "3:50 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:50",
+      "clock": "0:00",
       "venue": "T-Mobile Center",
       "neutral_site": true,
       "broadcasts": [
@@ -24,8 +24,8 @@
         "abbr": "ISU",
         "name": "Iowa State Cyclones",
         "score": 69,
-        "winner": null,
-        "record": "8-3",
+        "winner": true,
+        "record": "9-3",
         "home_record": "6-0",
         "away_record": "1-0",
         "leaders": {
@@ -35,7 +35,7 @@
           },
           "rebounds": {
             "player": "Blake Buchanan",
-            "value": "14"
+            "value": "15"
           },
           "assists": {
             "player": "Tre Singleton",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Blake Buchanan",
-            "value": "15 PTS, 14 REB, 4 STL"
+            "value": "15 PTS, 15 REB, 4 STL"
           }
         },
         "conf_id": "8",
@@ -56,9 +56,9 @@
         "team_id": "2623",
         "abbr": "MOST",
         "name": "Missouri State Bears",
-        "score": 49,
-        "winner": null,
-        "record": "5-5",
+        "score": 55,
+        "winner": false,
+        "record": "5-6",
         "home_record": "5-2",
         "away_record": "0-3",
         "leaders": {
@@ -68,10 +68,10 @@
           },
           "rebounds": {
             "player": "Christian Thompson",
-            "value": "9"
+            "value": "11"
           },
           "assists": {
-            "player": "Dylan Rowe",
+            "player": "Kevin Stubblefield Jr.",
             "value": "3"
           },
           "rating": {
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-19T03:00Z",
       "short_name": "SJSU @ STAN",
       "state": "in",
-      "status": "12:45 - 2nd",
+      "status": "7:50 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "12:45",
+      "clock": "7:50",
       "venue": "Maples Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "24",
         "abbr": "STAN",
         "name": "Stanford Cardinal",
-        "score": 44,
+        "score": 52,
         "winner": null,
         "record": "8-4",
         "home_record": "8-0",
@@ -123,11 +123,11 @@
           },
           "assists": {
             "player": "Nick Townsend",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Julius Price",
-            "value": "9 PTS, 3 STL"
+            "value": "11 PTS, 3 STL"
           }
         },
         "conf_id": "2",
@@ -140,7 +140,7 @@
         "team_id": "23",
         "abbr": "SJSU",
         "name": "San José State Spartans",
-        "score": 41,
+        "score": 45,
         "winner": null,
         "record": "7-4",
         "home_record": "5-2",
@@ -148,11 +148,11 @@
         "leaders": {
           "points": {
             "player": "Joey Chammaa",
-            "value": "19"
+            "value": "23"
           },
           "rebounds": {
             "player": "Robert Vaihola",
-            "value": "9"
+            "value": "11"
           },
           "assists": {
             "player": "Robert Vaihola",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Joey Chammaa",
-            "value": "19 PTS"
+            "value": "23 PTS"
           }
         },
         "conf_id": "44",
