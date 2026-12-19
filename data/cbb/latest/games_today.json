@@ -1,19 +1,103 @@
 {
-  "fetched_at": "2026-12-19T01:00:44+00:00",
+  "fetched_at": "2026-12-19T01:15:45+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-18",
   "division_i_games": 41,
   "rows": [
     {
+      "game_id": "401920419",
+      "start_utc": "2026-12-19T01:00Z",
+      "short_name": "HPU @ LSU",
+      "state": "in",
+      "status": "13:02 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "13:02",
+      "venue": "Pete Maravich Assembly Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home": {
+        "team_id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": 19,
+        "winner": null,
+        "record": "10-0",
+        "home_record": "6-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Skyy Clark",
+            "value": "11"
+          },
+          "rebounds": {
+            "player": "Saliou Niang",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Donovan Dent",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Skyy Clark",
+            "value": "11 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 5,
+        "loc": "LSU",
+        "nick": "Tigers"
+      },
+      "away": {
+        "team_id": "2272",
+        "abbr": "HPU",
+        "name": "High Point Panthers",
+        "score": 11,
+        "winner": null,
+        "record": "13-0",
+        "home_record": "9-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Curtis Williams Jr.",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Isaac Garrett",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Braden Hausen",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Curtis Williams Jr.",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "6",
+        "conf": null,
+        "rank": null,
+        "loc": "High Point",
+        "nick": "Panthers"
+      },
+      "espn_line": null,
+      "date": "2026-12-18",
+      "p4": true
+    },
+    {
       "game_id": "401911353",
       "start_utc": "2026-12-18T23:00Z",
       "short_name": "GCU VS FLA",
       "state": "in",
-      "status": "6:28 - 2nd",
+      "status": "2:40 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "6:28",
+      "clock": "2:40",
       "venue": "VyStar Veterans Memorial Arena",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +107,7 @@
         "team_id": "57",
         "abbr": "FLA",
         "name": "Florida Gators",
-        "score": 75,
+        "score": 83,
         "winner": null,
         "record": "9-2",
         "home_record": "4-1",
@@ -31,19 +115,19 @@
         "leaders": {
           "points": {
             "player": "Alex Condon",
-            "value": "16"
+            "value": "20"
           },
           "rebounds": {
             "player": "Rueben Chinyelu",
-            "value": "13"
+            "value": "14"
           },
           "assists": {
             "player": "Alex Condon",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Alex Condon",
-            "value": "16 PTS, 7 REB"
+            "value": "20 PTS, 9 REB"
           }
         },
         "conf_id": "23",
@@ -56,7 +140,7 @@
         "team_id": "2253",
         "abbr": "GCU",
         "name": "Grand Canyon Lopes",
-        "score": 66,
+        "score": 74,
         "winner": null,
         "record": "10-1",
         "home_record": "7-0",
@@ -72,7 +156,7 @@
           },
           "assists": {
             "player": "Dylan Darling",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Blake Barkley",
@@ -94,10 +178,10 @@
       "start_utc": "2026-12-19T00:00Z",
       "short_name": "GAST @ PITT",
       "state": "in",
-      "status": "Halftime",
+      "status": "14:16 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "14:16",
       "venue": "Petersen Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -107,27 +191,27 @@
         "team_id": "221",
         "abbr": "PITT",
         "name": "Pittsburgh Panthers",
-        "score": 40,
+        "score": 56,
         "winner": null,
         "record": "11-1",
         "home_record": "6-0",
         "away_record": "2-0",
         "leaders": {
           "points": {
-            "player": "Jonathan Powell",
-            "value": "13"
+            "player": "Jalil Bethea",
+            "value": "15"
           },
           "rebounds": {
-            "player": "Armani Mighty",
+            "player": "Jonathan Powell",
             "value": "4"
           },
           "assists": {
             "player": "Naithan George",
-            "value": "5"
+            "value": "7"
           },
           "rating": {
             "player": "Jalil Bethea",
-            "value": "12 PTS"
+            "value": "15 PTS, 3 STL"
           }
         },
         "conf_id": "2",
@@ -140,7 +224,7 @@
         "team_id": "2247",
         "abbr": "GAST",
         "name": "Georgia State Panthers",
-        "score": 32,
+        "score": 48,
         "winner": null,
         "record": "5-8",
         "home_record": "3-3",
@@ -148,7 +232,7 @@
         "leaders": {
           "points": {
             "player": "Jacob Meyer",
-            "value": "10"
+            "value": "17"
           },
           "rebounds": {
             "player": "Chris Jones",
@@ -156,11 +240,11 @@
           },
           "assists": {
             "player": "Chris Jones",
-            "value": "2"
+            "value": "4"
           },
           "rating": {
-            "player": "Chris Jones",
-            "value": "6 REB"
+            "player": "Jacob Meyer",
+            "value": "17 PTS"
           }
         },
         "conf_id": "27",
@@ -168,6 +252,90 @@
         "rank": null,
         "loc": "Georgia State",
         "nick": "Panthers"
+      },
+      "espn_line": null,
+      "date": "2026-12-18",
+      "p4": true
+    },
+    {
+      "game_id": "401909804",
+      "start_utc": "2026-12-19T01:00Z",
+      "short_name": "LR @ KSU",
+      "state": "in",
+      "status": "11:44 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "11:44",
+      "venue": "Bramlage Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "2306",
+        "abbr": "KSU",
+        "name": "Kansas State Wildcats",
+        "score": 17,
+        "winner": null,
+        "record": "5-6",
+        "home_record": "4-2",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Brock Vice",
+            "value": "7"
+          },
+          "rebounds": {
+            "player": "JT Rock",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Jaden Schutt",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Brock Vice",
+            "value": "7 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Kansas State",
+        "nick": "Wildcats"
+      },
+      "away": {
+        "team_id": "2031",
+        "abbr": "LR",
+        "name": "Little Rock Trojans",
+        "score": 12,
+        "winner": null,
+        "record": "5-7",
+        "home_record": "4-2",
+        "away_record": "1-5",
+        "leaders": {
+          "points": {
+            "player": "Jah'Likai King",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Jah'Likai King",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Jah'Likai King",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Jah'Likai King",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "30",
+        "conf": null,
+        "rank": null,
+        "loc": "Little Rock",
+        "nick": "Trojans"
       },
       "espn_line": null,
       "date": "2026-12-18",
@@ -338,168 +506,6 @@
         "nick": "Tigers"
       },
       "espn_line": null,
-      "date": "2026-12-18",
-      "p4": true
-    },
-    {
-      "game_id": "401920419",
-      "start_utc": "2026-12-19T01:00Z",
-      "short_name": "HPU @ LSU",
-      "state": "pre",
-      "status": "12/18 - 8:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Pete Maravich Assembly Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home": {
-        "team_id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": 0,
-        "winner": null,
-        "record": "10-0",
-        "home_record": "6-0",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Donovan Dent",
-            "value": "15.9"
-          },
-          "reboundsPerGame": {
-            "player": "Michael Ruzic",
-            "value": "7.0"
-          },
-          "assistsPerGame": {
-            "player": "Donovan Dent",
-            "value": "8.5"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 5,
-        "loc": "LSU",
-        "nick": "Tigers"
-      },
-      "away": {
-        "team_id": "2272",
-        "abbr": "HPU",
-        "name": "High Point Panthers",
-        "score": 0,
-        "winner": null,
-        "record": "13-0",
-        "home_record": "9-0",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "CJ Brown",
-            "value": "14.5"
-          },
-          "reboundsPerGame": {
-            "player": "Cam'Ron Fletcher",
-            "value": "6.1"
-          },
-          "assistsPerGame": {
-            "player": "CJ Brown",
-            "value": "4.2"
-          }
-        },
-        "conf_id": "6",
-        "conf": null,
-        "rank": null,
-        "loc": "High Point",
-        "nick": "Panthers"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "LSU -8.5",
-        "spread": -8.5,
-        "over_under": 154.5
-      },
-      "date": "2026-12-18",
-      "p4": true
-    },
-    {
-      "game_id": "401909804",
-      "start_utc": "2026-12-19T01:00Z",
-      "short_name": "LR @ KSU",
-      "state": "pre",
-      "status": "12/18 - 8:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Bramlage Coliseum",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "2306",
-        "abbr": "KSU",
-        "name": "Kansas State Wildcats",
-        "score": 0,
-        "winner": null,
-        "record": "5-6",
-        "home_record": "4-2",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Brandon Rechsteiner",
-            "value": "15.9"
-          },
-          "reboundsPerGame": {
-            "player": "Brock Vice",
-            "value": "6.6"
-          },
-          "assistsPerGame": {
-            "player": "Brandon Rechsteiner",
-            "value": "4.0"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Kansas State",
-        "nick": "Wildcats"
-      },
-      "away": {
-        "team_id": "2031",
-        "abbr": "LR",
-        "name": "Little Rock Trojans",
-        "score": 0,
-        "winner": null,
-        "record": "5-7",
-        "home_record": "4-2",
-        "away_record": "1-5",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jah'Likai King",
-            "value": "15.3"
-          },
-          "reboundsPerGame": {
-            "player": "Bradyn Hubbard",
-            "value": "5.6"
-          },
-          "assistsPerGame": {
-            "player": "Tyrese Lacey",
-            "value": "3.9"
-          }
-        },
-        "conf_id": "30",
-        "conf": null,
-        "rank": null,
-        "loc": "Little Rock",
-        "nick": "Trojans"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "KSU -13.5",
-        "spread": -13.5,
-        "over_under": 156.5
-      },
       "date": "2026-12-18",
       "p4": true
     },
