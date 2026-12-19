@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-19T23:00:40+00:00",
+  "finished_at": "2026-12-19T23:15:31+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 2,
-    "player_rows": 60,
+    "new_games": 1,
+    "player_rows": 33,
     "unparsed": [],
-    "queued": 2,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 2,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 2,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -42,47 +42,25 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7563
+      "ODDS_API_KEY_20K": 7556
     },
-    "pulled": [
-      {
-        "matchup": "NC State Wolfpack @ Ole Miss Rebels",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Sam Houston St Bearkats @ Utah Utes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Cincinnati Bearcats @ Clemson Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 79,
+    "events": 75,
     "p4_events": 19,
     "unmatched": [],
-    "due": 3,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 2,
-      "pull_type": "pregame",
-      "rows": 16,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 1,
+    "logged": 0,
     "torvik_asof": "2026-12-19",
     "unmatched": [
       "Sam Houston Bearkats"
