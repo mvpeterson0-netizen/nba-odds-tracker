@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T05:00:37+00:00",
+  "fetched_at": "2026-12-19T05:15:41+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-18",
@@ -9,11 +9,11 @@
       "game_id": "401911477",
       "start_utc": "2026-12-19T03:00Z",
       "short_name": "SJSU @ STAN",
-      "state": "in",
-      "status": "2:12 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "2:12",
+      "clock": "0:00",
       "venue": "Maples Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -23,10 +23,10 @@
         "team_id": "24",
         "abbr": "STAN",
         "name": "Stanford Cardinal",
-        "score": 58,
-        "winner": null,
-        "record": "8-4",
-        "home_record": "8-0",
+        "score": 61,
+        "winner": true,
+        "record": "9-4",
+        "home_record": "9-0",
         "away_record": "0-2",
         "leaders": {
           "points": {
@@ -35,15 +35,15 @@
           },
           "rebounds": {
             "player": "Nick Townsend",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Nick Townsend",
             "value": "4"
           },
           "rating": {
-            "player": "Julius Price",
-            "value": "11 PTS, 3 STL"
+            "player": "Donavin Young",
+            "value": "7 PTS, 7 REB"
           }
         },
         "conf_id": "2",
@@ -56,11 +56,11 @@
         "team_id": "23",
         "abbr": "SJSU",
         "name": "San José State Spartans",
-        "score": 52,
-        "winner": null,
-        "record": "7-4",
+        "score": 55,
+        "winner": false,
+        "record": "7-5",
         "home_record": "5-2",
-        "away_record": "1-1",
+        "away_record": "1-2",
         "leaders": {
           "points": {
             "player": "Joey Chammaa",
@@ -68,7 +68,7 @@
           },
           "rebounds": {
             "player": "Robert Vaihola",
-            "value": "12"
+            "value": "14"
           },
           "assists": {
             "player": "Robert Vaihola",
