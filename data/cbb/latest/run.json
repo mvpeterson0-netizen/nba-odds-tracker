@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-19T20:45:39+00:00",
+  "finished_at": "2026-12-19T21:00:41+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 27,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -42,25 +42,77 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7607
+      "ODDS_API_KEY_20K": 7598
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Jacksonville Dolphins @ USC Trojans",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Quinnipiac Bobcats @ UCLA Bruins",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Virginia Tech Hokies @ UCF Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Holy Cross Crusaders @ TCU Horned Frogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Colorado Buffaloes @ Purdue Boilermakers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "NC State Wolfpack @ Ole Miss Rebels",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Sam Houston St Bearkats @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Cincinnati Bearcats @ Clemson Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 88,
-    "p4_events": 20,
+    "p4_events": 19,
     "unmatched": [],
-    "due": 0,
+    "due": 8,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-19",
     "unmatched": [
       "Sam Houston Bearkats"
