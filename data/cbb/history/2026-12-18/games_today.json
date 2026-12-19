@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T01:45:11+00:00",
+  "fetched_at": "2026-12-19T02:00:42+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-18",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-19T01:00Z",
       "short_name": "HPU @ LSU",
       "state": "in",
-      "status": "1:58 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "1:58",
+      "clock": "0:00",
       "venue": "Pete Maravich Assembly Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "99",
         "abbr": "LSU",
         "name": "LSU Tigers",
-        "score": 48,
+        "score": 54,
         "winner": null,
         "record": "10-0",
         "home_record": "6-0",
@@ -56,7 +56,7 @@
         "team_id": "2272",
         "abbr": "HPU",
         "name": "High Point Panthers",
-        "score": 34,
+        "score": 39,
         "winner": null,
         "record": "13-0",
         "home_record": "9-0",
@@ -68,15 +68,15 @@
           },
           "rebounds": {
             "player": "Jason Rivera-Torres",
-            "value": "3"
+            "value": "5"
           },
           "assists": {
             "player": "Braden Hausen",
             "value": "3"
           },
           "rating": {
-            "player": "Braden Hausen",
-            "value": "7 PTS"
+            "player": "Jason Rivera-Torres",
+            "value": "5 STL"
           }
         },
         "conf_id": "6",
@@ -93,11 +93,11 @@
       "game_id": "401909714",
       "start_utc": "2026-12-19T00:00Z",
       "short_name": "GAST @ PITT",
-      "state": "in",
-      "status": "3:59 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:59",
+      "clock": "0:00",
       "venue": "Petersen Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -107,19 +107,19 @@
         "team_id": "221",
         "abbr": "PITT",
         "name": "Pittsburgh Panthers",
-        "score": 72,
-        "winner": null,
-        "record": "11-1",
-        "home_record": "6-0",
+        "score": 77,
+        "winner": true,
+        "record": "12-1",
+        "home_record": "7-0",
         "away_record": "2-0",
         "leaders": {
           "points": {
             "player": "Naithan George",
-            "value": "19"
+            "value": "21"
           },
           "rebounds": {
-            "player": "Armani Mighty",
-            "value": "6"
+            "player": "Jalil Bethea",
+            "value": "9"
           },
           "assists": {
             "player": "Naithan George",
@@ -127,7 +127,7 @@
           },
           "rating": {
             "player": "Naithan George",
-            "value": "19 PTS, 9 AST, 5 STL"
+            "value": "21 PTS, 9 AST, 5 STL"
           }
         },
         "conf_id": "2",
@@ -140,15 +140,15 @@
         "team_id": "2247",
         "abbr": "GAST",
         "name": "Georgia State Panthers",
-        "score": 68,
-        "winner": null,
-        "record": "5-8",
+        "score": 70,
+        "winner": false,
+        "record": "5-9",
         "home_record": "3-3",
-        "away_record": "1-4",
+        "away_record": "1-5",
         "leaders": {
           "points": {
             "player": "Jacob Meyer",
-            "value": "30"
+            "value": "32"
           },
           "rebounds": {
             "player": "Mason Nicholson",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Jacob Meyer",
-            "value": "30 PTS"
+            "value": "32 PTS"
           }
         },
         "conf_id": "27",
@@ -178,10 +178,10 @@
       "start_utc": "2026-12-19T01:00Z",
       "short_name": "LR @ KSU",
       "state": "in",
-      "status": "1:14 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "1:14",
+      "clock": "0:00",
       "venue": "Bramlage Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +191,7 @@
         "team_id": "2306",
         "abbr": "KSU",
         "name": "Kansas State Wildcats",
-        "score": 39,
+        "score": 41,
         "winner": null,
         "record": "5-6",
         "home_record": "4-2",
@@ -203,11 +203,11 @@
           },
           "rebounds": {
             "player": "Isaiah Abraham",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Jaden Schutt",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Brock Vice",
@@ -224,7 +224,7 @@
         "team_id": "2031",
         "abbr": "LR",
         "name": "Little Rock Trojans",
-        "score": 27,
+        "score": 30,
         "winner": null,
         "record": "5-7",
         "home_record": "4-2",
@@ -236,7 +236,7 @@
           },
           "rebounds": {
             "player": "Papa Amadou Kante",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Jah'Likai King",
@@ -582,7 +582,7 @@
         "nick": "Cyclones"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ISU -30.5",
         "spread": 30.5,
         "over_under": 133.5
@@ -663,7 +663,7 @@
         "nick": "Spartans"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "STAN -11.5",
         "spread": -11.5,
         "over_under": 142.5
