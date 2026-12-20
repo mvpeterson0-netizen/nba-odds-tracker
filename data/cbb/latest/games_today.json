@@ -1,19 +1,99 @@
 {
-  "fetched_at": "2026-12-20T03:00:34+00:00",
+  "fetched_at": "2026-12-20T03:15:37+00:00",
   "source": "espn",
   "count": 23,
   "game_date": "2026-12-19",
   "division_i_games": 89,
   "rows": [
     {
+      "game_id": "401921677",
+      "start_utc": "2026-12-20T03:00Z",
+      "short_name": "BYU VS SDSU",
+      "state": "in",
+      "status": "15:54 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "15:54",
+      "venue": "Acrisure Arena",
+      "neutral_site": true,
+      "broadcasts": [
+        "USA Net"
+      ],
+      "home": {
+        "team_id": "21",
+        "abbr": "SDSU",
+        "name": "San Diego State Aztecs",
+        "score": 11,
+        "winner": null,
+        "record": "8-2",
+        "home_record": "5-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Latrell Davis",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Latrell Davis",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Latrell Davis",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Latrell Davis",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "21",
+        "conf": null,
+        "rank": null,
+        "loc": "San Diego State",
+        "nick": "Aztecs"
+      },
+      "away": {
+        "team_id": "252",
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "score": 2,
+        "winner": null,
+        "record": "10-2",
+        "home_record": "6-1",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Bruce Branch III",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Bruce Branch III",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Bruce Branch III",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 24,
+        "loc": "BYU",
+        "nick": "Cougars"
+      },
+      "espn_line": null,
+      "date": "2026-12-19",
+      "p4": true
+    },
+    {
       "game_id": "401918081",
       "start_utc": "2026-12-20T02:00Z",
       "short_name": "CLEM VS CIN",
       "state": "in",
-      "status": "Halftime",
+      "status": "18:13 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "18:13",
       "venue": "Heritage Bank Center",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +103,7 @@
         "team_id": "2132",
         "abbr": "CIN",
         "name": "Cincinnati Bearcats",
-        "score": 31,
+        "score": 35,
         "winner": null,
         "record": "10-1",
         "home_record": "7-1",
@@ -34,12 +114,12 @@
             "value": "13"
           },
           "rebounds": {
-            "player": "MJ Collins Jr.",
+            "player": "Tyler Tejada",
             "value": "4"
           },
           "assists": {
             "player": "Elijah Perryman",
-            "value": "2"
+            "value": "4"
           },
           "rating": {
             "player": "Tyler Tejada",
@@ -56,7 +136,7 @@
         "team_id": "228",
         "abbr": "CLEM",
         "name": "Clemson Tigers",
-        "score": 31,
+        "score": 32,
         "winner": null,
         "record": "6-6",
         "home_record": "5-2",
@@ -84,6 +164,86 @@
         "rank": null,
         "loc": "Clemson",
         "nick": "Tigers"
+      },
+      "espn_line": null,
+      "date": "2026-12-19",
+      "p4": true
+    },
+    {
+      "game_id": "401909756",
+      "start_utc": "2026-12-20T03:00Z",
+      "short_name": "BAY @ WASH",
+      "state": "in",
+      "status": "14:24 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "14:24",
+      "venue": "Alaska Airlines Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "FS1"
+      ],
+      "home": {
+        "team_id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": 9,
+        "winner": null,
+        "record": "7-5",
+        "home_record": "6-1",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "LeJuan Watts",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Lathan Sommerville",
+            "value": "3"
+          },
+          "assists": {
+            "player": "LeJuan Watts",
+            "value": "1"
+          },
+          "rating": {
+            "player": "LeJuan Watts",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Washington",
+        "nick": "Huskies"
+      },
+      "away": {
+        "team_id": "239",
+        "abbr": "BAY",
+        "name": "Baylor Bears",
+        "score": 4,
+        "winner": null,
+        "record": "7-3",
+        "home_record": "6-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Kayden Mingo",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Kayden Mingo",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Kayden Mingo",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Baylor",
+        "nick": "Bears"
       },
       "espn_line": null,
       "date": "2026-12-19",
@@ -1766,168 +1926,6 @@
         "nick": "Bearkats"
       },
       "espn_line": null,
-      "date": "2026-12-19",
-      "p4": true
-    },
-    {
-      "game_id": "401921677",
-      "start_utc": "2026-12-20T03:00Z",
-      "short_name": "SDSU VS BYU",
-      "state": "pre",
-      "status": "12/19 - 10:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Acrisure Arena",
-      "neutral_site": true,
-      "broadcasts": [
-        "USA Net"
-      ],
-      "home": {
-        "team_id": "252",
-        "abbr": "BYU",
-        "name": "BYU Cougars",
-        "score": 0,
-        "winner": null,
-        "record": "10-2",
-        "home_record": "6-1",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Collin Chandler",
-            "value": "19.9"
-          },
-          "reboundsPerGame": {
-            "player": "Jaxon Kohler",
-            "value": "7.0"
-          },
-          "assistsPerGame": {
-            "player": "Brooks Bahr",
-            "value": "3.0"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 24,
-        "loc": "BYU",
-        "nick": "Cougars"
-      },
-      "away": {
-        "team_id": "21",
-        "abbr": "SDSU",
-        "name": "San Diego State Aztecs",
-        "score": 0,
-        "winner": null,
-        "record": "8-2",
-        "home_record": "5-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Latrell Davis",
-            "value": "18.0"
-          },
-          "reboundsPerGame": {
-            "player": "Bear Cherry",
-            "value": "5.7"
-          },
-          "assistsPerGame": {
-            "player": "Elzie Harrington",
-            "value": "4.0"
-          }
-        },
-        "conf_id": "21",
-        "conf": null,
-        "rank": null,
-        "loc": "San Diego State",
-        "nick": "Aztecs"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "BYU -6.5",
-        "spread": -6.5,
-        "over_under": 158.5
-      },
-      "date": "2026-12-19",
-      "p4": true
-    },
-    {
-      "game_id": "401909756",
-      "start_utc": "2026-12-20T03:00Z",
-      "short_name": "BAY @ WASH",
-      "state": "pre",
-      "status": "12/19 - 10:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Alaska Airlines Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "FS1"
-      ],
-      "home": {
-        "team_id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
-        "score": 0,
-        "winner": null,
-        "record": "7-5",
-        "home_record": "6-1",
-        "away_record": "0-2",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "LeJuan Watts",
-            "value": "17.4"
-          },
-          "reboundsPerGame": {
-            "player": "LeJuan Watts",
-            "value": "6.8"
-          },
-          "assistsPerGame": {
-            "player": "Ryan Beasley",
-            "value": "4.5"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Washington",
-        "nick": "Huskies"
-      },
-      "away": {
-        "team_id": "239",
-        "abbr": "BAY",
-        "name": "Baylor Bears",
-        "score": 0,
-        "winner": null,
-        "record": "7-3",
-        "home_record": "6-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Kayden Mingo",
-            "value": "16.1"
-          },
-          "reboundsPerGame": {
-            "player": "Dylan Mingo",
-            "value": "5.5"
-          },
-          "assistsPerGame": {
-            "player": "Kayden Mingo",
-            "value": "4.7"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Baylor",
-        "nick": "Bears"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "BAY -7.5",
-        "spread": 7.5,
-        "over_under": 149.5
-      },
       "date": "2026-12-19",
       "p4": true
     }
