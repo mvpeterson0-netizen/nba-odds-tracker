@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T21:45:52+00:00",
+  "finished_at": "2026-12-20T22:00:42+00:00",
   "game_date": "2026-12-20",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,14 +42,21 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7437
+      "ODDS_API_KEY_20K": 7429
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Diego Toreros @ Arizona St Sun Devils",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 41,
     "p4_events": 13,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
