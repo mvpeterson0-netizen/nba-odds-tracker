@@ -1,89 +1,89 @@
 {
-  "fetched_at": "2026-12-20T02:19:38+00:00",
+  "fetched_at": "2026-12-20T02:30:43+00:00",
   "source": "espn",
   "count": 23,
   "game_date": "2026-12-19",
   "division_i_games": 89,
   "rows": [
     {
-      "game_id": "401918964",
-      "start_utc": "2026-12-20T00:00Z",
-      "short_name": "NCSU VS MISS",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Mississippi Coliseum",
+      "game_id": "401918081",
+      "start_utc": "2026-12-20T02:00Z",
+      "short_name": "CLEM VS CIN",
+      "state": "in",
+      "status": "10:26 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "10:26",
+      "venue": "Heritage Bank Center",
       "neutral_site": true,
       "broadcasts": [
         "ESPNU"
       ],
       "home": {
-        "team_id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
-        "score": 84,
-        "winner": true,
-        "record": "11-1",
-        "home_record": "6-0",
+        "team_id": "2132",
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "score": 9,
+        "winner": null,
+        "record": "10-1",
+        "home_record": "7-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Corey Stephenson",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Corey Stephenson",
-            "value": "8"
-          },
-          "assists": {
-            "player": "Adam Clark",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Corey Stephenson",
-            "value": "18 PTS, 8 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 20,
-        "loc": "Ole Miss",
-        "nick": "Rebels"
-      },
-      "away": {
-        "team_id": "152",
-        "abbr": "NCSU",
-        "name": "NC State Wolfpack",
-        "score": 66,
-        "winner": false,
-        "record": "9-4",
-        "home_record": "7-1",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Ven-Allen Lubin",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Ven-Allen Lubin",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Preston Edmead",
+            "player": "Tyler Tejada",
             "value": "5"
           },
+          "rebounds": {
+            "player": "MJ Collins Jr.",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Elijah Perryman",
+            "value": "1"
+          },
           "rating": {
-            "player": "Ven-Allen Lubin",
-            "value": "18 PTS"
+            "player": "Tyler Tejada",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Cincinnati",
+        "nick": "Bearcats"
+      },
+      "away": {
+        "team_id": "228",
+        "abbr": "CLEM",
+        "name": "Clemson Tigers",
+        "score": 18,
+        "winner": null,
+        "record": "6-6",
+        "home_record": "5-2",
+        "away_record": "1-1",
+        "leaders": {
+          "points": {
+            "player": "Cole Certa",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Ace Buckner",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Ace Buckner",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Ace Buckner",
+            "value": "5 PTS"
           }
         },
         "conf_id": "2",
         "conf": "ACC",
         "rank": null,
-        "loc": "NC State",
-        "nick": "Wolfpack"
+        "loc": "Clemson",
+        "nick": "Tigers"
       },
       "espn_line": null,
       "date": "2026-12-19",
@@ -504,6 +504,90 @@
         "rank": null,
         "loc": "Jacksonville",
         "nick": "Dolphins"
+      },
+      "espn_line": null,
+      "date": "2026-12-19",
+      "p4": true
+    },
+    {
+      "game_id": "401918964",
+      "start_utc": "2026-12-20T00:00Z",
+      "short_name": "NCSU VS MISS",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Mississippi Coliseum",
+      "neutral_site": true,
+      "broadcasts": [
+        "ESPNU"
+      ],
+      "home": {
+        "team_id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": 84,
+        "winner": true,
+        "record": "11-1",
+        "home_record": "6-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Corey Stephenson",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Corey Stephenson",
+            "value": "8"
+          },
+          "assists": {
+            "player": "Adam Clark",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Corey Stephenson",
+            "value": "18 PTS, 8 REB"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 20,
+        "loc": "Ole Miss",
+        "nick": "Rebels"
+      },
+      "away": {
+        "team_id": "152",
+        "abbr": "NCSU",
+        "name": "NC State Wolfpack",
+        "score": 66,
+        "winner": false,
+        "record": "9-4",
+        "home_record": "7-1",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Ven-Allen Lubin",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Ven-Allen Lubin",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Preston Edmead",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Ven-Allen Lubin",
+            "value": "18 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "NC State",
+        "nick": "Wolfpack"
       },
       "espn_line": null,
       "date": "2026-12-19",
@@ -1686,90 +1770,6 @@
       "p4": true
     },
     {
-      "game_id": "401918081",
-      "start_utc": "2026-12-20T02:00Z",
-      "short_name": "CLEM VS CIN",
-      "state": "in",
-      "status": "15:41 - 1st",
-      "completed": false,
-      "period": 1,
-      "clock": "15:41",
-      "venue": "Heritage Bank Center",
-      "neutral_site": true,
-      "broadcasts": [
-        "ESPNU"
-      ],
-      "home": {
-        "team_id": "2132",
-        "abbr": "CIN",
-        "name": "Cincinnati Bearcats",
-        "score": 3,
-        "winner": null,
-        "record": "10-1",
-        "home_record": "7-1",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Tyler Tejada",
-            "value": "3"
-          },
-          "rebounds": {
-            "player": "MJ Collins Jr.",
-            "value": "2"
-          },
-          "assists": {
-            "player": "Elijah Perryman",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Tyler Tejada",
-            "value": "3 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Cincinnati",
-        "nick": "Bearcats"
-      },
-      "away": {
-        "team_id": "228",
-        "abbr": "CLEM",
-        "name": "Clemson Tigers",
-        "score": 10,
-        "winner": null,
-        "record": "6-6",
-        "home_record": "5-2",
-        "away_record": "1-1",
-        "leaders": {
-          "points": {
-            "player": "Ace Buckner",
-            "value": "5"
-          },
-          "rebounds": {
-            "player": "Ace Buckner",
-            "value": "1"
-          },
-          "assists": {
-            "player": "Ace Buckner",
-            "value": "1"
-          },
-          "rating": {
-            "player": "Ace Buckner",
-            "value": "5 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Clemson",
-        "nick": "Tigers"
-      },
-      "espn_line": null,
-      "date": "2026-12-19",
-      "p4": true
-    },
-    {
       "game_id": "401921677",
       "start_utc": "2026-12-20T03:00Z",
       "short_name": "BYU VS SDSU",
@@ -1842,7 +1842,7 @@
         "nick": "Cougars"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BYU -5.5",
         "spread": 5.5,
         "over_under": 158.5
@@ -1923,7 +1923,7 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BAY -7.5",
         "spread": 7.5,
         "over_under": 149.5
