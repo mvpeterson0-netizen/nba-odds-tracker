@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T20:45:56+00:00",
+  "fetched_at": "2026-12-20T21:00:38+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "CONN VS UVA",
       "state": "in",
-      "status": "3:39 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "3:39",
+      "clock": "0:00",
       "venue": "Madison Square Garden",
       "neutral_site": true,
       "broadcasts": [
@@ -23,19 +23,19 @@
         "team_id": "258",
         "abbr": "UVA",
         "name": "Virginia Cavaliers",
-        "score": 26,
+        "score": 32,
         "winner": null,
         "record": "11-1",
         "home_record": "7-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Thijs De Ridder",
+            "player": "Sam Lewis",
             "value": "8"
           },
           "rebounds": {
             "player": "Johann Grunloh",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Sam Lewis",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Johann Grunloh",
-            "value": "6 REB"
+            "value": "7 PTS, 7 REB"
           }
         },
         "conf_id": "2",
@@ -56,7 +56,7 @@
         "team_id": "41",
         "abbr": "CONN",
         "name": "UConn Huskies",
-        "score": 21,
+        "score": 27,
         "winner": null,
         "record": "8-3",
         "home_record": "7-0",
@@ -64,19 +64,19 @@
         "leaders": {
           "points": {
             "player": "Silas Demary Jr.",
-            "value": "8"
+            "value": "12"
           },
           "rebounds": {
-            "player": "Silas Demary Jr.",
-            "value": "2"
+            "player": "Colben Landrew",
+            "value": "5"
           },
           "assists": {
-            "player": "Silas Demary Jr.",
-            "value": "2"
+            "player": "Braylon Mullins",
+            "value": "4"
           },
           "rating": {
             "player": "Silas Demary Jr.",
-            "value": "8 PTS"
+            "value": "12 PTS"
           }
         },
         "conf_id": "4",
@@ -90,182 +90,14 @@
       "p4": true
     },
     {
-      "game_id": "401916311",
-      "start_utc": "2026-12-20T19:00Z",
-      "short_name": "ALCN @ MINN",
-      "state": "in",
-      "status": "3:58 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "3:58",
-      "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "135",
-        "abbr": "MINN",
-        "name": "Minnesota Golden Gophers",
-        "score": 100,
-        "winner": null,
-        "record": "8-4",
-        "home_record": "5-1",
-        "away_record": "1-1",
-        "leaders": {
-          "points": {
-            "player": "Malick Kordel",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Kyan Evans",
-            "value": "6"
-          },
-          "assists": {
-            "player": "Kyan Evans",
-            "value": "12"
-          },
-          "rating": {
-            "player": "Kyan Evans",
-            "value": "11 PTS, 6 REB, 12 AST"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Minnesota",
-        "nick": "Golden Gophers"
-      },
-      "away": {
-        "team_id": "2016",
-        "abbr": "ALCN",
-        "name": "Alcorn State Braves",
-        "score": 47,
-        "winner": null,
-        "record": "0-12",
-        "home_record": "0-1",
-        "away_record": "0-10",
-        "leaders": {
-          "points": {
-            "player": "Christian Richardson",
-            "value": "11"
-          },
-          "rebounds": {
-            "player": "Christian Richardson",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Calvin Sirmans III",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Christian Richardson",
-            "value": "11 PTS"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Alcorn State",
-        "nick": "Braves"
-      },
-      "espn_line": null,
-      "date": "2026-12-20",
-      "p4": true
-    },
-    {
-      "game_id": "401906789",
-      "start_utc": "2026-12-20T19:00Z",
-      "short_name": "GWEB @ UGA",
-      "state": "in",
-      "status": "2:36 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "2:36",
-      "venue": "Stegeman Coliseum",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "61",
-        "abbr": "UGA",
-        "name": "Georgia Bulldogs",
-        "score": 67,
-        "winner": null,
-        "record": "9-3",
-        "home_record": "7-0",
-        "away_record": "2-0",
-        "leaders": {
-          "points": {
-            "player": "Marcus Millender",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Kareem Stagg",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Kanon Catchings",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Marcus Millender",
-            "value": "18 PTS"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "Georgia",
-        "nick": "Bulldogs"
-      },
-      "away": {
-        "team_id": "2241",
-        "abbr": "GWEB",
-        "name": "Gardner-Webb Runnin' Bulldogs",
-        "score": 47,
-        "winner": null,
-        "record": "4-9",
-        "home_record": "4-3",
-        "away_record": "0-6",
-        "leaders": {
-          "points": {
-            "player": "Seth Brown",
-            "value": "18"
-          },
-          "rebounds": {
-            "player": "Sam Nosakhare",
-            "value": "11"
-          },
-          "assists": {
-            "player": "Ace Talbert",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Seth Brown",
-            "value": "18 PTS"
-          }
-        },
-        "conf_id": "6",
-        "conf": null,
-        "rank": null,
-        "loc": "Gardner-Webb",
-        "nick": "Runnin' Bulldogs"
-      },
-      "espn_line": null,
-      "date": "2026-12-20",
-      "p4": true
-    },
-    {
       "game_id": "401918062",
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "SOU @ CAL",
       "state": "in",
-      "status": "3:32 - 1st",
+      "status": "0:27 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "3:32",
+      "clock": "0:27",
       "venue": "Haas Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -275,7 +107,7 @@
         "team_id": "25",
         "abbr": "CAL",
         "name": "California Golden Bears",
-        "score": 44,
+        "score": 53,
         "winner": null,
         "record": "9-3",
         "home_record": "7-2",
@@ -283,19 +115,19 @@
         "leaders": {
           "points": {
             "player": "Michael Cooper",
-            "value": "9"
+            "value": "10"
           },
           "rebounds": {
             "player": "Sammie Yeanay",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
-            "player": "Sammie Yeanay",
-            "value": "2"
+            "player": "Jordan Ross",
+            "value": "4"
           },
           "rating": {
-            "player": "Sammie Yeanay",
-            "value": "7 PTS, 8 REB"
+            "player": "Jake Wilkins",
+            "value": "9 PTS"
           }
         },
         "conf_id": "2",
@@ -308,7 +140,7 @@
         "team_id": "2582",
         "abbr": "SOU",
         "name": "Southern Jaguars",
-        "score": 18,
+        "score": 20,
         "winner": null,
         "record": "2-10",
         "home_record": "2-0",
@@ -678,6 +510,174 @@
       "p4": true
     },
     {
+      "game_id": "401916311",
+      "start_utc": "2026-12-20T19:00Z",
+      "short_name": "ALCN @ MINN",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "135",
+        "abbr": "MINN",
+        "name": "Minnesota Golden Gophers",
+        "score": 113,
+        "winner": true,
+        "record": "9-4",
+        "home_record": "6-1",
+        "away_record": "1-1",
+        "leaders": {
+          "points": {
+            "player": "Malick Kordel",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Kyan Evans",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Kyan Evans",
+            "value": "12"
+          },
+          "rating": {
+            "player": "Kyan Evans",
+            "value": "11 PTS, 6 REB, 12 AST"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Minnesota",
+        "nick": "Golden Gophers"
+      },
+      "away": {
+        "team_id": "2016",
+        "abbr": "ALCN",
+        "name": "Alcorn State Braves",
+        "score": 59,
+        "winner": false,
+        "record": "0-13",
+        "home_record": "0-1",
+        "away_record": "0-11",
+        "leaders": {
+          "points": {
+            "player": "Trey Thomas",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Christian Richardson",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Calvin Sirmans III",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Christian Richardson",
+            "value": "13 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Alcorn State",
+        "nick": "Braves"
+      },
+      "espn_line": null,
+      "date": "2026-12-20",
+      "p4": true
+    },
+    {
+      "game_id": "401906789",
+      "start_utc": "2026-12-20T19:00Z",
+      "short_name": "GWEB @ UGA",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Stegeman Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "61",
+        "abbr": "UGA",
+        "name": "Georgia Bulldogs",
+        "score": 71,
+        "winner": true,
+        "record": "10-3",
+        "home_record": "8-0",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Marcus Millender",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "Kareem Stagg",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Kanon Catchings",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Marcus Millender",
+            "value": "20 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "Georgia",
+        "nick": "Bulldogs"
+      },
+      "away": {
+        "team_id": "2241",
+        "abbr": "GWEB",
+        "name": "Gardner-Webb Runnin' Bulldogs",
+        "score": 50,
+        "winner": false,
+        "record": "4-10",
+        "home_record": "4-3",
+        "away_record": "0-7",
+        "leaders": {
+          "points": {
+            "player": "Seth Brown",
+            "value": "18"
+          },
+          "rebounds": {
+            "player": "Sam Nosakhare",
+            "value": "11"
+          },
+          "assists": {
+            "player": "Ace Talbert",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Seth Brown",
+            "value": "18 PTS"
+          }
+        },
+        "conf_id": "6",
+        "conf": null,
+        "rank": null,
+        "loc": "Gardner-Webb",
+        "nick": "Runnin' Bulldogs"
+      },
+      "espn_line": null,
+      "date": "2026-12-20",
+      "p4": true
+    },
+    {
       "game_id": "401919766",
       "start_utc": "2026-12-20T21:00Z",
       "short_name": "FDU @ NEB",
@@ -750,7 +750,7 @@
         "nick": "Knights"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "NEB -33.5",
         "spread": -33.5,
         "over_under": 148.5
@@ -831,7 +831,7 @@
         "nick": "Red Foxes"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "TENN -28.5",
         "spread": -28.5,
         "over_under": 131.5
@@ -912,7 +912,7 @@
         "nick": "Vikings"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ORE -13.5",
         "spread": -13.5,
         "over_under": 155.5
@@ -993,7 +993,7 @@
         "nick": "Toreros"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ASU -13.5",
         "spread": -13.5,
         "over_under": 140.5
@@ -1074,7 +1074,7 @@
         "nick": "Fighting Illini"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ILL -19.5",
         "spread": 19.5,
         "over_under": 170.5
