@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T20:30:28+00:00",
+  "fetched_at": "2026-12-20T20:45:45+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "WSH @ BKN",
       "state": "in",
-      "status": "2:54 - 1st",
+      "status": "10:12 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:54",
+      "period": 2,
+      "clock": "10:12",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -24,7 +24,7 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 17,
+        "score": 31,
         "winner": null,
         "record": "9-18",
         "home_record": "2-10",
@@ -32,19 +32,19 @@
         "leaders": {
           "points": {
             "player": "Julius Randle",
-            "value": "6"
+            "value": "10"
           },
           "rebounds": {
             "player": "Julius Randle",
             "value": "2"
           },
           "assists": {
-            "player": "Julius Randle",
-            "value": "1"
+            "player": "Moritz Wagner",
+            "value": "3"
           },
           "rating": {
             "player": "Julius Randle",
-            "value": "6 PTS"
+            "value": "10 PTS"
           }
         }
       },
@@ -52,7 +52,7 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 21,
+        "score": 33,
         "winner": null,
         "record": "10-18",
         "home_record": "5-8",
@@ -60,7 +60,7 @@
         "leaders": {
           "points": {
             "player": "Anthony Davis",
-            "value": "6"
+            "value": "11"
           },
           "rebounds": {
             "player": "Anthony Davis",
@@ -68,11 +68,11 @@
           },
           "assists": {
             "player": "Trae Young",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Anthony Davis",
-            "value": "6 PTS"
+            "value": "11 PTS"
           }
         }
       },
@@ -82,11 +82,11 @@
       "game_id": "401910150",
       "start_utc": "2026-12-20T20:30Z",
       "short_name": "HOU @ TOR",
-      "state": "pre",
-      "status": "12/20 - 3:30 PM EST",
+      "state": "in",
+      "status": "9:35 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:35",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -96,27 +96,27 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "11-16",
         "home_record": "6-8",
         "away_record": "5-8",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "RJ Barrett",
-            "value": "20.1"
+            "value": "2"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "RJ Barrett",
-            "value": "5.9"
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Immanuel Quickley",
-            "value": "7.2"
+          "assists": {
+            "player": "RJ Barrett",
+            "value": "1"
           },
           "rating": {
             "player": "RJ Barrett",
-            "value": "20.1 PPG, 5.9 RPG, 4.2 APG, 0.4 SPG, 0.4 BPG"
+            "value": "2 PTS"
           }
         }
       },
@@ -124,36 +124,31 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "21-7",
         "home_record": "14-2",
         "away_record": "7-5",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Alperen Sengun",
-            "value": "22.2"
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Alperen Sengun",
-            "value": "8.8"
+          "rebounds": {
+            "player": "Amen Thompson",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Alperen Sengun",
-            "value": "7.4"
+          "assists": {
+            "player": "Kevin Durant",
+            "value": "1"
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "22.2 PPG, 8.8 RPG, 7.4 APG, 0.9 SPG, 0.8 BPG"
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "HOU -8.5",
-        "spread": 8.5,
-        "over_under": 223.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910151",
@@ -783,7 +778,7 @@
         "provider": "Draft Kings",
         "details": "IND -4.5",
         "spread": 4.5,
-        "over_under": 225.5
+        "over_under": 224.5
       }
     }
   ]
