@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T22:30:46+00:00",
+  "fetched_at": "2026-12-20T22:45:26+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -8,11 +8,11 @@
       "game_id": "401910149",
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "WSH @ BKN",
-      "state": "in",
-      "status": "13.7 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "13.7",
+      "clock": "0.0",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -24,10 +24,10 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 104,
-        "winner": null,
-        "record": "9-18",
-        "home_record": "2-10",
+        "score": 105,
+        "winner": true,
+        "record": "10-18",
+        "home_record": "3-10",
         "away_record": "7-8",
         "leaders": {
           "points": {
@@ -52,19 +52,19 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 100,
-        "winner": null,
-        "record": "10-18",
+        "score": 102,
+        "winner": false,
+        "record": "10-19",
         "home_record": "5-8",
-        "away_record": "5-10",
+        "away_record": "5-11",
         "leaders": {
           "points": {
             "player": "Anthony Davis",
             "value": "23"
           },
           "rebounds": {
-            "player": "AJ Dybantsa",
-            "value": "10"
+            "player": "Anthony Davis",
+            "value": "9"
           },
           "assists": {
             "player": "Trae Young",
@@ -83,10 +83,10 @@
       "start_utc": "2026-12-20T20:30Z",
       "short_name": "HOU @ TOR",
       "state": "in",
-      "status": "11:14 - 4th",
+      "status": "5:12 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "11:14",
+      "clock": "5:12",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -96,7 +96,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 82,
+        "score": 89,
         "winner": null,
         "record": "11-16",
         "home_record": "6-8",
@@ -104,19 +104,19 @@
         "leaders": {
           "points": {
             "player": "Immanuel Quickley",
-            "value": "15"
+            "value": "18"
           },
           "rebounds": {
             "player": "Collin Murray-Boyles",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "Immanuel Quickley",
             "value": "7"
           },
           "rating": {
-            "player": "Collin Murray-Boyles",
-            "value": "14 PTS, 7 REB, 4 BLK"
+            "player": "Immanuel Quickley",
+            "value": "18 PTS, 7 AST"
           }
         }
       },
@@ -124,19 +124,19 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 79,
+        "score": 95,
         "winner": null,
         "record": "21-7",
         "home_record": "14-2",
         "away_record": "7-5",
         "leaders": {
           "points": {
-            "player": "Kevin Durant",
+            "player": "Alperen Sengun",
             "value": "21"
           },
           "rebounds": {
             "player": "Alperen Sengun",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Alperen Sengun",
@@ -144,7 +144,7 @@
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "14 PTS, 9 REB, 7 AST"
+            "value": "21 PTS, 10 REB, 7 AST"
           }
         }
       },
@@ -155,10 +155,10 @@
       "start_utc": "2026-12-20T21:00Z",
       "short_name": "PHX @ MEM",
       "state": "in",
-      "status": "7:33 - 3rd",
+      "status": "1:06 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "7:33",
+      "clock": "1:06",
       "venue": "FedExForum",
       "neutral_site": false,
       "broadcasts": [
@@ -171,18 +171,18 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 64,
+        "score": 74,
         "winner": null,
         "record": "19-10",
         "home_record": "8-7",
         "away_record": "11-3",
         "leaders": {
           "points": {
-            "player": "Isaiah Stewart",
-            "value": "14"
+            "player": "Cedric Coward",
+            "value": "21"
           },
           "rebounds": {
-            "player": "Zach Edey",
+            "player": "Cedric Coward",
             "value": "5"
           },
           "assists": {
@@ -191,7 +191,7 @@
           },
           "rating": {
             "player": "Cedric Coward",
-            "value": "13 PTS"
+            "value": "21 PTS"
           }
         }
       },
@@ -199,7 +199,7 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 59,
+        "score": 82,
         "winner": null,
         "record": "13-14",
         "home_record": "7-8",
@@ -207,19 +207,19 @@
         "leaders": {
           "points": {
             "player": "Devin Booker",
-            "value": "21"
+            "value": "29"
           },
           "rebounds": {
             "player": "Devin Booker",
-            "value": "4"
+            "value": "7"
           },
           "assists": {
             "player": "Devin Booker",
-            "value": "4"
+            "value": "6"
           },
           "rating": {
             "player": "Devin Booker",
-            "value": "21 PTS"
+            "value": "29 PTS, 7 REB, 6 AST"
           }
         }
       },
@@ -299,10 +299,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CLE -8.5",
         "spread": -8.5,
-        "over_under": 237.5
+        "over_under": 236.5
       }
     },
     {
@@ -376,7 +376,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIA -14.5",
         "spread": -14.5,
         "over_under": 232.5
@@ -455,7 +455,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OKC -1.5",
         "spread": 1.5,
         "over_under": 229.5
@@ -535,7 +535,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "SA -10.5",
         "spread": 10.5,
         "over_under": 225.5
@@ -612,7 +612,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BOS -9.5",
         "spread": -9.5,
         "over_under": 214.5
@@ -691,7 +691,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "GS -3.5",
         "spread": 3.5,
         "over_under": 232.5
@@ -770,7 +770,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "IND -4.5",
         "spread": 4.5,
         "over_under": 225.5
