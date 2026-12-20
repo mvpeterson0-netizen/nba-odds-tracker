@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T21:00:38+00:00",
+  "fetched_at": "2026-12-20T21:15:38+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "CONN VS UVA",
       "state": "in",
-      "status": "Halftime",
+      "status": "17:32 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "17:32",
       "venue": "Madison Square Garden",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "258",
         "abbr": "UVA",
         "name": "Virginia Cavaliers",
-        "score": 32,
+        "score": 34,
         "winner": null,
         "record": "11-1",
         "home_record": "7-1",
@@ -56,7 +56,7 @@
         "team_id": "41",
         "abbr": "CONN",
         "name": "UConn Huskies",
-        "score": 27,
+        "score": 29,
         "winner": null,
         "record": "8-3",
         "home_record": "7-0",
@@ -90,14 +90,182 @@
       "p4": true
     },
     {
+      "game_id": "401919766",
+      "start_utc": "2026-12-20T21:00Z",
+      "short_name": "FDU @ NEB",
+      "state": "in",
+      "status": "15:47 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "15:47",
+      "venue": "Pinnacle Bank Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "158",
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
+        "score": 8,
+        "winner": null,
+        "record": "11-1",
+        "home_record": "5-1",
+        "away_record": "2-0",
+        "leaders": {
+          "points": {
+            "player": "Pryce Sandfort",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "Boden Kapke",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Boden Kapke",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Boden Kapke",
+            "value": "2 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": 21,
+        "loc": "Nebraska",
+        "nick": "Cornhuskers"
+      },
+      "away": {
+        "team_id": "161",
+        "abbr": "FDU",
+        "name": "Fairleigh Dickinson Knights",
+        "score": 4,
+        "winner": null,
+        "record": "8-4",
+        "home_record": "5-0",
+        "away_record": "3-4",
+        "leaders": {
+          "points": {
+            "player": "David Jevtic",
+            "value": "3"
+          },
+          "rebounds": {
+            "player": "JR Jacobs",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Bol Agu",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Diing Maiwen",
+            "value": "2 REB"
+          }
+        },
+        "conf_id": "19",
+        "conf": null,
+        "rank": null,
+        "loc": "Fairleigh Dickinson",
+        "nick": "Knights"
+      },
+      "espn_line": null,
+      "date": "2026-12-20",
+      "p4": true
+    },
+    {
+      "game_id": "401906858",
+      "start_utc": "2026-12-20T21:00Z",
+      "short_name": "MRST @ TENN",
+      "state": "in",
+      "status": "15:19 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "15:19",
+      "venue": "Food City Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "2633",
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
+        "score": 5,
+        "winner": null,
+        "record": "9-3",
+        "home_record": "7-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Jalen Haralson",
+            "value": "2"
+          },
+          "rebounds": {
+            "player": "Jalen Haralson",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Jalen Haralson",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Jalen Haralson",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 25,
+        "loc": "Tennessee",
+        "nick": "Volunteers"
+      },
+      "away": {
+        "team_id": "2368",
+        "abbr": "MRST",
+        "name": "Marist Red Foxes",
+        "score": 8,
+        "winner": null,
+        "record": "4-6",
+        "home_record": "3-2",
+        "away_record": "1-4",
+        "leaders": {
+          "points": {
+            "player": "Dywane Chess",
+            "value": "8"
+          },
+          "rebounds": {
+            "player": "Jadin Collins-Roberts",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Jack Graham",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Dywane Chess",
+            "value": "8 PTS"
+          }
+        },
+        "conf_id": "13",
+        "conf": null,
+        "rank": null,
+        "loc": "Marist",
+        "nick": "Red Foxes"
+      },
+      "espn_line": null,
+      "date": "2026-12-20",
+      "p4": true
+    },
+    {
       "game_id": "401918062",
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "SOU @ CAL",
       "state": "in",
-      "status": "0:27 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "0:27",
+      "clock": "0:00",
       "venue": "Haas Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -140,7 +308,7 @@
         "team_id": "2582",
         "abbr": "SOU",
         "name": "Southern Jaguars",
-        "score": 20,
+        "score": 21,
         "winner": null,
         "record": "2-10",
         "home_record": "2-0",
@@ -152,7 +320,7 @@
           },
           "rebounds": {
             "player": "R'Chaun King",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "R'Chaun King",
@@ -678,168 +846,6 @@
       "p4": true
     },
     {
-      "game_id": "401919766",
-      "start_utc": "2026-12-20T21:00Z",
-      "short_name": "FDU @ NEB",
-      "state": "pre",
-      "status": "12/20 - 4:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Pinnacle Bank Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
-        "score": 0,
-        "winner": null,
-        "record": "11-1",
-        "home_record": "5-1",
-        "away_record": "2-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Pryce Sandfort",
-            "value": "19.2"
-          },
-          "reboundsPerGame": {
-            "player": "Damon Wilkinson",
-            "value": "5.7"
-          },
-          "assistsPerGame": {
-            "player": "Taj DeGourville",
-            "value": "3.9"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": 21,
-        "loc": "Nebraska",
-        "nick": "Cornhuskers"
-      },
-      "away": {
-        "team_id": "161",
-        "abbr": "FDU",
-        "name": "Fairleigh Dickinson Knights",
-        "score": 0,
-        "winner": null,
-        "record": "8-4",
-        "home_record": "5-0",
-        "away_record": "3-4",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Bol Agu",
-            "value": "13.3"
-          },
-          "reboundsPerGame": {
-            "player": "Travis Torain",
-            "value": "5.9"
-          },
-          "assistsPerGame": {
-            "player": "JR Jacobs",
-            "value": "3.8"
-          }
-        },
-        "conf_id": "19",
-        "conf": null,
-        "rank": null,
-        "loc": "Fairleigh Dickinson",
-        "nick": "Knights"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "NEB -33.5",
-        "spread": -33.5,
-        "over_under": 148.5
-      },
-      "date": "2026-12-20",
-      "p4": true
-    },
-    {
-      "game_id": "401906858",
-      "start_utc": "2026-12-20T21:00Z",
-      "short_name": "MRST @ TENN",
-      "state": "pre",
-      "status": "12/20 - 4:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Food City Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
-        "score": 0,
-        "winner": null,
-        "record": "9-3",
-        "home_record": "7-0",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Terrence Hill Jr.",
-            "value": "13.8"
-          },
-          "reboundsPerGame": {
-            "player": "DeWayne Brown II",
-            "value": "9.6"
-          },
-          "assistsPerGame": {
-            "player": "Terrence Hill Jr.",
-            "value": "4.6"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 25,
-        "loc": "Tennessee",
-        "nick": "Volunteers"
-      },
-      "away": {
-        "team_id": "2368",
-        "abbr": "MRST",
-        "name": "Marist Red Foxes",
-        "score": 0,
-        "winner": null,
-        "record": "4-6",
-        "home_record": "3-2",
-        "away_record": "1-4",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Dywane Chess",
-            "value": "13.0"
-          },
-          "reboundsPerGame": {
-            "player": "Jordan Gabriel",
-            "value": "5.3"
-          },
-          "assistsPerGame": {
-            "player": "Jadin Collins-Roberts",
-            "value": "2.9"
-          }
-        },
-        "conf_id": "13",
-        "conf": null,
-        "rank": null,
-        "loc": "Marist",
-        "nick": "Red Foxes"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "TENN -28.5",
-        "spread": -28.5,
-        "over_under": 131.5
-      },
-      "date": "2026-12-20",
-      "p4": true
-    },
-    {
       "game_id": "401925920",
       "start_utc": "2026-12-20T21:30Z",
       "short_name": "PRST @ ORE",
@@ -912,7 +918,7 @@
         "nick": "Vikings"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ORE -13.5",
         "spread": -13.5,
         "over_under": 155.5
@@ -993,7 +999,7 @@
         "nick": "Toreros"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ASU -13.5",
         "spread": -13.5,
         "over_under": 140.5
@@ -1074,7 +1080,7 @@
         "nick": "Fighting Illini"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ILL -19.5",
         "spread": 19.5,
         "over_under": 170.5
