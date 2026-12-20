@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T00:00:27+00:00",
+  "fetched_at": "2026-12-20T00:15:26+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-19",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-19T23:00Z",
       "short_name": "POR @ CHA",
       "state": "in",
-      "status": "2:18 - 2nd",
+      "status": "Halftime",
       "completed": false,
       "period": 2,
-      "clock": "2:18",
+      "clock": "0.0",
       "venue": "Spectrum Center",
       "neutral_site": false,
       "broadcasts": [
@@ -24,15 +24,15 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 51,
+        "score": 56,
         "winner": null,
         "record": "9-17",
         "home_record": "7-8",
         "away_record": "2-9",
         "leaders": {
           "points": {
-            "player": "Naz Reid",
-            "value": "11"
+            "player": "Coby White",
+            "value": "14"
           },
           "rebounds": {
             "player": "Naz Reid",
@@ -52,7 +52,7 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 43,
+        "score": 49,
         "winner": null,
         "record": "16-11",
         "home_record": "7-6",
@@ -67,8 +67,8 @@
             "value": "6"
           },
           "assists": {
-            "player": "Robert Williams III",
-            "value": "3"
+            "player": "Deni Avdija",
+            "value": "4"
           },
           "rating": {
             "player": "Robert Williams III",
@@ -82,11 +82,11 @@
       "game_id": "401910146",
       "start_utc": "2026-12-20T00:00Z",
       "short_name": "ORL @ ATL",
-      "state": "pre",
-      "status": "12/19 - 7:00 PM EST",
+      "state": "in",
+      "status": "9:13 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:13",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -96,27 +96,23 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "16-10",
         "home_record": "6-5",
         "away_record": "10-5",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Nickeil Alexander-Walker",
-            "value": "20.7"
+          "points": {
+            "player": "Kingston Flemings",
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Dyson Daniels",
-            "value": "8.3"
-          },
-          "assistsPerGame": {
-            "player": "Dyson Daniels",
-            "value": "5.8"
+          "rebounds": {
+            "player": "Kingston Flemings",
+            "value": "1"
           },
           "rating": {
-            "player": "Nickeil Alexander-Walker",
-            "value": "20.7 PPG, 3.3 RPG, 2.9 APG, 1.1 SPG, 0.5 BPG"
+            "player": "Kingston Flemings",
+            "value": "2 PTS"
           }
         }
       },
@@ -124,36 +120,27 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 0,
+        "score": 1,
         "winner": null,
         "record": "14-12",
         "home_record": "2-8",
         "away_record": "12-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Desmond Bane",
-            "value": "18.6"
+          "points": {
+            "player": "Jalen Suggs",
+            "value": "1"
           },
-          "reboundsPerGame": {
-            "player": "Wendell Carter Jr.",
-            "value": "8.8"
-          },
-          "assistsPerGame": {
-            "player": "Anthony Black",
-            "value": "5.2"
+          "rebounds": {
+            "player": "Goga Bitadze",
+            "value": "2"
           },
           "rating": {
-            "player": "Desmond Bane",
-            "value": "18.6 PPG, 3.6 RPG, 3.1 APG, 1.0 SPG, 0.5 BPG"
+            "player": "Goga Bitadze",
+            "value": "2 REB"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "ATL -3.5",
-        "spread": -3.5,
-        "over_under": 218.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910147",
@@ -310,7 +297,7 @@
         "provider": "DraftKings",
         "details": "DEN -7.5",
         "spread": -7.5,
-        "over_under": 231.5
+        "over_under": 232.5
       }
     }
   ]
