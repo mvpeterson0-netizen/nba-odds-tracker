@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T01:45:35+00:00",
+  "fetched_at": "2026-12-20T02:00:39+00:00",
   "source": "espn",
   "count": 23,
   "game_date": "2026-12-19",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-20T00:00Z",
       "short_name": "NCSU VS MISS",
       "state": "in",
-      "status": "10:03 - 2nd",
+      "status": "4:27 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "10:03",
+      "clock": "4:27",
       "venue": "Mississippi Coliseum",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "145",
         "abbr": "MISS",
         "name": "Ole Miss Rebels",
-        "score": 64,
+        "score": 73,
         "winner": null,
         "record": "10-1",
         "home_record": "6-0",
@@ -35,7 +35,7 @@
           },
           "rebounds": {
             "player": "Corey Stephenson",
-            "value": "4"
+            "value": "6"
           },
           "assists": {
             "player": "Adam Clark",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Corey Stephenson",
-            "value": "15 PTS"
+            "value": "15 PTS, 6 REB"
           }
         },
         "conf_id": "23",
@@ -56,7 +56,7 @@
         "team_id": "152",
         "abbr": "NCSU",
         "name": "NC State Wolfpack",
-        "score": 47,
+        "score": 60,
         "winner": null,
         "record": "9-3",
         "home_record": "7-1",
@@ -64,19 +64,19 @@
         "leaders": {
           "points": {
             "player": "Ven-Allen Lubin",
-            "value": "14"
+            "value": "16"
           },
           "rebounds": {
             "player": "Ven-Allen Lubin",
             "value": "4"
           },
           "assists": {
-            "player": "Ven-Allen Lubin",
-            "value": "3"
+            "player": "Preston Edmead",
+            "value": "5"
           },
           "rating": {
             "player": "Ven-Allen Lubin",
-            "value": "14 PTS"
+            "value": "16 PTS"
           }
         },
         "conf_id": "2",
@@ -93,11 +93,11 @@
       "game_id": "401921761",
       "start_utc": "2026-12-20T00:00Z",
       "short_name": "SHSU @ UTAH",
-      "state": "in",
-      "status": "2:55 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "2:55",
+      "clock": "0:00",
       "venue": "Jon M. Huntsman Center",
       "neutral_site": false,
       "broadcasts": [
@@ -107,10 +107,10 @@
         "team_id": "254",
         "abbr": "UTAH",
         "name": "Utah Utes",
-        "score": 66,
-        "winner": null,
-        "record": "6-5",
-        "home_record": "6-3",
+        "score": 68,
+        "winner": false,
+        "record": "6-6",
+        "home_record": "6-4",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -140,15 +140,15 @@
         "team_id": "2534",
         "abbr": "SHSU",
         "name": "Sam Houston Bearkats",
-        "score": 69,
-        "winner": null,
-        "record": "6-6",
+        "score": 79,
+        "winner": true,
+        "record": "7-6",
         "home_record": "3-0",
-        "away_record": "2-6",
+        "away_record": "3-6",
         "leaders": {
           "points": {
-            "player": "Aidan McDowell",
-            "value": "17"
+            "player": "Jacobe Coleman",
+            "value": "23"
           },
           "rebounds": {
             "player": "Enel St. Bernard",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Jacobe Coleman",
-            "value": "15 PTS, 3 STL"
+            "value": "23 PTS, 3 STL"
           }
         },
         "conf_id": "11",
@@ -1758,10 +1758,10 @@
         "nick": "Tigers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "CIN -7.5",
         "spread": -7.5,
-        "over_under": 140.5
+        "over_under": 139.5
       },
       "date": "2026-12-19",
       "p4": true
@@ -1839,7 +1839,7 @@
         "nick": "Cougars"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BYU -6.5",
         "spread": 6.5,
         "over_under": 157.5
@@ -1920,10 +1920,10 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BAY -7.5",
         "spread": 7.5,
-        "over_under": 148.5
+        "over_under": 149.5
       },
       "date": "2026-12-19",
       "p4": true
