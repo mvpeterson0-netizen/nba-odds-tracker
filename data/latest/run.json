@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T22:00:40+00:00",
+  "finished_at": "2026-12-20T22:15:35+00:00",
   "game_date": "2026-12-20",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -30,26 +30,11 @@
       "ODDS_API_KEY_2": 0,
       "ODDS_API_KEY_20K": 7429
     },
-    "pulled": [
-      {
-        "matchup": "Utah Jazz @ Cleveland Cavaliers",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 170,
-        "markets": 4
-      },
-      {
-        "matchup": "Sacramento Kings @ Miami Heat",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 164,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 2,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
   }
