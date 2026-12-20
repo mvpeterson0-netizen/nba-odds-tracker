@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T00:45:37+00:00",
+  "finished_at": "2026-12-20T01:00:36+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,14 +28,25 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7535
+      "ODDS_API_KEY_20K": 7531
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Los Angeles Lakers @ Denver Nuggets",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 172,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
-    "links_backfill": [],
+    "due": 1,
+    "pregame_pulled": true,
+    "links_backfill": [
+      "Houston Rockets @ Toronto Raptors: 0 links",
+      "Phoenix Suns @ Memphis Grizzlies: 0 links"
+    ],
     "status": "ok"
   }
 }
