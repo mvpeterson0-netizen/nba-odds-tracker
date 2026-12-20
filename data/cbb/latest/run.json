@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T23:15:45+00:00",
+  "finished_at": "2026-12-20T23:30:37+00:00",
   "game_date": "2026-12-20",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 2,
-    "player_rows": 62,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 2,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 2,
+    "new_games": 0,
     "unparsed": [],
-    "queued": 2,
+    "queued": 0,
     "errors": []
   },
   "torvik": {
@@ -42,27 +42,30 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7419
+      "ODDS_API_KEY_20K": 7417
     },
     "pulled": [],
     "errors": [],
-    "events": 51,
-    "p4_events": 18,
+    "events": 57,
+    "p4_events": 19,
     "unmatched": [
       "Appalachian St Mountaineers @ Grambling St Tigers"
     ],
     "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-20",
     "unmatched": []
   }
