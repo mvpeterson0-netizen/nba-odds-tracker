@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T18:45:37+00:00",
+  "fetched_at": "2026-12-20T18:55:48+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-20T18:00Z",
       "short_name": "HOU VS FSU",
       "state": "in",
-      "status": "3:58 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "3:58",
+      "clock": "0:00",
       "venue": "VyStar Veterans Memorial Arena",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "52",
         "abbr": "FSU",
         "name": "Florida State Seminoles",
-        "score": 29,
+        "score": 35,
         "winner": null,
         "record": "9-3",
         "home_record": "7-1",
@@ -31,11 +31,11 @@
         "leaders": {
           "points": {
             "player": "Kam Taylor",
-            "value": "10"
+            "value": "12"
           },
           "rebounds": {
             "player": "Anthony Robinson II",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
             "player": "Anthony Robinson II",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Kam Taylor",
-            "value": "10 PTS"
+            "value": "12 PTS"
           }
         },
         "conf_id": "2",
@@ -56,7 +56,7 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 44,
+        "score": 48,
         "winner": null,
         "record": "11-1",
         "home_record": "6-0",
@@ -93,11 +93,11 @@
       "game_id": "401912237",
       "start_utc": "2026-12-20T17:00Z",
       "short_name": "ARMY @ RUTG",
-      "state": "in",
-      "status": "3:44 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:44",
+      "clock": "0:00",
       "venue": "Jersey Mike’s Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -107,10 +107,10 @@
         "team_id": "164",
         "abbr": "RUTG",
         "name": "Rutgers Scarlet Knights",
-        "score": 75,
-        "winner": null,
-        "record": "7-4",
-        "home_record": "6-1",
+        "score": 85,
+        "winner": true,
+        "record": "8-4",
+        "home_record": "7-1",
         "away_record": "0-1",
         "leaders": {
           "points": {
@@ -140,11 +140,11 @@
         "team_id": "349",
         "abbr": "ARMY",
         "name": "Army Black Knights",
-        "score": 46,
-        "winner": null,
-        "record": "6-7",
+        "score": 54,
+        "winner": false,
+        "record": "6-8",
         "home_record": "4-2",
-        "away_record": "2-4",
+        "away_record": "2-5",
         "leaders": {
           "points": {
             "player": "Kevin McCarthy",
@@ -177,11 +177,11 @@
       "game_id": "401909560",
       "start_utc": "2026-12-20T17:00Z",
       "short_name": "NHVN @ BC",
-      "state": "in",
-      "status": "4:19 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "4:19",
+      "clock": "0:00",
       "venue": "Conte Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -191,10 +191,10 @@
         "team_id": "103",
         "abbr": "BC",
         "name": "Boston College Eagles",
-        "score": 78,
-        "winner": null,
-        "record": "9-3",
-        "home_record": "6-1",
+        "score": 82,
+        "winner": true,
+        "record": "10-3",
+        "home_record": "7-1",
         "away_record": "1-1",
         "leaders": {
           "points": {
@@ -224,19 +224,19 @@
         "team_id": "2441",
         "abbr": "NHVN",
         "name": "New Haven Chargers",
-        "score": 40,
-        "winner": null,
-        "record": "6-7",
+        "score": 46,
+        "winner": false,
+        "record": "6-8",
         "home_record": "5-2",
-        "away_record": "0-5",
+        "away_record": "0-6",
         "leaders": {
           "points": {
             "player": "Kheni Briggs",
-            "value": "14"
+            "value": "16"
           },
           "rebounds": {
-            "player": "Tristan Burth",
-            "value": "3"
+            "player": "Teshaun Steele",
+            "value": "4"
           },
           "assists": {
             "player": "Kheni Briggs",
@@ -244,7 +244,7 @@
           },
           "rating": {
             "player": "Kheni Briggs",
-            "value": "14 PTS"
+            "value": "16 PTS"
           }
         },
         "conf_id": "19",
@@ -262,10 +262,10 @@
       "start_utc": "2026-12-20T18:00Z",
       "short_name": "NU VS OKST",
       "state": "in",
-      "status": "4:00 - 1st",
+      "status": "1:56 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "4:00",
+      "clock": "1:56",
       "venue": "BOK Center",
       "neutral_site": true,
       "broadcasts": [
@@ -275,7 +275,7 @@
         "team_id": "197",
         "abbr": "OKST",
         "name": "Oklahoma State Cowboys",
-        "score": 23,
+        "score": 30,
         "winner": null,
         "record": "9-3",
         "home_record": "8-0",
@@ -283,11 +283,11 @@
         "leaders": {
           "points": {
             "player": "Kashie Natt",
-            "value": "5"
+            "value": "9"
           },
           "rebounds": {
             "player": "Anthony Felesi",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Kashie Natt",
@@ -295,7 +295,7 @@
           },
           "rating": {
             "player": "Kashie Natt",
-            "value": "5 PTS"
+            "value": "9 PTS"
           }
         },
         "conf_id": "8",
@@ -308,7 +308,7 @@
         "team_id": "77",
         "abbr": "NU",
         "name": "Northwestern Wildcats",
-        "score": 32,
+        "score": 36,
         "winner": null,
         "record": "6-6",
         "home_record": "5-3",
@@ -323,8 +323,8 @@
             "value": "4"
           },
           "assists": {
-            "player": "Jayden Hodge",
-            "value": "2"
+            "player": "Okku Federiko",
+            "value": "3"
           },
           "rating": {
             "player": "LA Pratt",
@@ -414,7 +414,7 @@
         "nick": "Braves"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MINN -36.5",
         "spread": -36.5,
         "over_under": 149.5
@@ -495,7 +495,7 @@
         "nick": "Runnin' Bulldogs"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UGA -29.5",
         "spread": -29.5,
         "over_under": 151.5
@@ -576,7 +576,7 @@
         "nick": "Huskies"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CONN -3.5",
         "spread": 3.5,
         "over_under": 142.5
@@ -657,7 +657,7 @@
         "nick": "Jaguars"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CAL -23.5",
         "spread": -23.5,
         "over_under": 155.5
@@ -738,7 +738,7 @@
         "nick": "Knights"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "NEB -33.5",
         "spread": -33.5,
         "over_under": 148.5
@@ -819,7 +819,7 @@
         "nick": "Red Foxes"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "TENN -28.5",
         "spread": -28.5,
         "over_under": 131.5
@@ -900,7 +900,7 @@
         "nick": "Vikings"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ORE -13.5",
         "spread": -13.5,
         "over_under": 155.5
@@ -981,7 +981,7 @@
         "nick": "Toreros"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ASU -13.5",
         "spread": -13.5,
         "over_under": 140.5
@@ -1062,7 +1062,7 @@
         "nick": "Fighting Illini"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ILL -19.5",
         "spread": 19.5,
         "over_under": 170.5
