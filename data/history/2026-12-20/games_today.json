@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T20:00:50+00:00",
+  "fetched_at": "2026-12-20T20:15:26+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -8,11 +8,11 @@
       "game_id": "401910149",
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "WSH @ BKN",
-      "state": "pre",
-      "status": "12/20 - 3:00 PM EST",
+      "state": "in",
+      "status": "8:44 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "8:44",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -24,27 +24,27 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "9-18",
         "home_record": "2-10",
         "away_record": "7-8",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Julius Randle",
-            "value": "22.9"
+            "value": "6"
           },
-          "reboundsPerGame": {
+          "rebounds": {
+            "player": "Julius Randle",
+            "value": "2"
+          },
+          "assists": {
             "player": "Day'Ron Sharpe",
-            "value": "8.1"
-          },
-          "assistsPerGame": {
-            "player": "Julius Randle",
-            "value": "4.3"
+            "value": "1"
           },
           "rating": {
             "player": "Julius Randle",
-            "value": "22.9 PPG, 6.3 RPG, 4.3 APG, 1.0 SPG, 0.1 BPG"
+            "value": "6 PTS"
           }
         }
       },
@@ -52,36 +52,27 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 0,
+        "score": 9,
         "winner": null,
         "record": "10-18",
         "home_record": "5-8",
         "away_record": "5-10",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Anthony Davis",
-            "value": "24.8"
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Anthony Davis",
-            "value": "11.2"
-          },
-          "assistsPerGame": {
+          "assists": {
             "player": "Trae Young",
-            "value": "8.9"
+            "value": "3"
           },
           "rating": {
             "player": "Anthony Davis",
-            "value": "24.8 PPG, 11.2 RPG, 2.5 APG, 1.2 SPG, 1.5 BPG"
+            "value": "4 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "BKN -1.5",
-        "spread": -1.5,
-        "over_under": 223.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910150",
@@ -154,10 +145,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "HOU -8.5",
         "spread": 8.5,
-        "over_under": 222.5
+        "over_under": 223.5
       }
     },
     {
@@ -234,7 +225,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MEM -5.5",
         "spread": -5.5,
         "over_under": 220.5
@@ -314,7 +305,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CLE -7.5",
         "spread": -7.5,
         "over_under": 237.5
@@ -391,7 +382,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIA -13.5",
         "spread": -13.5,
         "over_under": 232.5
@@ -470,7 +461,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OKC -1.5",
         "spread": 1.5,
         "over_under": 229.5
@@ -550,7 +541,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "SA -10.5",
         "spread": 10.5,
         "over_under": 224.5
@@ -627,7 +618,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BOS -9.5",
         "spread": -9.5,
         "over_under": 214.5
@@ -706,7 +697,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "GS -3.5",
         "spread": 3.5,
         "over_under": 232.5
@@ -785,7 +776,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "IND -5.5",
         "spread": 5.5,
         "over_under": 224.5
