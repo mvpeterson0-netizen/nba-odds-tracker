@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T13:00:41+00:00",
+  "finished_at": "2026-12-20T13:15:34+00:00",
   "game_date": "2026-12-20",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -12,7 +12,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -28,83 +28,12 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7469
+      "ODDS_API_KEY_20K": 7466
     },
-    "pulled": [
-      {
-        "matchup": "Washington Wizards @ Brooklyn Nets",
-        "type": "morning",
-        "status": "ok",
-        "rows": 172,
-        "markets": 4
-      },
-      {
-        "matchup": "Houston Rockets @ Toronto Raptors",
-        "type": "morning",
-        "status": "ok",
-        "rows": 170,
-        "markets": 4
-      },
-      {
-        "matchup": "Phoenix Suns @ Memphis Grizzlies",
-        "type": "morning",
-        "status": "ok",
-        "rows": 174,
-        "markets": 4
-      },
-      {
-        "matchup": "Utah Jazz @ Cleveland Cavaliers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 172,
-        "markets": 4
-      },
-      {
-        "matchup": "Sacramento Kings @ Miami Heat",
-        "type": "morning",
-        "status": "ok",
-        "rows": 162,
-        "markets": 4
-      },
-      {
-        "matchup": "Oklahoma City Thunder @ Atlanta Hawks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 168,
-        "markets": 4
-      },
-      {
-        "matchup": "San Antonio Spurs @ New Orleans Pelicans",
-        "type": "morning",
-        "status": "ok",
-        "rows": 178,
-        "markets": 4
-      },
-      {
-        "matchup": "Detroit Pistons @ Boston Celtics",
-        "type": "morning",
-        "status": "ok",
-        "rows": 152,
-        "markets": 4
-      },
-      {
-        "matchup": "Golden State Warriors @ Milwaukee Bucks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 116,
-        "markets": 4
-      },
-      {
-        "matchup": "Indiana Pacers @ Los Angeles Clippers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 170,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 10,
+    "due": 0,
     "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
