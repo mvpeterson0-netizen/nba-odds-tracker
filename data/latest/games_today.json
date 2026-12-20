@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:00:26+00:00",
+  "fetched_at": "2026-12-20T23:15:28+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -82,11 +82,11 @@
       "game_id": "401910150",
       "start_utc": "2026-12-20T20:30Z",
       "short_name": "HOU @ TOR",
-      "state": "in",
-      "status": "3.8 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "3.8",
+      "clock": "0.0",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -96,15 +96,15 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 106,
-        "winner": null,
-        "record": "11-16",
-        "home_record": "6-8",
+        "score": 108,
+        "winner": true,
+        "record": "12-16",
+        "home_record": "7-8",
         "away_record": "5-8",
         "leaders": {
           "points": {
             "player": "Collin Murray-Boyles",
-            "value": "18"
+            "value": "20"
           },
           "rebounds": {
             "player": "RJ Barrett",
@@ -116,7 +116,7 @@
           },
           "rating": {
             "player": "Collin Murray-Boyles",
-            "value": "18 PTS, 8 REB, 6 AST, 3 STL, 5 BLK"
+            "value": "20 PTS, 8 REB, 6 AST, 3 STL, 5 BLK"
           }
         }
       },
@@ -124,15 +124,15 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 103,
-        "winner": null,
-        "record": "21-7",
+        "score": 106,
+        "winner": false,
+        "record": "21-8",
         "home_record": "14-2",
-        "away_record": "7-5",
+        "away_record": "7-6",
         "leaders": {
           "points": {
             "player": "Alperen Sengun",
-            "value": "23"
+            "value": "26"
           },
           "rebounds": {
             "player": "Alperen Sengun",
@@ -144,7 +144,7 @@
           },
           "rating": {
             "player": "Alperen Sengun",
-            "value": "23 PTS, 10 REB, 7 AST"
+            "value": "26 PTS, 10 REB, 7 AST"
           }
         }
       },
@@ -155,10 +155,10 @@
       "start_utc": "2026-12-20T21:00Z",
       "short_name": "PHX @ MEM",
       "state": "in",
-      "status": "7:32 - 4th",
+      "status": "42.5 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "7:32",
+      "clock": "42.5",
       "venue": "FedExForum",
       "neutral_site": false,
       "broadcasts": [
@@ -171,7 +171,7 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 84,
+        "score": 91,
         "winner": null,
         "record": "19-10",
         "home_record": "8-7",
@@ -183,15 +183,15 @@
           },
           "rebounds": {
             "player": "Cedric Coward",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Cam Spencer",
-            "value": "5"
+            "value": "7"
           },
           "rating": {
             "player": "Cedric Coward",
-            "value": "31 PTS, 6 REB"
+            "value": "31 PTS, 7 REB"
           }
         }
       },
@@ -199,7 +199,7 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 91,
+        "score": 103,
         "winner": null,
         "record": "13-14",
         "home_record": "7-8",
@@ -207,11 +207,11 @@
         "leaders": {
           "points": {
             "player": "Devin Booker",
-            "value": "29"
+            "value": "33"
           },
           "rebounds": {
             "player": "Devin Booker",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
             "player": "Devin Booker",
@@ -219,7 +219,7 @@
           },
           "rating": {
             "player": "Devin Booker",
-            "value": "29 PTS, 8 REB"
+            "value": "33 PTS, 9 REB, 3 STL"
           }
         }
       },
@@ -229,11 +229,11 @@
       "game_id": "401910152",
       "start_utc": "2026-12-20T23:00Z",
       "short_name": "UTAH @ CLE",
-      "state": "pre",
-      "status": "12/20 - 6:00 PM EST",
+      "state": "in",
+      "status": "10:05 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "10:05",
       "venue": "Rocket Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -246,27 +246,19 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 2,
         "winner": null,
         "record": "11-17",
         "home_record": "7-8",
         "away_record": "4-9",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Donovan Mitchell",
-            "value": "25.3"
-          },
-          "reboundsPerGame": {
-            "player": "Jarrett Allen",
-            "value": "8.3"
-          },
-          "assistsPerGame": {
-            "player": "James Harden",
-            "value": "6.5"
+            "value": "2"
           },
           "rating": {
             "player": "Donovan Mitchell",
-            "value": "25.3 PPG, 4.4 RPG, 5.2 APG, 1.6 SPG, 0.4 BPG"
+            "value": "2 PTS"
           }
         }
       },
@@ -274,46 +266,41 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 0,
+        "score": 8,
         "winner": null,
         "record": "7-22",
         "home_record": "3-12",
         "away_record": "4-10",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Keyonte George",
-            "value": "20.4"
+          "points": {
+            "player": "Lauri Markkanen",
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Jaxson Hayes",
-            "value": "6.3"
-          },
-          "assistsPerGame": {
+          "rebounds": {
             "player": "Keyonte George",
-            "value": "6.5"
+            "value": "1"
+          },
+          "assists": {
+            "player": "Jusuf Nurkic",
+            "value": "3"
           },
           "rating": {
-            "player": "Keyonte George",
-            "value": "20.4 PPG, 3.6 RPG, 6.5 APG, 0.9 SPG, 0.2 BPG"
+            "player": "Lauri Markkanen",
+            "value": "4 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "CLE -8.5",
-        "spread": -8.5,
-        "over_under": 237.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910153",
       "start_utc": "2026-12-20T23:00Z",
       "short_name": "SAC @ MIA",
-      "state": "pre",
-      "status": "12/20 - 6:00 PM EST",
+      "state": "in",
+      "status": "9:08 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "9:08",
       "venue": "Kaseya Center",
       "neutral_site": false,
       "broadcasts": [
@@ -323,27 +310,27 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "18-9",
         "home_record": "11-3",
         "away_record": "7-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Giannis Antetokounmpo",
-            "value": "27.3"
+          "points": {
+            "player": "Klay Thompson",
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Giannis Antetokounmpo",
-            "value": "13.0"
+          "rebounds": {
+            "player": "Pelle Larsson",
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Davion Mitchell",
-            "value": "8.9"
+          "assists": {
+            "player": "Giannis Antetokounmpo",
+            "value": "1"
           },
           "rating": {
             "player": "Giannis Antetokounmpo",
-            "value": "27.3 PPG, 13.0 RPG, 5.4 APG, 1.0 SPG, 1.2 BPG"
+            "value": "2 PTS"
           }
         }
       },
@@ -351,36 +338,31 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 0,
+        "score": 6,
         "winner": null,
         "record": "4-22",
         "home_record": "2-13",
         "away_record": "2-9",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Darius Acuff Jr.",
-            "value": "24.7"
+            "value": "2"
           },
-          "reboundsPerGame": {
-            "player": "Domantas Sabonis",
-            "value": "13.0"
-          },
-          "assistsPerGame": {
+          "rebounds": {
             "player": "Darius Acuff Jr.",
-            "value": "7.0"
+            "value": "1"
+          },
+          "assists": {
+            "player": "Darius Acuff Jr.",
+            "value": "1"
           },
           "rating": {
             "player": "Darius Acuff Jr.",
-            "value": "24.7 PPG, 3.7 RPG, 7.0 APG, 0.8 SPG, 0.3 BPG"
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "MIA -14.5",
-        "spread": -14.5,
-        "over_under": 233.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910154",
@@ -773,7 +755,7 @@
         "provider": "DraftKings",
         "details": "IND -4.5",
         "spread": 4.5,
-        "over_under": 225.5
+        "over_under": 224.5
       }
     }
   ]
