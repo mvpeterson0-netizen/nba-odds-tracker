@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T21:15:28+00:00",
+  "fetched_at": "2026-12-20T21:30:29+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-20T20:00Z",
       "short_name": "WSH @ BKN",
       "state": "in",
-      "status": "Halftime",
+      "status": "9:09 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "9:09",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -24,7 +24,7 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 51,
+        "score": 61,
         "winner": null,
         "record": "9-18",
         "home_record": "2-10",
@@ -52,7 +52,7 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 49,
+        "score": 52,
         "winner": null,
         "record": "10-18",
         "home_record": "5-8",
@@ -63,7 +63,7 @@
             "value": "21"
           },
           "rebounds": {
-            "player": "Alex Sarr",
+            "player": "Anthony Davis",
             "value": "5"
           },
           "assists": {
@@ -72,7 +72,7 @@
           },
           "rating": {
             "player": "Anthony Davis",
-            "value": "21 PTS, 3 STL"
+            "value": "21 PTS, 3 STL, 3 BLK"
           }
         }
       },
@@ -83,10 +83,10 @@
       "start_utc": "2026-12-20T20:30Z",
       "short_name": "HOU @ TOR",
       "state": "in",
-      "status": "10:16 - 2nd",
+      "status": "3:10 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "10:16",
+      "clock": "3:10",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -96,7 +96,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 30,
+        "score": 42,
         "winner": null,
         "record": "11-16",
         "home_record": "6-8",
@@ -104,19 +104,19 @@
         "leaders": {
           "points": {
             "player": "Immanuel Quickley",
-            "value": "8"
+            "value": "11"
           },
           "rebounds": {
             "player": "Collin Murray-Boyles",
-            "value": "3"
+            "value": "5"
           },
           "assists": {
-            "player": "Immanuel Quickley",
-            "value": "2"
+            "player": "RJ Barrett",
+            "value": "3"
           },
           "rating": {
             "player": "Immanuel Quickley",
-            "value": "8 PTS"
+            "value": "11 PTS"
           }
         }
       },
@@ -124,27 +124,27 @@
         "team_id": "10",
         "abbr": "HOU",
         "name": "Houston Rockets",
-        "score": 36,
+        "score": 49,
         "winner": null,
         "record": "21-7",
         "home_record": "14-2",
         "away_record": "7-5",
         "leaders": {
           "points": {
-            "player": "Kevin Durant",
+            "player": "Tari Eason",
             "value": "8"
           },
           "rebounds": {
-            "player": "Jabari Smith Jr.",
-            "value": "4"
+            "player": "Amen Thompson",
+            "value": "5"
           },
           "assists": {
-            "player": "Kevin Durant",
-            "value": "2"
+            "player": "Alperen Sengun",
+            "value": "4"
           },
           "rating": {
-            "player": "Kevin Durant",
-            "value": "8 PTS"
+            "player": "Alperen Sengun",
+            "value": "4 PTS"
           }
         }
       },
@@ -155,10 +155,10 @@
       "start_utc": "2026-12-20T21:00Z",
       "short_name": "PHX @ MEM",
       "state": "in",
-      "status": "8:42 - 1st",
+      "status": "2:58 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "8:42",
+      "clock": "2:58",
       "venue": "FedExForum",
       "neutral_site": false,
       "broadcasts": [
@@ -171,15 +171,15 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 7,
+        "score": 17,
         "winner": null,
         "record": "19-10",
         "home_record": "8-7",
         "away_record": "11-3",
         "leaders": {
           "points": {
-            "player": "Cedric Coward",
-            "value": "3"
+            "player": "Isaiah Stewart",
+            "value": "6"
           },
           "rebounds": {
             "player": "Cedric Coward",
@@ -190,8 +190,8 @@
             "value": "1"
           },
           "rating": {
-            "player": "Cedric Coward",
-            "value": "3 PTS"
+            "player": "Isaiah Stewart",
+            "value": "6 PTS"
           }
         }
       },
@@ -199,7 +199,7 @@
         "team_id": "21",
         "abbr": "PHX",
         "name": "Phoenix Suns",
-        "score": 2,
+        "score": 15,
         "winner": null,
         "record": "13-14",
         "home_record": "7-8",
@@ -207,15 +207,19 @@
         "leaders": {
           "points": {
             "player": "Devin Booker",
-            "value": "2"
+            "value": "6"
           },
           "rebounds": {
-            "player": "Miles Bridges",
+            "player": "Oso Ighodaro",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Dejounte Murray",
             "value": "1"
           },
           "rating": {
             "player": "Miles Bridges",
-            "value": "1 REB"
+            "value": "5 PTS"
           }
         }
       },
@@ -375,7 +379,7 @@
         "provider": "Draft Kings",
         "details": "MIA -13.5",
         "spread": -13.5,
-        "over_under": 232.5
+        "over_under": 233.5
       }
     },
     {
