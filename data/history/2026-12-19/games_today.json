@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T02:30:37+00:00",
+  "fetched_at": "2026-12-20T02:45:32+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-19",
@@ -82,11 +82,11 @@
       "game_id": "401910146",
       "start_utc": "2026-12-20T00:00Z",
       "short_name": "ORL @ ATL",
-      "state": "in",
-      "status": "22.2 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "22.2",
+      "clock": "0.0",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -97,9 +97,9 @@
         "abbr": "ATL",
         "name": "Atlanta Hawks",
         "score": 99,
-        "winner": null,
-        "record": "16-10",
-        "home_record": "6-5",
+        "winner": true,
+        "record": "17-10",
+        "home_record": "7-5",
         "away_record": "10-5",
         "leaders": {
           "points": {
@@ -107,8 +107,8 @@
             "value": "24"
           },
           "rebounds": {
-            "player": "Onyeka Okongwu",
-            "value": "8"
+            "player": "Dyson Daniels",
+            "value": "9"
           },
           "assists": {
             "player": "Dyson Daniels",
@@ -125,10 +125,10 @@
         "abbr": "ORL",
         "name": "Orlando Magic",
         "score": 91,
-        "winner": null,
-        "record": "14-12",
+        "winner": false,
+        "record": "14-13",
         "home_record": "2-8",
-        "away_record": "12-4",
+        "away_record": "12-5",
         "leaders": {
           "points": {
             "player": "Desmond Bane",
@@ -155,10 +155,10 @@
       "start_utc": "2026-12-20T01:00Z",
       "short_name": "CHI @ DAL",
       "state": "in",
-      "status": "8:04 - 3rd",
+      "status": "1:38 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "8:04",
+      "clock": "1:38",
       "venue": "American Airlines Center",
       "neutral_site": false,
       "broadcasts": [
@@ -170,7 +170,7 @@
         "team_id": "6",
         "abbr": "DAL",
         "name": "Dallas Mavericks",
-        "score": 68,
+        "score": 86,
         "winner": null,
         "record": "15-11",
         "home_record": "9-5",
@@ -178,19 +178,19 @@
         "leaders": {
           "points": {
             "player": "Cooper Flagg",
-            "value": "29"
+            "value": "34"
           },
           "rebounds": {
             "player": "Cooper Flagg",
             "value": "7"
           },
           "assists": {
-            "player": "Morez Johnson Jr.",
+            "player": "Cooper Flagg",
             "value": "5"
           },
           "rating": {
             "player": "Cooper Flagg",
-            "value": "29 PTS, 7 REB"
+            "value": "34 PTS, 7 REB"
           }
         }
       },
@@ -198,7 +198,7 @@
         "team_id": "4",
         "abbr": "CHI",
         "name": "Chicago Bulls",
-        "score": 55,
+        "score": 72,
         "winner": null,
         "record": "12-15",
         "home_record": "6-9",
@@ -206,7 +206,7 @@
         "leaders": {
           "points": {
             "player": "Tre Jones",
-            "value": "14"
+            "value": "18"
           },
           "rebounds": {
             "player": "Norman Powell",
@@ -217,8 +217,8 @@
             "value": "5"
           },
           "rating": {
-            "player": "Matas Buzelis",
-            "value": "13 PTS"
+            "player": "Tre Jones",
+            "value": "18 PTS"
           }
         }
       },
@@ -229,10 +229,10 @@
       "start_utc": "2026-12-20T02:00Z",
       "short_name": "LAL @ DEN",
       "state": "in",
-      "status": "2:52 - 1st",
+      "status": "8:58 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:52",
+      "period": 2,
+      "clock": "8:58",
       "venue": "Ball Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -244,7 +244,7 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 24,
+        "score": 38,
         "winner": null,
         "record": "14-11",
         "home_record": "5-5",
@@ -252,11 +252,11 @@
         "leaders": {
           "points": {
             "player": "Nikola Jokic",
-            "value": "6"
+            "value": "10"
           },
           "rebounds": {
-            "player": "Christian Braun",
-            "value": "2"
+            "player": "DeMar DeRozan",
+            "value": "3"
           },
           "assists": {
             "player": "Jamal Murray",
@@ -264,7 +264,7 @@
           },
           "rating": {
             "player": "Nikola Jokic",
-            "value": "6 PTS"
+            "value": "10 PTS"
           }
         }
       },
@@ -272,27 +272,27 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 17,
+        "score": 37,
         "winner": null,
         "record": "21-6",
         "home_record": "9-3",
         "away_record": "12-3",
         "leaders": {
           "points": {
-            "player": "Quentin Grimes",
-            "value": "7"
+            "player": "Austin Reaves",
+            "value": "9"
           },
           "rebounds": {
-            "player": "Walker Kessler",
-            "value": "2"
+            "player": "Sandro Mamukelashvili",
+            "value": "3"
           },
           "assists": {
-            "player": "Ziaire Williams",
+            "player": "Austin Reaves",
             "value": "2"
           },
           "rating": {
-            "player": "Quentin Grimes",
-            "value": "7 PTS"
+            "player": "Austin Reaves",
+            "value": "9 PTS"
           }
         }
       },
