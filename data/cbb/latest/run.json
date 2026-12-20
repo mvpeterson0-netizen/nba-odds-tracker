@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-19T23:45:56+00:00",
+  "finished_at": "2026-12-20T00:00:43+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 3,
-    "player_rows": 89,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 3,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 3,
+    "new_games": 0,
     "unparsed": [],
-    "queued": 3,
+    "queued": 0,
     "errors": []
   },
   "torvik": {
@@ -42,14 +42,21 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7546
+      "ODDS_API_KEY_20K": 7542
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Cincinnati Bearcats @ Clemson Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 62,
-    "p4_events": 18,
+    "events": 59,
+    "p4_events": 16,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
@@ -62,8 +69,6 @@
     "status": "ok",
     "logged": 0,
     "torvik_asof": "2026-12-19",
-    "unmatched": [
-      "Sam Houston Bearkats"
-    ]
+    "unmatched": []
   }
 }

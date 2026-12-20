@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-19T23:45:52+00:00",
+  "finished_at": "2026-12-20T00:00:40+00:00",
   "game_date": "2026-12-19",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,13 +28,21 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7546
+      "ODDS_API_KEY_20K": 7542
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Chicago Bulls @ Dallas Mavericks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 166,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
