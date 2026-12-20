@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T13:45:39+00:00",
+  "finished_at": "2026-12-20T14:00:51+00:00",
   "game_date": "2026-12-20",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "ok",
+    "torvik": "failed",
     "props": "ok",
     "projlog": "ok"
   },
@@ -34,32 +34,114 @@
     "errors": []
   },
   "torvik": {
-    "status": "not_due"
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
   },
   "props": {
     "keys": 3,
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7466
+      "ODDS_API_KEY_20K": 7463
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Army Knights @ Rutgers Scarlet Knights",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "New Haven Chargers @ Boston College Eagles",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Houston Cougars @ Florida St Seminoles",
+        "type": "morning",
+        "status": "ok",
+        "rows": 8
+      },
+      {
+        "matchup": "Northwestern Wildcats @ Oklahoma St Cowboys",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Alcorn St Braves @ Minnesota Golden Gophers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Gardner-Webb Bulldogs @ Georgia Bulldogs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Southern Jaguars @ California Golden Bears",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "UConn Huskies @ Virginia Cavaliers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Fairleigh Dickinson Knights @ Nebraska Cornhuskers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Marist Red Foxes @ Tennessee Volunteers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Portland St Vikings @ Oregon Ducks",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "San Diego Toreros @ Arizona St Sun Devils",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Illinois Fighting Illini @ Missouri Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 33,
     "p4_events": 13,
     "unmatched": [],
-    "due": 0,
+    "due": 13,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
-      "morning_due": false,
-      "pregame_due": 0
+      "status": "ok",
+      "morning_due": true,
+      "pregame_due": 0,
+      "pull_type": "morning",
+      "rows": 104,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 13,
     "torvik_asof": "2026-12-19",
     "unmatched": []
   }
