@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T02:15:37+00:00",
+  "fetched_at": "2026-12-21T02:30:40+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-21T00:30Z",
       "short_name": "ILL VS MIZ",
       "state": "in",
-      "status": "13:20 - 2nd",
+      "status": "9:26 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "13:20",
+      "clock": "9:26",
       "venue": "Enterprise Center",
       "neutral_site": true,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "142",
         "abbr": "MIZ",
         "name": "Missouri Tigers",
-        "score": 65,
+        "score": 72,
         "winner": null,
         "record": "7-5",
         "home_record": "6-1",
@@ -31,10 +31,10 @@
         "leaders": {
           "points": {
             "player": "Jason Crowe Jr.",
-            "value": "18"
+            "value": "21"
           },
           "rebounds": {
-            "player": "Jamier Jones",
+            "player": "Jason Crowe Jr.",
             "value": "5"
           },
           "assists": {
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Jason Crowe Jr.",
-            "value": "18 PTS"
+            "value": "21 PTS"
           }
         },
         "conf_id": "23",
@@ -56,7 +56,7 @@
         "team_id": "356",
         "abbr": "ILL",
         "name": "Illinois Fighting Illini",
-        "score": 70,
+        "score": 78,
         "winner": null,
         "record": "10-1",
         "home_record": "7-0",
@@ -67,7 +67,7 @@
             "value": "23"
           },
           "rebounds": {
-            "player": "Quentin Coleman",
+            "player": "Andrej Stojakovic",
             "value": "5"
           },
           "assists": {
@@ -84,90 +84,6 @@
         "rank": 1,
         "loc": "Illinois",
         "nick": "Fighting Illini"
-      },
-      "espn_line": null,
-      "date": "2026-12-20",
-      "p4": true
-    },
-    {
-      "game_id": "401917582",
-      "start_utc": "2026-12-21T00:00Z",
-      "short_name": "USD @ ASU",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "period": 2,
-      "clock": "0:00",
-      "venue": "Desert Financial Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "9",
-        "abbr": "ASU",
-        "name": "Arizona State Sun Devils",
-        "score": 78,
-        "winner": true,
-        "record": "9-3",
-        "home_record": "8-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Paulius Murauskas",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Paulius Murauskas",
-            "value": "13"
-          },
-          "assists": {
-            "player": "Joel Foxwell",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Paulius Murauskas",
-            "value": "20 PTS, 13 REB"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Arizona State",
-        "nick": "Sun Devils"
-      },
-      "away": {
-        "team_id": "301",
-        "abbr": "USD",
-        "name": "San Diego Toreros",
-        "score": 59,
-        "winner": false,
-        "record": "9-4",
-        "home_record": "7-1",
-        "away_record": "0-3",
-        "leaders": {
-          "points": {
-            "player": "Davion Hill",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Terry McMorris",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Davion Hill",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Davion Hill",
-            "value": "17 PTS"
-          }
-        },
-        "conf_id": "29",
-        "conf": null,
-        "rank": null,
-        "loc": "San Diego",
-        "nick": "Toreros"
       },
       "espn_line": null,
       "date": "2026-12-20",
@@ -1092,6 +1008,90 @@
         "rank": null,
         "loc": "Portland State",
         "nick": "Vikings"
+      },
+      "espn_line": null,
+      "date": "2026-12-20",
+      "p4": true
+    },
+    {
+      "game_id": "401917582",
+      "start_utc": "2026-12-21T00:00Z",
+      "short_name": "USD @ ASU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Desert Financial Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "9",
+        "abbr": "ASU",
+        "name": "Arizona State Sun Devils",
+        "score": 78,
+        "winner": true,
+        "record": "9-3",
+        "home_record": "8-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Paulius Murauskas",
+            "value": "20"
+          },
+          "rebounds": {
+            "player": "Paulius Murauskas",
+            "value": "13"
+          },
+          "assists": {
+            "player": "Joel Foxwell",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Paulius Murauskas",
+            "value": "20 PTS, 13 REB"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Arizona State",
+        "nick": "Sun Devils"
+      },
+      "away": {
+        "team_id": "301",
+        "abbr": "USD",
+        "name": "San Diego Toreros",
+        "score": 59,
+        "winner": false,
+        "record": "9-4",
+        "home_record": "7-1",
+        "away_record": "0-3",
+        "leaders": {
+          "points": {
+            "player": "Davion Hill",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Terry McMorris",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Davion Hill",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Davion Hill",
+            "value": "17 PTS"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "San Diego",
+        "nick": "Toreros"
       },
       "espn_line": null,
       "date": "2026-12-20",
