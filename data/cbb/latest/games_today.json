@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T02:00:39+00:00",
+  "fetched_at": "2026-12-21T02:15:37+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-21T00:30Z",
       "short_name": "ILL VS MIZ",
       "state": "in",
-      "status": "17:33 - 2nd",
+      "status": "13:20 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "17:33",
+      "clock": "13:20",
       "venue": "Enterprise Center",
       "neutral_site": true,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "142",
         "abbr": "MIZ",
         "name": "Missouri Tigers",
-        "score": 51,
+        "score": 65,
         "winner": null,
         "record": "7-5",
         "home_record": "6-1",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "Bryson Tiller",
-            "value": "9"
+            "player": "Jason Crowe Jr.",
+            "value": "18"
           },
           "rebounds": {
-            "player": "Bryson Tiller",
-            "value": "4"
+            "player": "Jamier Jones",
+            "value": "5"
           },
           "assists": {
-            "player": "Aaron Rowe",
+            "player": "Cord Stansberry",
             "value": "3"
           },
           "rating": {
-            "player": "Bryson Tiller",
-            "value": "9 PTS"
+            "player": "Jason Crowe Jr.",
+            "value": "18 PTS"
           }
         },
         "conf_id": "23",
@@ -56,7 +56,7 @@
         "team_id": "356",
         "abbr": "ILL",
         "name": "Illinois Fighting Illini",
-        "score": 59,
+        "score": 70,
         "winner": null,
         "record": "10-1",
         "home_record": "7-0",
@@ -64,19 +64,19 @@
         "leaders": {
           "points": {
             "player": "Andrej Stojakovic",
-            "value": "19"
+            "value": "23"
           },
           "rebounds": {
             "player": "Quentin Coleman",
             "value": "5"
           },
           "assists": {
-            "player": "Quentin Coleman",
-            "value": "2"
+            "player": "David Mirkovic",
+            "value": "3"
           },
           "rating": {
-            "player": "Quentin Coleman",
-            "value": "15 PTS"
+            "player": "Andrej Stojakovic",
+            "value": "23 PTS"
           }
         },
         "conf_id": "7",
@@ -93,11 +93,11 @@
       "game_id": "401917582",
       "start_utc": "2026-12-21T00:00Z",
       "short_name": "USD @ ASU",
-      "state": "in",
-      "status": "0:55 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:55",
+      "clock": "0:00",
       "venue": "Desert Financial Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -108,9 +108,9 @@
         "abbr": "ASU",
         "name": "Arizona State Sun Devils",
         "score": 78,
-        "winner": null,
-        "record": "8-3",
-        "home_record": "7-0",
+        "winner": true,
+        "record": "9-3",
+        "home_record": "8-0",
         "away_record": "0-1",
         "leaders": {
           "points": {
@@ -141,10 +141,10 @@
         "abbr": "USD",
         "name": "San Diego Toreros",
         "score": 59,
-        "winner": null,
-        "record": "9-3",
+        "winner": false,
+        "record": "9-4",
         "home_record": "7-1",
-        "away_record": "0-2",
+        "away_record": "0-3",
         "leaders": {
           "points": {
             "player": "Davion Hill",
@@ -152,7 +152,7 @@
           },
           "rebounds": {
             "player": "Terry McMorris",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "Davion Hill",
