@@ -1,10 +1,90 @@
 {
-  "fetched_at": "2026-12-21T00:00:54+00:00",
+  "fetched_at": "2026-12-21T00:15:55+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
   "division_i_games": 37,
   "rows": [
+    {
+      "game_id": "401917582",
+      "start_utc": "2026-12-21T00:00Z",
+      "short_name": "USD @ ASU",
+      "state": "in",
+      "status": "14:05 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "14:05",
+      "venue": "Desert Financial Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "9",
+        "abbr": "ASU",
+        "name": "Arizona State Sun Devils",
+        "score": 9,
+        "winner": null,
+        "record": "8-3",
+        "home_record": "7-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Joel Foxwell",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Ben Defty",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Ben Defty",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Ben Defty",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Arizona State",
+        "nick": "Sun Devils"
+      },
+      "away": {
+        "team_id": "301",
+        "abbr": "USD",
+        "name": "San Diego Toreros",
+        "score": 10,
+        "winner": null,
+        "record": "9-3",
+        "home_record": "7-1",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Davion Hill",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Dusty Stromer",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Terry McMorris",
+            "value": "2 PTS"
+          }
+        },
+        "conf_id": "29",
+        "conf": null,
+        "rank": null,
+        "loc": "San Diego",
+        "nick": "Toreros"
+      },
+      "espn_line": null,
+      "date": "2026-12-20",
+      "p4": true
+    },
     {
       "game_id": "401909703",
       "start_utc": "2026-12-20T18:00Z",
@@ -926,87 +1006,6 @@
         "nick": "Vikings"
       },
       "espn_line": null,
-      "date": "2026-12-20",
-      "p4": true
-    },
-    {
-      "game_id": "401917582",
-      "start_utc": "2026-12-21T00:00Z",
-      "short_name": "USD @ ASU",
-      "state": "pre",
-      "status": "12/20 - 7:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Desert Financial Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "9",
-        "abbr": "ASU",
-        "name": "Arizona State Sun Devils",
-        "score": 0,
-        "winner": null,
-        "record": "8-3",
-        "home_record": "7-0",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Paulius Murauskas",
-            "value": "26.3"
-          },
-          "reboundsPerGame": {
-            "player": "Dillan Shaw",
-            "value": "10.0"
-          },
-          "assistsPerGame": {
-            "player": "Joel Foxwell",
-            "value": "6.4"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Arizona State",
-        "nick": "Sun Devils"
-      },
-      "away": {
-        "team_id": "301",
-        "abbr": "USD",
-        "name": "San Diego Toreros",
-        "score": 0,
-        "winner": null,
-        "record": "9-3",
-        "home_record": "7-1",
-        "away_record": "0-2",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Dusty Stromer",
-            "value": "12.9"
-          },
-          "reboundsPerGame": {
-            "player": "Sekou Konneh",
-            "value": "5.4"
-          },
-          "assistsPerGame": {
-            "player": "Chace Holley",
-            "value": "3.3"
-          }
-        },
-        "conf_id": "29",
-        "conf": null,
-        "rank": null,
-        "loc": "San Diego",
-        "nick": "Toreros"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "ASU -13.5",
-        "spread": -13.5,
-        "over_under": 141.5
-      },
       "date": "2026-12-20",
       "p4": true
     },
