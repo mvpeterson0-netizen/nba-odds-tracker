@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T03:30:29+00:00",
+  "fetched_at": "2026-12-21T03:45:27+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -525,11 +525,11 @@
       "game_id": "401910156",
       "start_utc": "2026-12-21T01:00Z",
       "short_name": "DET @ BOS",
-      "state": "in",
-      "status": "4.4 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "4.4",
+      "clock": "0.0",
       "venue": "TD Garden",
       "neutral_site": false,
       "broadcasts": [
@@ -539,10 +539,10 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 116,
-        "winner": null,
-        "record": "20-8",
-        "home_record": "10-2",
+        "score": 118,
+        "winner": true,
+        "record": "21-8",
+        "home_record": "11-2",
         "away_record": "10-6",
         "leaders": {
           "points": {
@@ -551,7 +551,7 @@
           },
           "rebounds": {
             "player": "Mitchell Robinson",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
             "player": "Derrick White",
@@ -567,11 +567,11 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 114,
-        "winner": null,
-        "record": "16-11",
+        "score": 115,
+        "winner": false,
+        "record": "16-12",
         "home_record": "7-7",
-        "away_record": "9-4",
+        "away_record": "9-5",
         "leaders": {
           "points": {
             "player": "Daniss Jenkins",
@@ -582,8 +582,8 @@
             "value": "10"
           },
           "assists": {
-            "player": "Duncan Robinson",
-            "value": "6"
+            "player": "Ausar Thompson",
+            "value": "7"
           },
           "rating": {
             "player": "Daniss Jenkins",
@@ -672,10 +672,10 @@
       "start_utc": "2026-12-21T03:00Z",
       "short_name": "IND @ LAC",
       "state": "in",
-      "status": "2:57 - 1st",
+      "status": "9:13 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:57",
+      "period": 2,
+      "clock": "9:13",
       "venue": "Intuit Dome",
       "neutral_site": false,
       "broadcasts": [
@@ -687,7 +687,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 30,
+        "score": 40,
         "winner": null,
         "record": "5-21",
         "home_record": "4-7",
@@ -695,11 +695,11 @@
         "leaders": {
           "points": {
             "player": "Darius Garland",
-            "value": "11"
+            "value": "14"
           },
           "rebounds": {
-            "player": "Brook Lopez",
-            "value": "2"
+            "player": "Gradey Dick",
+            "value": "4"
           },
           "assists": {
             "player": "Darius Garland",
@@ -707,7 +707,7 @@
           },
           "rating": {
             "player": "Darius Garland",
-            "value": "11 PTS"
+            "value": "14 PTS"
           }
         }
       },
@@ -715,7 +715,7 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 30,
+        "score": 40,
         "winner": null,
         "record": "11-16",
         "home_record": "6-7",
@@ -726,12 +726,12 @@
             "value": "11"
           },
           "rebounds": {
-            "player": "Andrew Nembhard",
-            "value": "2"
+            "player": "Obi Toppin",
+            "value": "4"
           },
           "assists": {
             "player": "Andrew Nembhard",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
             "player": "Andrew Nembhard",
