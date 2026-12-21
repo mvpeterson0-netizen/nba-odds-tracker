@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T18:00:39+00:00",
+  "fetched_at": "2026-12-21T18:15:36+00:00",
   "source": "espn",
   "count": 18,
   "game_date": "2026-12-21",
@@ -9,11 +9,11 @@
       "game_id": "401921726",
       "start_utc": "2026-12-21T18:00Z",
       "short_name": "UPST @ MIA",
-      "state": "pre",
-      "status": "12/21 - 1:00 PM EST",
+      "state": "in",
+      "status": "15:17 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "15:17",
       "venue": "Watsco Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,23 +23,27 @@
         "team_id": "2390",
         "abbr": "MIA",
         "name": "Miami Hurricanes",
-        "score": 0,
+        "score": 17,
         "winner": null,
         "record": "10-3",
         "home_record": "8-0",
         "away_record": "0-0",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Shelton Henderson",
-            "value": "15.4"
+            "value": "9"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Shelton Henderson",
-            "value": "7.0"
+            "value": "1"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Acaden Lewis",
-            "value": "5.7"
+            "value": "2"
+          },
+          "rating": {
+            "player": "Shelton Henderson",
+            "value": "9 PTS"
           }
         },
         "conf_id": "2",
@@ -52,23 +56,27 @@
         "team_id": "2908",
         "abbr": "UPST",
         "name": "South Carolina Upstate Spartans",
-        "score": 0,
+        "score": 10,
         "winner": null,
         "record": "5-9",
         "home_record": "4-2",
         "away_record": "1-7",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Miles Webb",
-            "value": "13.8"
+          "points": {
+            "player": "David Tubek",
+            "value": "5"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Miles Webb",
-            "value": "6.7"
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Amont'e Allen-Johnson",
-            "value": "3.9"
+          "assists": {
+            "player": "Derek Edmond",
+            "value": "1"
+          },
+          "rating": {
+            "player": "David Tubek",
+            "value": "5 PTS"
           }
         },
         "conf_id": "6",
@@ -77,12 +85,7 @@
         "loc": "South Carolina Upstate",
         "nick": "Spartans"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "MIA -40.5",
-        "spread": -40.5,
-        "over_under": 151.5
-      },
+      "espn_line": null,
       "date": "2026-12-21",
       "p4": true
     },
@@ -159,7 +162,7 @@
         "nick": "Ospreys"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TA&M -31.5",
         "spread": -31.5,
         "over_under": 181.5
@@ -240,7 +243,7 @@
         "nick": "Dolphins"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ND -26.5",
         "spread": -26.5,
         "over_under": 148.5
@@ -384,7 +387,7 @@
         "nick": "Titans"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MICH -36.5",
         "spread": -36.5,
         "over_under": 162.5
@@ -465,10 +468,10 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VAN -31.5",
         "spread": -31.5,
-        "over_under": 154.5
+        "over_under": 153.5
       },
       "date": "2026-12-21",
       "p4": true
@@ -546,7 +549,7 @@
         "nick": "Keydets"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VT -27.5",
         "spread": -27.5,
         "over_under": 148.5
@@ -627,7 +630,7 @@
         "nick": "Lancers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PUR -22.5",
         "spread": -22.5,
         "over_under": 137.5
@@ -708,7 +711,7 @@
         "nick": "Lumberjacks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ISU -28.5",
         "spread": -28.5,
         "over_under": 137.5
@@ -789,7 +792,7 @@
         "nick": "Red Raiders"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "DUKE -3.5",
         "spread": -3.5,
         "over_under": 140.5
@@ -870,7 +873,7 @@
         "nick": "Rattlers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "FLA -46.5",
         "spread": -46.5,
         "over_under": 147.5
@@ -951,9 +954,9 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
-        "details": "WVU -36.5",
-        "spread": -36.5,
+        "provider": "Draft Kings",
+        "details": "WVU -35.5",
+        "spread": -35.5,
         "over_under": 137.5
       },
       "date": "2026-12-21",
@@ -1032,7 +1035,7 @@
         "nick": "Vikings"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PITT -25.5",
         "spread": -25.5,
         "over_under": 148.5
@@ -1113,7 +1116,7 @@
         "nick": "Crimson Tide"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ALA -1.5",
         "spread": 1.5,
         "over_under": 154.5
@@ -1194,7 +1197,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TEX -38.5",
         "spread": -38.5,
         "over_under": 149.5
@@ -1275,7 +1278,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UNC -26.5",
         "spread": -26.5,
         "over_under": 151.5
@@ -1356,7 +1359,7 @@
         "nick": "Lions"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "KSU -18.5",
         "spread": -18.5,
         "over_under": 152.5
@@ -1437,7 +1440,7 @@
         "nick": "Huskies"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ARIZ -25.5",
         "spread": -25.5,
         "over_under": 152.5
