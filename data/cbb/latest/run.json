@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:45:38+00:00",
+  "finished_at": "2026-12-21T23:00:45+00:00",
   "game_date": "2026-12-21",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,25 +42,71 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7336
+      "ODDS_API_KEY_20K": 7322
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Cleveland St Vikings @ Pittsburgh Panthers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Florida A&M Rattlers @ Florida Gators",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "South Carolina St Bulldogs @ West Virginia Mountaineers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Lindenwood Lions @ Kansas St Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "The Citadel Bulldogs @ North Carolina Tar Heels",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Prairie View Panthers @ Texas Longhorns",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Northern Illinois Huskies @ Arizona Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 87,
-    "p4_events": 31,
+    "p4_events": 28,
     "unmatched": [],
-    "due": 0,
+    "due": 7,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 5,
+      "pull_type": "pregame",
+      "rows": 40,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 5,
     "torvik_asof": "2026-12-21",
     "unmatched": []
   }
