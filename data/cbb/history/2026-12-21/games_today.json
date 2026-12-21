@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-21T21:00:36+00:00",
+  "fetched_at": "2026-12-21T21:15:56+00:00",
   "source": "espn",
   "count": 18,
   "game_date": "2026-12-21",
   "division_i_games": 65,
   "rows": [
     {
-      "game_id": "401920814",
-      "start_utc": "2026-12-21T19:00Z",
-      "short_name": "UNF @ TA&M",
-      "state": "in",
-      "status": "2:31 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "2:31",
-      "venue": "Reed Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home": {
-        "team_id": "245",
-        "abbr": "TA&M",
-        "name": "Texas A&M Aggies",
-        "score": 85,
-        "winner": null,
-        "record": "11-1",
-        "home_record": "8-0",
-        "away_record": "1-0",
-        "leaders": {
-          "points": {
-            "player": "Jordan Pope",
-            "value": "20"
-          },
-          "rebounds": {
-            "player": "Mackenzie Mgbako",
-            "value": "13"
-          },
-          "assists": {
-            "player": "Rylan Griffen",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Mackenzie Mgbako",
-            "value": "18 PTS, 13 REB"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 23,
-        "loc": "Texas A&M",
-        "nick": "Aggies"
-      },
-      "away": {
-        "team_id": "2454",
-        "abbr": "UNF",
-        "name": "North Florida Ospreys",
-        "score": 67,
-        "winner": null,
-        "record": "9-5",
-        "home_record": "5-3",
-        "away_record": "4-2",
-        "leaders": {
-          "points": {
-            "player": "Kent Jackson",
-            "value": "19"
-          },
-          "rebounds": {
-            "player": "Ayuba Bryant Jr.",
-            "value": "7"
-          },
-          "assists": {
-            "player": "Eddie Placer",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Kent Jackson",
-            "value": "19 PTS"
-          }
-        },
-        "conf_id": "46",
-        "conf": null,
-        "rank": null,
-        "loc": "North Florida",
-        "nick": "Ospreys"
-      },
-      "espn_line": null,
-      "date": "2026-12-21",
-      "p4": true
-    },
-    {
       "game_id": "401919791",
       "start_utc": "2026-12-21T19:00Z",
       "short_name": "LEM @ ND",
-      "state": "in",
-      "status": "3:53 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:53",
+      "clock": "0:00",
       "venue": "Purcell Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -107,10 +23,10 @@
         "team_id": "87",
         "abbr": "ND",
         "name": "Notre Dame Fighting Irish",
-        "score": 77,
-        "winner": null,
-        "record": "10-3",
-        "home_record": "7-2",
+        "score": 81,
+        "winner": true,
+        "record": "11-3",
+        "home_record": "8-2",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -140,11 +56,11 @@
         "team_id": "2330",
         "abbr": "LEM",
         "name": "Le Moyne Dolphins",
-        "score": 58,
-        "winner": null,
-        "record": "5-9",
+        "score": 66,
+        "winner": false,
+        "record": "5-10",
         "home_record": "3-1",
-        "away_record": "1-7",
+        "away_record": "1-8",
         "leaders": {
           "points": {
             "player": "Ty Francis",
@@ -152,15 +68,15 @@
           },
           "rebounds": {
             "player": "Trevor Roe",
-            "value": "10"
+            "value": "11"
           },
           "assists": {
-            "player": "Ty Francis",
-            "value": "3"
+            "player": "Kole Williams",
+            "value": "4"
           },
           "rating": {
             "player": "Trevor Roe",
-            "value": "13 PTS, 10 REB"
+            "value": "13 PTS, 11 REB"
           }
         },
         "conf_id": "19",
@@ -178,10 +94,10 @@
       "start_utc": "2026-12-21T20:00Z",
       "short_name": "COFO @ BAY",
       "state": "in",
-      "status": "Halftime",
+      "status": "15:42 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "15:42",
       "venue": "Foster Pavilion",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +107,7 @@
         "team_id": "239",
         "abbr": "BAY",
         "name": "Baylor Bears",
-        "score": 43,
+        "score": 57,
         "winner": null,
         "record": "8-3",
         "home_record": "6-0",
@@ -203,11 +119,11 @@
           },
           "rebounds": {
             "player": "Juslin Bodo Bodo",
-            "value": "3"
+            "value": "4"
           },
           "assists": {
             "player": "Dylan Mingo",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Isaac Williams IV",
@@ -224,7 +140,7 @@
         "team_id": "134253",
         "abbr": "COFO",
         "name": "Ozarks (MO) Bobcats",
-        "score": 22,
+        "score": 26,
         "winner": null,
         "record": null,
         "home_record": null,
@@ -232,7 +148,7 @@
         "leaders": {
           "points": {
             "player": "Brenley Hagewood",
-            "value": "9"
+            "value": "11"
           },
           "rebounds": {
             "player": "Garrett Snyder",
@@ -244,7 +160,7 @@
           },
           "rating": {
             "player": "Brenley Hagewood",
-            "value": "9 PTS"
+            "value": "11 PTS"
           }
         },
         "conf_id": null,
@@ -252,6 +168,90 @@
         "rank": null,
         "loc": "Ozarks (MO)",
         "nick": "Bobcats"
+      },
+      "espn_line": null,
+      "date": "2026-12-21",
+      "p4": true
+    },
+    {
+      "game_id": "401925735",
+      "start_utc": "2026-12-21T21:00Z",
+      "short_name": "DETM @ MICH",
+      "state": "in",
+      "status": "13:02 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "13:02",
+      "venue": "Crisler Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "130",
+        "abbr": "MICH",
+        "name": "Michigan Wolverines",
+        "score": 19,
+        "winner": null,
+        "record": "7-5",
+        "home_record": "5-0",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Elliot Cadeau",
+            "value": "10"
+          },
+          "rebounds": {
+            "player": "Elliot Cadeau",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Elliot Cadeau",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Elliot Cadeau",
+            "value": "10 PTS"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Michigan",
+        "nick": "Wolverines"
+      },
+      "away": {
+        "team_id": "2174",
+        "abbr": "DETM",
+        "name": "Detroit Mercy Titans",
+        "score": 13,
+        "winner": null,
+        "record": "2-8",
+        "home_record": "1-2",
+        "away_record": "1-4",
+        "leaders": {
+          "points": {
+            "player": "Tyler Spratt",
+            "value": "7"
+          },
+          "rebounds": {
+            "player": "London Maiden",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Tyler Spratt",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Tyler Spratt",
+            "value": "7 PTS"
+          }
+        },
+        "conf_id": "45",
+        "conf": null,
+        "rank": null,
+        "loc": "Detroit Mercy",
+        "nick": "Titans"
       },
       "espn_line": null,
       "date": "2026-12-21",
@@ -342,83 +342,86 @@
       "p4": true
     },
     {
-      "game_id": "401925735",
-      "start_utc": "2026-12-21T21:00Z",
-      "short_name": "DETM @ MICH",
-      "state": "pre",
-      "status": "12/21 - 4:00 PM EST",
-      "completed": false,
-      "period": 0,
+      "game_id": "401920814",
+      "start_utc": "2026-12-21T19:00Z",
+      "short_name": "UNF @ TA&M",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
       "clock": "0:00",
-      "venue": "Crisler Center",
+      "venue": "Reed Arena",
       "neutral_site": false,
       "broadcasts": [
-        "BTN"
+        "SECN+"
       ],
       "home": {
-        "team_id": "130",
-        "abbr": "MICH",
-        "name": "Michigan Wolverines",
-        "score": 0,
-        "winner": null,
-        "record": "7-5",
-        "home_record": "5-0",
-        "away_record": "0-2",
+        "team_id": "245",
+        "abbr": "TA&M",
+        "name": "Texas A&M Aggies",
+        "score": 95,
+        "winner": true,
+        "record": "12-1",
+        "home_record": "9-0",
+        "away_record": "1-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Trey McKenney",
-            "value": "17.4"
+          "points": {
+            "player": "Mackenzie Mgbako",
+            "value": "23"
           },
-          "reboundsPerGame": {
-            "player": "Moustapha Thiam",
-            "value": "8.6"
+          "rebounds": {
+            "player": "Mackenzie Mgbako",
+            "value": "14"
           },
-          "assistsPerGame": {
-            "player": "Elliot Cadeau",
-            "value": "6.8"
+          "assists": {
+            "player": "Rylan Griffen",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Mackenzie Mgbako",
+            "value": "23 PTS, 14 REB"
           }
         },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Michigan",
-        "nick": "Wolverines"
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 23,
+        "loc": "Texas A&M",
+        "nick": "Aggies"
       },
       "away": {
-        "team_id": "2174",
-        "abbr": "DETM",
-        "name": "Detroit Mercy Titans",
-        "score": 0,
-        "winner": null,
-        "record": "2-8",
-        "home_record": "1-2",
-        "away_record": "1-4",
+        "team_id": "2454",
+        "abbr": "UNF",
+        "name": "North Florida Ospreys",
+        "score": 73,
+        "winner": false,
+        "record": "9-6",
+        "home_record": "5-3",
+        "away_record": "4-3",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Tyler Spratt",
-            "value": "12.0"
+          "points": {
+            "player": "Kent Jackson",
+            "value": "19"
           },
-          "reboundsPerGame": {
-            "player": "Ayden Carter",
-            "value": "5.1"
+          "rebounds": {
+            "player": "Ayuba Bryant Jr.",
+            "value": "8"
           },
-          "assistsPerGame": {
-            "player": "Lance Stone",
-            "value": "3.2"
+          "assists": {
+            "player": "Eddie Placer",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Kent Jackson",
+            "value": "19 PTS"
           }
         },
-        "conf_id": "45",
+        "conf_id": "46",
         "conf": null,
         "rank": null,
-        "loc": "Detroit Mercy",
-        "nick": "Titans"
+        "loc": "North Florida",
+        "nick": "Ospreys"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "MICH -34.5",
-        "spread": -34.5,
-        "over_under": 162.5
-      },
+      "espn_line": null,
       "date": "2026-12-21",
       "p4": true
     },
@@ -495,7 +498,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VAN -31.5",
         "spread": -31.5,
         "over_under": 153.5
@@ -576,7 +579,7 @@
         "nick": "Keydets"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VT -27.5",
         "spread": -27.5,
         "over_under": 148.5
@@ -657,7 +660,7 @@
         "nick": "Lancers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PUR -22.5",
         "spread": -22.5,
         "over_under": 137.5
@@ -738,7 +741,7 @@
         "nick": "Lumberjacks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ISU -27.5",
         "spread": -27.5,
         "over_under": 137.5
@@ -819,7 +822,7 @@
         "nick": "Red Raiders"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "DUKE -3.5",
         "spread": -3.5,
         "over_under": 140.5
@@ -900,7 +903,7 @@
         "nick": "Rattlers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "FLA -47.5",
         "spread": -47.5,
         "over_under": 147.5
@@ -981,7 +984,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "WVU -34.5",
         "spread": -34.5,
         "over_under": 137.5
@@ -1062,7 +1065,7 @@
         "nick": "Vikings"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PITT -25.5",
         "spread": -25.5,
         "over_under": 148.5
@@ -1143,7 +1146,7 @@
         "nick": "Crimson Tide"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ALA -1.5",
         "spread": 1.5,
         "over_under": 154.5
@@ -1224,7 +1227,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TEX -38.5",
         "spread": -38.5,
         "over_under": 149.5
@@ -1305,7 +1308,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UNC -26.5",
         "spread": -26.5,
         "over_under": 151.5
@@ -1386,7 +1389,7 @@
         "nick": "Lions"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "KSU -18.5",
         "spread": -18.5,
         "over_under": 152.5
@@ -1467,7 +1470,7 @@
         "nick": "Huskies"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ARIZ -25.5",
         "spread": -25.5,
         "over_under": 152.5
