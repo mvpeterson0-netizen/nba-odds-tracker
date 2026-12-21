@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T03:00:44+00:00",
+  "fetched_at": "2026-12-21T03:15:37+00:00",
   "source": "espn",
   "count": 13,
   "game_date": "2026-12-20",
@@ -9,11 +9,11 @@
       "game_id": "401913533",
       "start_utc": "2026-12-21T00:30Z",
       "short_name": "ILL VS MIZ",
-      "state": "in",
-      "status": "0:50 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:50",
+      "clock": "0:00",
       "venue": "Enterprise Center",
       "neutral_site": true,
       "broadcasts": [
@@ -23,15 +23,15 @@
         "team_id": "142",
         "abbr": "MIZ",
         "name": "Missouri Tigers",
-        "score": 89,
-        "winner": null,
-        "record": "7-5",
+        "score": 91,
+        "winner": false,
+        "record": "7-6",
         "home_record": "6-1",
         "away_record": "0-1",
         "leaders": {
           "points": {
             "player": "Jason Crowe Jr.",
-            "value": "27"
+            "value": "29"
           },
           "rebounds": {
             "player": "Bryson Tiller",
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Jason Crowe Jr.",
-            "value": "27 PTS"
+            "value": "29 PTS"
           }
         },
         "conf_id": "23",
@@ -56,15 +56,15 @@
         "team_id": "356",
         "abbr": "ILL",
         "name": "Illinois Fighting Illini",
-        "score": 101,
-        "winner": null,
-        "record": "10-1",
+        "score": 103,
+        "winner": true,
+        "record": "11-1",
         "home_record": "7-0",
         "away_record": "2-1",
         "leaders": {
           "points": {
             "player": "Andrej Stojakovic",
-            "value": "31"
+            "value": "33"
           },
           "rebounds": {
             "player": "Andrej Stojakovic",
@@ -76,7 +76,7 @@
           },
           "rating": {
             "player": "Andrej Stojakovic",
-            "value": "31 PTS, 7 REB"
+            "value": "33 PTS, 7 REB"
           }
         },
         "conf_id": "7",
