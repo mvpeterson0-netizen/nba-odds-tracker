@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:22:41+00:00",
+  "fetched_at": "2026-12-21T01:30:27+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2026-12-20",
@@ -230,10 +230,10 @@
       "start_utc": "2026-12-20T23:00Z",
       "short_name": "UTAH @ CLE",
       "state": "in",
-      "status": "1:46 - 4th",
+      "status": "5.6 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "1:46",
+      "clock": "5.6",
       "venue": "Rocket Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -246,7 +246,7 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 112,
+        "score": 117,
         "winner": null,
         "record": "11-17",
         "home_record": "7-8",
@@ -254,19 +254,19 @@
         "leaders": {
           "points": {
             "player": "Donovan Mitchell",
-            "value": "25"
+            "value": "28"
           },
           "rebounds": {
             "player": "Evan Mobley",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
-            "player": "Craig Porter Jr.",
+            "player": "James Harden",
             "value": "8"
           },
           "rating": {
             "player": "James Harden",
-            "value": "20 PTS, 7 AST"
+            "value": "22 PTS, 8 AST"
           }
         }
       },
@@ -274,7 +274,7 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 109,
+        "score": 115,
         "winner": null,
         "record": "7-22",
         "home_record": "3-12",
@@ -282,11 +282,11 @@
         "leaders": {
           "points": {
             "player": "Ace Bailey",
-            "value": "23"
+            "value": "24"
           },
           "rebounds": {
-            "player": "Jusuf Nurkic",
-            "value": "8"
+            "player": "Lauri Markkanen",
+            "value": "9"
           },
           "assists": {
             "player": "Keyonte George",
@@ -294,7 +294,7 @@
           },
           "rating": {
             "player": "Keyonte George",
-            "value": "17 PTS, 6 REB, 12 AST, 3 STL"
+            "value": "21 PTS, 6 REB, 12 AST, 3 STL"
           }
         }
       },
@@ -304,11 +304,11 @@
       "game_id": "401910153",
       "start_utc": "2026-12-20T23:00Z",
       "short_name": "SAC @ MIA",
-      "state": "in",
-      "status": "1:42 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "1:42",
+      "clock": "0.0",
       "venue": "Kaseya Center",
       "neutral_site": false,
       "broadcasts": [
@@ -318,10 +318,10 @@
         "team_id": "14",
         "abbr": "MIA",
         "name": "Miami Heat",
-        "score": 117,
-        "winner": null,
-        "record": "18-9",
-        "home_record": "11-3",
+        "score": 119,
+        "winner": true,
+        "record": "19-9",
+        "home_record": "12-3",
         "away_record": "7-6",
         "leaders": {
           "points": {
@@ -330,7 +330,7 @@
           },
           "rebounds": {
             "player": "Bam Adebayo",
-            "value": "14"
+            "value": "15"
           },
           "assists": {
             "player": "Davion Mitchell",
@@ -346,11 +346,11 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 106,
-        "winner": null,
-        "record": "4-22",
+        "score": 107,
+        "winner": false,
+        "record": "4-23",
         "home_record": "2-13",
-        "away_record": "2-9",
+        "away_record": "2-10",
         "leaders": {
           "points": {
             "player": "Darius Acuff Jr.",
@@ -377,10 +377,10 @@
       "start_utc": "2026-12-21T00:00Z",
       "short_name": "OKC @ ATL",
       "state": "in",
-      "status": "11:23 - 3rd",
+      "status": "7:16 - 3rd",
       "completed": false,
       "period": 3,
-      "clock": "11:23",
+      "clock": "7:16",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -392,7 +392,7 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 52,
+        "score": 70,
         "winner": null,
         "record": "17-10",
         "home_record": "7-5",
@@ -400,7 +400,7 @@
         "leaders": {
           "points": {
             "player": "Onyeka Okongwu",
-            "value": "13"
+            "value": "20"
           },
           "rebounds": {
             "player": "Onyeka Okongwu",
@@ -408,11 +408,11 @@
           },
           "assists": {
             "player": "Dyson Daniels",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Onyeka Okongwu",
-            "value": "13 PTS, 8 REB"
+            "value": "20 PTS, 8 REB"
           }
         }
       },
@@ -420,27 +420,27 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 57,
+        "score": 70,
         "winner": null,
         "record": "14-13",
         "home_record": "8-4",
         "away_record": "6-9",
         "leaders": {
           "points": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "16"
+            "player": "Jared McCain",
+            "value": "20"
           },
           "rebounds": {
             "player": "Isaiah Hartenstein",
             "value": "11"
           },
           "assists": {
-            "player": "Bennett Stirtz",
-            "value": "3"
+            "player": "Shai Gilgeous-Alexander",
+            "value": "4"
           },
           "rating": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "16 PTS"
+            "player": "Isaiah Hartenstein",
+            "value": "8 PTS, 11 REB"
           }
         }
       },
@@ -451,10 +451,10 @@
       "start_utc": "2026-12-21T00:00Z",
       "short_name": "SA @ NO",
       "state": "in",
-      "status": "Halftime",
+      "status": "9:14 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "0.0",
+      "period": 3,
+      "clock": "9:14",
       "venue": "Smoothie King Center",
       "neutral_site": false,
       "broadcasts": [
@@ -467,7 +467,7 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 47,
+        "score": 51,
         "winner": null,
         "record": "8-21",
         "home_record": "4-12",
@@ -475,7 +475,7 @@
         "leaders": {
           "points": {
             "player": "Zion Williamson",
-            "value": "13"
+            "value": "15"
           },
           "rebounds": {
             "player": "Michael Porter Jr.",
@@ -486,8 +486,8 @@
             "value": "2"
           },
           "rating": {
-            "player": "Michael Porter Jr.",
-            "value": "10 PTS, 6 REB"
+            "player": "Zion Williamson",
+            "value": "15 PTS"
           }
         }
       },
@@ -495,7 +495,7 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 53,
+        "score": 61,
         "winner": null,
         "record": "23-6",
         "home_record": "11-4",
@@ -526,10 +526,10 @@
       "start_utc": "2026-12-21T01:00Z",
       "short_name": "DET @ BOS",
       "state": "in",
-      "status": "6:00 - 1st",
+      "status": "4:24 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "6:00",
+      "clock": "4:24",
       "venue": "TD Garden",
       "neutral_site": false,
       "broadcasts": [
@@ -539,7 +539,7 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 15,
+        "score": 19,
         "winner": null,
         "record": "20-8",
         "home_record": "10-2",
@@ -547,7 +547,7 @@
         "leaders": {
           "points": {
             "player": "Jayson Tatum",
-            "value": "6"
+            "value": "7"
           },
           "rebounds": {
             "player": "Jayson Tatum",
@@ -559,7 +559,7 @@
           },
           "rating": {
             "player": "Jayson Tatum",
-            "value": "6 PTS"
+            "value": "7 PTS"
           }
         }
       },
@@ -567,7 +567,7 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 17,
+        "score": 26,
         "winner": null,
         "record": "16-11",
         "home_record": "7-7",
@@ -575,19 +575,19 @@
         "leaders": {
           "points": {
             "player": "John Collins",
-            "value": "5"
+            "value": "10"
           },
           "rebounds": {
-            "player": "John Collins",
-            "value": "2"
+            "player": "Ausar Thompson",
+            "value": "3"
           },
           "assists": {
-            "player": "Daniss Jenkins",
-            "value": "1"
+            "player": "Kevin Huerter",
+            "value": "3"
           },
           "rating": {
             "player": "John Collins",
-            "value": "5 PTS"
+            "value": "10 PTS"
           }
         }
       },
@@ -598,10 +598,10 @@
       "start_utc": "2026-12-21T01:00Z",
       "short_name": "GS @ MIL",
       "state": "in",
-      "status": "4:16 - 1st",
+      "status": "53.8 - 1st",
       "completed": false,
       "period": 1,
-      "clock": "4:16",
+      "clock": "53.8",
       "venue": "Fiserv Forum",
       "neutral_site": false,
       "broadcasts": [
@@ -613,7 +613,7 @@
         "team_id": "15",
         "abbr": "MIL",
         "name": "Milwaukee Bucks",
-        "score": 18,
+        "score": 25,
         "winner": null,
         "record": "5-24",
         "home_record": "4-11",
@@ -628,8 +628,8 @@
             "value": "4"
           },
           "assists": {
-            "player": "Brayden Burries",
-            "value": "2"
+            "player": "Ousmane Dieng",
+            "value": "3"
           },
           "rating": {
             "player": "Kel'el Ware",
@@ -641,7 +641,7 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 19,
+        "score": 21,
         "winner": null,
         "record": "14-13",
         "home_record": "10-2",
