@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-20T23:45:39+00:00",
+  "finished_at": "2026-12-21T00:00:53+00:00",
   "game_date": "2026-12-20",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,13 +28,28 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7417
+      "ODDS_API_KEY_20K": 7409
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Detroit Pistons @ Boston Celtics",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 172,
+        "markets": 4
+      },
+      {
+        "matchup": "Golden State Warriors @ Milwaukee Bucks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 104,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 2,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }
