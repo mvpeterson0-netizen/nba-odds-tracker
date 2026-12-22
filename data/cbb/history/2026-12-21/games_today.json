@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T01:45:37+00:00",
+  "fetched_at": "2026-12-22T02:00:47+00:00",
   "source": "espn",
   "count": 18,
   "game_date": "2026-12-21",
@@ -10,10 +10,10 @@
       "start_utc": "2026-12-22T01:00Z",
       "short_name": "PV @ TEX",
       "state": "in",
-      "status": "1:20 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "1:20",
+      "clock": "0:00",
       "venue": "Moody Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +23,7 @@
         "team_id": "251",
         "abbr": "TEX",
         "name": "Texas Longhorns",
-        "score": 56,
+        "score": 61,
         "winner": null,
         "record": "12-0",
         "home_record": "7-0",
@@ -56,7 +56,7 @@
         "team_id": "2504",
         "abbr": "PV",
         "name": "Prairie View A&M Panthers",
-        "score": 30,
+        "score": 33,
         "winner": null,
         "record": "4-8",
         "home_record": "4-0",
@@ -64,19 +64,19 @@
         "leaders": {
           "points": {
             "player": "Jaelyn Lee",
-            "value": "11"
+            "value": "14"
           },
           "rebounds": {
             "player": "Jaelyn Lee",
             "value": "4"
           },
           "assists": {
-            "player": "Elijah Mitchell",
-            "value": "1"
+            "player": "Davian Williams",
+            "value": "2"
           },
           "rating": {
             "player": "Jaelyn Lee",
-            "value": "11 PTS"
+            "value": "14 PTS"
           }
         },
         "conf_id": "26",
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-22T00:00Z",
       "short_name": "DUKE VS TTU",
       "state": "in",
-      "status": "7:22 - 2nd",
+      "status": "3:19 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "7:22",
+      "clock": "3:19",
       "venue": "Madison Square Garden",
       "neutral_site": true,
       "broadcasts": [
@@ -107,7 +107,7 @@
         "team_id": "2641",
         "abbr": "TTU",
         "name": "Texas Tech Red Raiders",
-        "score": 36,
+        "score": 46,
         "winner": null,
         "record": "9-2",
         "home_record": "7-0",
@@ -115,7 +115,7 @@
         "leaders": {
           "points": {
             "player": "Dra Gibbs-Lawhorn",
-            "value": "12"
+            "value": "20"
           },
           "rebounds": {
             "player": "Darrion Williams",
@@ -126,8 +126,8 @@
             "value": "4"
           },
           "rating": {
-            "player": "Donovan Atwell",
-            "value": "9 PTS"
+            "player": "Dra Gibbs-Lawhorn",
+            "value": "20 PTS"
           }
         },
         "conf_id": "8",
@@ -140,15 +140,15 @@
         "team_id": "150",
         "abbr": "DUKE",
         "name": "Duke Blue Devils",
-        "score": 47,
+        "score": 60,
         "winner": null,
         "record": "10-2",
         "home_record": "6-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Cayden Boozer",
-            "value": "12"
+            "player": "John Blackwell",
+            "value": "15"
           },
           "rebounds": {
             "player": "Cameron Williams",
@@ -160,7 +160,7 @@
           },
           "rating": {
             "player": "Cayden Boozer",
-            "value": "12 PTS, 7 AST"
+            "value": "15 PTS, 7 AST"
           }
         },
         "conf_id": "2",
@@ -177,11 +177,11 @@
       "game_id": "401906777",
       "start_utc": "2026-12-22T00:00Z",
       "short_name": "FAMU @ FLA",
-      "state": "in",
-      "status": "1:53 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "1:53",
+      "clock": "0:00",
       "venue": "Tower Hill Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -191,10 +191,10 @@
         "team_id": "57",
         "abbr": "FLA",
         "name": "Florida Gators",
-        "score": 101,
-        "winner": null,
-        "record": "10-2",
-        "home_record": "4-1",
+        "score": 109,
+        "winner": true,
+        "record": "11-2",
+        "home_record": "5-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
@@ -224,11 +224,11 @@
         "team_id": "50",
         "abbr": "FAMU",
         "name": "Florida A&M Rattlers",
-        "score": 46,
-        "winner": null,
-        "record": "0-12",
+        "score": 48,
+        "winner": false,
+        "record": "0-13",
         "home_record": "0-1",
-        "away_record": "0-7",
+        "away_record": "0-8",
         "leaders": {
           "points": {
             "player": "Daisean Williford",
@@ -262,10 +262,10 @@
       "start_utc": "2026-12-22T00:00Z",
       "short_name": "SCST @ WVU",
       "state": "in",
-      "status": "10:25 - 2nd",
+      "status": "4:35 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "10:25",
+      "clock": "4:35",
       "venue": "Hope Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -275,7 +275,7 @@
         "team_id": "277",
         "abbr": "WVU",
         "name": "West Virginia Mountaineers",
-        "score": 67,
+        "score": 79,
         "winner": null,
         "record": "11-2",
         "home_record": "7-0",
@@ -283,19 +283,19 @@
         "leaders": {
           "points": {
             "player": "Miles Sadler",
-            "value": "24"
+            "value": "25"
           },
           "rebounds": {
             "player": "Mouhamed Sylla",
-            "value": "9"
+            "value": "11"
           },
           "assists": {
-            "player": "Martin Somerville",
-            "value": "4"
+            "player": "Miles Sadler",
+            "value": "5"
           },
           "rating": {
             "player": "Miles Sadler",
-            "value": "24 PTS"
+            "value": "25 PTS, 7 REB"
           }
         },
         "conf_id": "8",
@@ -308,7 +308,7 @@
         "team_id": "2569",
         "abbr": "SCST",
         "name": "South Carolina State Bulldogs",
-        "score": 44,
+        "score": 55,
         "winner": null,
         "record": "4-9",
         "home_record": "2-2",
@@ -316,19 +316,19 @@
         "leaders": {
           "points": {
             "player": "Noah Treadwell",
-            "value": "12"
+            "value": "14"
           },
           "rebounds": {
             "player": "Braylon Jackson",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
-            "player": "DeShaun Jackson Jr.",
+            "player": "Mitchell Taylor",
             "value": "3"
           },
           "rating": {
             "player": "Braylon Jackson",
-            "value": "11 PTS, 8 REB"
+            "value": "11 PTS, 9 REB"
           }
         },
         "conf_id": "16",
@@ -345,11 +345,11 @@
       "game_id": "401909715",
       "start_utc": "2026-12-22T00:00Z",
       "short_name": "CLE @ PITT",
-      "state": "in",
-      "status": "5:18 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "5:18",
+      "clock": "0:00",
       "venue": "Petersen Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -359,19 +359,19 @@
         "team_id": "221",
         "abbr": "PITT",
         "name": "Pittsburgh Panthers",
-        "score": 80,
-        "winner": null,
-        "record": "12-1",
-        "home_record": "7-0",
+        "score": 92,
+        "winner": true,
+        "record": "13-1",
+        "home_record": "8-0",
         "away_record": "2-0",
         "leaders": {
           "points": {
-            "player": "Jalil Bethea",
+            "player": "Naithan George",
             "value": "15"
           },
           "rebounds": {
             "player": "Chase Foster",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Naithan George",
@@ -379,7 +379,7 @@
           },
           "rating": {
             "player": "Naithan George",
-            "value": "12 PTS, 10 AST, 3 STL"
+            "value": "15 PTS, 10 AST, 3 STL"
           }
         },
         "conf_id": "2",
@@ -392,11 +392,11 @@
         "team_id": "325",
         "abbr": "CLE",
         "name": "Cleveland State Vikings",
-        "score": 41,
-        "winner": null,
-        "record": "6-6",
+        "score": 49,
+        "winner": false,
+        "record": "6-7",
         "home_record": "3-2",
-        "away_record": "2-4",
+        "away_record": "2-5",
         "leaders": {
           "points": {
             "player": "Rayvon Griffith",
@@ -430,10 +430,10 @@
       "start_utc": "2026-12-22T00:00Z",
       "short_name": "ALA VS IOWA",
       "state": "in",
-      "status": "3:31 - 2nd",
+      "status": "0:18 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "3:31",
+      "clock": "0:18",
       "venue": "Casey's Center",
       "neutral_site": true,
       "broadcasts": [
@@ -443,27 +443,27 @@
         "team_id": "2294",
         "abbr": "IOWA",
         "name": "Iowa Hawkeyes",
-        "score": 67,
+        "score": 74,
         "winner": null,
         "record": "8-4",
         "home_record": "6-2",
         "away_record": "2-0",
         "leaders": {
           "points": {
-            "player": "Tate Sage",
-            "value": "14"
+            "player": "Cooper Koch",
+            "value": "18"
           },
           "rebounds": {
             "player": "Isaia Howard",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
-            "player": "Trevin Jirak",
-            "value": "3"
+            "player": "Kael Combs",
+            "value": "4"
           },
           "rating": {
-            "player": "Isaia Howard",
-            "value": "12 PTS, 9 REB"
+            "player": "Cooper Koch",
+            "value": "18 PTS, 3 STL"
           }
         },
         "conf_id": "7",
@@ -476,7 +476,7 @@
         "team_id": "333",
         "abbr": "ALA",
         "name": "Alabama Crimson Tide",
-        "score": 61,
+        "score": 66,
         "winner": null,
         "record": "8-4",
         "home_record": "5-0",
@@ -484,7 +484,7 @@
         "leaders": {
           "points": {
             "player": "Amari Allen",
-            "value": "17"
+            "value": "20"
           },
           "rebounds": {
             "player": "Brandon Garrison",
@@ -492,11 +492,11 @@
           },
           "assists": {
             "player": "Amari Allen",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Aden Holloway",
-            "value": "17 PTS"
+            "value": "17 PTS, 3 STL"
           }
         },
         "conf_id": "23",
@@ -514,10 +514,10 @@
       "start_utc": "2026-12-22T01:00Z",
       "short_name": "CIT @ UNC",
       "state": "in",
-      "status": "4:14 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "4:14",
+      "clock": "0:00",
       "venue": "Dean E. Smith Center",
       "neutral_site": false,
       "broadcasts": [
@@ -527,27 +527,27 @@
         "team_id": "153",
         "abbr": "UNC",
         "name": "North Carolina Tar Heels",
-        "score": 35,
+        "score": 45,
         "winner": null,
         "record": "8-4",
         "home_record": "6-2",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Terrence Brown",
-            "value": "13"
+            "player": "Maximo Adams",
+            "value": "14"
           },
           "rebounds": {
             "player": "Maximo Adams",
-            "value": "4"
+            "value": "6"
           },
           "assists": {
             "player": "Terrence Brown",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Terrence Brown",
-            "value": "13 PTS"
+            "value": "14 PTS, 3 STL"
           }
         },
         "conf_id": "2",
@@ -560,7 +560,7 @@
         "team_id": "2643",
         "abbr": "CIT",
         "name": "The Citadel Bulldogs",
-        "score": 19,
+        "score": 22,
         "winner": null,
         "record": "6-7",
         "home_record": "5-1",
@@ -568,11 +568,11 @@
         "leaders": {
           "points": {
             "player": "Joe Hurlburt",
-            "value": "7"
+            "value": "8"
           },
           "rebounds": {
             "player": "Joe Hurlburt",
-            "value": "4"
+            "value": "6"
           },
           "assists": {
             "player": "Marcus Banks",
@@ -580,7 +580,7 @@
           },
           "rating": {
             "player": "Joe Hurlburt",
-            "value": "7 PTS"
+            "value": "8 PTS, 6 REB"
           }
         },
         "conf_id": "24",
@@ -598,10 +598,10 @@
       "start_utc": "2026-12-22T01:00Z",
       "short_name": "LIN @ KSU",
       "state": "in",
-      "status": "1:22 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "1:22",
+      "clock": "0:00",
       "venue": "Bramlage Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -611,7 +611,7 @@
         "team_id": "2306",
         "abbr": "KSU",
         "name": "Kansas State Wildcats",
-        "score": 42,
+        "score": 45,
         "winner": null,
         "record": "6-6",
         "home_record": "5-2",
@@ -644,7 +644,7 @@
         "team_id": "2815",
         "abbr": "LIN",
         "name": "Lindenwood Lions",
-        "score": 31,
+        "score": 35,
         "winner": null,
         "record": "6-8",
         "home_record": "5-1",
@@ -1506,7 +1506,7 @@
         "nick": "Huskies"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ARIZ -25.5",
         "spread": -25.5,
         "over_under": 151.5
