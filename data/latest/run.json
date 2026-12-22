@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-22T02:30:42+00:00",
+  "finished_at": "2026-12-22T02:45:36+00:00",
   "game_date": "2026-12-21",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -16,10 +16,10 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 2,
-    "player_rows": 47,
+    "new_games": 1,
+    "player_rows": 25,
     "unparsed": [],
-    "queued": 2,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
@@ -30,19 +30,11 @@
       "ODDS_API_KEY_2": 0,
       "ODDS_API_KEY_20K": 7290
     },
-    "pulled": [
-      {
-        "matchup": "Denver Nuggets @ Los Angeles Clippers",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 164,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "links_backfill": [],
     "status": "ok"
   }
