@@ -1,19 +1,187 @@
 {
-  "fetched_at": "2026-12-22T20:00:40+00:00",
+  "fetched_at": "2026-12-22T20:12:37+00:00",
   "source": "espn",
   "count": 31,
   "game_date": "2026-12-22",
   "division_i_games": 87,
   "rows": [
     {
+      "game_id": "401918082",
+      "start_utc": "2026-12-22T19:00Z",
+      "short_name": "COLG @ CLEM",
+      "state": "in",
+      "status": "15:50 - 2nd",
+      "completed": false,
+      "period": 2,
+      "clock": "15:50",
+      "venue": "Littlejohn Coliseum",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACCNX"
+      ],
+      "home": {
+        "team_id": "228",
+        "abbr": "CLEM",
+        "name": "Clemson Tigers",
+        "score": 35,
+        "winner": null,
+        "record": "6-7",
+        "home_record": "5-2",
+        "away_record": "1-1",
+        "leaders": {
+          "points": {
+            "player": "Ace Buckner",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Liutauras Lelevicius",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Cole Certa",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Ace Buckner",
+            "value": "17 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Clemson",
+        "nick": "Tigers"
+      },
+      "away": {
+        "team_id": "2142",
+        "abbr": "COLG",
+        "name": "Colgate Raiders",
+        "score": 38,
+        "winner": null,
+        "record": "7-6",
+        "home_record": "4-0",
+        "away_record": "1-6",
+        "leaders": {
+          "points": {
+            "player": "Sam Wright",
+            "value": "11"
+          },
+          "rebounds": {
+            "player": "Parker Jones",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Kingston McKoy",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Sam Wright",
+            "value": "11 PTS"
+          }
+        },
+        "conf_id": "22",
+        "conf": null,
+        "rank": null,
+        "loc": "Colgate",
+        "nick": "Raiders"
+      },
+      "espn_line": null,
+      "date": "2026-12-22",
+      "p4": true
+    },
+    {
+      "game_id": "401909769",
+      "start_utc": "2026-12-22T20:00Z",
+      "short_name": "UND @ COLO",
+      "state": "in",
+      "status": "14:51 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "14:51",
+      "venue": "CU Events Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "38",
+        "abbr": "COLO",
+        "name": "Colorado Buffaloes",
+        "score": 9,
+        "winner": null,
+        "record": "6-6",
+        "home_record": "5-2",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Jalin Holland",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Josiah Sanders",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Josiah Sanders",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Jalin Holland",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Colorado",
+        "nick": "Buffaloes"
+      },
+      "away": {
+        "team_id": "155",
+        "abbr": "UND",
+        "name": "North Dakota Fighting Hawks",
+        "score": 10,
+        "winner": null,
+        "record": "8-7",
+        "home_record": "4-1",
+        "away_record": "3-5",
+        "leaders": {
+          "points": {
+            "player": "Carter Evanson",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Carter Evanson",
+            "value": "1"
+          },
+          "assists": {
+            "player": "Luke Winkel",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Carter Evanson",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "49",
+        "conf": null,
+        "rank": null,
+        "loc": "North Dakota",
+        "nick": "Fighting Hawks"
+      },
+      "espn_line": null,
+      "date": "2026-12-22",
+      "p4": true
+    },
+    {
       "game_id": "401921807",
       "start_utc": "2026-12-22T18:00Z",
       "short_name": "SHU @ UK",
-      "state": "in",
-      "status": "0:29 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "0:29",
+      "clock": "0:00",
       "venue": "Rupp Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -24,9 +192,9 @@
         "abbr": "UK",
         "name": "Kentucky Wildcats",
         "score": 91,
-        "winner": null,
-        "record": "9-3",
-        "home_record": "7-1",
+        "winner": true,
+        "record": "10-3",
+        "home_record": "8-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
@@ -39,7 +207,7 @@
           },
           "assists": {
             "player": "Zoom Diallo",
-            "value": "6"
+            "value": "7"
           },
           "rating": {
             "player": "Malachi Moreno",
@@ -56,11 +224,11 @@
         "team_id": "2529",
         "abbr": "SHU",
         "name": "Sacred Heart Pioneers",
-        "score": 64,
-        "winner": null,
-        "record": "4-9",
+        "score": 66,
+        "winner": false,
+        "record": "4-10",
         "home_record": "2-4",
-        "away_record": "2-5",
+        "away_record": "2-6",
         "leaders": {
           "points": {
             "player": "Jaylen Robinson",
@@ -177,11 +345,11 @@
       "game_id": "401918965",
       "start_utc": "2026-12-22T18:00Z",
       "short_name": "AAMU @ NCSU",
-      "state": "in",
-      "status": "1:54 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "1:54",
+      "clock": "0:00",
       "venue": "Lenovo Center",
       "neutral_site": false,
       "broadcasts": [
@@ -191,10 +359,10 @@
         "team_id": "152",
         "abbr": "NCSU",
         "name": "NC State Wolfpack",
-        "score": 83,
-        "winner": null,
-        "record": "9-4",
-        "home_record": "7-1",
+        "score": 88,
+        "winner": true,
+        "record": "10-4",
+        "home_record": "8-1",
         "away_record": "0-0",
         "leaders": {
           "points": {
@@ -206,7 +374,7 @@
             "value": "7"
           },
           "assists": {
-            "player": "Christian Hammond",
+            "player": "Preston Edmead",
             "value": "4"
           },
           "rating": {
@@ -224,15 +392,15 @@
         "team_id": "2010",
         "abbr": "AAMU",
         "name": "Alabama A&M Bulldogs",
-        "score": 40,
-        "winner": null,
-        "record": "6-6",
+        "score": 42,
+        "winner": false,
+        "record": "6-7",
         "home_record": "5-1",
-        "away_record": "1-5",
+        "away_record": "1-6",
         "leaders": {
           "points": {
             "player": "James Graham III",
-            "value": "12"
+            "value": "13"
           },
           "rebounds": {
             "player": "Devin Brown",
@@ -254,171 +422,6 @@
         "nick": "Bulldogs"
       },
       "espn_line": null,
-      "date": "2026-12-22",
-      "p4": true
-    },
-    {
-      "game_id": "401918082",
-      "start_utc": "2026-12-22T19:00Z",
-      "short_name": "COLG @ CLEM",
-      "state": "in",
-      "status": "20:00 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "20:00",
-      "venue": "Littlejohn Coliseum",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home": {
-        "team_id": "228",
-        "abbr": "CLEM",
-        "name": "Clemson Tigers",
-        "score": 31,
-        "winner": null,
-        "record": "6-7",
-        "home_record": "5-2",
-        "away_record": "1-1",
-        "leaders": {
-          "points": {
-            "player": "Ace Buckner",
-            "value": "13"
-          },
-          "rebounds": {
-            "player": "Liutauras Lelevicius",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Cole Certa",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Ace Buckner",
-            "value": "13 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Clemson",
-        "nick": "Tigers"
-      },
-      "away": {
-        "team_id": "2142",
-        "abbr": "COLG",
-        "name": "Colgate Raiders",
-        "score": 31,
-        "winner": null,
-        "record": "7-6",
-        "home_record": "4-0",
-        "away_record": "1-6",
-        "leaders": {
-          "points": {
-            "player": "Parker Jones",
-            "value": "9"
-          },
-          "rebounds": {
-            "player": "Parker Jones",
-            "value": "5"
-          },
-          "assists": {
-            "player": "Josh Ahayere",
-            "value": "2"
-          },
-          "rating": {
-            "player": "Parker Jones",
-            "value": "9 PTS"
-          }
-        },
-        "conf_id": "22",
-        "conf": null,
-        "rank": null,
-        "loc": "Colgate",
-        "nick": "Raiders"
-      },
-      "espn_line": null,
-      "date": "2026-12-22",
-      "p4": true
-    },
-    {
-      "game_id": "401909769",
-      "start_utc": "2026-12-22T20:00Z",
-      "short_name": "UND @ COLO",
-      "state": "pre",
-      "status": "12/22 - 3:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "CU Events Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "38",
-        "abbr": "COLO",
-        "name": "Colorado Buffaloes",
-        "score": 0,
-        "winner": null,
-        "record": "6-6",
-        "home_record": "5-2",
-        "away_record": "0-1",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Barrington Hargress",
-            "value": "16.9"
-          },
-          "reboundsPerGame": {
-            "player": "Justin Neely",
-            "value": "6.4"
-          },
-          "assistsPerGame": {
-            "player": "Barrington Hargress",
-            "value": "4.8"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Colorado",
-        "nick": "Buffaloes"
-      },
-      "away": {
-        "team_id": "155",
-        "abbr": "UND",
-        "name": "North Dakota Fighting Hawks",
-        "score": 0,
-        "winner": null,
-        "record": "8-7",
-        "home_record": "4-1",
-        "away_record": "3-5",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Samuel Hincapie",
-            "value": "12.7"
-          },
-          "reboundsPerGame": {
-            "player": "Samuel Hincapie",
-            "value": "4.7"
-          },
-          "assistsPerGame": {
-            "player": "Luke Winkel",
-            "value": "3.6"
-          }
-        },
-        "conf_id": "49",
-        "conf": null,
-        "rank": null,
-        "loc": "North Dakota",
-        "nick": "Fighting Hawks"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "COLO -20.5",
-        "spread": -20.5,
-        "over_under": 151.5
-      },
       "date": "2026-12-22",
       "p4": true
     },
@@ -579,7 +582,7 @@
         "provider": "DraftKings",
         "details": "MISS -27.5",
         "spread": -27.5,
-        "over_under": 146.5
+        "over_under": 147.5
       },
       "date": "2026-12-22",
       "p4": true
@@ -660,7 +663,7 @@
         "provider": "DraftKings",
         "details": "SC -27.5",
         "spread": -27.5,
-        "over_under": 136.5
+        "over_under": 137.5
       },
       "date": "2026-12-22",
       "p4": true
