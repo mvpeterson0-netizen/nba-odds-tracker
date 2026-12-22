@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-22T01:00:47+00:00",
+  "finished_at": "2026-12-22T01:15:40+00:00",
   "game_date": "2026-12-21",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 32,
+    "new_games": 2,
+    "player_rows": 61,
     "unparsed": [],
-    "queued": 1,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 1,
+    "new_games": 2,
     "unparsed": [],
-    "queued": 1,
+    "queued": 2,
     "errors": []
   },
   "torvik": {
@@ -44,33 +44,23 @@
       "ODDS_API_KEY_2": 0,
       "ODDS_API_KEY_20K": 7298
     },
-    "pulled": [
-      {
-        "matchup": "Northern Illinois Huskies @ Arizona Wildcats",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 83,
+    "events": 81,
     "p4_events": 20,
     "unmatched": [],
-    "due": 1,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 2
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 1,
+    "logged": 0,
     "torvik_asof": "2026-12-21",
     "unmatched": []
   }
