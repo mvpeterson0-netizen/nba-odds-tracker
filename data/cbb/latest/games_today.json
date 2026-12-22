@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T20:45:39+00:00",
+  "fetched_at": "2026-12-22T21:00:41+00:00",
   "source": "espn",
   "count": 31,
   "game_date": "2026-12-22",
@@ -9,11 +9,11 @@
       "game_id": "401918082",
       "start_utc": "2026-12-22T19:00Z",
       "short_name": "COLG @ CLEM",
-      "state": "in",
-      "status": "2:50 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "2:50",
+      "clock": "0:00",
       "venue": "Littlejohn Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -23,10 +23,10 @@
         "team_id": "228",
         "abbr": "CLEM",
         "name": "Clemson Tigers",
-        "score": 65,
-        "winner": null,
-        "record": "6-7",
-        "home_record": "5-2",
+        "score": 72,
+        "winner": true,
+        "record": "7-7",
+        "home_record": "6-2",
         "away_record": "1-1",
         "leaders": {
           "points": {
@@ -43,7 +43,7 @@
           },
           "rating": {
             "player": "Ace Buckner",
-            "value": "34 PTS, 6 REB"
+            "value": "34 PTS, 7 REB"
           }
         },
         "conf_id": "2",
@@ -56,27 +56,27 @@
         "team_id": "2142",
         "abbr": "COLG",
         "name": "Colgate Raiders",
-        "score": 56,
-        "winner": null,
-        "record": "7-6",
+        "score": 61,
+        "winner": false,
+        "record": "7-7",
         "home_record": "4-0",
-        "away_record": "1-6",
+        "away_record": "1-7",
         "leaders": {
           "points": {
-            "player": "Sam Wright",
-            "value": "14"
+            "player": "Parker Jones",
+            "value": "15"
           },
           "rebounds": {
             "player": "Parker Jones",
             "value": "6"
           },
           "assists": {
-            "player": "Parker Jones",
-            "value": "2"
+            "player": "Josh Ahayere",
+            "value": "3"
           },
           "rating": {
-            "player": "Sam Wright",
-            "value": "14 PTS"
+            "player": "Parker Jones",
+            "value": "15 PTS, 6 REB"
           }
         },
         "conf_id": "22",
@@ -94,10 +94,10 @@
       "start_utc": "2026-12-22T20:00Z",
       "short_name": "UND @ COLO",
       "state": "in",
-      "status": "0:23 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "0:23",
+      "clock": "0:00",
       "venue": "CU Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -118,11 +118,11 @@
             "value": "17"
           },
           "rebounds": {
-            "player": "Josiah Sanders",
+            "player": "Noah Feddersen",
             "value": "4"
           },
           "assists": {
-            "player": "Josiah Sanders",
+            "player": "Noah Feddersen",
             "value": "4"
           },
           "rating": {
@@ -580,9 +580,9 @@
       },
       "espn_line": {
         "provider": "DraftKings",
-        "details": "MISS -27.5",
-        "spread": -27.5,
-        "over_under": 147.5
+        "details": "MISS -28.5",
+        "spread": -28.5,
+        "over_under": 146.5
       },
       "date": "2026-12-22",
       "p4": true
