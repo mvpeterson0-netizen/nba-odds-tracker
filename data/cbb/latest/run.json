@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-23T00:45:40+00:00",
+  "finished_at": "2026-12-23T01:00:58+00:00",
   "game_date": "2026-12-22",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -20,17 +20,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 3,
+    "player_rows": 96,
     "unparsed": [],
-    "queued": 0,
+    "queued": 3,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 3,
     "unparsed": [],
-    "queued": 0,
+    "queued": 3,
     "errors": []
   },
   "torvik": {
@@ -42,25 +42,65 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7223
+      "ODDS_API_KEY_20K": 7215
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Fort Wayne Mastodons @ Wisconsin Badgers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Lehigh Mountain Hawks @ Auburn Tigers",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Oklahoma Sooners @ SMU Mustangs",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "La Salle Explorers @ BYU Cougars",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Southern Utah Thunderbirds @ Utah Utes",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Western Michigan Broncos @ USC Trojans",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 61,
-    "p4_events": 10,
+    "p4_events": 7,
     "unmatched": [],
-    "due": 0,
+    "due": 6,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-22",
     "unmatched": []
   }
