@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-23T00:00:46+00:00",
+  "finished_at": "2026-12-23T00:15:44+00:00",
   "game_date": "2026-12-22",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,22 +28,16 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7240
+      "ODDS_API_KEY_20K": 7236
     },
-    "pulled": [
-      {
-        "matchup": "Detroit Pistons @ Oklahoma City Thunder",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 206,
-        "markets": 4
-      }
-    ],
+    "pulled": [],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 1,
-    "pregame_pulled": true,
-    "links_backfill": [],
+    "due": 0,
+    "pregame_pulled": false,
+    "links_backfill": [
+      "Charlotte Hornets @ Orlando Magic: 106 links"
+    ],
     "status": "ok"
   }
 }
