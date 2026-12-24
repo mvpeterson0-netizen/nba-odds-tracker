@@ -127,3 +127,14 @@ def test_draftkings_links_kept_with_dk_url_only(tmp_path):
     links = build.build(tmp_path, datetime(2026, 10, 22, 23, 0, tzinfo=timezone.utc))["links"]["3112335"]["player_points"]
     assert set(links) == {"draftkings"} and links["draftkings"]["point"] == 28.5
     assert links["draftkings"]["u"]["url"].endswith("2_13L1Q1-1Q20")
+
+
+def test_past_games_keep_only_the_graded_line():
+    from datetime import datetime, timezone
+    from nba_tracker.build import trim_past
+    line = {"line": 20.5, "pt": "pregame", "am": {}, "alt": {}, "cap": "x", "mb": 60}
+    d = {"games": {"old": {"date": "2026-12-23"}, "new": {"date": "2026-12-25"}},
+         "lines": {"a": {"old": {"player_points": dict(line)}, "new": {"player_points": dict(line)}}}}
+    trim_past(d, datetime(2026, 12, 25, 18, tzinfo=timezone.utc))
+    assert d["lines"]["a"]["old"]["player_points"] == {"line": 20.5, "pt": "pregame"}
+    assert d["lines"]["a"]["new"]["player_points"] == line

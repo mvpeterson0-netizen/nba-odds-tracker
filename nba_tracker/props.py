@@ -10,8 +10,8 @@ Each run:
   1. Calls /events — lists upcoming games and reports the requests left today.
   2. Pulls DraftKings + FanDuel main lines for every game that is due (one request per game:
      points, rebounds, assists, threes and the four combos).
-  3. Appends every price to data/prop_captures.csv and every attempt to data/pull_log.csv.
-     Both files are append-only: captured lines are irreplaceable.
+  3. Appends every price to data/prop_captures/<month>.csv and every attempt to data/pull_log.csv.
+     All of them are append-only: captured lines are irreplaceable.
 
 Nothing is pulled at or after tip-off. The "credits" columns hold PropLine's daily requests.
 """
@@ -39,7 +39,7 @@ COST = 1                                        # requests per call, however man
 # request, not per market); build.py still estimates a combo for any player a book didn't post one for.
 CORE = ["player_points", "player_rebounds", "player_assists", "player_threes", "player_points_rebounds_assists",
         "player_points_rebounds", "player_points_assists", "player_rebounds_assists"]
-# Not pulled. Kept so older captures in prop_captures.csv still map to known markets.
+# Not pulled. Kept so older captures still map to known markets.
 EXTRA = ["player_steals", "player_blocks"]
 BOOKS = ["draftkings", "fanduel"]
 CENTRAL = ZoneInfo("America/Chicago")
@@ -153,6 +153,23 @@ def save_events(data_dir: Path, events: list[dict], now: datetime) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     keep = [{k: e.get(k) for k in ("id", "commence_time", "home_team", "away_team")} for e in events]
     path.write_text(json.dumps({"at": iso(now), "events": keep}) + "\n", encoding="utf-8")
+
+
+def read_captures(data_dir: Path) -> list[dict]:
+    """Every captured price, oldest first. The NBA keeps one file per month (GitHub rejects files over 100 MiB);
+    college still uses the single prop_captures.csv."""
+    rows = _read_csv(data_dir / "prop_captures.csv")
+    for f in sorted((data_dir / "prop_captures").glob("*.csv")):
+        rows.extend(_read_csv(f))
+    return rows
+
+
+def append_captures(data_dir: Path, rows: list[dict]) -> None:
+    months: dict[str, list] = {}
+    for r in rows:
+        months.setdefault(str(r["captured_at"])[:7], []).append(r)
+    for month, part in sorted(months.items()):
+        _append_csv(data_dir / "prop_captures" / f"{month}.csv", CAPTURE_FIELDS, part)
 
 
 def done_pulls(data_dir: Path) -> tuple[set, set]:
@@ -291,7 +308,6 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         return summary
 
     save_events(data_dir, events, now)
-    migrate_columns(data_dir / "prop_captures.csv", CAPTURE_FIELDS)
     migrate_columns(data_dir / "pull_log.csv", PULL_FIELDS)
     done, empty_logged = done_pulls(data_dir)
     games = plan(events, done, now)
@@ -369,7 +385,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         summary["pulled"].append({"matchup": matchup, "type": ptype, "status": status, "rows": len(rows), "markets": len(mk)})
         log.info("props %-8s %-45s %s (%d rows, %s min before tip)", ptype, matchup, status, len(rows), mins)
 
-    _append_csv(data_dir / "prop_captures.csv", CAPTURE_FIELDS, cap_rows)
+    append_captures(data_dir, cap_rows)
     _append_csv(data_dir / "pull_log.csv", PULL_FIELDS, log_rows)
     summary["credits"] = remaining
     failed = [p for p in summary["pulled"] if p["status"] == "failed"]

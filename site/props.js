@@ -74,7 +74,7 @@ function lineTip(l) {
   }
   const alt = Object.entries(l.alt || {}).map(([b, x]) => `${bookShort(b)} ${n1(x.line)} (${lineOdds(x)})`).join(", ");
   const kind = lineKind(l);
-  return `${kind}: ${bookShort(l.book)} ${n1(l.line)} ${lineOdds(l)}, captured ${fmtTime(l.cap)} (${l.mb} min before tip)` +
+  return `${kind}: ${bookShort(l.book)} ${n1(l.line)} ${lineOdds(l)}${l.cap ? `, captured ${fmtTime(l.cap)} (${l.mb} min before tip)` : ""}` +
     (l.am ? `. ${AM()}: ${n1(l.am.line)} (${lineOdds(l.am)})` : "") +
     (l.pt === "morning" && !ONE_PULL() ? ". Updates about 1 hour before tip." : "") + (alt ? `. Also: ${alt}` : "");
 }

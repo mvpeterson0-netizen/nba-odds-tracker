@@ -23,6 +23,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import refresh
+from .props import read_captures
 from .build import norm_name, norm_team, _read, _json, _f
 
 FREEZE_DATE = "2026-11-28"
@@ -281,7 +282,7 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
     # props: pregame latest per (event, market, player, book) for grading; latest of any pull for upcoming plays
     pre, cur = {}, {}
     # refresh rows only cover games that haven't tipped, and only feed the newest line shown on a play (never a graded one)
-    for r in _read(data_dir / "prop_captures.csv") + refresh.upcoming_rows(data_dir / "refresh" / "moves", now):
+    for r in read_captures(data_dir) + refresh.upcoming_rows(data_dir / "refresh" / "moves", now):
         if r.get("market") not in PROP_MK:
             continue
         key = (r["event_id"], r["market"], r["player"], r["book"])

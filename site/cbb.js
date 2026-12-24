@@ -37,7 +37,7 @@
     const parts = [];
     if (gl.sp != null) parts.push(`<b>${esc(g.home || "")} ${sgn(gl.sp)}</b>${mv(gl.sp, am.sp)}`);
     if (gl.tot != null) parts.push(`O/U <b>${n1(gl.tot)}</b>${mv(gl.tot, am.tot)}`);
-    const tip = `${bookShort(gl.book)}, captured ${fmtTime(gl.cap)} (${gl.mb} min before tip)` +
+    const tip = `${bookShort(gl.book)}${gl.cap ? `, captured ${fmtTime(gl.cap)} (${gl.mb} min before tip)` : ""}` +
       (gl.am ? `. 8 AM: ${gl.am.sp != null ? esc(g.home || "") + " " + sgn(gl.am.sp) : ""}${gl.am.tot != null ? " / O/U " + n1(gl.am.tot) : ""}` : "");
     return `<span class="gline" title="${esc(tip)}">${parts.join(" · ")}</span>${mh}`;
   }

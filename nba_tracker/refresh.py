@@ -2,7 +2,7 @@
 
 Runs after both scheduled pulls. For every game on today's (Central) slate that hasn't tipped, it re-pulls the lines so
 the board and bet-slip links stay current. It is kept apart from the graded record:
-  data/prop_captures.csv, odds_log, data/cbb/*_captures.csv are never touched; the 1-hour pre-game pull is still the
+  data/prop_captures/, odds_log, data/cbb/*_captures.csv are never touched; the 1-hour pre-game pull is still the
   graded line.
   data/refresh/moves/<date>.csv          NBA props, only lines whose number or price changed
   data/refresh/game_moves/<date>.csv     NBA moneyline/spread/total, changes only
@@ -29,7 +29,7 @@ from pathlib import Path
 
 from . import odds, props
 from .props import (BOOKS, CAPTURE_FIELDS, CENTRAL, CORE, NBA_MORNING_AT, MORNING_AT, _append_csv, _credits, _read_csv, iso,
-                    parse_event_links, parse_event_props, parse_iso, save_links, utcnow)
+                    parse_event_links, parse_event_props, parse_iso, read_captures, save_links, utcnow)
 
 log = logging.getLogger(__name__)
 
@@ -242,7 +242,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         wanted = [e for e in evs if due(last.get(f"{name}:{e['id']}"), steps[name], now)]
         if not wanted:
             continue
-        history = [r for r in _read_csv(folder / "prop_captures.csv") if r.get("event_id") in ids]
+        history = [r for r in read_captures(folder) if r.get("event_id") in ids]
         history += [r for r in upcoming_rows(folder / "refresh" / "moves", now) if r.get("event_id") in ids]
         for ev in wanted:
             if recent(history, ev["id"]):

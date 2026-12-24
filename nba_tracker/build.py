@@ -15,6 +15,7 @@ Grading (same rules as the NFL tracker):
 from __future__ import annotations
 
 from . import refresh
+from .props import read_captures
 
 import csv
 import json
@@ -24,6 +25,7 @@ import unicodedata
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 MARKETS = [
     {"id": "player_points", "short": "PTS", "label": "Points", "stat": "pts"},
@@ -169,7 +171,7 @@ def bet_links(rows: list[dict], resolve, now: datetime) -> dict:
 
 def build(data_dir: Path, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
-    caps = _read(data_dir / "prop_captures.csv") + refresh.upcoming_rows(data_dir / "refresh" / "moves", now)
+    caps = read_captures(data_dir) + refresh.upcoming_rows(data_dir / "refresh" / "moves", now)
     box = _read(data_dir / "player_games.csv")
     games = _json(data_dir / "games.json", {})
     # Yesterday's, today's and tomorrow's scoreboards add upcoming/live games (and live scores).
@@ -364,12 +366,31 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
     }
 
 
+def trim_past(d: dict, now: datetime | None = None) -> dict:
+    """For the site file only: games before today (US Eastern) keep just the graded line, not the morning line or
+    the other book, so the app stays fast. Every capture stays in data/."""
+    today = (now or datetime.now(timezone.utc)).astimezone(ZoneInfo("America/New_York")).date().isoformat()
+    past = {gid for gid, g in d["games"].items() if (g.get("date") or today) < today}
+    drop = ("am", "alt", "cap", "mb")
+    for by_game in d["lines"].values():
+        for gid, markets in by_game.items():
+            if gid in past:
+                for line in markets.values():
+                    for k in drop:
+                        line.pop(k, None)
+    for gid, line in (d.get("game_lines") or {}).items():
+        if gid in past:
+            for k in drop:
+                line.pop(k, None)
+    return d
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     data_dir = Path(argv[0] if argv else "data")
     out_dir = Path(argv[1] if len(argv) > 1 else "site/data")
     out_dir.mkdir(parents=True, exist_ok=True)
-    d = build(data_dir)
+    d = trim_past(build(data_dir))
     from . import defense          # frozen opponent-defense ranks (data/defense/), written by the collection run
     d["defense"] = defense.load(data_dir)
     (out_dir / "props.json").write_text(json.dumps(d, separators=(",", ":")), encoding="utf-8")

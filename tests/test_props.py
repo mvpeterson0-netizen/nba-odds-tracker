@@ -38,7 +38,7 @@ def test_pulls_only_due_game_with_richest_key(tmp_path, monkeypatch):
     assert s["status"] == "ok" and s["due"] == 1
     odds_calls = [c for c in calls if c[0].endswith("/odds")]
     assert odds_calls == [(props.BASE + "/events/soon/odds", "k2")]   # k1 has no requests left
-    caps = (tmp_path / "prop_captures.csv").read_text().splitlines()
+    caps = next((tmp_path / "prop_captures").glob("*.csv")).read_text().splitlines()
     assert len(caps) == 3 and "Nikola Jokic" in caps[1] and ",150," in caps[1]  # 150 min before tip
     # Second run: already captured, nothing pulled.
     calls.clear()
