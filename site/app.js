@@ -206,6 +206,17 @@ function render() {
     return;
   }
   if (mode === "cbb") showCbbNotice();                       // after the college files load, so the version is known
+  const name = mode === "cbb" ? "cbb" : "props";
+  if (NEEDS_HISTORY.includes(tab) && D[name] && D[name].history_v && !D[name].history_loaded) {
+    if (HIST[name] && HIST[name].failed) {
+      app.innerHTML = `<p class="pad">Older results didn't load. <button type="button" id="hist-retry">Try again</button> <a href="${R("board")}">Back to the board</a></p>`;
+      document.getElementById("hist-retry").addEventListener("click", () => { HIST[name].failed = false; render(); });
+    } else {
+      app.innerHTML = `<p class="muted pad">Loading older results…</p>`;
+      loadHistory(name).then(render);
+    }
+    return;
+  }
   const views = mode === "nba" ? { log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : {};
   const home = R("board");
   let propsView = false;
@@ -221,6 +232,33 @@ function render() {
 // ---------- loading + status ----------
 const repo = () => (D.run && D.run.repo) || "mvpeterson0-netizen/nba-odds-tracker";
 const RUN = () => (MODE === "cbb" ? D.cbb_run : D.run);          // run summary of the section being shown
+// Older results (lines before yesterday) are a separate file per section, fetched the first time a screen needs them:
+// Results, Defense and player pages. Once opened they stay loaded, and are re-fetched only when their version changes.
+const HIST = {};                        // "props" | "cbb" -> { data, loading, failed }
+const NEEDS_HISTORY = ["results", "defense", "player"];
+function mergeHistory(name) {
+  const core = D[name], h = HIST[name] && HIST[name].data;
+  if (!core || !h || h.v !== core.history_v || core.history_loaded) return;
+  for (const [aid, games] of Object.entries(h.lines || {})) core.lines[aid] = { ...games, ...core.lines[aid] };
+  for (const [aid, log] of Object.entries(h.logs || {})) if (!core.logs[aid]) core.logs[aid] = log;
+  if (h.defense) core.defense = h.defense;
+  core.history_loaded = true;
+}
+function loadHistory(name) {
+  const s = HIST[name] = HIST[name] || {}, v = D[name].history_v;
+  if (s.data && s.data.v === v) { mergeHistory(name); return Promise.resolve(); }
+  s.loading = s.loading || (async () => {
+    try {
+      const r = await fetch(`data/${name}_history.json?v=${v}`);
+      if (!r.ok) throw new Error(r.status);
+      s.data = { ...(await r.json()), v };
+      s.failed = false;
+    } catch { s.failed = true; }
+    s.loading = null;
+    mergeHistory(name);
+  })();
+  return s.loading;
+}
 async function loadFiles(list) {
   await Promise.all(list.map(async (f) => {
     try {
@@ -228,6 +266,8 @@ async function loadFiles(list) {
       D[f] = r.ok ? await r.json() : null;
     } catch { D[f] = null; }
   }));
+  // Older results already opened once: attach them to the fresh file before anything redraws.
+  await Promise.all(Object.keys(HIST).filter((n) => list.includes(n) && D[n] && D[n].history_v).map(loadHistory));
 }
 // The college file is the bigger one, so it is only re-fetched while the college section is open.
 const loadAll = () => loadFiles(MODE === "cbb" ? [...FILES, ...CBB_FILES] : FILES);

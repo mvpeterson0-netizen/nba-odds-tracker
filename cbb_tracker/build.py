@@ -19,7 +19,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from nba_tracker.refresh import upcoming_rows
-from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, norm_name, trim_past
+from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, norm_name, write_site
 
 from .teams import find_game
 
@@ -228,8 +228,8 @@ def main(argv: list[str] | None = None) -> int:
     data_dir = Path(argv[0] if argv else "data/cbb")
     out_dir = Path(argv[1] if len(argv) > 1 else "site/data")
     out_dir.mkdir(parents=True, exist_ok=True)
-    d = trim_past(build(data_dir))
-    (out_dir / "cbb.json").write_text(json.dumps(d, separators=(",", ":")), encoding="utf-8")
+    d = build(data_dir)
+    write_site(d, out_dir, "cbb")
     print(f"cbb.json: {len(d['players'])} players, {sum(len(v) for v in d['lines'].values())} player-games with lines, "
           f"{len(d['games'])} games, unmatched games {len(d['unmatched']['games'])}, players {len(d['unmatched']['players'])}")
     return 0

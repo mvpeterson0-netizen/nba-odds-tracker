@@ -18,6 +18,7 @@ from . import refresh
 from .props import read_captures
 
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -385,15 +386,43 @@ def trim_past(d: dict, now: datetime | None = None) -> dict:
     return d
 
 
+def split_history(d: dict, now: datetime | None = None) -> tuple[dict, dict]:
+    """(what the app loads up front, what it loads only when older results are opened).
+
+    Up front: lines from yesterday (US Eastern) on, and the box-score logs of the players in them (the board's
+    averages). Older lines, everyone else's logs and the frozen defense ranks go in the history file."""
+    local = (now or datetime.now(timezone.utc)).astimezone(ZoneInfo("America/New_York")).date()
+    cutoff = (local - timedelta(days=1)).isoformat()
+    recent, older = {}, {}
+    for aid, by_game in d["lines"].items():
+        for gid, markets in by_game.items():
+            old = ((d["games"].get(gid) or {}).get("date") or cutoff) < cutoff
+            (older if old else recent).setdefault(aid, {})[gid] = markets
+    history = {"lines": older, "logs": {a: v for a, v in d["logs"].items() if a not in recent}}
+    if "defense" in d:
+        history["defense"] = d["defense"]
+    core = {k: v for k, v in d.items() if k != "defense"}
+    core["lines"] = recent
+    core["logs"] = {a: v for a, v in d["logs"].items() if a in recent}
+    core["history_v"] = hashlib.sha1(json.dumps(history, sort_keys=True).encode()).hexdigest()[:10]
+    return core, history
+
+
+def write_site(d: dict, out_dir: Path, name: str, now: datetime | None = None) -> None:
+    core, history = split_history(trim_past(d, now), now)
+    for file, payload in ((f"{name}.json", core), (f"{name}_history.json", history)):
+        (out_dir / file).write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     data_dir = Path(argv[0] if argv else "data")
     out_dir = Path(argv[1] if len(argv) > 1 else "site/data")
     out_dir.mkdir(parents=True, exist_ok=True)
-    d = trim_past(build(data_dir))
+    d = build(data_dir)
     from . import defense          # frozen opponent-defense ranks (data/defense/), written by the collection run
     d["defense"] = defense.load(data_dir)
-    (out_dir / "props.json").write_text(json.dumps(d, separators=(",", ":")), encoding="utf-8")
+    write_site(d, out_dir, "props")
     print(f"props.json: {len(d['players'])} players, {sum(len(v) for v in d['lines'].values())} player-games with lines, "
           f"unmatched games {len(d['unmatched']['games'])}, players {len(d['unmatched']['players'])}")
     try:                           # Signals page (frozen NBA-TH-010..015); a failure here must not block props.json
