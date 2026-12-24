@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-23T23:47:35+00:00",
+  "finished_at": "2026-12-24T00:00:42+00:00",
   "game_date": "2026-12-23",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -28,13 +28,35 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7087
+      "ODDS_API_KEY_20K": 7075
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Toronto Raptors @ Memphis Grizzlies",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 154,
+        "markets": 4
+      },
+      {
+        "matchup": "Minnesota Timberwolves @ Milwaukee Bucks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 162,
+        "markets": 4
+      },
+      {
+        "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 172,
+        "markets": 4
+      }
+    ],
     "errors": [],
     "markets_probe": "not_due",
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 3,
+    "pregame_pulled": true,
     "links_backfill": [],
     "status": "ok"
   }

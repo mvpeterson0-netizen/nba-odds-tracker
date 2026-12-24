@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-23T23:47:37+00:00",
+  "finished_at": "2026-12-24T00:00:45+00:00",
   "game_date": "2026-12-23",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -42,25 +42,35 @@
     "credits": {
       "ODDS_API_KEY": 0,
       "ODDS_API_KEY_2": 0,
-      "ODDS_API_KEY_20K": 7087
+      "ODDS_API_KEY_20K": 7073
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Idaho Vandals @ Arizona St Sun Devils",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 5,
+    "events": 6,
     "p4_events": 1,
     "unmatched": [],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 2
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 1,
     "torvik_asof": "2026-12-23",
     "unmatched": []
   }
