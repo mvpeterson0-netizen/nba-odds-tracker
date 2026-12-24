@@ -1,4 +1,4 @@
-"""NBA player prop capture from The Odds API (v4), spread across several keys.
+"""NBA player prop capture from PropLine.
 
 Two captures per game:
   morning  — the first run at or after 7:00 AM Central on game day (retried each run
@@ -7,15 +7,13 @@ Two captures per game:
              the window, the next run before tip takes it. This is the graded line.
 
 Each run:
-  1. Calls the free /events endpoint with every key — lists upcoming games and reports
-     each key's remaining credits without spending any.
-  2. Pulls DraftKings + FanDuel props for every game that is due (one call per game;
-     core markets only: points, rebounds, assists, threes — 4 credits; an empty answer is free.
-     Combo lines (PRA, P+R, P+A, R+A) are built from these in build.py, not pulled).
+  1. Calls /events — lists upcoming games and reports the requests left today.
+  2. Pulls DraftKings + FanDuel main lines for every game that is due (one request per game:
+     points, rebounds, assists, threes. Combo lines are built from these in build.py).
   3. Appends every price to data/prop_captures.csv and every attempt to data/pull_log.csv.
      Both files are append-only: captured lines are irreplaceable.
 
-Nothing is pulled at or after tip-off.
+Nothing is pulled at or after tip-off. The "credits" columns hold PropLine's daily requests.
 """
 
 from __future__ import annotations
@@ -31,33 +29,32 @@ from zoneinfo import ZoneInfo
 import requests
 
 from .odds import KEY_VARS
+from .propline import BASE as API, normalize
 
 log = logging.getLogger(__name__)
 
-BASE = "https://api.the-odds-api.com/v4/sports/basketball_nba"
+BASE = f"{API}/basketball_nba"
+COST = 1                                        # requests per call, however many markets
 CORE = ["player_points", "player_rebounds", "player_assists", "player_threes"]
 # No longer pulled (credits): combos are derived from CORE in build.py; steals/blocks dropped.
 # Kept so older captures in prop_captures.csv still map to known markets.
 EXTRA = ["player_points_rebounds_assists", "player_points_rebounds", "player_points_assists",
          "player_rebounds_assists", "player_steals", "player_blocks"]
-GAMES_PER_DAY_EST = 7.5   # rough NBA average (1,230 games over ~165 days); used only for the guard
 BOOKS = ["draftkings", "fanduel"]
 CENTRAL = ZoneInfo("America/Chicago")
 NBA_MORNING_AT = time(7, 0)                     # NBA morning pull: 7:00 AM Central on game day
 MORNING_AT = time(8, 0)                         # college (cbb_tracker) morning pull: 8:00 AM Central
 PREGAME_WINDOW = timedelta(minutes=70)          # pregame pull: first run within ~1 h of tip
 PULLS_PER_GAME = 2
-RESERVE = 0                                    # credits to leave untouched on each key
-GUARD_RESERVE = 20                             # extra cushion kept for core markets
+RESERVE = 0                                    # requests to leave untouched
+GUARD_RESERVE = 40                             # requests kept back for pre-game pulls
 
 CAPTURE_FIELDS = ["captured_at", "event_id", "commence_utc", "minutes_before", "home_team", "away_team",
                   "book", "market", "player", "side", "point", "price", "market_updated", "pull_type"]
-# Bet-slip links: The Odds API returns a per-outcome link with includeLinks, in the same response as the lines.
-# FanDuel since Nov 2026; DraftKings added 2026-11-28 for the Signals page slip (as in the Stix NFL tracker).
-# Only the latest pull of each game is kept, and only until tip. Never changes captures, grading or credit use.
+# Bet-slip links: built from the book ids in the same response as the lines (propline.py).
+# Only the latest pull of each game is kept, and only until tip. Never changes captures or grading.
 LINKS_ENABLED = True
 LINK_BOOKS = ["fanduel", "draftkings"]
-LINKS_BACKFILL = True   # one-time catch-up pull for games with no links yet (see backfill_links)
 LINK_FIELDS = ["event_id", "commence_utc", "pull_type", "captured_at", "book", "market", "player", "side",
                "point", "price", "outcome_link"]
 PULL_FIELDS = ["at", "event_id", "matchup", "commence_utc", "minutes_before", "status", "markets",
@@ -84,7 +81,7 @@ def _get(url: str, params: dict, timeout: float = 25.0) -> tuple[int, Any, dict]
     except requests.RequestException as e:
         return 0, None, {"error": type(e).__name__}
     try:
-        body = r.json()
+        body = normalize(r.json())
     except ValueError:
         body = None
     return r.status_code, body, dict(r.headers)
@@ -97,28 +94,19 @@ def _credits(h: dict) -> tuple[int | None, int | None]:
         except (TypeError, ValueError):
             return None
     low = {k.lower(): v for k, v in h.items()}
-    return num(low.get("x-requests-last")), num(low.get("x-requests-remaining"))
+    left = num(low.get("x-daily-remaining"))
+    return (None if left is None else COST), left
 
 
 def load_keys(env: dict) -> list[tuple[str, str]]:
-    """Load distinct free keys first, then the explicitly named paid fallback."""
-    paid = env.get("ODDS_API_KEY_20K", "").strip()
-    out, seen = [], set()
-    for var in KEY_VARS:
-        key = env.get(var, "").strip()
-        if not key or key in seen or (key == paid and var != "ODDS_API_KEY_20K"):
-            continue
-        out.append((var, key))
-        seen.add(key)
-    return out
+    return [(var, env[var].strip()) for var in KEY_VARS if env.get(var, "").strip()]
 
 
 def choose_key(remaining: dict, cost: int, tried=()) -> str | None:
-    """Richest eligible FREE key first; paid key only after all free keys are unusable."""
+    """The key with the most requests left today that can afford the call."""
     eligible = [lab for lab, rem in remaining.items()
                 if lab not in tried and rem is not None and rem - RESERVE >= cost]
-    free = [lab for lab in eligible if lab != "ODDS_API_KEY_20K"]
-    return max(free or eligible, key=lambda lab: remaining[lab]) if eligible else None
+    return max(eligible, key=lambda lab: remaining[lab]) if eligible else None
 
 
 def _read_csv(path: Path) -> list[dict]:
@@ -256,94 +244,15 @@ def save_links(data_dir: Path, event_id: str, rows: list[dict], now: datetime) -
     tmp.replace(path)
 
 
-BACKFILL_HOURS = 24
-
-
-def backfill_links(data_dir: Path, events: list[dict], remaining: dict, keys: list[tuple[str, str]], now: datetime) -> list[str]:
-    """One-time catch-up when link capture is first switched on: games tipping within 24 h that have no saved links get
-    one core-market pull (4 credits each) whose link rows are saved. Captures, the pull log and grading are untouched.
-    Each game is tried once (data/links_backfill.json), so this never repeats."""
-    marker = data_dir / "links_backfill.json"
-    try:
-        tried = set(json.loads(marker.read_text())["events"])
-    except Exception:
-        tried = set()
-    have = {r.get("event_id") for r in _read_csv(data_dir / "prop_links.csv")}
-    notes = []
-    for ev in sorted(events, key=lambda e: e["commence_time"]):
-        start = parse_iso(ev["commence_time"])
-        if not (now < start <= now + timedelta(hours=BACKFILL_HOURS)) or ev["id"] in have or ev["id"] in tried:
-            continue
-        lab = choose_key(remaining, len(CORE))
-        if lab is None:
-            notes.append("no credits")
-            break
-        code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", {
-            "apiKey": dict(keys)[lab], "bookmakers": ",".join(LINK_BOOKS), "markets": ",".join(CORE),
-            "oddsFormat": "american", "dateFormat": "iso", "includeLinks": "true"})
-        _, rem = _credits(h)
-        if rem is not None:
-            remaining[lab] = rem
-        if code in (401, 429):
-            remaining[lab] = 0
-            continue
-        if code != 200:
-            continue
-        rows = parse_event_links(body, iso(utcnow()), "backfill")
-        save_links(data_dir, ev["id"], rows, now)
-        tried.add(ev["id"])
-        notes.append(f"{ev.get('away_team')} @ {ev.get('home_team')}: {len(rows)} links")
-    marker.write_text(json.dumps({"events": sorted(tried)}))
-    return notes
-
-
-PROBE_EVERY = timedelta(days=7)
-
-
-def probe_markets(data_dir: Path, events: list[dict], keys: list[tuple[str, str]],
-                  remaining: dict, now: datetime) -> str:
-    """Weekly (1 credit): which markets DK/FD actually post for the next game within 3 h of tip.
-    Saved to data/markets_probe.json so new markets can be evaluated before paying to pull them."""
-    path = data_dir / "markets_probe.json"
-    try:
-        last = parse_iso(json.loads(path.read_text())["probed_at"])
-        if now - last < PROBE_EVERY:
-            return "not_due"
-    except Exception:
-        pass
-    soon = [e for e in events if now < parse_iso(e["commence_time"]) <= now + timedelta(hours=3)]
-    if not soon:
-        return "no_game_near_tip"
-    ev = min(soon, key=lambda e: e["commence_time"])
-    lab = choose_key(remaining, 1)
-    if lab is None:
-        return "no_credits"
-    code, body, h = _get(f"{BASE}/events/{ev['id']}/markets",
-                         {"apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "dateFormat": "iso"})
-    _, rem = _credits(h)
-    if rem is not None:
-        remaining[lab] = rem
-    if code != 200:
-        return f"HTTP {code}"
-    books = {b.get("key"): sorted(m.get("key") for m in b.get("markets") or []) for b in (body or {}).get("bookmakers") or []}
-    path.write_text(json.dumps({"probed_at": iso(now), "event": f"{ev.get('away_team')} @ {ev.get('home_team')}",
-                                "commence_utc": ev.get("commence_time"), "books": books}, indent=1))
-    return "ok"
-
-
 def _days_left(now: datetime) -> float:
     first_next = (now.replace(day=1) + timedelta(days=32)).replace(day=1, hour=0, minute=0, second=0, microsecond=0)
     return max(1.0, (first_next - now).total_seconds() / 86400)
 
 
 def budget(total_remaining: int | None, now: datetime, pull_type: str) -> list[str] | None:
-    """Markets to request (core only), or None to skip.
-    Pre-game core is always pulled. Morning core is pulled only if the credits left afterwards
-    still cover every pre-game pull through the end of the month (assumes monthly reset)."""
-    if total_remaining is None or pull_type == "pregame":
-        return list(CORE)
-    pre_core = len(CORE) * GAMES_PER_DAY_EST * _days_left(now)
-    if total_remaining - GUARD_RESERVE - len(CORE) >= pre_core:
+    """Markets to request, or None to skip. Pre-game is always pulled; the morning pull is skipped only when
+    today's requests are nearly used up."""
+    if total_remaining is None or pull_type == "pregame" or total_remaining - GUARD_RESERVE >= COST:
         return list(CORE)
     return None
 
@@ -356,11 +265,11 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         summary["status"] = "no_key"
         return summary
 
-    # 1) Free events call per key: upcoming games + each key's remaining credits.
+    # 1) Events call: upcoming games + requests left today.
     events: list[dict] | None = None
     remaining: dict[str, int | None] = {}
     for label, key in keys:
-        code, body, h = _get(f"{BASE}/events", {"apiKey": key, "dateFormat": "iso"})
+        code, body, h = _get(f"{BASE}/events", {"apiKey": key})
         _, rem = _credits(h)
         remaining[label] = rem if code == 200 else (0 if code in (401, 429) else None)
         if code == 200 and events is None and isinstance(body, list):
@@ -372,11 +281,6 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         summary["status"] = "failed"
         return summary
 
-    try:
-        summary["markets_probe"] = probe_markets(data_dir, events, keys, remaining, now)
-    except Exception as e:
-        summary["errors"].append(f"markets probe: {type(e).__name__}")
-
     migrate_columns(data_dir / "prop_captures.csv", CAPTURE_FIELDS)
     migrate_columns(data_dir / "pull_log.csv", PULL_FIELDS)
     done, empty_logged = done_pulls(data_dir)
@@ -385,7 +289,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
     summary["pregame_pulled"] = False
     log_rows, cap_rows = [], []
 
-    # 2) Use eligible free keys before the paid fallback for every due game.
+    # 2) One request per due game.
     for ev, ptype in games:
         start = parse_iso(ev["commence_time"])
         mins = int((start - now).total_seconds() // 60)
@@ -400,7 +304,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
                 empty_logged.add((ev["id"], ptype))
             summary["pulled"].append({"matchup": matchup, "type": ptype, "status": "skipped", "rows": 0})
             continue
-        cost = len(markets)
+        cost = COST
         tried: set[str] = set()
         status, note, rows, last, rem_after, used = "failed", "", [], None, None, ""
         while True:
@@ -413,13 +317,13 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
             key = dict(keys)[lab]
             captured = iso(utcnow())
             params = {"apiKey": key, "bookmakers": ",".join(BOOKS), "markets": ",".join(markets),
-                      "oddsFormat": "american", "dateFormat": "iso"}
+                      "oddsFormat": "american"}
             if LINKS_ENABLED:
-                params["includeLinks"] = "true"
+                params["includeBookIds"] = "true"
             code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", params)
             if LINKS_ENABLED and code not in (200, 401, 429):
                 # The link option must never cost us a line: if the request fails with it, ask again without.
-                params.pop("includeLinks", None)
+                params.pop("includeBookIds", None)
                 code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", params)
             last, rem_after = _credits(h)
             if rem_after is not None:
@@ -457,11 +361,6 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
 
     _append_csv(data_dir / "prop_captures.csv", CAPTURE_FIELDS, cap_rows)
     _append_csv(data_dir / "pull_log.csv", PULL_FIELDS, log_rows)
-    if LINKS_ENABLED and LINKS_BACKFILL:
-        try:
-            summary["links_backfill"] = backfill_links(data_dir, events, remaining, keys, now)
-        except Exception as e:
-            summary["errors"].append(f"links backfill: {type(e).__name__}")
     summary["credits"] = remaining
     failed = [p for p in summary["pulled"] if p["status"] == "failed"]
     summary["status"] = "failed" if failed else "ok"

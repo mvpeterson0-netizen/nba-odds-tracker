@@ -112,7 +112,7 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
     if skip_odds:
         status["odds"] = status["props"] = "skipped"
     elif not keys:
-        log.info("odds/props        skipped (no ODDS_API_KEY set)")
+        log.info("odds/props        skipped (no PROPLINE_API_KEY set)")
         status["odds"] = status["props"] = "no_key"
     else:
         # Player props: checked every run, pulled once per game ~3 h before tip.
@@ -153,7 +153,7 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
                 fetched = now.strftime("%Y-%m-%dT%H:%M:%SZ")
                 rows = odds.parse_odds(raw, fetched)
                 if not links_only:
-                    write(out, day, "odds", envelope("the-odds-api", rows, quota=quota))
+                    write(out, day, "odds", envelope("propline", rows, quota=quota))
                     # Every pull is also appended to a permanent log (one CSV per month).
                     odds.append_log(out / "odds_log" / f"{fetched[:7]}.csv", rows, fetched)
                 try:

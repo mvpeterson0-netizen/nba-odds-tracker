@@ -18,7 +18,7 @@ snapshots to `data/`.
 | --- | --- | --- |
 | Today's games, yesterday's results, standings, injuries | ESPN public JSON endpoints | No |
 | Player updates (notes icon): ESPN status notes, player-tagged ESPN headlines | ESPN public JSON endpoints (injuries + league news, 1 extra request per run) | No |
-| Sportsbook odds (moneyline, spread, total) | [The Odds API](https://the-odds-api.com/liveapi/guides/v4/) v4 | Yes — `ODDS_API_KEY` |
+| Sportsbook odds (moneyline, spread, total) | [PropLine](https://prop-line.com/docs) | Yes — `PROPLINE_API_KEY` |
 
 ESPN's endpoints are **unofficial and undocumented**; field names can change without
 notice. Parsers read every field defensively, and one failing source doesn't stop the
@@ -46,18 +46,14 @@ points** only, styled like the NBA side (Board, Results, player pages, Log, Guid
 - Games, rankings, conferences, box scores, rosters: ESPN men's college basketball feeds. Power 4 comes from each team's ESPN
   `conferenceId` (2 ACC, 7 Big Ten, 8 Big 12, 23 SEC). `P4_MODE` in `cbb_tracker/espn.py`: `"either"` (default; a Power 4 team
   vs a mid-major counts) or `"both"` (Power 4 vs Power 4 only).
-- Player points: The Odds API `basketball_ncaab`, `player_points`, DraftKings/FanDuel, pulled **once per game, at 8 AM Central**
-  (retried about hourly until the books post them, up to tip). 1 credit per game pulled (an empty answer is free). That morning
+- Player points: PropLine `basketball_ncaab`, `player_points`, DraftKings/FanDuel, pulled **once per game, at 8 AM Central**
+  (retried about hourly until the books post them, up to tip). 1 request per game pulled. That morning
   line is the graded line; set `PROP_PULLS = ("morning", "pregame")` in `cbb_tracker/props.py` to add a pull ~1 h before tip.
-- Game spreads and totals (`cbb_tracker/lines.py`): one bulk `/odds` call (`spreads,totals`; 2 credits however many games it
+- Game spreads and totals (`cbb_tracker/lines.py`): one bulk `/odds` call (`spreads,totals`; 1 request however many games it
   returns) at **8 AM Central** and again when a Power 4 game is within ~70 min of tip. Shown beside each game, with the move
   since 8 AM; not graded. Raw rows: `data/cbb/line_captures.csv`, calls: `lines_log.csv`.
-- Credits come from the **same keys** as the NBA; college never spends credits the NBA pre-game pulls need for the rest of the
-  month. Books post college props for only some games; the rest show under "No points lines".
-- Team model (Teams tab): how the model score is built, its parameters, limits and change log are in `docs/CBB_TEAM_MODEL.md`. Bump `MODEL_VERSION` in `cbb_tracker/team_metrics.py` and add a log row whenever the model changes.
-- Credit use: `python -m cbb_tracker.credits --since 2026-11-02` summarizes college spend by day and type from the pull logs,
-  next to the all-keys balance drop from `data/cbb/credit_log.csv` (a balance snapshot per run when it changes).
-- ESPN and the Odds API spell some schools differently. Odds events matching no ESPN game are listed in the CBB Log tab;
+- Requests come from the same PropLine key as the NBA (free plan: 1,000 a day); college always leaves a cushion for the NBA pre-game pulls.
+- ESPN and PropLine spell some schools differently. Odds events matching no ESPN game are listed in the CBB Log tab;
   add an alias in `cbb_tracker/teams.py` if a Power 4 game appears there.
 - Local: `python -m cbb_tracker` (needs network), `python -m cbb_tracker.build data/cbb site/data`.
 
@@ -84,10 +80,10 @@ failed; the site shows a warning banner.
 ## Adding the odds key
 
 1. Repo → **Settings → Secrets and variables → Actions → New repository secret**
-2. Name: `ODDS_API_KEY`, value: your key
+2. Name: `PROPLINE_API_KEY`, value: your key
 3. Next run picks it up automatically — no code change.
 
-Each odds call spends quota (roughly markets × regions; 3 markets × 1 region here).
+Each odds call is one request against the daily limit.
 The quota left is saved in `data/latest/odds.json` under `quota`.
 
 ## Run locally
@@ -97,7 +93,7 @@ pip install -r requirements.txt -r requirements-dev.txt
 pytest -q
 python -m nba_tracker                     # today
 python -m nba_tracker --date 2026-10-21   # a specific date
-ODDS_API_KEY=xxx python -m nba_tracker    # include odds
+PROPLINE_API_KEY=xxx python -m nba_tracker    # include odds
 ```
 
 

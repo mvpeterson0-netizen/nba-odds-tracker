@@ -1,4 +1,4 @@
-"""Parser tests against small, hand-built payloads shaped like ESPN / Odds API responses.
+"""Parser tests against small, hand-built payloads shaped like ESPN / PropLine responses.
 
 The fixtures are illustrative, not captured live responses — re-check them against
 real payloads once the workflow has run and saved data.
@@ -111,9 +111,9 @@ def test_odds():
 
 
 def test_odds_key_optional(monkeypatch):
-    monkeypatch.delenv("ODDS_API_KEY", raising=False)
+    monkeypatch.delenv("PROPLINE_API_KEY", raising=False)
     assert odds.api_key() is None
-    monkeypatch.setenv("ODDS_API_KEY", "  ")
+    monkeypatch.setenv("PROPLINE_API_KEY", "  ")
     assert odds.api_key() is None
 
 
@@ -145,10 +145,8 @@ def test_in_play_flag_and_log(tmp_path):
 
 
 def test_backup_key_names(monkeypatch):
-    for v in odds.KEY_VARS:
-        monkeypatch.delenv(v, raising=False)
-    monkeypatch.setenv("ODDS_API_KEY_3", "k3")
-    assert odds.api_key() == "k3"
+    monkeypatch.setenv("PROPLINE_API_KEY", " k ")
+    assert odds.api_key() == "k"
 
 
 def test_parse_links_keeps_only_upcoming_spread_total_fd_dk():

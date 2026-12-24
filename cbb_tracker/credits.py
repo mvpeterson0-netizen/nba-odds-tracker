@@ -1,4 +1,4 @@
-"""How many Odds API credits college basketball has used.
+"""How many odds requests college basketball has used (Odds API credits before 2026-12-24).
 
     python -m cbb_tracker.credits [--since 2026-11-02] [--until 2026-11-05] [--data data/cbb]
 

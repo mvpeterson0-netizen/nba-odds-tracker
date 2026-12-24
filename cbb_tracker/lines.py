@@ -1,7 +1,7 @@
-"""Power 4 game lines (spread and total) from The Odds API, in bulk.
+"""Power 4 game lines (spread and total) from PropLine, in bulk.
 
-One call to /odds returns every upcoming game for the sport, so it costs markets x regions (2 spreads+totals x 1 US
-region = 2 credits) however many games come back. We keep only the Power 4 games matched on ESPN.
+One call to /odds returns every upcoming game for the sport: one request however many games come back. We keep only
+the Power 4 games matched on ESPN.
 
   8 AM   first run at or after 8:00 AM Central on a day with Power 4 games (retried about hourly until some line posts)
   1 hour first run within ~70 minutes of a game's tip; one call serves every game inside that window
@@ -83,7 +83,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict,
         path.write_text(json.dumps(state))
         return out
     ptype = "morning" if morning else "pregame"
-    cost = len(MARKETS)
+    cost = 1
     total = None if any(v is None for v in remaining.values()) else sum(v for v in remaining.values())
     if not credits_ok(total, now, "pregame", cost):
         out["status"] = "skipped"
@@ -99,7 +99,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict,
             break
         tried.add(lab)
         code, resp, h = _get(f"{BASE}/odds", {"apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "markets": ",".join(MARKETS),
-                                              "oddsFormat": "american", "dateFormat": "iso"})
+                                              "oddsFormat": "american"})
         last, rem_after = _credits(h)
         if rem_after is not None:
             remaining[lab] = rem_after

@@ -20,13 +20,13 @@ def fake_get_factory(calls, odds_codes):
         calls.append((url, params["apiKey"]))
         if url.endswith("/markets"):
             return 200, {"bookmakers": [{"key": "draftkings", "markets": [{"key": "player_blocks"}, {"key": "player_points"}]}]}, \
-                {"x-requests-remaining": "399", "x-requests-last": "1"}
+                {"x-daily-remaining": "399", "x-requests-last": "1"}
         if url.endswith("/events"):
-            rem = {"k1": "3", "k2": "400"}[params["apiKey"]]
-            return 200, EVENTS, {"x-requests-remaining": rem, "x-requests-last": "0"}
+            rem = {"k1": "0", "k2": "400"}[params["apiKey"]]
+            return 200, EVENTS, {"x-daily-remaining": rem, "x-requests-last": "0"}
         code = odds_codes.pop(0)
         if code == 200:
-            return 200, EVENT_ODDS, {"x-requests-remaining": "396", "x-requests-last": "1"}
+            return 200, EVENT_ODDS, {"x-daily-remaining": "396", "x-requests-last": "1"}
         return code, None, {}
     return fake_get
 
@@ -37,29 +37,20 @@ def test_pulls_only_due_game_with_richest_key(tmp_path, monkeypatch):
     s = props.run(tmp_path, [("ODDS_API_KEY", "k1"), ("ODDS_API_KEY_2", "k2")], NOW)
     assert s["status"] == "ok" and s["due"] == 1
     odds_calls = [c for c in calls if c[0].endswith("/odds")]
-    assert odds_calls == [(props.BASE + "/events/soon/odds", "k2")]   # k1 has only 3 credits
+    assert odds_calls == [(props.BASE + "/events/soon/odds", "k2")]   # k1 has no requests left
     caps = (tmp_path / "prop_captures.csv").read_text().splitlines()
     assert len(caps) == 3 and "Nikola Jokic" in caps[1] and ",150," in caps[1]  # 150 min before tip
     # Second run: already captured, nothing pulled.
     calls.clear()
     s2 = props.run(tmp_path, [("ODDS_API_KEY", "k1"), ("ODDS_API_KEY_2", "k2")], NOW)
-    assert s2["due"] == 0 and not [c for c in calls if "/events/" in c[0]]   # probe not due again within a week
-
-
-def test_markets_probe_saved(tmp_path, monkeypatch):
-    import json
-    monkeypatch.setattr(props, "_get", fake_get_factory([], [200]))
-    s = props.run(tmp_path, [("ODDS_API_KEY_2", "k2")], NOW)
-    assert s["markets_probe"] == "ok"
-    p = json.loads((tmp_path / "markets_probe.json").read_text())
-    assert p["books"]["draftkings"] == ["player_blocks", "player_points"]
+    assert s2["due"] == 0 and not [c for c in calls if "/events/" in c[0]]   
 
 
 def test_falls_back_to_next_key_on_429(tmp_path, monkeypatch):
     calls = []
     monkeypatch.setattr(props, "_get", fake_get_factory(calls, [429]))
     s = props.run(tmp_path, [("ODDS_API_KEY", "k1"), ("ODDS_API_KEY_2", "k2")], NOW)
-    # k2 failed with 429; k1 can't afford 4 credits -> logged, retried next run
+    # k2 failed with 429; k1 has nothing left -> logged, retried next run
     assert s["pulled"][0]["status"] in ("failed", "no_credits")
     assert ("soon", "pregame") not in props.done_pulls(tmp_path)[0]
 
@@ -71,8 +62,8 @@ def test_budget_priorities():
     assert props.budget(5000, now, "pregame") == core and props.budget(5000, now, "morning") == core
     assert props.budget(485, now, "morning") == core
     # Very low: morning skipped to protect pre-game pulls; pre-game still core.
-    assert props.budget(150, now, "morning") is None
-    assert props.budget(150, now, "pregame") == core
+    assert props.budget(20, now, "morning") is None
+    assert props.budget(20, now, "pregame") == core
     assert props.budget(None, now, "morning") == core
 
 
@@ -108,8 +99,8 @@ def test_lines_due():
 def test_empty_logged_once(tmp_path, monkeypatch):
     def empty_get(url, params, timeout=25.0):
         if url.endswith("/events"):
-            return 200, EVENTS, {"x-requests-remaining": "400"}
-        return 200, {**EVENT_ODDS, "bookmakers": []}, {"x-requests-remaining": "400", "x-requests-last": "0"}
+            return 200, EVENTS, {"x-daily-remaining": "400"}
+        return 200, {**EVENT_ODDS, "bookmakers": []}, {"x-daily-remaining": "400", "x-requests-last": "0"}
     monkeypatch.setattr(props, "_get", empty_get)
     props.run(tmp_path, [("ODDS_API_KEY", "k")], NOW)
     props.run(tmp_path, [("ODDS_API_KEY", "k")], NOW)
@@ -125,20 +116,6 @@ def test_migrates_old_files(tmp_path):
     assert props.done_pulls(tmp_path)[0] == {("e1", "pregame")}
 
 
-def test_free_keys_before_paid_even_when_paid_is_richer():
-    assert props.choose_key({'ODDS_API_KEY': 5, 'ODDS_API_KEY_20K': 12945}, 4) == 'ODDS_API_KEY'
-    assert props.choose_key({'ODDS_API_KEY': 3, 'ODDS_API_KEY_20K': 12945}, 4) == 'ODDS_API_KEY_20K'
-    assert props.choose_key({'ODDS_API_KEY': 5, 'ODDS_API_KEY_20K': 12945}, 4, {'ODDS_API_KEY'}) == 'ODDS_API_KEY_20K'
-    assert props.choose_key({'ODDS_API_KEY': None, 'ODDS_API_KEY_20K': 3}, 4) is None
-    assert props.choose_key({'ODDS_API_KEY': 2, 'ODDS_API_KEY_20K': 12945}, 1) == 'ODDS_API_KEY'
-
-
-def test_load_keys_deduplicates_and_keeps_paid_last():
-    assert props.load_keys({'ODDS_API_KEY': ' paid ', 'ODDS_API_KEY_2': 'free',
-                            'ODDS_API_KEY_3': 'free', 'ODDS_API_KEY_20K': 'paid'}) == [
-        ('ODDS_API_KEY_2', 'free'), ('ODDS_API_KEY_20K', 'paid')]
-
-
 def test_fanduel_links_requested_and_saved_latest_only(tmp_path, monkeypatch):
     import csv
     odds = {**EVENT_ODDS, "bookmakers": EVENT_ODDS["bookmakers"] + [{"key": "fanduel", "markets": [
@@ -150,11 +127,11 @@ def test_fanduel_links_requested_and_saved_latest_only(tmp_path, monkeypatch):
 
     def fake_get(url, params, timeout=25.0):
         if url.endswith("/events"):
-            return 200, EVENTS, {"x-requests-remaining": "400", "x-requests-last": "0"}
+            return 200, EVENTS, {"x-daily-remaining": "400", "x-requests-last": "0"}
         if url.endswith("/markets"):
-            return 200, {"bookmakers": []}, {"x-requests-remaining": "400", "x-requests-last": "1"}
-        seen.append(params.get("includeLinks"))
-        return 200, odds, {"x-requests-remaining": "396", "x-requests-last": "1"}
+            return 200, {"bookmakers": []}, {"x-daily-remaining": "400", "x-requests-last": "1"}
+        seen.append(params.get("includeBookIds"))
+        return 200, odds, {"x-daily-remaining": "396", "x-requests-last": "1"}
     monkeypatch.setattr(props, "_get", fake_get)
     props.run(tmp_path, [("ODDS_API_KEY", "k")], NOW)
     assert seen == ["true"]
@@ -165,26 +142,19 @@ def test_fanduel_links_requested_and_saved_latest_only(tmp_path, monkeypatch):
     assert len(list(csv.DictReader((tmp_path / "prop_links.csv").open()))) == 1
 
 
-def test_link_backfill_runs_once_and_only_saves_links(tmp_path, monkeypatch):
-    import csv
-    odds = {**EVENT_ODDS, "bookmakers": [{"key": "fanduel", "markets": [{"key": "player_points", "last_update": "x", "outcomes": [
-        {"name": "Over", "description": "Nikola Jokic", "price": -110, "point": 27.5,
-         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=1&selectionId=2"}]}]}]}
-    calls = []
-
-    def fake_get(url, params, timeout=25.0):
-        if url.endswith("/events"):
-            return 200, EVENTS, {"x-requests-remaining": "400", "x-requests-last": "0"}
-        if url.endswith("/markets"):
-            return 200, {"bookmakers": []}, {"x-requests-remaining": "400", "x-requests-last": "1"}
-        calls.append(url)
-        return 200, {**odds, "id": url.split("/events/")[1].split("/")[0]}, {"x-requests-remaining": "396", "x-requests-last": "1"}
-    monkeypatch.setattr(props, "_get", fake_get)
-    monkeypatch.setattr(props, "LINKS_BACKFILL", True)
-    now = datetime(2026, 10, 22, 3, 0, tzinfo=timezone.utc)       # the evening before: nothing due
-    s = props.run(tmp_path, [("ODDS_API_KEY", "k")], now)
-    assert len(calls) == 2 and len(s["links_backfill"]) == 2     # "started" (23:00) and "soon" (01:30) tip within 24 h
-    assert len(list(csv.DictReader((tmp_path / "prop_links.csv").open()))) == 2
-    assert not (tmp_path / "prop_captures.csv").exists() or "Jokic" not in (tmp_path / "prop_captures.csv").read_text()
-    props.run(tmp_path, [("ODDS_API_KEY", "k")], now)
-    assert len(calls) == 2                                       # tried once, never again
+def test_propline_keeps_main_lines_and_builds_slip_links():
+    from nba_tracker.propline import normalize
+    fd = {"name": "Over", "description": "A", "price": -110, "point": 10.5, "book_market_id": "42.1",
+          "book_outcome_id": "742.9:777"}
+    dk = {**fd, "book_market_id": None, "book_outcome_id": "0QA1#2_13L4Q1-5Q20"}
+    market = lambda o, **kw: {"key": "player_points", "line_type": "main", "outcomes": [o], **kw}
+    ev = normalize({"commence_time": "2026-12-25T17:10:00+00:00", "bookmakers": [
+        {"key": "fanduel", "markets": [market(fd), market(fd, line_type="milestone"), market(fd, line_type="alternate"),
+                                       market(fd, team="Knicks"), market(fd, suspended_at="x")]},
+        {"key": "draftkings", "markets": [market(dk)]}]})
+    assert ev["commence_time"] == "2026-12-25T17:10:00Z"
+    f, d = (b["markets"] for b in ev["bookmakers"])
+    assert len(f) == 1 and f[0]["outcomes"][0]["link"] == \
+        "https://sportsbook.fanduel.com/addToBetslip?marketId=42.1&selectionId=777"
+    assert d[0]["outcomes"][0]["link"] == "https://sportsbook.draftkings.com/?outcomes=0QA1%232_13L4Q1-5Q20"
+    assert normalize(None) is None

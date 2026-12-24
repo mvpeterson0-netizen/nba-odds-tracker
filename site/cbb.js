@@ -306,7 +306,7 @@
       h += `</div>`;
       const pr = run.props;
       if (pr) {
-        h += `<div class="kv" style="margin-top:8px">` + Object.entries(pr.credits || {}).map(([k, v]) => `<div>Credits left (${esc(k)})</div><div>${v ?? "?"}</div>`).join("") +
+        h += `<div class="kv" style="margin-top:8px">` + Object.entries(pr.credits || {}).map(([k, v]) => `<div>PropLine requests left today</div><div>${v ?? "?"}</div>`).join("") +
           (pr.events != null ? `<div>Odds events seen</div><div>${pr.events} <span class="muted small">(${pr.p4_events} matched to Power 4 games)</span></div>` : "") + `</div>`;
       }
     } else h += NA("Run summary not found. The first college run may still be in progress.");
@@ -320,7 +320,7 @@
         <tr><td data-label="Data">Box scores, rosters</td><td data-label="Source">ESPN game summary and roster feeds</td><td class="note">Same caveat. Disney's Terms of Use limit use to personal, noncommercial use and bar automated access.</td></tr>
         <tr><td data-label="Data">Team pace and four factors</td><td data-label="Source">Computed here from ESPN's player box scores (shots, free throws, rebounds, turnovers summed per team)</td><td class="note">Same ESPN caveat. ESPN's separate "team turnovers" line is not included, so turnovers can read slightly low.</td></tr>
         <tr><td data-label="Data">Opponent-adjusted offense, defense, tempo</td><td data-label="Source"><a href="https://barttorvik.com/">Barttorvik (T-Rank)</a> team results CSV, saved once a day</td><td class="note">Public file; no terms of use found, so confirm with the site before any use beyond personal. The file's format can change.</td></tr>
-        <tr><td data-label="Data">Player points lines</td><td data-label="Source"><a href="https://the-odds-api.com/liveapi/guides/v4/">The Odds API v4</a></td><td class="note">DraftKings and FanDuel, points only (1 credit per game pulled; an empty answer is free). Shares the NBA's credits; the NBA pre-game pulls are never starved.</td></tr>
+        <tr><td data-label="Data">Player points lines</td><td data-label="Source"><a href="https://prop-line.com/docs">PropLine</a></td><td class="note">DraftKings and FanDuel, points only (1 request per game pulled). Shares the NBA's daily request limit; the NBA pre-game pulls are never starved.</td></tr>
       </tbody></table></div></div>`;
     return h;
   }
@@ -329,7 +329,7 @@
   function viewGuide() {
     return `<div class="panel"><h3>How the college board works</h3><div class="body guide">
       <p><b>What's tracked.</b> Power 4 games (ACC, Big Ten, Big 12, SEC), and only <b>player points</b>. By default a game counts when at least one team is Power 4, so a Power 4 team against a mid-major is included; the Log tab shows which setting is live. Conferences come from ESPN's current membership. Ranks (#) are ESPN's AP-style ranks for the top 25.</p>
-      <p><b>Player lines.</b> DraftKings and FanDuel points props from The Odds API, pulled <b>once per game, at 8:00 AM Central</b> on game day (re-checked about hourly until the books post them, up to tip). Books post college props for only some games, so many games show under "No points lines". That morning line is the one graded; it is not updated later, so it can differ from the closing line. DraftKings is shown and graded; FanDuel is used when DraftKings has no line for that player.</p>
+      <p><b>Player lines.</b> DraftKings and FanDuel points props from PropLine, pulled <b>once per game, at 8:00 AM Central</b> on game day (re-checked about hourly until the books post them, up to tip). Books post college props for only some games, so many games show under "No points lines". That morning line is the one graded; it is not updated later, so it can differ from the closing line. DraftKings is shown and graded; FanDuel is used when DraftKings has no line for that player.</p>
       <p><b>Game lines.</b> Each game's spread (shown for the home team) and total come from the same books, captured at <b>8:00 AM Central</b> and again about <b>1 hour before tip</b>. The header shows the latest capture, with ▲/▼ for the move since 8 AM. They are for context only and are not graded.</p>
       <p><b>Grading.</b> Once the game is final, the player's actual points from ESPN's box score are compared with the line: over, under or push. A player with a line who didn't play is <i>void</i>. Results hides voids and pushes, like the NBA.</p>
       <p><b>AVG / L5 / HIT / Trend.</b> Same as the NBA tab (season average, last-5 average, how many of the last ${HIT_N} games went over <i>today's</i> line (not the lines he had in those games; games with no line are simply marked "no line" in the game log), last ${TREND.lastN} vs season ±${TREND.pct}%), but computed over the games Dime tracks: Power 4 games since opening night (Nov 2). A mid-major player's numbers only include his games against Power 4 teams, and a Power 4 player's games against other opponents (such as Division II exhibitions) aren't counted.</p>
