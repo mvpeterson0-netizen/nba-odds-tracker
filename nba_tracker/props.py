@@ -147,6 +147,14 @@ def migrate_columns(path: Path, fields: list[str], default_type: str = "pregame"
     tmp.replace(path)
 
 
+def save_events(data_dir: Path, events: list[dict], now: datetime) -> None:
+    """The upcoming games, for refresh.py (so it doesn't have to spend a request asking again)."""
+    path = data_dir / "refresh" / "events.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    keep = [{k: e.get(k) for k in ("id", "commence_time", "home_team", "away_team")} for e in events]
+    path.write_text(json.dumps({"at": iso(now), "events": keep}) + "\n", encoding="utf-8")
+
+
 def done_pulls(data_dir: Path) -> tuple[set, set]:
     """(event, pull_type) pairs already captured, and pairs already logged as 'empty'."""
     done, empty = set(), set()
@@ -282,6 +290,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         summary["status"] = "failed"
         return summary
 
+    save_events(data_dir, events, now)
     migrate_columns(data_dir / "prop_captures.csv", CAPTURE_FIELDS)
     migrate_columns(data_dir / "pull_log.csv", PULL_FIELDS)
     done, empty_logged = done_pulls(data_dir)

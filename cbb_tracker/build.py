@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from nba_tracker.refresh import upcoming_rows
 from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, norm_name
 
 from .teams import find_game
@@ -70,9 +71,13 @@ def _game_lines(caps: list[dict], match_rows: list[dict], games: dict) -> dict:
     return out
 
 
-def build(data_dir: Path, now: datetime | None = None) -> dict:
+def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -> dict:
+    """`refreshed=False` leaves out the 15-minute refresh lines (scheduled pulls only)."""
     now = now or datetime.now(timezone.utc)
     caps = _read(data_dir / "prop_captures.csv")
+    moves = data_dir / "refresh"
+    if refreshed:
+        caps += upcoming_rows(moves / "moves", now)
     box = _read(data_dir / "player_games.csv")
     games = _json(data_dir / "games.json", {})
     # Yesterday's, today's and tomorrow's Power 4 scoreboards add upcoming and live games (and live scores).
@@ -195,7 +200,8 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
         lines[aid][gid] = {MK: obj}
 
     # ---- game spreads and totals (lines.py): latest pre-tip capture per book, plus the 8 AM one for movement
-    game_lines = _game_lines(_read(data_dir / "line_captures.csv"), match_rows, games)
+    game_lines = _game_lines(_read(data_dir / "line_captures.csv") + (upcoming_rows(moves / "line_moves", now) if refreshed else []),
+                             match_rows, games)
 
     # Keep the site file lean: games without any line are only needed for the board's three days.
     with_lines = {gid for gs in lines.values() for gid in gs} | set(game_lines)

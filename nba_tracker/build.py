@@ -14,6 +14,8 @@ Grading (same rules as the NFL tracker):
 
 from __future__ import annotations
 
+from . import refresh
+
 import csv
 import json
 import re
@@ -167,7 +169,7 @@ def bet_links(rows: list[dict], resolve, now: datetime) -> dict:
 
 def build(data_dir: Path, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
-    caps = _read(data_dir / "prop_captures.csv")
+    caps = _read(data_dir / "prop_captures.csv") + refresh.upcoming_rows(data_dir / "refresh" / "moves", now)
     box = _read(data_dir / "player_games.csv")
     games = _json(data_dir / "games.json", {})
     # Yesterday's, today's and tomorrow's scoreboards add upcoming/live games (and live scores).

@@ -22,6 +22,7 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from . import refresh
 from .build import norm_name, norm_team, _read, _json, _f
 
 FREEZE_DATE = "2026-11-28"
@@ -279,7 +280,8 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
 
     # props: pregame latest per (event, market, player, book) for grading; latest of any pull for upcoming plays
     pre, cur = {}, {}
-    for r in _read(data_dir / "prop_captures.csv"):
+    # refresh rows only cover games that haven't tipped, and only feed the newest line shown on a play (never a graded one)
+    for r in _read(data_dir / "prop_captures.csv") + refresh.upcoming_rows(data_dir / "refresh" / "moves", now):
         if r.get("market") not in PROP_MK:
             continue
         key = (r["event_id"], r["market"], r["player"], r["book"])
@@ -434,7 +436,7 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
                 out[sig]["bets"].append({**base, "why": why, "actual": act, "res": res, "u": u})
             else:
                 out[sig]["plays"].append({**base, "why": why, "state": g.get("state"),
-                                          "pull": "pre-game" if ln.get("pull") == "pregame" else "7 AM"})
+                                          "pull": {"pregame": "pre-game", "refresh": "latest"}.get(ln.get("pull"), "7 AM")})
 
         p = prev_info(gid, team)
         if p and p["ot"] and past and past[-1]["game_id"] == p["gid"] and past[-1].get("starter") == "True":

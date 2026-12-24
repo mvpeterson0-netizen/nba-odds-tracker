@@ -102,5 +102,5 @@ def record(data_dir: Path, games: dict, game_lines: dict, now: datetime) -> dict
 
 def run(data_dir: Path, now: datetime) -> dict:
     from .build import build                          # late import: build reads every data file, so only pay for it when needed
-    d = build(data_dir, now)
+    d = build(data_dir, now, refreshed=False)   # model rules use the 8 AM and pregame lines only
     return record(data_dir, d["games"], d["game_lines"], now)

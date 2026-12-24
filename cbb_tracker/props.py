@@ -128,6 +128,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
     p4_events, unmatched = classify(events, games, now, end)
     summary.update({"events": len(events), "p4_events": len(p4_events), "unmatched": unmatched[:30]})
 
+    nba.save_events(data_dir, [ev for ev, _ in p4_events], now)
     migrate_columns(data_dir / "prop_captures.csv", CAPTURE_FIELDS)
     migrate_columns(data_dir / "pull_log.csv", PULL_FIELDS)
     done, empty_logged = done_pulls(data_dir)

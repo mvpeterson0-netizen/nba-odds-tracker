@@ -96,7 +96,7 @@ function viewLog() {
       <tr><td data-label="Data">Player updates (notes icon)</td><td data-label="Source">ESPN injury + news feeds, ESPN box scores and rosters</td><td class="note">Unofficial, undocumented endpoints (no key, no SLA); may change or be blocked at any time. Disney's Terms of Use limit use to personal, noncommercial use and bar automated access. One extra request per run (league news).</td></tr>
       <tr><td data-label="Data">Sportsbook odds</td><td data-label="Source"><a href="https://prop-line.com/docs">PropLine</a></td><td class="note">US books; moneyline, spread, total in American odds. Each pull is one request against the daily limit. No-vig % = each book's two moneyline prices normalized to 100%, averaged across books.</td></tr>
     </tbody></table>
-    <p class="muted small">Lines are pulled at 7:00 AM Central for the NBA (and about 1 hour before each tip) and 8:00 AM Central for college; ESPN data refreshes on every run. Code and raw data: <a href="https://github.com/${esc(repo())}">github.com/${esc(repo())}</a></p>
+    <p class="muted small">Lines are pulled at 7:00 AM Central for the NBA (and about 1 hour before each tip) and 8:00 AM Central for college, then refreshed about every 15 minutes until tip; ESPN data refreshes on every run. Code and raw data: <a href="https://github.com/${esc(repo())}">github.com/${esc(repo())}</a></p>
   </div></div>`;
   return h;
 }
@@ -132,7 +132,7 @@ const FOOT = {
     Lines: <a href="https://prop-line.com">PropLine</a> (props: DraftKings, FanDuel), captured about 3 hours before tip — not closing lines.
     Research tool only; not betting advice.`,
   cbb: `Power 4 men's college basketball. Games, rankings and box scores: ESPN public data feeds (unofficial; can change without notice).
-    Player points: <a href="https://prop-line.com">PropLine</a> (DraftKings, FanDuel), pulled once at 8 AM Central. Spread and total: 8 AM Central and about 1 hour before tip.
+    Player points: <a href="https://prop-line.com">PropLine</a> (DraftKings, FanDuel), pulled at 8 AM Central. Spread and total: 8 AM Central and about 1 hour before tip. Both refresh until tip.
     Research tool only; not betting advice.`,
 };
 const savedMode = () => { try { return localStorage.getItem("dime-mode") === "cbb" ? "cbb" : "nba"; } catch { return "nba"; } };

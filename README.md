@@ -71,10 +71,12 @@ once the key exists). Each is `{fetched_at, source, count, ..., rows: [...]}`.
 ## Schedule
 
 `.github/workflows/update-data.yml` runs tests, collects data, commits it, and redeploys the
-site to GitHub Pages. NBA player props and game lines are pulled at **8:00 AM Central** on game day
+site to GitHub Pages. NBA player props and game lines are pulled at **7:00 AM Central** on game day
 and again **about 1 hour before each tip** (the graded line). College is different: see the College basketball section. GitHub's own schedule is
 best-effort, so an external trigger should call the workflow's "Run workflow" (dispatch) API
-every 30 minutes. If a source fails, the rest still publish and the run is marked
+every 15 minutes. From the morning pull until tip, every run also refreshes the lines (`nba_tracker/refresh.py`):
+changes are kept in `data/refresh/` and `data/cbb/refresh/`, the graded line stays the pull about 1 hour before tip,
+and the interval stretches on big slates to stay inside PropLine's daily request limit. If a source fails, the rest still publish and the run is marked
 failed; the site shows a warning banner.
 
 ## Adding the odds key
