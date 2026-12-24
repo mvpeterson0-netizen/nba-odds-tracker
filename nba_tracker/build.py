@@ -77,10 +77,16 @@ def _est_am(mk: str, comps: list[dict]) -> dict:
 BOOK_ORDER = ["draftkings", "fanduel"]
 
 
+# Book spelling -> ESPN spelling, both already normalized.
+NAME_ALIASES = {"cam johnson": "cameron johnson", "carlton carrington": "bub carrington",
+                "herb jones": "herbert jones", "ron holland": "ronald holland"}
+
+
 def norm_name(n: str) -> str:
     s = unicodedata.normalize("NFKD", str(n or "")).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z ]", "", s.replace("-", " "))
-    return " ".join(w for w in s.split() if w not in {"jr", "sr", "ii", "iii", "iv", "v"})
+    name = " ".join(w for w in s.split() if w not in {"jr", "sr", "ii", "iii", "iv", "v"})
+    return NAME_ALIASES.get(name, name)
 
 
 def norm_team(n: str) -> str:

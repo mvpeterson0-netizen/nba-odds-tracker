@@ -158,3 +158,11 @@ def test_propline_keeps_main_lines_and_builds_slip_links():
         "https://sportsbook.fanduel.com/addToBetslip?marketId=42.1&selectionId=777"
     assert d[0]["outcomes"][0]["link"] == "https://sportsbook.draftkings.com/?outcomes=0QA1%232_13L4Q1-5Q20"
     assert normalize(None) is None
+
+
+def test_book_nicknames_match_espn_and_combos_are_pulled():
+    from nba_tracker.build import norm_name
+    for book, espn in [("Cam Johnson", "Cameron Johnson"), ("Carlton Carrington", "Bub Carrington"),
+                       ("Herb Jones", "Herbert Jones"), ("Ron Holland", "Ronald Holland II")]:
+        assert norm_name(book) == norm_name(espn)
+    assert "player_points_rebounds_assists" in props.CORE and len(props.CORE) == 8

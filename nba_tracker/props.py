@@ -9,7 +9,7 @@ Two captures per game:
 Each run:
   1. Calls /events — lists upcoming games and reports the requests left today.
   2. Pulls DraftKings + FanDuel main lines for every game that is due (one request per game:
-     points, rebounds, assists, threes. Combo lines are built from these in build.py).
+     points, rebounds, assists, threes and the four combos).
   3. Appends every price to data/prop_captures.csv and every attempt to data/pull_log.csv.
      Both files are append-only: captured lines are irreplaceable.
 
@@ -35,11 +35,12 @@ log = logging.getLogger(__name__)
 
 BASE = f"{API}/basketball_nba"
 COST = 1                                        # requests per call, however many markets
-CORE = ["player_points", "player_rebounds", "player_assists", "player_threes"]
-# No longer pulled (credits): combos are derived from CORE in build.py; steals/blocks dropped.
-# Kept so older captures in prop_captures.csv still map to known markets.
-EXTRA = ["player_points_rebounds_assists", "player_points_rebounds", "player_points_assists",
-         "player_rebounds_assists", "player_steals", "player_blocks"]
+# Everything pulled, in one request per game. Combos are the books' own lines since 2026-12-24 (PropLine charges per
+# request, not per market); build.py still estimates a combo for any player a book didn't post one for.
+CORE = ["player_points", "player_rebounds", "player_assists", "player_threes", "player_points_rebounds_assists",
+        "player_points_rebounds", "player_points_assists", "player_rebounds_assists"]
+# Not pulled. Kept so older captures in prop_captures.csv still map to known markets.
+EXTRA = ["player_steals", "player_blocks"]
 BOOKS = ["draftkings", "fanduel"]
 CENTRAL = ZoneInfo("America/Chicago")
 NBA_MORNING_AT = time(7, 0)                     # NBA morning pull: 7:00 AM Central on game day
