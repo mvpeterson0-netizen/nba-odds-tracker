@@ -20,7 +20,7 @@ For each Power 4 game with a captured spread and total, it estimates a score, th
 | Input | Source | Stored in | Refreshed |
 |---|---|---|---|
 | Adjusted offense (`adjoe`), adjusted defense (`adjde`), adjusted tempo (`adjt`) per team | Barttorvik team results CSV (`barttorvik.com/<season>_team_results.csv`) | `data/cbb/torvik/<date>.csv` | Once a day, first run at or after 9 AM Eastern |
-| Market spread and total | The Odds API, DraftKings first then FanDuel | `data/cbb/line_captures.csv` | 8 AM Central and about 1 hour before tip |
+| Market spread and total | PropLine, DraftKings first then FanDuel | `data/cbb/line_captures.csv` | 8 AM Central and about 1 hour before tip |
 | Schedule, scores, team names | ESPN scoreboard | `data/cbb/games.json` | Every run |
 | Our own pace and four factors (display only, **not used by the model**) | ESPN player box scores summed per team | `data/cbb/team_games.csv` | Every run |
 

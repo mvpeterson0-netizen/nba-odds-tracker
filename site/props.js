@@ -311,23 +311,27 @@ function chartSVG(aid, mk) {
     if (p) text += `<text x="${p.x}" y="${p.y}" stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-size="${fs}" text-anchor="middle" fill="var(--muted)"${r.pend ? ' font-style="italic"' : ""}>${n1(l.line)}</text>`; });
   return s + marks + text + `</svg>`;
 }
-// "Bet on FanDuel": Over / Under buttons that open FanDuel with that bet on the slip (addToBetslip?marketId=…&selectionId=…,
-// from the latest FanDuel pull; built in nba_tracker/build.py from data/prop_links.csv). Ported from the NFL tracker (Stix).
-// Shown before tip when FanDuel had the player's line in that pull (core markets only: pts, reb, ast, 3PM; combos are
-// estimated here, so they have no link). FanDuel's link names the market and side, not a number, so the buttons show the
-// line and odds FanDuel had at the last pull; FanDuel's slip shows whatever it is posting now.
-const FD_SLIP = /^https:\/\/sportsbook\.fanduel\.com\/addToBetslip\?/;
+// Bet buttons: Over / Under open FanDuel or DraftKings with that bet on the slip (links built from the latest pull in
+// nba_tracker/propline.py, joined in build.py from prop_links.csv). One row per book, NBA and college player pages.
+// Shown before tip when the book had the player's main line in that pull (pts, reb, ast, 3PM; combos are estimated
+// here, so they have no link). The buttons show the line and odds at the last pull; the slip shows the current line.
+const SLIP_BOOKS = [
+  ["fanduel", "FanDuel", /^https:\/\/sportsbook\.fanduel\.com\/addToBetslip\?/],
+  ["draftkings", "DraftKings", /^https:\/\/sportsbook\.draftkings\.com\/\?outcomes=/],
+];
 function betBox(aid, mk) {
-  if (MODE !== "nba") return "";
-  const e = ((((PX().links || {})[aid] || {})[mk]) || {}).fanduel;
-  if (!e) return "";
-  const o = e.o && FD_SLIP.test(e.o.url || "") ? e.o : null, u = e.u && FD_SLIP.test(e.u.url || "") ? e.u : null;
-  if (!o && !u) return "";
-  const g = gameOf(e.gid);
-  if (!g.start || new Date(g.start) <= new Date() || g.final) return "";
-  const a = (side, x) => x ? `<a class="betbtn" href="${esc(x.url)}" target="_blank" rel="noopener" title="Opens FanDuel with this bet on the slip">${side} ${n1(e.point)} <span class="muted">${x.price == null ? "" : am(x.price)}</span> ↗</a>` : "";
-  return `<div class="betbox"><span class="betlbl">Bet on FanDuel</span>${a("Over", o)}${a("Under", u)}
-    <span class="betnote muted small">As of ${esc(fmtTime(e.cap))}. FanDuel's slip shows its current line.</span></div>`;
+  const books = (((PX().links || {})[aid] || {})[mk]) || {};
+  return SLIP_BOOKS.map(([book, name, ok]) => {
+    const e = books[book];
+    if (!e) return "";
+    const o = e.o && ok.test(e.o.url || "") ? e.o : null, u = e.u && ok.test(e.u.url || "") ? e.u : null;
+    if (!o && !u) return "";
+    const g = gameOf(e.gid);
+    if (!g.start || new Date(g.start) <= new Date() || g.final) return "";
+    const a = (side, x) => x ? `<a class="betbtn" href="${esc(x.url)}" target="_blank" rel="noopener" title="Opens ${name} with this bet on the slip">${side} ${n1(e.point)} <span class="muted">${x.price == null ? "" : am(x.price)}</span> ↗</a>` : "";
+    return `<div class="betbox"><span class="betlbl">Bet on ${name}</span>${a("Over", o)}${a("Under", u)}
+      <span class="betnote muted small">As of ${esc(fmtTime(e.cap))}. The slip shows ${name}'s current line.</span></div>`;
+  }).join("");
 }
 
 function viewPlayer(aid, sub) {
@@ -652,7 +656,7 @@ function defTrendPanel(aid, mk) {
 // ---------- Guide ----------
 function viewGuide() {
   return `<div class="panel"><h3>How the player board works</h3><div class="body guide">
-    <p><b>Lines.</b> DraftKings and FanDuel player props are pulled from The Odds API twice per game: at <b>7:00 AM Central</b> on game day (retried until the books post them) and again about <b>1 hour before tip</b>. Until the 1-hour pull lands, the board shows the 7 AM line with an <span class="chip amchip">7 AM</span> chip; after it, ▲/▼ shows how far the line moved since 7 AM. The 1-hour line is the one graded. Only the core markets (points, rebounds, assists, threes) are pulled. PRA and the two-stat combos are built from those lines (two-stat combos: sum + 0.5; PRA: the sum, matching how DraftKings and FanDuel have most often set them in this season's captures), priced at -110/-110 and graded like any other line. Steals and blocks are no longer pulled; earlier captures still show. Their opponent-defense chart uses the player's own average over his earlier games (at least ${AVG_MIN}) in place of a line, and the defense is credited with actual minus that average. Nothing is pulled after tip. DraftKings is the line shown and graded; FanDuel is used when DraftKings has no line for that player and stat. Hover or tap a line to see both books.</p>
+    <p><b>Lines.</b> DraftKings and FanDuel player props are pulled from PropLine twice per game: at <b>7:00 AM Central</b> on game day (retried until the books post them) and again about <b>1 hour before tip</b>. Until the 1-hour pull lands, the board shows the 7 AM line with an <span class="chip amchip">7 AM</span> chip; after it, ▲/▼ shows how far the line moved since 7 AM. The 1-hour line is the one graded. Only the core markets (points, rebounds, assists, threes) are pulled. PRA and the two-stat combos are built from those lines (two-stat combos: sum + 0.5; PRA: the sum, matching how DraftKings and FanDuel have most often set them in this season's captures), priced at -110/-110 and graded like any other line. Steals and blocks are no longer pulled; earlier captures still show. Their opponent-defense chart uses the player's own average over his earlier games (at least ${AVG_MIN}) in place of a line, and the defense is credited with actual minus that average. Nothing is pulled after tip. DraftKings is the line shown and graded; FanDuel is used when DraftKings has no line for that player and stat. Hover or tap a line to see both books.</p>
     <p><b>Grading.</b> Once the game is final, the actual stat from ESPN's box score is compared with the line: over, under or push. A player who had a line but didn't play is <i>void</i>, with ESPN's reason when it gives one.</p>
     <p><b>Results filters.</b> The Results tab has one filter, Market (points, rebounds, assists, threes made, steals, blocks). The page is season to date: one row per player with an over–under record for that market (and the average of actual − line). The market summary above it always shows every market.</p>
     <p><b>Defense.</b> For every graded player-game, the opponent's defense is credited with actual minus line. Each team's average of that, by position and market, ranks all 30 defenses: 30 = worst (gives up the most over the books' lines), 1 = toughest. A team's average is pulled toward zero as if it had ${DEF_K} extra games at exactly the line, so a defense with few games can't jump to the extremes and one with none sits in the middle. That is why every game on a player's chart gets a rank, even early on or for centers (few graded games per team). On player pages the rank is frozen: a snapshot is saved for each game date (using only earlier games) and never rewritten, so a game keeps the rank it had on the day it was played even as defenses change; snapshots for dates before this feature existed were rebuilt from the data afterward, and a game on a future date shows a preview until its date arrives. Hollow markers (*) on the player chart mean fewer than ${DEF_THIN_N} earlier games at that position, so treat them as a rough lean. Greyed rows on the Defense tab have fewer than ${DEF_MIN_N} graded player-games. Early in the season these samples are small.</p>

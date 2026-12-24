@@ -186,14 +186,10 @@ def test_pregame_props_can_be_switched_back_on(monkeypatch):
 
 
 def test_credits_never_eat_into_nba_pregame_needs():
-    now = datetime(2026, 11, 4, 14, 30, tzinfo=UTC)
-    assert props.credits_ok(None, now, "pregame")
-    nba_need = props.NBA_PREGAME_PER_DAY * props._days_left(now) + props.nba.GUARD_RESERVE
-    assert props.credits_ok(int(nba_need) + 5, now, "pregame")
-    assert not props.credits_ok(int(nba_need) - 5, now, "pregame")
-    assert not props.credits_ok(int(nba_need) + 1, now, "pregame", cost=2)             # the bulk call costs 2
-    assert props.credits_ok(int(nba_need) + 5, now, "morning")                        # no college pre-game props to save for
-    assert props.credits_ok(20000, now, "morning")
+    now = NOW
+    keep = props.nba.GUARD_RESERVE
+    assert props.credits_ok(keep + 1, now, "morning") and props.credits_ok(None, now, "pregame")
+    assert not props.credits_ok(keep, now, "morning") and not props.credits_ok(keep, now, "pregame")
 
 
 def odds_body(eid, player="Cooper Star", line=22.5):
@@ -213,11 +209,11 @@ def test_run_pulls_points_for_power4_only_and_retries_empties_hourly(tmp_path, m
 
     def fake_get(url, params, timeout=25.0):
         seen.append((url, dict(params)))
-        hdr = {"x-requests-remaining": "19000", "x-requests-last": "1"}
+        hdr = {"x-daily-remaining": "19000", "x-requests-last": "1"}
         if url.endswith("/events"):
             return 200, events, hdr
         if url.endswith("/odds") and "/events/" not in url:
-            return 200, [], {"x-requests-remaining": "18998", "x-requests-last": "2"}     # bulk spreads/totals: nothing posted
+            return 200, [], {"x-daily-remaining": "18998", "x-requests-last": "2"}     # bulk spreads/totals: nothing posted
         if posted["yes"]:
             return 200, odds_body("e1"), hdr
         return 200, {"id": "e1", "bookmakers": []}, hdr
@@ -386,11 +382,11 @@ def test_lines_run_one_bulk_call_serves_all_due_games_and_logs_credits(tmp_path,
 
     def fake_get(url, params, timeout=25.0):
         calls.append((url, dict(params)))
-        return 200, [bulk_event("e1"), bulk_event("e2"), bulk_event("other")], {"x-requests-remaining": "19998", "x-requests-last": "2"}
+        return 200, [bulk_event("e1"), bulk_event("e2"), bulk_event("other")], {"x-daily-remaining": "19998", "x-requests-last": "2"}
 
     monkeypatch.setattr(props, "_get", fake_get)
     st = lines.run(tmp_path, [("K", "k1")], [(e1, g), (e2, g)], {"K": 20000}, NOW)
-    assert st["status"] == "ok" and st["pull_type"] == "morning" and st["credits_last"] == 2 and len(calls) == 1
+    assert st["status"] == "ok" and st["pull_type"] == "morning" and st["credits_last"] == 1 and len(calls) == 1
     assert calls[0][0].endswith("/basketball_ncaab/odds") and calls[0][1]["markets"] == "spreads,totals"
     rows = list(csv.DictReader((tmp_path / "line_captures.csv").open()))
     assert {r["event_id"] for r in rows} == {"e1", "e2"} and {r["market"] for r in rows} == {"spreads", "totals"}   # "other" ignored
@@ -400,13 +396,13 @@ def test_lines_run_one_bulk_call_serves_all_due_games_and_logs_credits(tmp_path,
     assert lines.run(tmp_path, [("K", "k1")], [(e1, g), (e2, g)], {"K": 19998}, near)["pull_type"] == "pregame"
     assert len(calls) == 2
     log = list(csv.DictReader((tmp_path / "lines_log.csv").open()))
-    assert [r["pull_type"] for r in log] == ["morning", "pregame"] and {r["credits_last"] for r in log} == {"2"}
+    assert [r["pull_type"] for r in log] == ["morning", "pregame"] and {r["credits_last"] for r in log} == {"1"}
 
 
 def test_lines_empty_morning_retries_and_low_credits_are_skipped(tmp_path, monkeypatch):
     g = {"p4": True}
     e1 = odds_event("e1", "Duke Blue Devils", "Grambling Tigers", "2026-11-05T00:30:00Z")
-    monkeypatch.setattr(props, "_get", lambda *a, **k: (200, [], {"x-requests-remaining": "19998", "x-requests-last": "0"}))
+    monkeypatch.setattr(props, "_get", lambda *a, **k: (200, [], {"x-daily-remaining": "19998", "x-requests-last": "0"}))
     assert lines.run(tmp_path, [("K", "k1")], [(e1, g)], {"K": 20000}, NOW)["status"] == "empty"
     assert lines.run(tmp_path, [("K", "k1")], [(e1, g)], {"K": 20000}, NOW + timedelta(minutes=10))["status"] == "not_due"
     low = lines.run(tmp_path / "low", [("K", "k1")], [(e1, g)], {"K": 30}, NOW)
@@ -418,7 +414,7 @@ def test_lines_failure_never_blocks_props_run(tmp_path, monkeypatch):
     games = [espn_game("g1", "Duke Blue Devils", "Grambling Tigers", "2026-11-05T00:30Z")]
 
     def fake_get(url, params, timeout=25.0):
-        hdr = {"x-requests-remaining": "19000", "x-requests-last": "1"}
+        hdr = {"x-daily-remaining": "19000", "x-requests-last": "1"}
         if url.endswith("/events"):
             return 200, events, hdr
         if url.endswith("/odds") and "/events/" not in url:

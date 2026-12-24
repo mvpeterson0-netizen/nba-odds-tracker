@@ -1,4 +1,4 @@
-"""College basketball player-points capture from The Odds API (v4), Power 4 games only.
+"""College basketball player-points capture from PropLine (v4), Power 4 games only.
 
 Player points are pulled ONCE per game, in the morning (PROP_PULLS):
   morning  — first run at or after 8:00 AM Central on game day; retried at most about hourly until the books post
@@ -33,14 +33,14 @@ from nba_tracker.props import (BOOKS, CAPTURE_FIELDS, CENTRAL, MORNING_AT, PREGA
 
 from .teams import find_game
 
+from nba_tracker.propline import BASE as API
+
 log = logging.getLogger(__name__)
 
-BASE = "https://api.the-odds-api.com/v4/sports/basketball_ncaab"
+BASE = f"{API}/basketball_ncaab"
 MARKETS = ["player_points"]
 ET = ZoneInfo("America/New_York")
 
-CBB_GAMES_PER_DAY_EST = 12                      # Power 4 games a day that books post props for (rough)
-NBA_PREGAME_PER_DAY = len(nba.CORE) * nba.GAMES_PER_DAY_EST    # credits/day the NBA pre-game pulls need
 RETRY_EMPTY = timedelta(minutes=55)             # re-ask for a morning line at most about hourly
 PROP_PULLS = ("morning",)                       # when player points are pulled: "morning", and optionally "pregame"
 
@@ -83,35 +83,10 @@ def plan(p4_events: list[tuple[dict, dict]], done: set, last_empty: dict[str, da
     return sorted(out, key=lambda x: (x[2] != "pregame", x[0]["commence_time"]))
 
 
-def credits_ok(total: int | None, now: datetime, pull_type: str, cost: int = len(MARKETS)) -> bool:
-    """Whether college may spend `cost` credits now. Pre-game: only the NBA's pre-game needs through month end are
-    kept back. Morning: also keeps back college's own estimated pre-game pulls. Unknown balance: go ahead."""
-    if total is None:
-        return True
-    left = _days_left(now)
-    need = NBA_PREGAME_PER_DAY * left + nba.GUARD_RESERVE + cost
-    if pull_type == "morning" and "pregame" in PROP_PULLS:
-        need += CBB_GAMES_PER_DAY_EST * left
-    return total >= need
-
-
-def _snapshot_credits(data_dir: Path, remaining: dict) -> None:
-    """data/cbb/credit_log.csv: each key's balance, written only when a balance changed (the /events call is free).
-    Balances cover ALL use of the key (NBA included), so college's own share comes from the pull logs."""
-    path = data_dir / "credit_log.csv"
-    row = {"at": iso(utcnow())}
-    row.update({f"{k}": v for k, v in sorted(remaining.items())})
-    try:
-        last = path.read_text().strip().splitlines()[-1].split(",") if path.exists() else None
-        header = path.read_text().splitlines()[0].split(",") if path.exists() else None
-    except Exception:
-        last = header = None
-    cols = ["at"] + sorted(remaining)
-    if header == cols and last and last[1:] == [str(row[c]) if row[c] is not None else "" for c in cols[1:]]:
-        return
-    if header and header != cols:                       # a key was added or removed: start a new file
-        path.rename(path.with_name(f"credit_log_{iso(utcnow())[:10]}.csv"))
-    _append_csv(path, cols, [row])
+def credits_ok(total: int | None, now: datetime, pull_type: str, cost: int = nba.COST) -> bool:
+    """Whether college may make a request now: a cushion of today's requests is always left for the NBA's
+    pre-game pulls. Unknown balance: go ahead."""
+    return total is None or total - cost >= nba.GUARD_RESERVE
 
 
 def _load_state(path: Path) -> dict[str, datetime]:
@@ -137,7 +112,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
     events: list[dict] | None = None
     remaining: dict[str, int | None] = {}
     for label, key in keys:
-        code, body, h = _get(f"{BASE}/events", {"apiKey": key, "dateFormat": "iso"})
+        code, body, h = _get(f"{BASE}/events", {"apiKey": key})
         _, rem = _credits(h)
         remaining[label] = rem if code == 200 else (0 if code in (401, 429) else None)
         if code == 200 and events is None and isinstance(body, list):
@@ -145,7 +120,6 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
         elif code != 200:
             summary["errors"].append(f"{label}: events HTTP {code or h.get('error')}")
     summary["credits"] = remaining
-    _snapshot_credits(data_dir, remaining)
     if events is None:
         summary["status"] = "failed"
         return summary
@@ -177,7 +151,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
                 empty_logged.add((ev["id"], ptype))
             summary["pulled"].append({"matchup": matchup, "type": ptype, "status": "skipped", "rows": 0})
             continue
-        cost, tried = len(MARKETS), set()
+        cost, tried = nba.COST, set()
         status, note, rows, last, rem_after, used = "failed", "", [], None, None, ""
         while True:
             lab = choose_key(remaining, cost, tried)
@@ -189,13 +163,18 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
             captured = iso(utcnow())
             code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", {
                 "apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "markets": ",".join(MARKETS),
-                "oddsFormat": "american", "dateFormat": "iso"})
+                "oddsFormat": "american", "includeBookIds": "true"})
             last, rem_after = _credits(h)
             if rem_after is not None:
                 remaining[lab] = rem_after
             used = lab
             if code == 200:
                 rows = parse_event_props(body, captured, mins, ptype)
+                if rows:
+                    try:   # links are optional: any problem here is ignored
+                        nba.save_links(data_dir, ev["id"], nba.parse_event_links(body, captured, ptype), now)
+                    except Exception as e:
+                        summary["errors"].append(f"links: {type(e).__name__}")
                 status = "ok" if rows else "empty"
                 note = "" if rows else "no props posted yet"
                 break

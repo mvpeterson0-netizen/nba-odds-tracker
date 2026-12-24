@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from nba_tracker.build import BOOK_ORDER, _f, _json, _read, norm_name
+from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, norm_name
 
 from .teams import find_game
 
@@ -153,6 +153,7 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
     lines: dict[str, dict] = defaultdict(dict)
     unmatched_games, unmatched_players = set(), set()
     ev_game: dict[str, str | None] = {}
+    slip_ids: dict[tuple, tuple] = {}      # (event, player) -> (game, athlete), for the bet-slip buttons
     for (ev, pl), books in grouped.items():
         any_row = next(iter(next(iter(books.values()))[0].values()))
         if ev not in ev_game:
@@ -173,6 +174,7 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
             aid = "n:" + nn
             players.setdefault(aid, {"name": pl, "team": "", "pos": "", "nolog": True})
             unmatched_players.add(pl)
+        slip_ids[(ev, nn)] = (gid, aid)
         per_book = {}
         for book, (sides, am) in books.items():
             o, u = sides.get("Over"), sides.get("Under")
@@ -207,6 +209,8 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
         "players": players,
         "logs": dict(logs),
         "lines": lines,
+        "links": bet_links(_read(data_dir / "prop_links.csv"),
+                           lambda ev, commence, player: slip_ids.get((ev, norm_name(player or ""))), now),
         "game_lines": game_lines,
         "pulls": pull_log[-60:],
         "unmatched": {"games": sorted(unmatched_games), "players": sorted(unmatched_players)},

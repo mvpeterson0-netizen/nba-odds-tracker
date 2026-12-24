@@ -51,14 +51,7 @@ jobs:
         # A failed source shouldn't block publishing the rest; the run is marked failed at the end.
         continue-on-error: true
         env:
-          # Empty until you add the ODDS_API_KEY repository secret; odds are skipped until then.
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          ODDS_API_KEY_2: ${{ secrets.ODDS_API_KEY_2 }}
-          ODDS_API_KEY_3: ${{ secrets.ODDS_API_KEY_3 }}
-          ODDS_API_KEY_4: ${{ secrets.ODDS_API_KEY_4 }}
-          ODDS_API_KEY_5: ${{ secrets.ODDS_API_KEY_5 }}
-          ODDS_API_KEY_6: ${{ secrets.ODDS_API_KEY_6 }}
-          ODDS_API_KEY_20K: ${{ secrets.ODDS_API_KEY_20K }}
+          PROPLINE_API_KEY: ${{ secrets.PROPLINE_API_KEY }}
         run: python -m nba_tracker
 
       - name: Pull college basketball (Power 4 games, player points)
@@ -67,13 +60,7 @@ jobs:
         # Independent of the NBA step: a failure here never stops NBA data from publishing.
         continue-on-error: true
         env:
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          ODDS_API_KEY_2: ${{ secrets.ODDS_API_KEY_2 }}
-          ODDS_API_KEY_3: ${{ secrets.ODDS_API_KEY_3 }}
-          ODDS_API_KEY_4: ${{ secrets.ODDS_API_KEY_4 }}
-          ODDS_API_KEY_5: ${{ secrets.ODDS_API_KEY_5 }}
-          ODDS_API_KEY_6: ${{ secrets.ODDS_API_KEY_6 }}
-          ODDS_API_KEY_20K: ${{ secrets.ODDS_API_KEY_20K }}
+          PROPLINE_API_KEY: ${{ secrets.PROPLINE_API_KEY }}
         run: python -m cbb_tracker
 
       - name: Commit data

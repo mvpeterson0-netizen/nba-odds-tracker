@@ -1,6 +1,6 @@
-"""Sportsbook odds from The Odds API (v4).
+"""Sportsbook odds from PropLine.
 
-Needs an API key in the ODDS_API_KEY environment variable (a GitHub Actions
+Needs an API key in the PROPLINE_API_KEY environment variable (a GitHub Actions
 secret in CI). Without a key this module does nothing, so the stats pipeline
 runs fine before the key is added.
 """
@@ -12,18 +12,20 @@ import os
 from typing import Any
 
 from .http import get_json
+from .propline import BASE, normalize
 
 log = logging.getLogger(__name__)
 
-ODDS_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
+ODDS_URL = f"{BASE}/basketball_nba/odds"
 DEFAULT_MARKETS = "h2h,spreads,totals"
+# US books on PropLine's free plan. Caesars and Circa need a paid plan; MyBookie isn't carried.
+GAME_BOOKS = "draftkings,fanduel,betmgm,betrivers,betonlineag,betus,bovada,lowvig,fanatics"
 
 
-KEY_VARS = ["ODDS_API_KEY"] + [f"ODDS_API_KEY_{i}" for i in range(2, 7)] + ["ODDS_API_KEY_20K"]
+KEY_VARS = ["PROPLINE_API_KEY"]
 
 
 def api_key() -> str | None:
-    """First non-empty key among ODDS_API_KEY, ODDS_API_KEY_2 … _6."""
     for var in KEY_VARS:
         key = os.environ.get(var, "").strip()
         if key:
@@ -31,24 +33,18 @@ def api_key() -> str | None:
     return None
 
 
-def fetch_odds(key: str, *, regions: str = "us", markets: str = DEFAULT_MARKETS, links: bool = False) -> tuple[Any, dict]:
-    """Return (events, quota_info). Each call costs quota (markets x regions); includeLinks adds no cost."""
-    params = {
-        "apiKey": key,
-        "regions": regions,
-        "markets": markets,
-        "oddsFormat": "american",
-        "dateFormat": "iso",
-    }
+def fetch_odds(key: str, *, markets: str = DEFAULT_MARKETS, links: bool = False) -> tuple[Any, dict]:
+    """Return (events, quota_info). Each call is one request against the daily limit."""
+    params = {"apiKey": key, "bookmakers": GAME_BOOKS, "markets": markets, "oddsFormat": "american"}
     if links:
-        params["includeLinks"] = "true"
+        params["includeBookIds"] = "true"
     data, headers = get_json(ODDS_URL, params)
     quota = {
-        "requests_remaining": headers.get("x-requests-remaining"),
-        "requests_used": headers.get("x-requests-used"),
-        "last_call_cost": headers.get("x-requests-last"),
+        "requests_remaining": headers.get("x-daily-remaining"),
+        "requests_used": headers.get("x-daily-used"),
+        "last_call_cost": "1",
     }
-    return data, quota
+    return normalize(data), quota
 
 
 def parse_odds(raw: Any, fetched_at: str | None = None) -> list[dict]:

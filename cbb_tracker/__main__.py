@@ -71,7 +71,7 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
     if skip_odds:
         status["props"] = "skipped"
     elif not keys:
-        log.info("props             skipped (no ODDS_API_KEY set)")
+        log.info("props             skipped (no PROPLINE_API_KEY set)")
         status["props"] = "no_key"
     else:
         try:

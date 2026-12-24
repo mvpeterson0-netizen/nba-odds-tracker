@@ -80,7 +80,7 @@ function viewLog() {
     h += `</div>`;
   } else h += NA("Run summary not found.");
   if (run && run.props && run.props.credits) {
-    h += `<div class="kv" style="margin-top:8px">` + Object.entries(run.props.credits).map(([k, v]) => `<div>Credits left (${esc(k)})</div><div>${v ?? "?"}</div>`).join("") + `</div>`;
+    h += `<div class="kv" style="margin-top:8px">` + Object.entries(run.props.credits).map(([k, v]) => `<div>PropLine requests left today</div><div>${v ?? "?"}</div>`).join("") + `</div>`;
   }
   h += `</div></div><div class="panel"><h3>Recent workflow runs</h3><div class="body">`;
   if (LIVE && LIVE.length) {
@@ -94,7 +94,7 @@ function viewLog() {
     <table class="stable"><thead><tr><th>Data</th><th>Source</th><th>Notes</th></tr></thead><tbody>
       <tr><td data-label="Data">Schedule, scores, leaders</td><td data-label="Source">ESPN scoreboard feed</td><td class="note">Unofficial, undocumented endpoint; may change without notice.</td></tr>
       <tr><td data-label="Data">Player updates (notes icon)</td><td data-label="Source">ESPN injury + news feeds, ESPN box scores and rosters</td><td class="note">Unofficial, undocumented endpoints (no key, no SLA); may change or be blocked at any time. Disney's Terms of Use limit use to personal, noncommercial use and bar automated access. One extra request per run (league news).</td></tr>
-      <tr><td data-label="Data">Sportsbook odds</td><td data-label="Source"><a href="https://the-odds-api.com/liveapi/guides/v4/">The Odds API v4</a></td><td class="note">US books; moneyline, spread, total in American odds. Each pull costs API credits. No-vig % = each book's two moneyline prices normalized to 100%, averaged across books.</td></tr>
+      <tr><td data-label="Data">Sportsbook odds</td><td data-label="Source"><a href="https://prop-line.com/docs">PropLine</a></td><td class="note">US books; moneyline, spread, total in American odds. Each pull is one request against the daily limit. No-vig % = each book's two moneyline prices normalized to 100%, averaged across books.</td></tr>
     </tbody></table>
     <p class="muted small">Lines are pulled at 7:00 AM Central for the NBA (and about 1 hour before each tip) and 8:00 AM Central for college; ESPN data refreshes on every run. Code and raw data: <a href="https://github.com/${esc(repo())}">github.com/${esc(repo())}</a></p>
   </div></div>`;
@@ -103,13 +103,13 @@ function viewLog() {
 
 function propsLog(px = D.props) {
   if (!px) return "";
-  let h = `<div class="panel"><h3>Recent prop pulls</h3><div class="scroll"><table class="stable"><thead><tr><th>When</th><th>Game</th><th>Pull</th><th class="num">Min before tip</th><th>Status</th><th class="num">Prices</th><th class="num">Credits used / left</th></tr></thead><tbody>`;
+  let h = `<div class="panel"><h3>Recent prop pulls</h3><div class="scroll"><table class="stable"><thead><tr><th>When</th><th>Game</th><th>Pull</th><th class="num">Min before tip</th><th>Status</th><th class="num">Prices</th><th class="num">Requests used / left today</th></tr></thead><tbody>`;
   const pulls = [...(px.pulls || [])].reverse().slice(0, 25);
   if (!pulls.length) h += `<tr><td colspan="7" class="muted">No prop pulls yet.</td></tr>`;
   for (const p of pulls) {
     const cls = p.status === "ok" ? "ok" : p.status === "empty" ? "other" : "out";
     h += `<tr><td data-label="When">${fmtTime(p.at)}</td><td data-label="Game">${esc(p.matchup)}</td><td data-label="Pull">${p.pull_type === "morning" ? (MODE === "cbb" ? "8 AM" : "7 AM") : "1 h pre-game"}</td><td class="num" data-label="Min before tip">${esc(p.minutes_before)}</td>
-      <td data-label="Status"><span class="st ${cls}" title="${esc(p.note || "")}">${esc(p.status)}</span></td><td class="num" data-label="Prices">${esc(p.rows)}</td><td class="num" data-label="Credits">${esc(p.credits_last || "—")} / ${esc(p.credits_remaining || "—")}</td></tr>`;
+      <td data-label="Status"><span class="st ${cls}" title="${esc(p.note || "")}">${esc(p.status)}</span></td><td class="num" data-label="Prices">${esc(p.rows)}</td><td class="num" data-label="Requests">${esc(p.credits_last || "—")} / ${esc(p.credits_remaining || "—")}</td></tr>`;
   }
   h += `</tbody></table></div>`;
   const um = px.unmatched || {};
@@ -129,10 +129,10 @@ const TABS = {
 const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 points · 2026–27" };
 const FOOT = {
   nba: `Games, results and player news: ESPN public data feeds (unofficial; can change without notice).
-    Lines: <a href="https://the-odds-api.com">The Odds API</a> (props: DraftKings, FanDuel), captured about 3 hours before tip — not closing lines.
+    Lines: <a href="https://prop-line.com">PropLine</a> (props: DraftKings, FanDuel), captured about 3 hours before tip — not closing lines.
     Research tool only; not betting advice.`,
   cbb: `Power 4 men's college basketball. Games, rankings and box scores: ESPN public data feeds (unofficial; can change without notice).
-    Player points: <a href="https://the-odds-api.com">The Odds API</a> (DraftKings, FanDuel), pulled once at 8 AM Central. Spread and total: 8 AM Central and about 1 hour before tip.
+    Player points: <a href="https://prop-line.com">PropLine</a> (DraftKings, FanDuel), pulled once at 8 AM Central. Spread and total: 8 AM Central and about 1 hour before tip.
     Research tool only; not betting advice.`,
 };
 const savedMode = () => { try { return localStorage.getItem("dime-mode") === "cbb" ? "cbb" : "nba"; } catch { return "nba"; } };

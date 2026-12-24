@@ -1,4 +1,4 @@
-"""Matching team names between ESPN and The Odds API.
+"""Matching team names between ESPN and PropLine.
 
 The two sources name schools differently ("Mississippi Rebels" vs "Ole Miss Rebels", "Michigan St
 Spartans" vs "Michigan State Spartans"), and neutral-site games can list home and away the other way
