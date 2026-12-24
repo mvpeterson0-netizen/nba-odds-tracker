@@ -8,15 +8,12 @@ from __future__ import annotations
 import json
 import os
 import sys
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
 
 BASE = "https://api.prop-line.com/v1"
-MARKETS = "h2h,spreads,totals,player_points,player_rebounds,player_assists,player_threes"
-SPORTS = {"basketball_nba": 4, "basketball_ncaab": 10}      # events sampled per sport
 
 
 def main() -> int:
@@ -39,53 +36,42 @@ def main() -> int:
         except ValueError:
             return r.status_code, None
 
-    report: dict = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "sports": {}}
-    for sport, sample in SPORTS.items():
-        out = report["sports"][sport] = {}
-        code, cov = get("/coverage/markets", sport=sport, days=7)
-        out["coverage_http"], out["coverage"] = code, cov
-        code, events = get(f"/sports/{sport}/events")
-        out["events_http"] = code
-        events = sorted(events, key=lambda e: e.get("commence_time") or "") if isinstance(events, list) else []
-        out["events"] = [{k: e.get(k) for k in ("id", "commence_time", "home_team", "away_team")} for e in events]
-        code, bulk = get(f"/sports/{sport}/odds", markets="h2h,spreads,totals")
-        out["bulk_http"] = code
-        out["bulk_books"] = dict(Counter(b.get("key") for e in (bulk if isinstance(bulk, list) else []) for b in e.get("bookmakers") or []))
+    report: dict = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    cost = report["cost"] = []
 
-        counts, line_types, ids, samples = Counter(), Counter(), {}, {}
-        now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
-        upcoming = [e for e in events if (e.get("commence_time") or "") > now][:sample]
-        out["sampled"] = len(upcoming)
-        for ev in upcoming:
-            code, body = get(f"/sports/{sport}/events/{ev['id']}/odds", markets=MARKETS, oddsFormat="american",
-                             includeBookIds="true", includeLinks="true")
-            if code != 200 or not isinstance(body, dict):
-                out.setdefault("odds_errors", []).append({"id": ev["id"], "http": code})
-                continue
-            for bk in body.get("bookmakers") or []:
-                name = bk.get("key")
-                for m in bk.get("markets") or []:
-                    counts[f"{name}|{m.get('key')}"] += 1
-                    line_types[f"{name}|{m.get('key')}|{m.get('line_type')}"] += 1
-                    if name in ("fanduel", "draftkings"):
-                        k = f"{name}|{m.get('key')}"
-                        outs = m.get("outcomes") or []
-                        have = ids.setdefault(k, [0, 0])
-                        have[0] += sum(bool(o.get("book_outcome_id")) for o in outs)
-                        have[1] += len(outs)
-                        samples.setdefault(k, {"market": {x: y for x, y in m.items() if x != "outcomes"}, "outcomes": outs[:2],
-                                               "book_event_id": bk.get("book_event_id"), "link": bk.get("link")})
-            if "best_line" not in out:
-                code, bl = get(f"/sports/{sport}/events/{ev['id']}/best-line", markets="player_points",
-                               bookmakers="fanduel,draftkings", includeLinks="true")
-                out["best_line"] = {"http": code, "lines": (bl or {}).get("lines", [])[:2] if isinstance(bl, dict) else bl}
-        out["market_events"], out["line_types"], out["ids"], out["samples"] = dict(counts), dict(line_types), ids, samples
+    def timed(label, path, **params):
+        before = int(quota.get("x-daily-used") or 0)
+        code, body = get(path, **params)
+        cost.append([label, code, int(quota.get("x-daily-used") or 0) - before])
+        return code, body
 
+    timed("events_1", "/sports/basketball_nba/events")
+    code, events = timed("events_2", "/sports/basketball_nba/events")
+    ev = min(events, key=lambda e: e["commence_time"])
+    base = f"/sports/basketball_nba/events/{ev['id']}"
+    core = "player_points,player_rebounds,player_assists,player_threes"
+    code, body = timed("event_odds_props", base + "/odds", markets=core, bookmakers="draftkings,fanduel",
+                       includeBookIds="true", includeLinks="true")
+    ids, fix = {}, {k: v for k, v in body.items() if k != "bookmakers"}
+    fix["bookmakers"] = []
+    for bk in body.get("bookmakers") or []:
+        mains = [m for m in bk.get("markets") or [] if m.get("line_type") == "main"]
+        fix["bookmakers"].append({**{k: v for k, v in bk.items() if k != "markets"}, "markets": mains[:3]})
+        ids[bk["key"]] = [o["outcome_id"] for m in mains[:2] for o in m["outcomes"][:1]]
+    report["sample_event_odds"] = fix
+    report["parlay"] = {}
+    for book, two in ids.items():
+        report["parlay"][book] = timed("parlay_" + book, "/bet-links/parlay", outcome_ids=",".join(map(str, two)))
+    code, bl = timed("best_line", base + "/best-line", markets="player_points", bookmakers="fanduel,draftkings", includeLinks="true")
+    report["best_line_main"] = [l for l in (bl or {}).get("lines", []) if l.get("point") is not None][:1]
+    timed("bulk_odds", "/sports/basketball_nba/odds", markets="h2h,spreads,totals", bookmakers="draftkings,fanduel")
+    code, hist = timed("history_ncaab", "/coverage/history", sport="basketball_ncaab")
+    report["ncaab_history"] = [b for b in (hist or {}).get("bookmakers", []) if b.get("key") in ("draftkings", "fanduel")]
+    code, evs = timed("events_ncaab", "/sports/basketball_ncaab/events")
+    report["ncaab_events"] = len(evs) if isinstance(evs, list) else evs
     report["quota"] = quota
     Path("data").mkdir(exist_ok=True)
     Path("data/propline_probe.json").write_text(json.dumps(report, indent=1) + "\n")
-    for sport, out in report["sports"].items():
-        print(sport, "events:", len(out["events"]), "sampled:", out["sampled"], "books:", sorted({k.split("|")[0] for k in out["market_events"]}))
     print("quota:", quota)
     return 0
 
