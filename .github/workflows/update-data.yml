@@ -36,6 +36,10 @@ jobs:
       refresh: ${{ steps.refresh.outcome }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The newest main, not the commit that triggered the run: a run queued behind another one would
+          # otherwise miss that run's data and fail when it tries to save.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
