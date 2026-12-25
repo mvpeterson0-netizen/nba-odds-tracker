@@ -112,7 +112,40 @@ def _tkey(name: str) -> str:
     return ALIASES.get(k, k)
 
 
+# ESPN school name (through team_key) -> Barttorvik's name, where the two don't line up. ESPN names are
+# as its feed spelled them through 2026-12-24. The first group used to pick up a different school's ratings; the second group had no ratings at all.
+ESPN_NAMES = {
+    "florida international panthers": "FIU", "california baptist lancers": "Cal Baptist",
+    "south carolina upstate spartans": "USC Upstate", "lsu new orleans privateers": "New Orleans",
+    "texas a m corpus christi islanders": "Texas A&M Corpus Chris",
+    "sam houston bearkats": "Sam Houston St.", "grambling tigers": "Grambling St.", "ualbany great danes": "Albany",
+    "iu indianapolis jaguars": "IU Indy", "pennsylvania quakers": "Penn", "ut martin skyhawks": "Tennessee Martin",
+    "ul monroe warhawks": "Louisiana Monroe", "se louisiana lions": "Southeastern Louisiana",
+    "long island university sharks": "LIU", "loyola maryland greyhounds": "Loyola MD",
+    "app state mountaineers": "Appalachian St.", "omaha mavericks": "Nebraska Omaha", "nicholls colonels": "Nicholls St.",
+    # not in our games yet, so these ESPN names are from general knowledge, not from the feed
+    "kansas city roos": "UMKC", "mcneese cowboys": "McNeese St.", "uic flames": "Illinois Chicago",
+}
+# A leftover word like these means the prefix found a different school ("Florida" in "Florida International Panthers").
+QUALIFIERS = {"state", "international", "baptist", "upstate", "corpus", "commerce", "new", "a", "tech", "southern", "northern",
+              "eastern", "western", "central", "christian", "atlantic", "gulf", "coast", "valley", "city", "wesleyan", "at", "poly"}
+
+
 def match(espn_name: str, by_key: dict[str, dict]) -> dict | None:
+    """Torvik row for an ESPN name: the alias list first, then the prefix rule unless it lands on a different school.
+    No match beats a wrong one: an unmatched team shows no model numbers and is listed on the Teams tab."""
+    k = team_key(espn_name)
+    if k in ESPN_NAMES:
+        return by_key.get(_tkey(ESPN_NAMES[k]))
+    hit = match_prefix(espn_name, by_key)
+    if hit:
+        rest = k[len(_tkey(hit["team"])):].split()
+        if len(rest) > 1 and rest[0] in QUALIFIERS:
+            return None
+    return hit
+
+
+def match_prefix(espn_name: str, by_key: dict[str, dict]) -> dict | None:
     """Torvik row whose name is the longest whole-word prefix of the ESPN name ("Michigan State Spartans" -> "Michigan St.")."""
     k = team_key(espn_name)
     best = None

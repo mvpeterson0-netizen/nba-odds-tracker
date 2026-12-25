@@ -10,10 +10,7 @@ Inputs
 Our numbers use only the Power 4 games we track, so they are raw (not opponent-adjusted) and a mid-major's sample is
 small. The adjusted columns come from Barttorvik, which covers every Division I team.
 
-Model (an assumption set, not a fitted model; see PARAMS; full description in docs/CBB_TEAM_MODEL.md):
-  possessions = average of the two teams' adjusted tempos
-  home points = home adjusted offense x away adjusted defense / league-average efficiency x possessions / 100, + HCA/2
-  away points = the same the other way, - HCA/2
+Model: models.CURRENT, described in docs/CBB_TEAM_MODEL.md. Every version that has logged projections is scored in `scorecards`.
 The model gap is model minus market. It is not graded here: Barttorvik snapshots only exist from the day we began saving them.
 """
 
@@ -26,7 +23,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import model_score, models, torvik
+from . import model_score, models, projlog, torvik
 
 MODEL_VERSION = models.CURRENT     # the version shown on the site. Versions live in models.py and are never edited once they have logged projections
 PARAMS = {**models.MODELS[models.CURRENT]["params"], "minutes": 40}      # hca = home-court points swing between the two teams: an assumption, not fitted
@@ -123,6 +120,8 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
     by_key = torvik.index(tv_rows)
     eff = [t["adjoe"] for t in tv_rows if t.get("adjoe") is not None]
     avg_eff = sum(eff) / len(eff) if eff else None
+    tempo = [t["adjt"] for t in tv_rows if t.get("adjt") is not None]
+    avg_adjt = sum(tempo) / len(tempo) if tempo else None
 
     # ---- teams: every team with a tracked box score or an upcoming game
     info: dict[str, dict] = {}
@@ -160,7 +159,9 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
              "sp": line.get("sp"), "tot": line.get("tot"), "book": line.get("book"),
              "am_sp": (line.get("am") or {}).get("sp"), "am_tot": (line.get("am") or {}).get("tot"), "mb": line.get("mb")}
         h, a = tv_of.get(g["home"]), tv_of.get(g["away"])
-        pr = models.fn(models.CURRENT)(h, a, avg_eff) if h and a else None
+        if g.get("neu"):
+            m["neu"] = True
+        pr = models.project(models.CURRENT, h, a, avg_eff, {"avg_adjt": avg_adjt, "neutral": bool(g.get("neu"))}) if h and a else None
         if pr:
             m["proj"] = pr
             if m["sp"] is not None:
@@ -188,7 +189,7 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
         "generated_utc": now.isoformat(timespec="seconds"),
         "model_version": MODEL_VERSION,
         "versions": {v: {"since": m["since"], "params": m["params"]} for v, m in models.MODELS.items()},
-        "scorecards": model_score.score(_read(data_dir / "projections.csv"), all_games),
+        "scorecards": model_score.score(projlog.read_log(data_dir, gl), all_games),
         "params": PARAMS,
         "torvik": {"asof": asof, "teams": len(tv_rows), "avg_adjoe": round(avg_eff, 1) if avg_eff else None, "unmatched": unmatched[:40]},
         "team_games": sum(len(v) for v in paired.values()) // 2,

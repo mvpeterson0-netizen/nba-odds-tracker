@@ -346,7 +346,7 @@ function viewPlayer(aid, sub) {
   const cur = curG ? myLines[curG][mk] : null;
   const f = form(aid, mk, curG ? gameOf(curG).date : null, cur ? cur.line : null);
   let h = `<div class="mplayer"><div class="mp-top"><a href="${R("board")}" class="mback" id="m-back">‹ Board</a></div>
-    <div class="mp-h">${face(aid, p.name, "lg")}<div><h2>${esc(p.name)} ${updIcon(aid)}</h2><div class="muted">${esc(p.team || "")}${p.pos ? " · " + esc(p.pos) : ""}</div>${curG ? `<div class="small">${gameHeader(curG)}</div>` : ""}</div></div>
+    <div class="mp-h${teamGlow(p.team) ? " tglow" : ""}"${teamGlow(p.team) ? ` style="--glow:${teamGlow(p.team)}"` : ""}>${face(aid, p.name, "lg")}<div><h2>${esc(p.name)} ${updIcon(aid)}</h2><div class="muted">${esc(p.team || "")}${p.pos ? " · " + esc(p.pos) : ""}</div>${curG ? `<div class="small">${gameHeader(curG)}</div>` : ""}</div></div>
     ${PX().markets.length > 1 ? `<div class="mtabs">${PX().markets.map((x) => `<button data-pmk="${x.id}" class="${x.id === mk ? "on" : ""}">${esc(mkAbbr(x))}</button>`).join("")}</div>` : ""}
     <div class="mtiles">
       <div><span>LINE</span>${cur ? `<b title="${esc(lineTip(cur))}">${n1(cur.line)}</b><small>${lineOdds(cur)} ${bookShort(cur.book)}</small>` : `<span class="na">none</span>`}</div>
@@ -398,6 +398,10 @@ function viewPlayer(aid, sub) {
   }
   return h + `</div>`;
 }
+
+// ---------- Team colors (college only: cbb.json carries one color per team, cbb_tracker/colors.py) ----------
+const teamGlow = (ab) => { const c = MODE === "cbb" && PX() && (PX().glow || {})[ab]; return /^#[0-9a-f]{6}$/.test(c || "") ? c : ""; };
+const teamDot = (ab) => (teamGlow(ab) ? `<i class="tdot" style="--glow:${teamGlow(ab)}" aria-hidden="true"></i>` : "");
 
 // ---------- Player photos ----------
 // ESPN headshots keyed by ESPN athlete id (the ids Dime already uses). Tries ESPN's resized

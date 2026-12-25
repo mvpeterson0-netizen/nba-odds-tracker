@@ -427,6 +427,18 @@ def test_lines_failure_never_blocks_props_run(tmp_path, monkeypatch):
     assert (tmp_path / "prop_captures.csv").exists()
 
 
+def test_game_lines_spread_is_espn_homes_when_the_feed_swaps_the_teams():
+    from cbb_tracker.build import _game_lines
+    base = {"event_id": "e", "commence_utc": "2026-12-12T20:00:00Z", "home_team": "Missouri Tigers", "away_team": "Nebraska Cornhuskers",
+            "book": "draftkings", "market": "spreads", "price": "-110"}
+    caps = [{**base, "captured_at": t, "minutes_before": mb, "pull_type": pt, "name": n, "point": p}
+            for t, mb, pt, x in (("2026-12-12T14:00:00Z", "360", "morning", 5.0), ("2026-12-12T19:00:00Z", "60", "pregame", 5.5))
+            for n, p in (("Missouri Tigers", str(x)), ("Nebraska Cornhuskers", str(-x)))]
+    mr = [{"game_id": "g", "start_utc": "2026-12-12T20:00Z", "home": {"name": "Nebraska Cornhuskers"}, "away": {"name": "Missouri Tigers"}}]
+    gl = _game_lines(caps, mr, {})["g"]
+    assert gl["sp"] == -5.5 and gl["am"]["sp"] == -5.0 and gl["swap"] is True
+
+
 def test_build_game_lines_home_spread_total_and_movement(tmp_path):
     from cbb_tracker.build import _game_lines
     caps = []

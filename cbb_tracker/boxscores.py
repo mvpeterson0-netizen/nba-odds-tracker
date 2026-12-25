@@ -81,6 +81,7 @@ def update_games_index(data_dir: Path, games: list[dict]) -> None:
             "home_name": h.get("name"), "away_name": a.get("name"), "home_id": h.get("team_id"), "away_id": a.get("team_id"),
             "hs": h.get("score"), "as": a.get("score"), "hc": h.get("conf"), "ac": a.get("conf"),
             "hr": h.get("rank"), "ar": a.get("rank"), "final": True,
+            "neu": g.get("neutral_site"),
         }
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(dict(sorted(idx.items())), indent=0))

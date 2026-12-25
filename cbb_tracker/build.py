@@ -21,7 +21,8 @@ from zoneinfo import ZoneInfo
 from nba_tracker.refresh import upcoming_rows
 from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, norm_name, write_site
 
-from .teams import find_game
+from . import colors
+from .teams import find_game, is_swapped
 
 MARKETS = [{"id": "player_points", "short": "PTS", "label": "Points", "stat": "pts"}]
 MK = "player_points"
@@ -53,21 +54,26 @@ def _game_lines(caps: list[dict], match_rows: list[dict], games: dict) -> dict:
         hit = find_game(first["home_team"], first["away_team"], first["commence_utc"], match_rows)
         if not hit:
             continue
+        # The spread kept is ESPN's home team's, so find that team under the odds feed's name for it.
+        swap = is_swapped(hit["home"]["name"], hit["away"]["name"], first["home_team"], first["away_team"])
+        home = first["away_team"] if swap else first["home_team"]
         per = {}
         for book, by_time in books.items():
             times = sorted(by_time)
-            cur = _snap(by_time[times[-1]], first["home_team"])
+            cur = _snap(by_time[times[-1]], home)
             if "sp" not in cur and "tot" not in cur:
                 continue
             cur.update({"cap": times[-1], "mb": int(_f(by_time[times[-1]][0]["minutes_before"]) or 0),
                         "pt": by_time[times[-1]][0].get("pull_type") or "pregame"})
             am_t = next((t for t in times if by_time[t][0].get("pull_type") == "morning"), None)
             if am_t and am_t != times[-1]:
-                cur["am"] = _snap(by_time[am_t], first["home_team"])
+                cur["am"] = _snap(by_time[am_t], home)
             per[book] = cur
         prim = next((b for b in BOOK_ORDER if b in per), None)
         if prim:
             out[hit["game_id"]] = {**per[prim], "book": prim, "alt": {b: v for b, v in per.items() if b != prim}}
+            if swap:
+                out[hit["game_id"]]["swap"] = True      # the score of rows logged before this was handled needs it (model_score.py)
     return out
 
 
@@ -92,7 +98,8 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
                           "home_id": h.get("team_id"), "away_id": a.get("team_id"), "hs": h.get("score"), "as": a.get("score"),
                           "hc": h.get("conf"), "ac": a.get("conf"), "hr": h.get("rank"), "ar": a.get("rank"),
                           "final": bool(g.get("completed")) or cur.get("final", False),
-                          "state": g.get("state"), "status": g.get("status")}
+                          "state": g.get("state"), "status": g.get("status"),
+                          "neu": bool(g.get("neutral_site")) if g.get("neutral_site") is not None else cur.get("neu")}
 
     # ---- players and game logs from box scores
     players: dict[str, dict] = {}
@@ -218,6 +225,7 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
         "links": bet_links(_read(data_dir / "prop_links.csv"),
                            lambda ev, commence, player: slip_ids.get((ev, norm_name(player or ""))), now),
         "game_lines": game_lines,
+        "glow": colors.glow_by_abbr(data_dir, games),
         "pulls": pull_log[-60:],
         "unmatched": {"games": sorted(unmatched_games), "players": sorted(unmatched_players)},
     }

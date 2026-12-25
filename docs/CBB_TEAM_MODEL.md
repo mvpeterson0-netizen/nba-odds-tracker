@@ -1,11 +1,11 @@
 # CBB team model: how it works
 
-**Current version: 1.0** (2026-12-08). Code: `cbb_tracker/models.py` (the frozen version functions and registry), `cbb_tracker/projlog.py` (freezes
+**Current version: 2.0** (2026-12-24; v1.0 keeps being logged and scored beside it). Code: `cbb_tracker/models.py` (the frozen version functions and registry), `cbb_tracker/projlog.py` (freezes
 projections before tip), `cbb_tracker/model_score.py` (scoring), `cbb_tracker/team_metrics.py` (builds the site file).
 Shown on the Teams tab as "Market vs model" and "Model scorecard". Output file: `site/data/cbb_teams.json` (fields `model_version`, `scorecards`).
 
 This is a deliberately small model. It is a comparison tool, not a bet-picker. Its projections are frozen before tip and scored forward
-(section 7), but there is no track record yet. Every number in it can be traced to one of the inputs below.
+(section 7). v1.0's first 180 games are reviewed in section 10; v2.0 has no forward record yet. Every number in it can be traced to one of the inputs below.
 
 ## 1. What it answers
 
@@ -55,18 +55,31 @@ Home: `adjoe` 118, `adjde` 96, `adjt` 70. Away: `adjoe` 108, `adjde` 103, `adjt`
 - Model margin = 15.0, so model spread = `HOME -15.0`. Model total = **144.5**
 - If the market is `HOME -13.5` and total 147.5: spread lean = 15.0 + (-13.5) = +1.5 (HOME), total lean = 144.5 - 147.5 = -3.0 (Under).
 
+## 3b. What version 2.0 changes
+
+Same ratings and same efficiency formula. Four differences:
+
+1. **Team matching.** ESPN names go through an explicit alias list (`torvik.ESPN_NAMES`) before the name-prefix rule, and a prefix match that lands on a different school is refused. v1.0 keeps its original matcher.
+2. **Possessions** = `adjt`_H x `adjt`_A / league average `adjt` (v1.0: plain average).
+3. **Margin** = 1.2 x (raw home points - raw away points) + home swing (v1.0: no stretch). The total is not stretched.
+4. **Home swing** = 3.5 points, or 0 when ESPN flags the game as neutral-site.
+
+Home points = (total + margin) / 2, away points = (total - margin) / 2.
+Worked example, same made-up teams, league tempo 68: `poss` = 70 x 66 / 68 = 67.94; raw 77.90 and 66.45; margin = 1.2 x 11.45 + 3.5 = **17.2**; total = **144.4**.
+
 ## 4. Parameters
 
 | Name | Value | Status |
 |---|---|---|
-| `hca` (home-court swing, points) | 3.5 | **Assumption.** Not fitted to our data. Needs checking against results. |
+| `hca` (home-court swing, points) | 3.5 | Kept from v1.0. The 186-game fit gave 3.9 against the market (standard error 0.35) and 5.3 against results (1.8), so 3.5 is plausible but maybe low. |
+| `stretch` (v2.0 only) | 1.2 | Fitted to 186 games, 2026-12-09 to 12-23: 1.19 against the pregame market spread (standard error 0.02), 1.18 against results (0.09). May drift toward 1 as the season goes on. |
 | `minutes` (game length used for pace) | 40 | Fixed by the sport. |
 
 ## 5. What the model does not do
 
 - No injuries or lineups (we have no pregame availability data for college).
 - No recency weighting: it uses Barttorvik's season ratings as published that morning.
-- No neutral-site detection: every game gets the full home-court swing.
+- Neutral sites: v1.0 ignores them; v2.0 uses ESPN's flag, which also covers games in a team's home city but not its own arena.
 - No rest, travel, or schedule effects.
 - Our own box-score numbers (pace, four factors, last 5 and last 10) are shown beside it but are **not inputs**.
 - No backtest: Barttorvik snapshots only exist from the day we started saving them, so the only fair score is forward from the day each version ships.
@@ -87,7 +100,7 @@ pins v1.0's output, so an accidental edit fails the tests. `CURRENT` is only the
 **Shadow mode.** Every registered version is logged for every game, every run. When v1.1 ships, v1.0 keeps collecting results beside it, so the two are
 compared on the same games. A new version is logged only from the day it ships: nothing is back-filled.
 
-**The projection log** (`data/cbb/projections.csv`, append-only, written by `cbb_tracker/projlog.py` at the end of each run):
+**The projection log** (`data/cbb/projections_v2.csv` from v2.0's ship date, `data/cbb/projections.csv` before it; append-only, written by `cbb_tracker/projlog.py` at the end of each run):
 
 - One row per (game, model version, stage). Stages: `morning` (the 8 AM line) and `pregame` (the capture about 1 hour before tip).
 - Written only while the clock is before the game's start, only once per (game, version, stage), only when both teams match a Barttorvik rating.
@@ -115,9 +128,28 @@ the change log below. Do not tune a version on the games it is being scored on.
 | Version | Date | Change | Why |
 |---|---|---|---|
 | 1.0 | 2026-12-08 | First version: Barttorvik adjusted ratings, average tempo, 3.5-point home swing. Projection logging for scoring starts with the first scheduled run after the log shipped on 2026-12-08 (it needs a saved Barttorvik file first; games that had already tipped are not logged). | Smallest model that uses opponent-adjusted data. |
+| 2.0 | 2026-12-24 | Alias team matching, multiplicative tempo, margin stretch 1.2, no home swing at neutral sites (section 3b). Separate data fix, all versions: the market spread is now always the ESPN home team's. | Section 10. |
 
 ## 9. Next
 
-- Let the log run for a few weeks before reading the scorecard; early records will be noise.
-- Candidates to test as new versions (ideas, not commitments): fit `hca` from results; recency-weighted ratings; neutral-site flag;
-  multiplicative tempo; using our own box-score pace and four factors as inputs. Each would be built as a separate version and scored in parallel with v1.0.
+- Judge v2.0 only on games logged after it ships, beside v1.0 on the same games. About 180 games is not enough to separate either from the market.
+- Conference play is a different mix. On the 40 Power 4 v Power 4 games the market-fitted stretch was a little lower (1.15) and the home swing smaller (2.4). Recheck both after several weeks of conference games.
+- Still untested ideas: injuries, recency weighting, rest and travel.
+
+## 10. v1.0 review (180 games, 2026-12-09 to 12-23)
+
+**Record, after the spread-sign fix below:** spread miss 10.5 points against the market's 9.8; total miss 13.8 against 13.4. Spread leans 93-86 (52.0%), 38-39 at 4+ points. Total leans 88-92 (48.9%), 20-14 at 6+ points. None of it is distinguishable from a coin flip. As first published, the scorecard said 95-84 and a market miss of 10.5, which wrongly showed the model level with the market.
+
+**Where it missed most**
+
+| Finding | Evidence | Likely cause |
+|---|---|---|
+| Blowouts too close | Favorites of 35+ (16 games) beat v1.0 by 11.5 points on average; 25 to 35 (54 games) by 5.7. Close games showed no such miss. | Ratings are compressed. My guess is that early-season ratings lean on preseason expectations; I have not confirmed how Barttorvik does this. |
+| Wrong school's ratings | 4 games: Cal Baptist got California's, FIU got Florida's, USC Upstate got South Carolina's. Spread leans of 10 to 27 points. 6 more games had no projection. | Name-prefix matching. |
+| Neutral sites | 42 games: the listed home team did 4.3 points worse than v1.0 said. | Full home swing given to a team not at home. |
+| Fast and slow totals | Pace 70+ (36 games): 6.4 points too low. Under 66.5 (28 games): 4.4 too high. | Averaging two tempos halves how far each is from normal. |
+| Graded with the wrong sign | 8 games (38 on the season, which also affected ATS records and the Board). | The odds feed listed home and away the other way round from ESPN. A data bug, not a model miss. |
+
+**v2.0 on the same period** (186 games; a look back, not a forward record): spread miss 9.8 against the market's 9.7, total miss 13.4 against 13.3. On the 180 games v1.0 logged, the spread miss falls from 10.5 to 9.9. With the stretch and home swing refitted leaving out each day in turn, it is also 9.9. The improvement over v1.0 is 0.6 points, 95% interval -0.4 to +1.7, so it is likely but not proven.
+
+**What this does not show:** an edge. v2.0 is closer to the market, so it disagrees less: 4+ point spread leans drop from 77 to 19. In the look back those leans went 8-11, and all leans went 100-86. The four changes were chosen after seeing these games.

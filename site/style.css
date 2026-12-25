@@ -381,3 +381,10 @@ th.sortable { cursor: pointer; white-space: nowrap; user-select: none; } th.sort
 .cbbn-fine { color: var(--muted); font-size: 12px !important; border-top: 1px solid var(--line); padding-top: 10px; }
 .cbbn-ok { display: block; width: 100%; margin-top: 6px; padding: 10px; font-weight: 700; background: var(--accent); color: var(--panel); border-color: var(--accent); }
 .cbbn-ok:hover { background: var(--accent); filter: brightness(1.08); }
+
+/* College team colors: Stix's tinted player header, and a small dot beside team names */
+.mp-h.tglow { padding: 12px; border-radius: 20px; background: linear-gradient(135deg, color-mix(in srgb, var(--glow) 38%, transparent), color-mix(in srgb, var(--panel) 28%, transparent) 70%);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--glow) 35%, transparent); }
+.mp-h.tglow .face.lg { width: 72px; height: 72px; border-color: color-mix(in srgb, var(--glow) 60%, transparent); background: color-mix(in srgb, var(--glow) 30%, var(--panel)); }
+.mp-h.tglow .muted { color: var(--ink); }
+.tdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: var(--glow); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 18%, transparent); }

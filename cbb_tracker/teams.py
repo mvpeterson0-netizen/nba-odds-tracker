@@ -71,6 +71,13 @@ def _t(s):
         return None
 
 
+def is_swapped(game_home: str, game_away: str, home: str, away: str) -> bool:
+    """True when the odds feed lists this ESPN game's teams the other way round (common at neutral sites)."""
+    straight = (same_team(game_home, home), same_team(game_away, away))
+    swapped = (same_team(game_home, away), same_team(game_away, home))
+    return (max(swapped), sum(swapped)) > (max(straight), sum(straight))
+
+
 def find_game(home: str, away: str, commence: str, games: list[dict], window_h: float = 12.0) -> dict | None:
     """The ESPN game row for an odds event, or None. `games` rows have home/away {name} and start_utc.
 
