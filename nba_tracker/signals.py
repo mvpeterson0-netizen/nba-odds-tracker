@@ -1,4 +1,4 @@
-"""Signals page data: frozen NBA signals (NBA-TH-010 .. 016), every graded bet this season and today's plays.
+"""Signals page data: frozen NBA signals (NBA-TH-010 .. 018), every graded bet this season and today's plays.
 
     python -m nba_tracker.signals [data_dir] [out_dir]     (also called from nba_tracker.build)
 
@@ -69,6 +69,18 @@ SIGNALS = [
      "rule": "Bench = started under 50% of his prior played games, with 6+ prior played games. Last-3 average minutes minus his earlier average is -6.0 or lower: Under on points, rebounds, assists and threes.",
      "why": "Lines tend to follow a role the player may be losing. Cutoff picked after seeing the data, so the record before the freeze is not a clean test.",
      "found": "2026-10-31 to 2026-12-07, DraftKings: Under 68-41 (62.4%) vs 51.5% fair, +13.6% ROI, 109 bets from 25 players. Cutoff chosen after viewing five minute buckets; ROI interval -7% to +35%."},
+    {"id": "NBA-TH-017", "key": "cweakd", "bet": "Over", "gates": ["Center", "Opponent ranks 21 to 30 vs. centers on points (30 = worst) that day", "10+ graded center props behind that rank", "Points prop"], "kind": "player", "market": "Points", "title": "Centers vs weak D over",
+     "frozen": "2026-12-24", "since": "2026-12-25",
+     "short": "Points Over on a center facing a bottom-10 defense vs. centers",
+     "rule": "Center (C) facing a defense ranked 21 to 30 (30 = worst) in points vs. centers, with 10+ graded center points props behind the rank, using the rank frozen for that game date: points Over.",
+     "why": "Weak interior defenses may stay weak. The 10-prop minimum was picked after seeing the data, so the record before the freeze is not a clean test.",
+     "found": "2026-10-22 to 2026-12-23, mostly DraftKings: Over 99-79 (55.6%), +4.9% ROI on 178 bets, interval -8% to +18%. Without the 10-prop minimum: 137-133, -4.4%."},
+    {"id": "NBA-TH-018", "key": "ctoughd", "bet": "Under", "gates": ["Center", "Opponent ranks 1 to 10 vs. centers on points (1 = toughest) that day", "Points prop"], "kind": "player", "market": "Points", "title": "Centers vs tough D under",
+     "frozen": "2026-12-24", "since": "2026-12-25",
+     "short": "Points Under on a center facing a top-10 defense vs. centers",
+     "rule": "Center (C) facing a defense ranked 1 to 10 (1 = toughest) in points vs. centers, using the rank frozen for that game date: points Under.",
+     "why": "Lines may not drop enough against the toughest defenses. Found after looking at the data, so the record before the freeze is not a clean test.",
+     "found": "2026-10-22 to 2026-12-23, mostly DraftKings: Under 146-103 (58.6%), +9.8% ROI on 249 bets, interval -2% to +21%. Unders on all centers: 434-385, -0.1%."},
 ]
 
 
@@ -95,6 +107,16 @@ def minutes_drop(past) -> float | None:
         return None
     mins = [_f(x.get("min")) for x in rows]
     return sum(mins[-3:]) / 3 - sum(mins[:-3]) / len(mins[:-3])
+
+
+def center_side(pos, row) -> str | None:
+    """NBA-TH-017 / 018 gate. `row` = the opponent's frozen points-vs-C row for the game date: [team, rank, n, avg].
+    "Over" vs. rank 21-30 with 10+ graded props, "Under" vs. rank 1-10, else None."""
+    if pos != "C" or not row:
+        return None
+    if row[1] >= 21 and row[2] >= 10:
+        return "Over"
+    return "Under" if row[1] <= 10 else None
 
 
 def _wk(d: str) -> int:
@@ -402,6 +424,12 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
             under_bet("NBA-TH-014", "National TV: " + ", ".join(nets))
 
     # ---------- player signals
+    # frozen points-vs-C ranks by game date (data/defense/<date>.json); a date with no snapshot yet has no plays
+    c_ranks = {}
+    for f in (data_dir / "defense").glob("????-??-??.json"):
+        rows = ((_json(f, {}) or {}).get("ranks") or {}).get("player_points|C") or []
+        c_ranks[f.stem] = {x[0]: x for x in rows}
+    roster_pos = {a["id"]: a.get("pos") for rr in _json(data_dir / "rosters.json", {}).values() for a in rr.get("players", []) if a.get("id")}
     lines_all = {}
     for k, v in pre_lines.items():
         lines_all[k] = ("pre", v)
@@ -426,17 +454,19 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
         past = before(aid, g.get("start") or "")
         base = {"date": g["date"], "wk": _wk(g["date"]), "gid": gid, "matchup": matchup(g), "start": g.get("start"),
                 "aid": aid, "player": (latest_team.get(aid) or (None, ln["player"]))[1] or ln["player"], "team": team,
-                "mk": mk, "pick": f"Under {ln['point']:g} {MK_SHORT[mk]}", "line": ln["point"], "price": ln["u"], "book": ln["book"]}
+                "mk": mk, "line": ln["point"], "book": ln["book"]}
 
-        def emit(sig, why):
+        def emit(sig, why, side="Under"):
+            price = ln["o"] if side == "Over" else ln["u"]
+            row = {**base, "pick": f"{side} {ln['point']:g} {MK_SHORT[mk]}", "price": price}
             if final:
                 act = _f(r.get(mk))
                 if act is None:
                     return
-                res, u = _grade(ln["point"] - act, ln["u"])
-                out[sig]["bets"].append({**base, "why": why, "actual": act, "res": res, "u": u})
+                res, u = _grade(act - ln["point"] if side == "Over" else ln["point"] - act, price)
+                out[sig]["bets"].append({**row, "why": why, "actual": act, "res": res, "u": u})
             else:
-                out[sig]["plays"].append({**base, "why": why, "state": g.get("state"),
+                out[sig]["plays"].append({**row, "why": why, "state": g.get("state"),
                                           "pull": {"pregame": "pre-game", "refresh": "latest"}.get(ln.get("pull"), "7 AM")})
 
         p = prev_info(gid, team)
@@ -455,6 +485,13 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
         drop = minutes_drop(past)
         if drop is not None and drop <= -6.0:
             emit("NBA-TH-016", f"Bench; last-3 minutes {drop:+.1f} vs earlier")
+        if mk == "pts":
+            opp = g["away"] if team == g["home"] else g["home"]
+            pos = (r or {}).get("position") or (past[-1].get("position") if past else None) or roster_pos.get(aid)
+            row = c_ranks.get(g["date"], {}).get(opp)
+            side = center_side(pos, row)
+            if side:
+                emit("NBA-TH-017" if side == "Over" else "NBA-TH-018", f"{opp} ranked {row[1]} of 30 vs. centers on points ({row[2]} props)", side)
 
     for s in out.values():
         s["bets"].sort(key=lambda b: (b["date"], b.get("start") or "", b.get("player") or ""))

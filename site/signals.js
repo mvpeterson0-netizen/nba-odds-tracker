@@ -68,8 +68,10 @@
   const MKID = { pts: "player_points", reb: "player_rebounds", ast: "player_assists", fg3m: "player_threes" };
   const LINKS = () => (typeof D !== "undefined" && D.props && D.props.links) || {};
   const playKey = (p) => p.aid ? `${p.gid}|${p.aid}|${p.mk}` : `${p.gid}|${p.team || "U"}|t`;
+  const isOver = (p) => !!p.aid && /^Over /.test(p.pick || "");
+  const sideOf = (p, e) => (e ? (isOver(p) ? e.o : e.u) : null);   // the link and price for the side this play bets
   const slipName = (p) => p.player || p.matchup;
-  const slipLabel = (p) => p.aid ? `${MKL[p.mk]} Under` : p.pick;
+  const slipLabel = (p) => p.aid ? `${MKL[p.mk]} ${isOver(p) ? "Over" : "Under"}` : p.pick;
   const pickOf = (id) => S.pick[id] || (S.pick[id] = new Set());
   const openPlay = (p) => p.start && new Date(p.start).getTime() > Date.now() && p.state !== "in";
   const teamLink = (p, book) => { const e = p.links && p.links[book]; return e && e.url && e.point != null && e.price != null ? { point: e.point, cap: e.cap, u: { url: e.url, price: e.price } } : null; };
@@ -77,11 +79,11 @@
   const fdSlipUrl = (legs) => "https://sportsbook.fanduel.com/addToBetslip?" + legs.map((l, j) => `marketId[${j}]=${l.m}&selectionId[${j}]=${l.sel}`).join("&");
   const dkSlipUrl = (legs) => "https://sportsbook.draftkings.com/?outcomes=" + legs.map((l) => l.dk.oc).join("+");
   function dkOf(p, fd) {
-    const dk = linkOf(p, "draftkings"); if (!dk || !dk.u || dk.u.price == null || dk.point == null) return null;
-    const m = DK_SLIP.exec(dk.u.url || ""); if (!m) return null;
-    const out = { line: dk.point, odds: dk.u.price, cap: dk.cap, oc: m[1], why: null };
-    if (fd && fd.u && fd.u.price != null && fd.point != null) {
-      if (dk.point > fd.point) out.why = "line"; else if (dk.point === fd.point && dk.u.price > fd.u.price) out.why = "odds";
+    const dk = linkOf(p, "draftkings"); const du = sideOf(p, dk), fu = sideOf(p, fd); if (!du || du.price == null || dk.point == null) return null;
+    const m = DK_SLIP.exec(du.url || ""); if (!m) return null;
+    const out = { line: dk.point, odds: du.price, cap: dk.cap, oc: m[1], why: null };
+    if (fu && fu.price != null && fd.point != null) {
+      if (isOver(p) ? dk.point < fd.point : dk.point > fd.point) out.why = "line"; else if (dk.point === fd.point && du.price > fu.price) out.why = "odds";
     }
     return out;
   }
@@ -89,7 +91,7 @@
     const chosen = pickOf(t.id), legs = [], dkOnly = [], missing = [];
     for (const p of t.plays) {
       if (!chosen.has(playKey(p)) || !openPlay(p)) continue;
-      const fd = linkOf(p, "fanduel"), u = fd && fd.u && FD_SLIP.test(fd.u.url || "") ? fd.u : null;
+      const fd = linkOf(p, "fanduel"), fs = sideOf(p, fd), u = fs && FD_SLIP.test(fs.url || "") ? fs : null;
       let m = null, sel = null;
       if (u) { try { const x = new URL(u.url); m = x.searchParams.get("marketId"); sel = x.searchParams.get("selectionId"); } catch { m = sel = null; } }
       const dk = dkOf(p, fd), name = slipName(p), label = slipLabel(p);
@@ -230,7 +232,7 @@
       const [tag, ttl, note] = KIND[kind];
       h += `<div class="sg-grp"><b><span class="sg-kind ${kind}">${tag}</span> ${ttl}</b><span class="muted small">${note}</span></div>${gridHtml(kind)}`;
     }
-    h += `<p class="muted small sg-foot">Records before each signal's freeze date (${fz} for NBA-TH-010 to 015, Dec 8 for NBA-TH-016) are the data the signals were chosen from, so they flatter the signals. "Since freeze" counts only bets made after the rules were locked. Research tool, not betting advice.</p></div>`;
+    h += `<p class="muted small sg-foot">Records before each signal's freeze date (${fz} for NBA-TH-010 to 015, Dec 8 for NBA-TH-016, Dec 24 for NBA-TH-017 and 018) are the data the signals were chosen from, so they flatter the signals. "Since freeze" counts only bets made after the rules were locked. Research tool, not betting advice.</p></div>`;
     return h;
   }
   function closeInfo() { const o = document.getElementById("sgi-ov"); if (o) o.remove(); }
@@ -244,7 +246,7 @@
       <div class="sgp-h"><div><div class="sg-kindrow">${kindTag(t)}</div><div class="sgp-code">${E(t.title)}</div><div class="small muted">${E(t.id)} · ${E(t.short)}</div></div><button class="nw-x" aria-label="Close">✕</button></div>
       <div class="small muted sgp-lead">${lead}</div>
       <ol class="sgp-gl">${t.gates.map((g) => `<li>${E(g)}</li>`).join("")}</ol>
-      <p class="small"><b>Bet:</b> ${t.kind === "team" ? (t.bet === "Under" ? "the game Under" : "the other team on the spread") : "the Under"} · ${E(t.rule)}</p>
+      <p class="small"><b>Bet:</b> ${t.kind === "team" ? (t.bet === "Under" ? "the game Under" : "the other team on the spread") : `the ${t.bet}`} · ${E(t.rule)}</p>
       <p class="small muted sgp-why">💡 ${E(t.why)}</p>
       <div class="sgp-res small">${(() => { const pre = tally(t.bets.filter((b) => b.date < since(t))), fw = tally(t.bets.filter((b) => b.date >= since(t))); return `<b>This season before the freeze:</b> ${pre.n ? `${recTxt(pre)}, ${roiTxt(pre)} ROI` : "no bets"}<br><b>Since the freeze:</b> ${fw.n ? `${recTxt(fw)}, ${roiTxt(fw)} ROI` : "no bets yet"}<br><b>History:</b> ${E(t.found)}`; })()}</div>
       <p class="small muted">Frozen ${md(t.frozen || SD().freeze_date)}. The rule won't change; a new version would be a new signal.</p></div>`;
