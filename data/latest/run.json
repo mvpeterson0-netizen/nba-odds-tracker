@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-25T15:15:47+00:00",
+  "finished_at": "2026-12-25T15:21:00+00:00",
   "game_date": "2026-12-25",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,7 +9,7 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "failed",
+    "tracking": "not_due",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -25,17 +25,12 @@
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "failed",
-    "reb_rows": 0,
-    "ast_rows": 0,
-    "errors": [
-      "potential assists: FetchError: Giving up on https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-raw/main/nba_stats/json/leaguedashptstats/2027/regular-season_passing_totals.json: HTTP 503 from https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-raw/main/nba_stats/json/lea"
-    ]
+    "status": "not_due"
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 408
+      "PROPLINE_API_KEY": 399
     },
     "pulled": [],
     "errors": [],
