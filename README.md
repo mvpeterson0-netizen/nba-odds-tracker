@@ -85,7 +85,7 @@ once the key exists). Each is `{fetched_at, source, count, ..., rows: [...]}`.
 site to GitHub Pages. NBA player props and game lines are pulled at **7:00 AM Central** on game day
 and again **about 1 hour before each tip** (the graded line). College is different: see the College basketball section. GitHub's own schedule is
 best-effort, so an external trigger should call the workflow's "Run workflow" (dispatch) API
-every 15 minutes or slower. Only the first call in each clock hour does a run (code pushes and the
+every 15 minutes or slower. Only the first call in each time slot does a run (Central: hourly 6 AM-2 PM, half-hourly 2-11 PM, every 3 hours overnight) (code pushes and the
 "force" box on Run workflow always do). From the morning pull until tip, every run also refreshes the lines (`nba_tracker/refresh.py`):
 changes are kept in `data/refresh/` and `data/cbb/refresh/`, the graded line stays the pull about 1 hour before tip,
 and the interval stretches on big slates to stay inside PropLine's daily request limit. If a source fails, the rest still publish and the run is marked

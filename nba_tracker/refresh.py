@@ -1,4 +1,4 @@
-"""Line refresh every run (the workflow does one data run per hour), NBA and college.
+"""Line refresh every run (the workflow does one data run per time slot, see gate.py), NBA and college.
 
 Runs after both scheduled pulls. For every game on today's (Central) slate that hasn't tipped, it re-pulls the lines so
 the board and bet-slip links stay current. It is kept apart from the graded record:
@@ -11,8 +11,8 @@ the board and bet-slip links stay current. It is kept apart from the graded reco
   data/refresh/state.json                last refresh per game and a summary of the last pass
 
 Requests: PropLine counts every call against a daily limit that resets at 00:00 UTC. Scheduled pulls come first; refresh
-spends only what is left over. If the slate is too big to refresh every hour until the reset, the interval is
-stretched (2, 3... hours) instead of running out early. Tiers in order: NBA game lines, NBA props, college game
+spends only what is left over. If the slate is too big to refresh every run until the reset, the interval is
+stretched (every 2nd, 3rd... half hour) instead of running out early. Tiers in order: NBA game lines, NBA props, college game
 lines, college player points.
 """
 
@@ -33,8 +33,8 @@ from .props import (BOOKS, CAPTURE_FIELDS, CENTRAL, CORE, NBA_MORNING_AT, MORNIN
 
 log = logging.getLogger(__name__)
 
-EVERY = timedelta(hours=1)
-SLACK = timedelta(minutes=10)         # hourly runs don't land exactly 60 minutes apart
+EVERY = timedelta(minutes=30)        # the shortest slot in gate.py
+SLACK = timedelta(minutes=8)          # runs don't land exactly 30 minutes apart
 CUSHION = 30                          # requests always left unspent
 STALE = timedelta(minutes=30)         # ignore an events list older than this
 PULL_TYPE = "refresh"
@@ -207,7 +207,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
         steps[name], used = step_for(when, spare, now)
         spare -= used
         if when:
-            summary["every_min"][name] = steps[name] * 60
+            summary["every_min"][name] = steps[name] * 30
     today = now.astimezone(CENTRAL).date().isoformat()
 
     def recent(history, eid):

@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Run now, even if this hour already had a run"
+        description: "Run now, even if this time slot already had a run"
         type: boolean
         default: false
   push:
@@ -31,8 +31,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # One data run per clock hour, however often the triggers fire (saves PropLine requests). Code pushes and
-  # "force" always run.
+  # The triggers fire often; only the first one in each time slot does a data run (nba_tracker/gate.py, Central
+  # time: hourly 6 AM-2 PM, half-hourly 2-11 PM, every 3 hours overnight). Code pushes and "force" always run.
   gate:
     runs-on: ubuntu-latest
     outputs:
@@ -41,19 +41,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-          sparse-checkout: data/refresh
+          sparse-checkout: |
+            data/refresh
+            nba_tracker
       - id: check
         env:
           EVENT: ${{ github.event_name }}
           FORCE: ${{ inputs.force }}
-        run: |
-          last=$(jq -r '.summary.at // ""' data/refresh/state.json 2>/dev/null || true)
-          run=true
-          if [ "$EVENT" != "push" ] && [ "$FORCE" != "true" ] && [ "${last:0:13}" = "$(date -u +%Y-%m-%dT%H)" ]; then
-            run=false
-          fi
-          echo "last run: ${last:-none}; run=$run"
-          echo "run=$run" >> "$GITHUB_OUTPUT"
+        run: python3 nba_tracker/gate.py
 
   update:
     needs: gate
