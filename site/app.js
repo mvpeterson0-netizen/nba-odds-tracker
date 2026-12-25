@@ -94,6 +94,7 @@ function viewLog() {
     <table class="stable"><thead><tr><th>Data</th><th>Source</th><th>Notes</th></tr></thead><tbody>
       <tr><td data-label="Data">Schedule, scores, leaders</td><td data-label="Source">ESPN scoreboard feed</td><td class="note">Unofficial, undocumented endpoint; may change without notice.</td></tr>
       <tr><td data-label="Data">Player updates (notes icon)</td><td data-label="Source">ESPN injury + news feeds, ESPN box scores and rosters</td><td class="note">Unofficial, undocumented endpoints (no key, no SLA); may change or be blocked at any time. Disney's Terms of Use limit use to personal, noncommercial use and bar automated access. One extra request per run (league news).</td></tr>
+      <tr><td data-label="Data">Rebound chances, potential assists</td><td data-label="Source"><a href="https://sportsdataverse.org">SportsDataverse</a> copy of NBA.com tracking</td><td class="note">CC BY 4.0. Refreshed once a morning and usually about a day behind. Potential assists come from the change in season totals; a game that can't be separated stays blank.</td></tr>
       <tr><td data-label="Data">Sportsbook odds</td><td data-label="Source"><a href="https://prop-line.com/docs">PropLine</a></td><td class="note">US books; moneyline, spread, total in American odds. Each pull is one request against the daily limit. No-vig % = each book's two moneyline prices normalized to 100%, averaged across books.</td></tr>
     </tbody></table>
     <p class="muted small">Lines are pulled at 7:00 AM Central for the NBA (and about 1 hour before each tip) and 8:00 AM Central for college, then refreshed about every 15 minutes until tip; ESPN data refreshes on every run. Code and raw data: <a href="https://github.com/${esc(repo())}">github.com/${esc(repo())}</a></p>
@@ -122,17 +123,15 @@ function propsLog(px = D.props) {
 // ---------- router ----------
 // NBA:  #/board  #/results  #/signals  #/defense  #/log  #/guide  #/player/<id>[/<market>]
 // CBB:  #/cbb/board  #/cbb/teams  #/cbb/results  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
-const TABS = {
-  nba: [["board", "Board"], ["results", "Results"], ["signals", "Signals"], ["defense", "Defense"], ["log", "Log & sources"], ["guide", "Guide"]],
-  cbb: [["board", "Board"], ["teams", "Teams"], ["results", "Results"], ["log", "Log"], ["guide", "Guide"]],
-};
 const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 points · 2026–27" };
 const FOOT = {
   nba: `Games, results and player news: ESPN public data feeds (unofficial; can change without notice).
     Lines: <a href="https://prop-line.com">PropLine</a> (props: DraftKings, FanDuel), captured about 3 hours before tip — not closing lines.
+    Rebound chances and potential assists: NBA.com tracking via <a href="https://sportsdataverse.org">SportsDataverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
     Research tool only; not betting advice.`,
   cbb: `Power 4 men's college basketball. Games, rankings and box scores: ESPN public data feeds (unofficial; can change without notice).
     Player points: <a href="https://prop-line.com">PropLine</a> (DraftKings, FanDuel), pulled at 8 AM Central. Spread and total: 8 AM Central and about 1 hour before tip. Both refresh until tip.
+    Earlier games' shot attempts: <a href="https://sportsdataverse.org">SportsDataverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
     Research tool only; not betting advice.`,
 };
 const savedMode = () => { try { return localStorage.getItem("dime-mode") === "cbb" ? "cbb" : "nba"; } catch { return "nba"; } };
@@ -146,10 +145,7 @@ function setMode(m) {
   const sub = document.getElementById("brand-sub"); if (sub) sub.textContent = SUB[m];
   const foot = document.getElementById("foot"); if (foot) foot.innerHTML = FOOT[m];
 }
-function drawTabs(active) {
-  const pre = MODE === "cbb" ? "#/cbb/" : "#/";
-  document.getElementById("tabs").innerHTML = TABS[MODE].map(([t, l]) => `<a href="${pre}${t}" data-tab="${t}" class="${t === active ? "on" : ""}">${l}</a>`).join("");
-}
+function drawTabs(active) { window.DIME_TABS.draw(MODE, active); }      // tabbar.js
 
 // One-time notice on the college side: the CBB model isn't validated yet. Shown the first time a
 // user opens CBB; "Got it" (or ✕ / backdrop / Esc) remembers it in localStorage so it never shows again.

@@ -18,12 +18,23 @@ snapshots to `data/`.
 | --- | --- | --- |
 | Today's games, yesterday's results, standings, injuries | ESPN public JSON endpoints | No |
 | Player updates (notes icon): ESPN status notes, player-tagged ESPN headlines | ESPN public JSON endpoints (injuries + league news, 1 extra request per run) | No |
+| Rebound chances, potential assists (Board) | [SportsDataverse](https://sportsdataverse.org) copy of NBA.com tracking, on GitHub (CC BY 4.0) | No |
 | Sportsbook odds (moneyline, spread, total) | [PropLine](https://prop-line.com/docs) | Yes — `PROPLINE_API_KEY` |
 
 ESPN's endpoints are **unofficial and undocumented**; field names can change without
 notice. Parsers read every field defensively, and one failing source doesn't stop the
 others. The scoreboard sometimes includes an ESPN consensus line (`espn_line`) — useful
 as a placeholder, not a substitute for the odds feed.
+
+### Board volume numbers
+
+The Board (`site/gameboard.js`) shows the volume behind each stat for a player's last 5 games.
+
+- Points: field goal and free throw attempts, from ESPN box scores (`data/player_games.csv`; college in `data/cbb/shots.csv`,
+  written by `cbb_tracker/shots.py`, with games before Dec 24, 2026 loaded once from SportsDataverse's ESPN box scores).
+- Rebounds and assists: rebound chances and potential assists, from `nba_tracker/tracking.py` into `data/tracking/`. Checked
+  hourly; the source refreshes once a morning and runs about a day behind. Potential assists are published only as season
+  totals, so a game's number is the change between two reads, kept only when it matches the box score. Blanks are not guessed.
 
 ### Player updates (notes icon)
 

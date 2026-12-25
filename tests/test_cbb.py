@@ -105,7 +105,7 @@ def game_row(gid="g1", date_="2026-11-04"):
 
 def test_parse_summary_keeps_points_only_and_marks_dnp():
     rows = boxscores.parse_summary(summary(), game_row())
-    assert list(rows[0]) == boxscores.FIELDS
+    assert list(rows[0]) == boxscores.FIELDS + ["fga", "fta"]      # attempts go to shots.csv, not player_games.csv
     by = {r["player"]: r for r in rows}
     assert by["Cooper Star"]["pts"] == 23 and by["Cooper Star"]["played"] is True and by["Cooper Star"]["opp"] == "GRAM"
     assert by["Bench Guy"]["played"] is False

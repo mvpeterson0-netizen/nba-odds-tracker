@@ -19,9 +19,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from nba_tracker.refresh import upcoming_rows
-from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, norm_name, write_site
+from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, line_history, norm_name, write_site
 
-from . import colors
+from . import colors, shots
 from .teams import find_game, is_swapped
 
 MARKETS = [{"id": "player_points", "short": "PTS", "label": "Points", "stat": "pts"}]
@@ -106,6 +106,7 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
     logs: dict[str, list] = defaultdict(list)
     by_game_name: dict[tuple[str, str], str] = {}
     name_idx: dict[str, set] = defaultdict(set)
+    shot = shots.load(data_dir)
     seen = set()
     for r in sorted(box, key=lambda r: r.get("start_utc") or ""):
         aid = r.get("athlete_id")
@@ -116,7 +117,7 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
         players[aid] = {"name": r["player"], "team": r["team"], "pos": r.get("position") or ""}
         logs[aid].append({"g": r["game_id"], "d": r.get("game_date"), "opp": r.get("opp"), "ha": r.get("home_away"),
                           "st": r.get("starter") == "True", "p": played, "why": r.get("dnp_reason") if not played else "",
-                          "min": _f(r.get("min")), "pts": _f(r.get("pts"))})
+                          "min": _f(r.get("min")), "pts": _f(r.get("pts")), **shot.get((r["game_id"], aid), {})})
         nn = norm_name(r["player"])
         by_game_name[(r["game_id"], nn)] = aid
         name_idx[nn].add(aid)
@@ -204,6 +205,8 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
             continue
         obj = {**per_book[prim], "book": prim, "alt": {b: v for b, v in per_book.items() if b != prim}}
         grade(obj, aid, gid)
+        if obj["res"] == "pending":      # every change since the first capture, for the Board's "since open" graph
+            obj["hist"] = line_history(snaps[(ev, prim, pl)])
         lines[aid][gid] = {MK: obj}
 
     # ---- game spreads and totals (lines.py): latest pre-tip capture per book, plus the 8 AM one for movement

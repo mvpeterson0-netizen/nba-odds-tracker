@@ -143,10 +143,11 @@ def test_past_games_keep_only_the_graded_line():
 def test_older_results_go_to_the_history_file():
     from datetime import datetime, timezone
     from nba_tracker.build import split_history
+    log = {"g": "old", "d": "2026-12-22", "p": True}
     d = {"games": {"old": {"date": "2026-12-22"}, "yday": {"date": "2026-12-23"}},
          "lines": {"a": {"old": {"m": 1}, "yday": {"m": 2}}, "b": {"old": {"m": 3}}},
-         "logs": {"a": [1], "b": [2], "c": [3]}, "defense": {"x": 1}}
+         "logs": {x: [log] for x in "abc"}, "defense": {"x": 1}}
     core, hist = split_history(d, datetime(2026, 12, 24, 18, tzinfo=timezone.utc))
-    assert core["lines"] == {"a": {"yday": {"m": 2}}} and core["logs"] == {"a": [1]} and "defense" not in core
+    assert core["lines"] == {"a": {"yday": {"m": 2}}} and core["logs"] == {"a": [log]} and "defense" not in core
     assert hist["lines"] == {"a": {"old": {"m": 1}}, "b": {"old": {"m": 3}}}
-    assert hist["logs"] == {"b": [2], "c": [3]} and hist["defense"] == {"x": 1} and core["history_v"]
+    assert hist["logs"] == {"b": [log], "c": [log]} and hist["defense"] == {"x": 1} and core["history_v"]
