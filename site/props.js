@@ -10,7 +10,7 @@ const TREND = { minGames: 3, lastN: 3, pct: 15 };   // trend arrow: last 3 games
 const HIT_N = 10;                                   // hit rate window (games played)
 const LOG_N = 10;                                   // games played shown in the game log before expanding
 const mmdd = (iso) => (iso ? `${iso.slice(5, 7)}/${iso.slice(8, 10)}` : "");
-const P = { day: 0, game: "", q: "", pmk: {}, rf: { mk: "player_points" }, dmk: "player_points", dall: false, subFrom: "", logAll: {} };   // day: -1 yesterday, 0 today, 1 tomorrow
+const P = { day: 0, game: "", q: "", pmk: {}, rf: { mk: "player_points" }, dmk: "player_points", dside: "worst", dall: false, subFrom: "", logAll: {} };   // day: -1 yesterday, 0 today, 1 tomorrow
 
 const PX = () => (MODE === "cbb" ? D.cbb : D.props);
 const mkById = (id) => PX().markets.find((m) => m.id === id);
@@ -372,9 +372,11 @@ function face(aid, name, cls = "") {
 // ---------- Results ----------
 // Filters (top of page): market, position, and the team the player was up against (the opponent).
 const POS_LIST = ["G", "F", "C"];
-// The only markets offered in the Market filters (Results and Defense).
+// The only markets offered on the Defense tab.
 const FILTER_MKS = ["player_points", "player_rebounds", "player_assists", "player_threes", "player_steals", "player_blocks"];
 const FILTER_LABEL = { player_points: "Points", player_rebounds: "Rebounds", player_assists: "Assists", player_threes: "Threes made", player_steals: "Steals", player_blocks: "Blocks" };
+const DEF_TAB = { player_points: "Points", player_rebounds: "Reb", player_assists: "Ast", player_threes: "3PM", player_steals: "Stl", player_blocks: "Blk" };   // tab names, as on the Board
+const DEF_POS = { G: "guards", F: "forwards", C: "centers" };
 const posOf = (aid) => (PX().players[aid] || {}).pos || "";
 const oppOf = (r) => {     // opponent of the player's team in that game ("" if the player's team doesn't match either side)
   const g = gameOf(r.gid), t = (PX().players[r.aid] || {}).team;
@@ -505,22 +507,17 @@ function viewDefense() {
   const mks = FILTER_MKS.filter((id) => PX().markets.some((m) => m.id === id) && POS_LIST.some((p) => ent[`${id}|${p}`]));
   if (!mks.length) return `<p class="muted">No graded props yet, so there's nothing to rank. Props are graded once each game is final and its box score is in.</p>`;
   if (!mks.includes(P.dmk)) P.dmk = mks[0];
-  let h = `<p class="callout">Worst defenses first, by position and market (30 = worst defense, 1 = toughest). “vs line” is the average of (actual − line) for every graded player the team faced at that position. The rank pulls each team's average toward zero, as if it had ${DEF_K} extra games at exactly the line, so a team with few games can't jump to the top or bottom; all 30 teams are always ranked. Greyed rows have fewer than ${DEF_MIN_N} graded player-games. Position is ESPN's G / F / C. These are today's live standings; the ranks on player pages are frozen on each game's date.</p>`;
-  // overview: the single worst defense for every position × market
-  h += `<div class="panel"><h3>Worst defense by position &amp; market</h3><div class="scroll"><table class="defgrid"><thead><tr><th>Market</th>${POS_LIST.map((p) => `<th>${p}</th>`).join("")}</tr></thead><tbody>`;
-  for (const mk of mks) {
-    h += `<tr class="${P.dmk === mk ? "sel" : ""}"><td><button type="button" class="linkbtn" data-dmk="${esc(mk)}">${esc(mkById(mk).short)}</button></td>` + POS_LIST.map((p) => {
-      const w = defTable(mk, p)[0];
-      return w && w.n ? `<td><b>${esc(w.team)}</b> <span class="muted small">${sgn(w.diff)}</span></td>` : `<td class="na">—</td>`;
-    }).join("") + `</tr>`;
-  }
-  h += `</tbody></table></div></div>`;
+  const best = P.dside === "best", avgMode = DEF_AVG.includes(P.dmk);
+  const ranked = (mk, pos) => { const rows = defTable(mk, pos); return best ? rows.reverse() : rows; };     // the chosen end of the ranking first
+  let h = `<div class="defctl"><div class="dayseg" role="group" aria-label="Which defenses">` +
+    [["worst", "Worst 10", "Give up the most"], ["best", "Best 10", "Give up the least"]].map(([k, l, sub]) => `<button type="button" data-dside="${k}" class="${P.dside === k ? "on" : ""}" aria-pressed="${P.dside === k}">${l}<span>${sub}</span></button>`).join("") +
+    `</div><div class="gmb-tabs" role="group" aria-label="Market">` +
+    mks.map((id) => `<button type="button" data-dmk="${esc(id)}" class="${P.dmk === id ? "on" : ""}" aria-pressed="${P.dmk === id}">${DEF_TAB[id]}</button>`).join("") + `</div></div>`;
   // detail for one market: one ranked table per position
-  h += `<div class="filters"><label>Market <select id="d-mk">${mks.map((id) => `<option value="${esc(id)}" ${P.dmk === id ? "selected" : ""}>${FILTER_LABEL[id]}</option>`).join("")}</select></label></div>`;
   h += `<div class="grid3">`;
   for (const pos of POS_LIST) {
-    const rows = defTable(P.dmk, pos), list = rows.slice(0, DEF_TOP);
-    h += `<div class="panel"><h3>${esc(mkById(P.dmk).short)} vs ${pos}</h3><div class="scroll"><table class="deftbl"><thead><tr><th>#</th><th>Defense</th><th class="num">Avg</th><th class="num">${DEF_AVG.includes(P.dmk) ? "vs avg" : "vs line"}</th><th class="num">${DEF_AVG.includes(P.dmk) ? "Above" : "Over"}</th><th class="num">N</th></tr></thead><tbody>`;
+    const list = ranked(P.dmk, pos).slice(0, DEF_TOP);
+    h += `<div class="panel"><h3>${FILTER_LABEL[P.dmk]} vs ${DEF_POS[pos]}</h3><div class="scroll"><table class="deftbl"><thead><tr><th>#</th><th>Defense</th><th class="num">Avg</th><th class="num">${avgMode ? "vs avg" : "vs line"}</th><th class="num">${avgMode ? "Above" : "Over"}</th><th class="num">N</th></tr></thead><tbody>`;
     list.forEach((r) => {
       h += `<tr class="deft ${r.n < DEF_MIN_N ? "lowN" : ""}"><td class="muted">${r.rank}</td><td><button type="button" class="linkbtn deftm" aria-expanded="false" data-dteam="${esc(r.team)}">${esc(r.team)}</button></td><td class="num">${r.n ? n1(Number(r.act.toFixed(1))) : "—"}</td>
         <td class="num ${r.diff > 0 ? "win" : r.diff < 0 ? "loss" : ""}">${r.n ? sgn(r.diff) : "—"}</td><td class="num">${r.over == null ? "—" : Math.round(r.over * 100) + "%"}</td><td class="num">${r.n}</td></tr>
@@ -528,7 +525,17 @@ function viewDefense() {
     });
     h += `</tbody></table></div></div>`;
   }
-  return h + `</div>`;
+  h += `</div>`;
+  // overview: the single worst (or best) defense for every position × market; tapping a market opens its lists
+  h += `<div class="panel"><h3>${best ? "Best" : "Worst"} defense by position &amp; market</h3><div class="scroll"><table class="defgrid"><thead><tr><th>Market</th>${POS_LIST.map((p) => `<th>${p}</th>`).join("")}</tr></thead><tbody>`;
+  for (const mk of mks) {
+    h += `<tr class="${P.dmk === mk ? "sel" : ""}"><td><button type="button" class="linkbtn" data-dmk="${esc(mk)}" data-totop>${esc(mkById(mk).short)}</button></td>` + POS_LIST.map((p) => {
+      const w = ranked(mk, p)[0];
+      return w && w.n ? `<td><b>${esc(w.team)}</b> <span class="muted small">${sgn(w.diff)}</span></td>` : `<td class="na">—</td>`;
+    }).join("") + `</tr>`;
+  }
+  h += `</tbody></table></div></div>`;
+  return h + `<details class="panel defhow"><summary>How the ranks work</summary><p class="muted small">30 = worst defense, 1 = toughest. “vs line” is the average of (actual − line) for every graded player the team faced at that position; steals and blocks have no book lines here, so they use the player's own average instead. The rank pulls each team's average toward zero, as if it had ${DEF_K} extra games at exactly the line, so a team with few games can't jump to the top or bottom. Greyed rows have fewer than ${DEF_MIN_N} graded player-games. Position is ESPN's G / F / C. These are today's live standings; the ranks on player pages are frozen on each game's date.</p></details>`;
 }
 
 
@@ -652,8 +659,8 @@ window.STIX_PROPS = {
     document.querySelectorAll("[data-pgid]").forEach((b) => b.addEventListener("click", () => { P.game = P.game === b.dataset.pgid ? "" : b.dataset.pgid; render(); }));
     document.querySelectorAll("[data-pday]").forEach((b) => b.addEventListener("click", () => { P.day = Number(b.dataset.pday); P.game = ""; render(); }));
     on("r-mk", "change", (e) => { P.rf.mk = e.target.value; render(); });
-    on("d-mk", "change", (e) => { P.dmk = e.target.value; render(); });
-    document.querySelectorAll("[data-dmk]").forEach((b) => b.addEventListener("click", () => { P.dmk = b.dataset.dmk; render(); }));
+    document.querySelectorAll("[data-dside]").forEach((b) => b.addEventListener("click", () => { P.dside = b.dataset.dside; render(); }));
+    document.querySelectorAll("[data-dmk]").forEach((b) => b.addEventListener("click", () => { P.dmk = b.dataset.dmk; render(); if ("totop" in b.dataset) window.scrollTo(0, 0); }));
     // Defense tab: tap a team to show / hide the opposing players at that position in its next game (no re-render)
     document.querySelectorAll("[data-dteam]").forEach((b) => b.addEventListener("click", () => {
       const x = b.closest("tr").nextElementSibling, open = x.hidden;
