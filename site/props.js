@@ -8,7 +8,9 @@ const R = (path) => `#/${MODE === "cbb" ? "cbb/" : ""}${path}`;       // in-app 
 
 const TREND = { minGames: 3, lastN: 3, pct: 15 };   // trend arrow: last 3 games vs season avg, ±15%
 const HIT_N = 10;                                   // hit rate window (games played)
-const P = { day: 0, game: "", q: "", pmk: {}, rf: { mk: "player_points" }, dmk: "player_points", dall: false, subFrom: "" };   // day: -1 yesterday, 0 today, 1 tomorrow
+const LOG_N = 10;                                   // games played shown in the game log before expanding
+const mmdd = (iso) => (iso ? `${iso.slice(5, 7)}/${iso.slice(8, 10)}` : "");
+const P = { day: 0, game: "", q: "", pmk: {}, rf: { mk: "player_points" }, dmk: "player_points", dall: false, subFrom: "", logAll: {} };   // day: -1 yesterday, 0 today, 1 tomorrow
 
 const PX = () => (MODE === "cbb" ? D.cbb : D.props);
 const mkById = (id) => PX().markets.find((m) => m.id === id);
@@ -60,6 +62,9 @@ function resHtml(l) {
   if (l.res === "pending") return `<span class="res pending">pending</span>`;
   return `<span class="res ${l.res}" title="${esc(l.why || (l.act != null ? `Actual ${n1(l.act)} vs line ${n1(l.line)}` : ""))}">${l.res}</span>`;
 }
+// Game log result: one letter on phones (O / U) so the column fits.
+const logRes = (l) => (window.matchMedia && window.matchMedia("(max-width: 760px)").matches && (l.res === "over" || l.res === "under")
+  ? `<span class="res ${l.res}" title="${l.res}">${l.res === "over" ? "O" : "U"}</span>` : resHtml(l));
 const lineOdds = (l) => `${l.op != null ? am(l.op) : "—"}/${l.up != null ? am(l.up) : "—"}`;
 const bookShort = (b) => ({ draftkings: "DK", fanduel: "FD" }[b] || b);
 const AM = () => (MODE === "cbb" ? "8 AM" : "7 AM");   // morning-pull label: college 8 AM, NBA 7 AM
@@ -294,34 +299,47 @@ function viewPlayer(aid, sub) {
       <div class="legend"><span><i class="lg-act"></i>Actual</span>${Object.values(myLines).some((ms) => ms[mk]) ? `<span><i class="lg-line"></i>Line</span>` : ""}</div></div>`;
   if (MODE === "nba") h += splitPanel(aid);
   // game log
-  const logs = [...(PX().logs[aid] || [])].reverse();
+  const allLogs = [...(PX().logs[aid] || [])].reverse();   // newest first
+  // Collapsed: back to the 10th most recent game played (DNPs in between still show).
+  let nPlayed = 0, cut = allLogs.findIndex((r) => r.p && ++nPlayed === LOG_N) + 1 || allLogs.length;
+  const total = allLogs.filter((r) => r.p).length, open = !!P.logAll[aid], logs = open ? allLogs : allLogs.slice(0, cut);
   // Base box-score columns, plus the selected market's column when it's a combo (PRA, P+R, ...).
   // Phones hide STL/BLK (no longer pulled) unless that market is the one selected.
   const isPhone = !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
   const allCols = MODE === "cbb" ? [["pts", "PTS"]] : BASE_COLS;    // college box scores are kept for points only
-  const base = isPhone ? allCols.filter(([k]) => !["stl", "blk"].includes(k) || k === m.stat) : allCols;
+  // A combo, steals or blocks market adds its own column, so phones drop 3PM then to keep the table on screen.
+  const combo = !["pts", "reb", "ast", "fg3m"].includes(m.stat);   // steals and blocks add a column too
+  const base = isPhone ? allCols.filter(([k]) => (!["stl", "blk"].includes(k) && !(combo && k === "fg3m")) || k === m.stat) : allCols;
   const cols = base.some(([k]) => k === m.stat) ? base : [...base, [m.stat, m.short]];
   const oppTxt = (r) => `${r.ha === "home" ? "" : "@"}${esc(r.opp || "")}`;   // "IND" = home, "@CLE" = away
-  h += `<div class="panel"><h3>Game log</h3><div class="scroll"><table class="ltable"><thead><tr><th>Date</th><th>Opp</th><th class="num">MIN</th>
-    ${cols.map(([k, lab]) => `<th class="num ${k === m.stat ? "sel" : ""}">${esc(lab)}</th>`).join("")}<th class="num">Line</th><th>Result</th></tr></thead><tbody>`;
+  h += `<div class="panel"><h3>Game log</h3><div class="scroll"><table class="ltable glog"><thead><tr><th>Date</th><th>Opp</th><th class="num">MIN</th>
+    ${cols.map(([k, lab]) => `<th class="num ${k === m.stat ? "sel" : ""}">${esc(lab)}</th>`).join("")}<th class="num">Line</th><th>${isPhone ? "O/U" : "Result"}</th></tr></thead><tbody>`;
   // Today's (unplayed) game on top: each stat column shows that market's line in italics until the box score is in.
   const pendRows = pendingGames(aid).reverse();
   for (const r of pendRows) {
     const ms = myLines[r.g] || {}, l = ms[mk];
     const lineOf = (k) => { const x = PX().markets.find((mm) => mm.stat === k && ms[mm.id]); return x ? ms[x.id] : null; };
-    h += `<tr class="pendrow"><td>${fmtDate(r.d)}</td><td>${oppTxt(r)}</td><td class="num na">—</td>
+    h += `<tr class="pendrow"><td>${mmdd(r.d)}</td><td>${oppTxt(r)}</td><td class="num na">—</td>
       ${cols.map(([k]) => { const lx = lineOf(k); return `<td class="num ${k === m.stat ? "sel" : ""}">${lx ? `<i title="${esc(lineTip(lx))}">${n1(lx.line)}</i>` : `<span class="na">—</span>`}</td>`; }).join("")}
-      <td class="num">${l ? `<span title="${esc(lineTip(l))}">${n1(l.line)}</span>` : ""}</td><td>${l ? resHtml(l) : ""}</td></tr>`;
+      <td class="num">${l ? `<span title="${esc(lineTip(l))}">${n1(l.line)}</span>` : ""}</td><td>${l ? logRes(l) : ""}</td></tr>`;
   }
-  if (!logs.length && !pendRows.length) h += `<tr><td colspan="${cols.length + 5}" class="muted">No games played yet this season.</td></tr>`;
+  if (!allLogs.length && !pendRows.length) h += `<tr><td colspan="${cols.length + 5}" class="muted">No games played yet this season.</td></tr>`;
   const noLine = MODE === "cbb" ? `<span class="na" title="The books didn't post a points line for this game">no line</span>` : "";
   for (const r of logs) {
     const l = (myLines[r.g] || {})[mk];
-    h += `<tr><td>${fmtDate(r.d)}</td><td>${oppTxt(r)}${r.st ? "" : ` <span class="muted small">bench</span>`}</td>
+    h += `<tr><td>${mmdd(r.d)}</td><td>${oppTxt(r)}${r.st || (isPhone && !r.p) ? "" : ` <span class="muted small" title="Came off the bench">${isPhone ? "bn" : "bench"}</span>`}</td>
       ${r.p ? `<td class="num">${n1(r.min)}</td>${cols.map(([k]) => `<td class="num ${k === m.stat ? "sel" : ""}">${n1(r[k])}</td>`).join("")}` : `<td colspan="${cols.length + 1}" class="na">DNP${r.why ? " — " + esc(r.why) : ""}</td>`}
-      <td class="num">${l ? `<span title="${esc(lineTip(l))}">${n1(l.line)}</span>` : noLine}</td><td>${l ? resHtml(l) : ""}</td></tr>`;
+      <td class="num">${l ? `<span title="${esc(lineTip(l))}">${n1(l.line)}</span>` : noLine}</td><td>${l ? logRes(l) : ""}</td></tr>`;
   }
-  h += `</tbody></table></div>${MODE === "cbb" && logs.some((r) => !(myLines[r.g] || {})[mk]) ? `<p class="muted small" style="margin:8px 12px">No line = the books didn't post a points prop for that game, so it isn't graded.</p>` : ""}</div>`;
+  // Averages of the games listed above (games played only).
+  const shown = logs.filter((r) => r.p);
+  if (shown.length) {
+    const av = (a) => { const v = mean(a.filter((x) => x != null)); return v == null ? "—" : v.toFixed(1); };
+    h += `<tr class="avgrow"><td colspan="2">Avg (${shown.length})</td><td class="num">${av(shown.map((r) => r.min))}</td>
+      ${cols.map(([k]) => `<td class="num ${k === m.stat ? "sel" : ""}">${av(shown.map((r) => r[k]))}</td>`).join("")}
+      <td class="num">${av(shown.map((r) => ((myLines[r.g] || {})[mk] || {}).line))}</td><td></td></tr>`;
+  }
+  h += `</tbody></table></div>${total > LOG_N ? `<button type="button" class="logmore" data-logall aria-expanded="${open}">${open ? `Show last ${LOG_N} games` : `Show full game log (${total} games)`}</button>` : ""}${MODE === "cbb" && allLogs.some((r) => !(myLines[r.g] || {})[mk]) ? `<p class="muted small" style="margin:8px 12px">No line = the books didn't post a points prop for that game, so it isn't graded.</p>` : ""}</div>`;
   // line record
   const graded = Object.values(myLines).map((ms) => ms[mk]).filter((l) => l && ["over", "under", "push"].includes(l.res));
   if (graded.length) {
@@ -538,54 +556,58 @@ function defTrendRows(aid, mk) {
       def: POS_LIST.includes(p.pos) ? defAsOf(mk, p.pos, opp, g.date) : null };
   }).sort((a, b) => String(a.start).localeCompare(String(b.start))).slice(-chartDims(true).games);
 }
-function defTrendSVG(rows) {
-  const D0 = chartDims(true), { W, H, L, R, T, B, fs } = D0;
-  const x = (i) => L + 28 + i * ((W - L - R - 56) / Math.max(1, rows.length - 1));
-  const { lo, hi, y } = statScale(rows.flatMap((r) => [r.line, r.act].filter((v) => v != null)), T, H, B);
-  const yr = (rk, of) => T + (H - T - B) * ((of - rk) / Math.max(1, of - 1));      // worst defense (highest rank) at the top
-  const lay = labelLayer([L, 4, W - R, H - B - 1]);
-  rows.forEach((r, i) => { lay.marker(x(i), y(r.line)); if (r.act != null) lay.marker(x(i), y(r.act)); if (r.def) lay.marker(x(i), yr(r.def.rank, r.def.of)); });
-  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line vs opponent defensive rank by game">`;
-  for (const v of [lo, (lo + hi) / 2, hi]) s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(v) + fs * 0.35}" font-size="${fs}" text-anchor="end" fill="var(--muted)">${Number.isInteger(v) ? v : v.toFixed(1)}</text>`;
-  // right axis: defense rank, 30 (worst) at the top to 1 (toughest) at the bottom
-  const of = (rows.find((r) => r.def) || { def: { of: 30 } }).def.of;
-  for (const [v, yy] of [[of, T], [Math.round((of + 1) / 2), (T + H - B) / 2], [1, H - B]]) s += `<text x="${W - R + 6}" y="${yy + fs * 0.35}" font-size="${fs}" font-weight="700" fill="var(--def)">${v}</text>`;
-  const seg = (pts, attrs) => { if (pts.length > 1) s += `<polyline points="${pts.join(" ")}" fill="none" ${attrs}/>`; };
-  seg(rows.map((r, i) => `${x(i)},${y(r.line)}`), `stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 4"`);
-  seg(rows.map((r, i) => (r.def ? `${x(i)},${yr(r.def.rank, r.def.of)}` : "")).filter(Boolean), `stroke="var(--def)" stroke-width="2"`);
-  seg(rows.map((r, i) => (r.act != null ? `${x(i)},${y(r.act)}` : "")).filter(Boolean), `stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"`);
-  let marks = "", text = "";
+// One column per game: actual-points line over a dashed segment for that game's line, then rows under it for the
+// opponent, line, actual minus line and the opponent's defense rank. The SVG and the rows share the same columns.
+function defTrendChart(rows) {
+  const W = 357, H = 208, T = 26, B = 28, cw = W / rows.length;
+  const x = (i) => +(cw * (i + 0.5)).toFixed(1);
+  const vals = rows.flatMap((r) => [r.line, r.act].filter((v) => v != null));
+  const lo = Math.min(...vals), hi = Math.max(...vals);
+  const y = (v) => +(T + (H - T - B) * (hi === lo ? 0.5 : (hi - v) / (hi - lo))).toFixed(1);
+  const colOf = (r) => (r.res === "over" ? "var(--over)" : r.res === "under" ? "var(--under)" : "var(--accent)");
+  const halo = `stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round"`;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Actual vs line by game">`;
+  rows.forEach((r, i) => { const half = Math.min(18, cw * 0.38);
+    s += `<line x1="${x(i) - half}" x2="${x(i) + half}" y1="${y(r.line)}" y2="${y(r.line)}" stroke="var(--muted)" stroke-width="2.5" stroke-dasharray="5 3"><title>${r.avg ? "Average before this game" : "Line"} ${n1(r.line)}</title></line>`; });
+  const pts = rows.map((r, i) => (r.act != null ? `${x(i)},${y(r.act)}` : "")).filter(Boolean);
+  if (pts.length > 1) s += `<polyline points="${pts.join(" ")}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>`;
   rows.forEach((r, i) => {
-    marks += `<rect x="${x(i) - 4.5}" y="${y(r.line) - 4.5}" width="9" height="9" transform="rotate(45 ${x(i)} ${y(r.line)})" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"><title>${r.avg ? "Average before this game" : "Line"} ${n1(r.line)}</title></rect>`;
-    if (r.def) {
-      const cy = yr(r.def.rank, r.def.of), thin = r.def.n < DEF_THIN_N, none = r.def.n === 0;
-      const tip = none ? `${esc(r.opp)}: no earlier games against this position, so it sits in the middle (n/a)`
-        : `${esc(r.opp)} defense: #${r.def.rank} of ${r.def.of} (${sgn(r.def.diff)} vs ${r.avg ? "average" : "line"}, ${r.def.n} earlier game${r.def.n === 1 ? "" : "s"})${thin ? ". Small sample: a rough lean" : ""}. ${r.def.frozen ? (r.def.backfilled ? "Frozen as of that date (rebuilt from the data after the fact)" : "Frozen on game day") : "Preview: freezes on game day"}.`;
-      marks += `<circle cx="${x(i)}" cy="${cy}" r="5.5" fill="${thin ? "var(--panel)" : "var(--def)"}" stroke="var(--def)" stroke-width="2"><title>${tip}</title></circle>`;
+    if (r.act == null) {   // no actual: sat out (void), not played yet, or final with the box score still to come
+      const lab = r.res === "void" ? "DNP" : gameOf(r.gid).final ? "" : "next";
+      if (lab) s += `<text x="${x(i)}" y="${y(r.line) - 9}" ${halo} font-size="13" text-anchor="middle" fill="var(--muted)">${lab}</text>`;
+      return;
     }
-    if (r.act != null) {
-      const col = r.res === "over" ? "var(--over)" : r.res === "under" ? "var(--under)" : "var(--accent)";
-      marks += `<circle cx="${x(i)}" cy="${y(r.act)}" r="5.5" fill="${col}" stroke="var(--panel)" stroke-width="2"><title>${esc(r.d)} ${r.home ? "vs" : "@"} ${esc(r.opp)}: ${n1(r.act)}</title></circle>`;
-    }
-    text += `<text x="${x(i)}" y="${H - B + fs + 8}" font-size="${fs}" text-anchor="middle" fill="var(--muted)">${oppLabel(r)}</text>` + (r.act == null ? `<text x="${x(i)}" y="${H - 6}" font-size="${fs - 3}" text-anchor="middle" fill="var(--muted)">next</text>` : "");
+    s += `<circle cx="${x(i)}" cy="${y(r.act)}" r="6" fill="${colOf(r)}"><title>${esc(r.d)} ${r.home ? "vs" : "@"} ${esc(r.opp)}: ${n1(r.act)}</title></circle>
+      <text x="${x(i)}" y="${r.act >= r.line ? y(r.act) - 12 : y(r.act) + 23}" ${halo} font-size="18" font-weight="700" text-anchor="middle" fill="var(--ink)">${n1(r.act)}</text>`;
   });
-  // value labels, most important first: actuals, defense ranks, then lines
-  rows.forEach((r, i) => { if (r.act == null) return; const p = lay.place(n1(r.act), x(i), y(r.act), fs, r.act >= r.line ? "up" : "down", true);
-    if (p) text += `<text x="${p.x}" y="${p.y}" stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-size="${fs}" font-weight="700" text-anchor="middle" fill="var(--ink)">${n1(r.act)}</text>`; });
-  rows.forEach((r, i) => { if (!r.def) return; const lab = r.def.n === 0 ? "n/a" : "#" + r.def.rank + (r.def.n < DEF_THIN_N ? "*" : "");
-    const yy = yr(r.def.rank, r.def.of), p = lay.place(lab, x(i), yy, fs, yy < (T + H - B) / 2 ? "down" : "up", true);
-    if (p) text += `<text x="${p.x}" y="${p.y}" stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-size="${fs}" font-weight="700" text-anchor="middle" fill="var(--def)">${lab}</text>`; });
-  rows.forEach((r, i) => { const p = lay.place(n1(r.line), x(i), y(r.line), fs, "up", false);
-    if (p) text += `<text x="${p.x}" y="${p.y}" stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-size="${fs}" text-anchor="middle" fill="var(--muted)">${n1(r.line)}</text>`; });
-  return s + marks + text + `</svg>`;
+  s += `</svg>`;
+  const row = (cls, cells) => `<div class="dtrow ${cls}" style="grid-template-columns:repeat(${rows.length},minmax(0,1fr))">${cells.join("")}</div>`;
+  const margin = (r) => {
+    if (r.act == null) return `<span class="na">—</span>`;
+    const d = r.act - r.line;
+    return `<span class="${d > 0 ? "dt-over" : d < 0 ? "dt-under" : ""}">${d > 0 ? "+" : d < 0 ? "−" : ""}${n1(Math.abs(+d.toFixed(1)))}</span>`;
+  };
+  const rank = (r) => {
+    if (!r.def) return `<span class="na">—</span>`;
+    const none = r.def.n === 0, thin = r.def.n < DEF_THIN_N, soft = r.def.rank > (r.def.of * 2) / 3;
+    const tip = none ? `${r.opp}: no earlier games against this position, so it sits in the middle (n/a)`
+      : `${r.opp} defense: #${r.def.rank} of ${r.def.of} (${sgn(r.def.diff)} vs ${r.avg ? "average" : "line"}, ${r.def.n} earlier game${r.def.n === 1 ? "" : "s"})${thin ? ". Small sample: a rough lean" : ""}. ${r.def.frozen ? (r.def.backfilled ? "Frozen as of that date (rebuilt from the data after the fact)" : "Frozen on game day") : "Preview: freezes on game day"}.`;
+    return `<span class="dtrank${soft ? " soft" : ""}" title="${esc(tip)}">${none ? "n/a" : r.def.rank + (thin ? "*" : "")}</span>`;
+  };
+  return `<div class="dtrend">${s}
+    ${row("dt-opp", rows.map((r) => `<span>${r.home ? "" : "@"}${oppLabel(r)}</span>`))}
+    ${row("dt-line", rows.map((r) => `<span>${n1(r.line)}</span>`))}
+    ${row("dt-margin", rows.map(margin))}
+    <div class="dt-cap">Opponent defense rank (30 = softest)${rows.some((r) => r.def && r.def.n && r.def.n < DEF_THIN_N) ? " · * small sample" : ""}</div>
+    ${row("dt-def", rows.map(rank))}</div>`;
 }
 function defTrendPanel(aid, mk) {
   const p = PX().players[aid] || {};
   if (!POS_LIST.includes(p.pos)) return "";
   const rows = defTrendRows(aid, mk);
   if (rows.length < 2) return "";
-  return `<div class="panel"><h3>${esc(mkAbbr(mkById(mk)))} ${DEF_AVG.includes(mk) ? "average" : "line"} vs opponent defense</h3><div class="chart">${defTrendSVG(rows)}</div>
-    <div class="legend"><span><i class="lg-line"></i>${DEF_AVG.includes(mk) ? "Avg" : "Line"}</span><span><i class="lg-act"></i>Actual</span><span><b class="dot" style="background:var(--def)"></b>Opp. defense rank (30 = worst)</span></div></div>`;
+  const avg = DEF_AVG.includes(mk);
+  return `<div class="panel"><h3 class="dt-h">${esc(mkAbbr(mkById(mk)))} ${avg ? "vs average" : "vs line"} <small>dashed = that game's ${avg ? "average" : "line"}</small></h3>${defTrendChart(rows)}</div>`;
 }
 
 // ---------- Guide ----------
@@ -631,6 +653,7 @@ window.STIX_PROPS = {
       x.hidden = !open; b.setAttribute("aria-expanded", String(open)); b.closest("tr").classList.toggle("open", open);
     }));
     if (!tab || tab === "board") window.DIME_BOARD.bind();
+    document.querySelectorAll("[data-logall]").forEach((b) => b.addEventListener("click", () => { const id = decodeURIComponent(arg); P.logAll[id] = !P.logAll[id]; render(); }));
     document.querySelectorAll("[data-pmk]").forEach((b) => b.addEventListener("click", () => { P.pmk[decodeURIComponent(arg)] = b.dataset.pmk; render(); }));
     const onTab = document.querySelector(".mtabs button.on");
     if (onTab && onTab.scrollIntoView) onTab.scrollIntoView({ block: "nearest", inline: "center" });
