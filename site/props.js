@@ -557,7 +557,7 @@ function defTrendRows(aid, mk) {
   }).sort((a, b) => String(a.start).localeCompare(String(b.start))).slice(-chartDims(true).games);
 }
 // One column per game: actual-points line over a dashed segment for that game's line, then rows under it for the
-// opponent, line, actual minus line and the opponent's defense rank. The SVG and the rows share the same columns.
+// opponent, actual minus line and the opponent's defense rank (staggered by rank). The SVG and the rows share the same columns.
 function defTrendChart(rows) {
   const W = 357, H = 208, T = 26, B = 28, cw = W / rows.length;
   const x = (i) => +(cw * (i + 0.5)).toFixed(1);
@@ -567,14 +567,20 @@ function defTrendChart(rows) {
   const colOf = (r) => (r.res === "over" ? "var(--over)" : r.res === "under" ? "var(--under)" : "var(--accent)");
   const halo = `stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round"`;
   let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Actual vs line by game">`;
-  rows.forEach((r, i) => { const half = Math.min(18, cw * 0.38);
+  rows.forEach((r, i) => { const half = Math.min(24, cw * 0.47);
     s += `<line x1="${x(i) - half}" x2="${x(i) + half}" y1="${y(r.line)}" y2="${y(r.line)}" stroke="var(--muted)" stroke-width="2.5" stroke-dasharray="5 3"><title>${r.avg ? "Average before this game" : "Line"} ${n1(r.line)}</title></line>`; });
   const pts = rows.map((r, i) => (r.act != null ? `${x(i)},${y(r.act)}` : "")).filter(Boolean);
   if (pts.length > 1) s += `<polyline points="${pts.join(" ")}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>`;
   rows.forEach((r, i) => {
+    const txt = n1(r.line), w = txt.length * 7 + 6;
+    const clash = r.act != null && Math.abs(y(r.act) - y(r.line)) < 15;
+    const ly = clash ? y(r.line) + (r.act >= r.line ? 17 : -17) : y(r.line);
+    s += `<rect x="${x(i) - w / 2}" y="${ly - 8}" width="${w}" height="16" rx="4" fill="var(--panel)"/><text x="${x(i)}" y="${ly + 4.5}" font-size="13" text-anchor="middle" fill="var(--muted)">${txt}</text>`;
+  });
+  rows.forEach((r, i) => {
     if (r.act == null) {   // no actual: sat out (void), not played yet, or final with the box score still to come
       const lab = r.res === "void" ? "DNP" : gameOf(r.gid).final ? "" : "next";
-      if (lab) s += `<text x="${x(i)}" y="${y(r.line) - 9}" ${halo} font-size="13" text-anchor="middle" fill="var(--muted)">${lab}</text>`;
+      if (lab) s += `<text x="${x(i)}" y="${y(r.line) - 12}" ${halo} font-size="13" text-anchor="middle" fill="var(--muted)">${lab}</text>`;
       return;
     }
     s += `<circle cx="${x(i)}" cy="${y(r.act)}" r="6" fill="${colOf(r)}"><title>${esc(r.d)} ${r.home ? "vs" : "@"} ${esc(r.opp)}: ${n1(r.act)}</title></circle>
@@ -588,15 +594,16 @@ function defTrendChart(rows) {
     return `<span class="${d > 0 ? "dt-over" : d < 0 ? "dt-under" : ""}">${d > 0 ? "+" : d < 0 ? "−" : ""}${n1(Math.abs(+d.toFixed(1)))}</span>`;
   };
   const rank = (r) => {
-    if (!r.def) return `<span class="na">—</span>`;
+    if (!r.def) return `<span class="na" style="margin-top:${drop(r)}px">—</span>`;
     const none = r.def.n === 0, thin = r.def.n < DEF_THIN_N, soft = r.def.rank > (r.def.of * 2) / 3;
     const tip = none ? `${r.opp}: no earlier games against this position, so it sits in the middle (n/a)`
       : `${r.opp} defense: #${r.def.rank} of ${r.def.of} (${sgn(r.def.diff)} vs ${r.avg ? "average" : "line"}, ${r.def.n} earlier game${r.def.n === 1 ? "" : "s"})${thin ? ". Small sample: a rough lean" : ""}. ${r.def.frozen ? (r.def.backfilled ? "Frozen as of that date (rebuilt from the data after the fact)" : "Frozen on game day") : "Preview: freezes on game day"}.`;
-    return `<span class="dtrank${soft ? " soft" : ""}" title="${esc(tip)}">${none ? "n/a" : r.def.rank + (thin ? "*" : "")}</span>`;
+    return `<span class="dtrank${soft ? " soft" : ""}" style="margin-top:${drop(r)}px" title="${esc(tip)}">${none ? "n/a" : r.def.rank + (thin ? "*" : "")}</span>`;
   };
+  const STAGGER = 20;
+  const drop = (r) => (r.def && r.def.n ? (STAGGER * (r.def.of - r.def.rank)) / Math.max(1, r.def.of - 1) : STAGGER / 2).toFixed(1);
   return `<div class="dtrend">${s}
     ${row("dt-opp", rows.map((r) => `<span>${r.home ? "" : "@"}${oppLabel(r)}</span>`))}
-    ${row("dt-line", rows.map((r) => `<span>${n1(r.line)}</span>`))}
     ${row("dt-margin", rows.map(margin))}
     <div class="dt-cap">Opponent defense rank (30 = softest)${rows.some((r) => r.def && r.def.n && r.def.n < DEF_THIN_N) ? " · * small sample" : ""}</div>
     ${row("dt-def", rows.map(rank))}</div>`;
