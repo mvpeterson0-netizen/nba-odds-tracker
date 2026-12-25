@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-25T15:55:38+00:00",
+  "finished_at": "2026-12-25T16:00:45+00:00",
   "game_date": "2026-12-25",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -30,12 +30,20 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 364
+      "PROPLINE_API_KEY": 360
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Antonio Spurs @ New York Knicks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 314,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "status": "ok"
   }
 }
