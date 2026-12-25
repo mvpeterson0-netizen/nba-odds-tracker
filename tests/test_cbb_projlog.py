@@ -2,6 +2,8 @@
 import csv
 from datetime import datetime, timezone
 
+import pytest
+
 from cbb_tracker import model_score, models, projlog, torvik
 
 CSV = "rank,team,conf,record,adjoe,oe Rank,adjde,de Rank,barthag,rank,adjt,wab\n" + "\n".join(
@@ -17,7 +19,7 @@ def _setup(tmp_path):
 
 
 def _rows(tmp_path):
-    with (tmp_path / "projections.csv").open(newline="") as f:
+    with (tmp_path / projlog.LOG).open(newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -29,7 +31,48 @@ def test_v1_0_is_frozen():
     assert models.MODELS["1.0"]["params"] == {"hca": 3.5} and models.CURRENT in models.MODELS
 
 
-def test_log_writes_both_stages_with_inputs_and_is_idempotent(tmp_path):
+def test_v2_0_is_frozen():
+    """If this fails, v2.0 was edited. Register a new version instead."""
+    h = {"adjoe": 118.0, "adjde": 96.0, "adjt": 70.0}
+    a = {"adjoe": 108.0, "adjde": 103.0, "adjt": 66.0}
+    f = models.fn("2.0")
+    assert f(h, a, 106.0, {"avg_adjt": 68.0, "neutral": False}) == {"poss": 67.9, "home": 80.8, "away": 63.6, "margin": 17.2, "total": 144.4}
+    assert f(h, a, 106.0, {"avg_adjt": 68.0, "neutral": True})["margin"] == 13.7                    # the 3.5 home swing is gone
+    assert f({**h, "adjt": 74.0}, {**a, "adjt": 74.0}, 106.0, {"avg_adjt": 68.0})["poss"] == 80.5    # two fast teams: faster than either
+    assert f(h, {**a, "adjt": None}, 106.0, {"avg_adjt": 68.0}) is None and f(h, a, 106.0, {"avg_adjt": None}) is None
+    assert models.MODELS["2.0"]["params"] == {"hca": 3.5, "stretch": 1.2}
+    assert models.MODELS["1.0"]["match"] == "prefix" and models.MODELS["2.0"]["match"] == "alias"
+
+
+@pytest.fixture
+def only_v1(monkeypatch):
+    monkeypatch.delitem(models.MODELS, "2.0")
+
+
+def test_each_version_keeps_its_own_matcher_and_neutral_reaches_v2(tmp_path):
+    (tmp_path / "torvik").mkdir()
+    (tmp_path / "torvik" / "2026-12-09.csv").write_text(CSV.replace("Team0,", "California,").replace("Team1,", "Cal Baptist,"))
+    line = {"sp": -13.5, "tot": 147.5, "pt": "pregame"}
+    cbu = {**GAME, "away_name": "California Baptist Lancers", "neu": True}
+    app = {**GAME, "away_name": "App State Mountaineers"}                       # v1.0 never matched it, and this file has no row for it
+    assert projlog.record(tmp_path, {"g1": cbu, "g2": app}, {"g1": line, "g2": line}, NOW)["unmatched"] == ["App State Mountaineers"]
+    r = {x["model_version"]: x for x in _rows(tmp_path)}
+    assert set(r) == {"1.0", "2.0"} and {x["game_id"] for x in r.values()} == {"g1"}
+    assert r["2.0"]["neutral"] == "1" and float(r["2.0"]["avg_adjt"]) > 60
+
+
+def test_closed_log_spread_sign_is_turned_back_for_swapped_games_only(tmp_path):
+    keys = ["game_id", "model_version", "stage", "logged_at", "proj_margin", "mkt_spread", "gap_sp"]
+    with (tmp_path / projlog.LEGACY).open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerows([keys, ["s", "1.0", "pregame", "x", "8.8", "5.5", "14.3"], ["n", "1.0", "pregame", "x", "8.8", "5.5", "14.3"]])
+    before = (tmp_path / projlog.LEGACY).read_text()
+    r = {x["game_id"]: x for x in projlog.read_log(tmp_path, {"s": {"swap": True}, "n": {}})}
+    assert (r["s"]["mkt_spread"], r["s"]["gap_sp"]) == ("-5.5", "3.3") and r["n"]["mkt_spread"] == "5.5"
+    assert (tmp_path / projlog.LEGACY).read_text() == before
+
+
+def test_log_writes_both_stages_with_inputs_and_is_idempotent(tmp_path, only_v1):
     _setup(tmp_path)
     line = {"sp": -13.5, "tot": 147.5, "pt": "pregame", "book": "draftkings", "cap": "2026-12-09T22:00:00Z", "mb": 60, "am": {"sp": -14.0, "tot": 148.0}}
     out = projlog.record(tmp_path, {"g1": GAME}, {"g1": line}, NOW)
@@ -54,10 +97,10 @@ def test_nothing_logged_after_tip_for_finals_without_ratings_or_unmatched_teams(
     assert projlog.record(tmp_path, {"g1": {**GAME, "final": True}}, {"g1": line}, NOW)["logged"] == 0
     out = projlog.record(tmp_path, {"g1": {**GAME, "home_name": "Nowhere Tigers"}}, {"g1": line}, NOW)
     assert out["logged"] == 0 and out["unmatched"] == ["Nowhere Tigers"]
-    assert not (tmp_path / "projections.csv").exists()
+    assert not (tmp_path / projlog.LOG).exists() and not (tmp_path / projlog.LEGACY).exists()
 
 
-def test_morning_only_game_logs_morning_stage(tmp_path):
+def test_morning_only_game_logs_morning_stage(tmp_path, only_v1):
     _setup(tmp_path)
     projlog.record(tmp_path, {"g1": GAME}, {"g1": {"sp": -4.0, "tot": 145.0, "pt": "morning", "cap": "x", "mb": 540}}, NOW)
     assert [x["stage"] for x in _rows(tmp_path)] == ["morning"]
@@ -69,7 +112,7 @@ def test_every_registered_version_is_logged_so_old_ones_keep_being_scored(tmp_pa
     _setup(tmp_path)
     monkeypatch.setitem(models.MODELS, "1.1", {"fn": lambda h, a, e: {"poss": 70.0, "home": 80.0, "away": 70.0, "margin": 10.0, "total": 150.0}, "params": {}, "since": "x"})
     projlog.record(tmp_path, {"g1": GAME}, {"g1": {"sp": -3.5, "tot": 145.5, "pt": "pregame"}}, NOW)
-    assert sorted(x["model_version"] for x in _rows(tmp_path)) == ["1.0", "1.1"]
+    assert sorted(x["model_version"] for x in _rows(tmp_path)) == ["1.0", "1.1", "2.0"]
 
 
 def _row(gid, stage, margin, sp, total, tot, ver="1.0"):

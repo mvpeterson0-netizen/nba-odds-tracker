@@ -16,7 +16,7 @@
   };
   // Game spread and total (bulk pull at 8 AM and about 1 hour before tip): "DUKE -7.5 · O/U 151.5 ▼1.5".
   const sgn = (x) => (x > 0 ? "+" : "") + n1(x);
-  // Model v1 (Barttorvik ratings; docs/CBB_TEAM_MODEL.md): model spread and total, and how far each is from the market.
+  // Model (Barttorvik ratings; docs/CBB_TEAM_MODEL.md): model spread and total, and how far each is from the market.
   function modelHtml(gid) {
     const d = D.cbb_teams;
     if (!d) return "";
@@ -25,7 +25,7 @@
     if (!m || !m.proj || m.final) return "";      // not for finished games: the ratings are today's, so a model line there would look like hindsight
     const lean = (gap, hi, lo) => (gap == null ? "" : Math.abs(gap) < 0.05 ? "even" : `${esc(gap > 0 ? hi : lo)} ${n1(Math.abs(gap))}`);
     const ls = lean(m.gap_sp, m.home, m.away), lt = lean(m.gap_tot, "Over", "Under");
-    const tip = `Model v${d.model_version || "?"}: Barttorvik adjusted offense, defense and tempo, plus an assumed ${d.params ? d.params.hca : 3.5}-point home-court swing. The lean is model minus market, not a pick. See the scorecard on the Teams tab.`;
+    const tip = `Model v${d.model_version || "?"}: Barttorvik adjusted offense, defense and tempo, with the margin stretched by ${d.params ? d.params.stretch : 1.2} and ${m.neu ? "no home-court swing (neutral site)" : `a ${d.params ? d.params.hca : 3.5}-point home-court swing`}. The lean is model minus market, not a pick. See the scorecard on the Teams tab.`;
     return `<span class="gline gmodel" title="${esc(tip)}">Model <b>${esc(m.home)} ${sgn(-m.proj.margin)}</b> · O/U <b>${n1(m.proj.total)}</b>${ls || lt ? ` <span class="lean">lean ${[ls, lt].filter(Boolean).join(" · ")}</span>` : ""}</span>`;
   }
   function glineHtml(gid) {
@@ -83,7 +83,7 @@
           const tp = plist.filter((r) => (pl(r.aid).team || "") === tm);
           if (!tp.length) continue;
           const conf = tm === g.away ? g.ac : tm === g.home ? g.hc : null;
-          h += `<tr class="rteam"><td colspan="4">${esc(tm)}${conf ? ` · ${esc(conf)}` : ""}</td></tr>`;
+          h += `<tr class="rteam"><td colspan="4">${teamDot(tm)}${esc(tm)}${conf ? ` · ${esc(conf)}` : ""}</td></tr>`;
           for (const { aid, l } of tp) {
             const p = pl(aid), href = `${plink(aid)}/${MK}`, tip = esc(lineTip(l));
             const f = form(aid, MK, date, l.line);
@@ -104,7 +104,7 @@
           <th class="num" title="Average over tracked games played">AVG</th><th class="num" title="Last 5 games played">L5</th><th class="num" title="Over this line, last ${HIT_N} games played">HIT</th><th>Trend</th><th class="num">Actual</th><th>Result</th></tr></thead><tbody>`;
         for (const { aid, l } of plist) {
           const p = pl(aid), f = form(aid, MK, date, l.line);
-          h += `<tr class="plr"><td class="pcell"><a class="pc-a" href="${plink(aid)}">${face(aid, p.name)}<b>${esc(p.name)}</b></a><div class="muted small">${esc(p.team || "")}${p.pos ? " · " + esc(p.pos) : ""}${p.nolog ? " · no games yet" : ""}</div></td>
+          h += `<tr class="plr"><td class="pcell"><a class="pc-a" href="${plink(aid)}">${face(aid, p.name)}<b>${esc(p.name)}</b></a><div class="muted small">${teamDot(p.team)}${esc(p.team || "")}${p.pos ? " · " + esc(p.pos) : ""}${p.nolog ? " · no games yet" : ""}</div></td>
             <td class="num" title="${esc(lineTip(l))}"><a class="lnk" href="${plink(aid)}/${MK}">${lineCell(l)}</a></td><td class="num">${lineOdds(l)}</td><td class="muted">${bookShort(l.book)}</td>
             <td class="num">${n1(f.avg)}</td><td class="num">${n1(f.l5)}</td><td class="num">${hitHtml(f)}</td><td>${trendHtml(f)}</td>
             <td class="num">${l.act != null ? `<b>${n1(l.act)}</b>` : ""}</td><td>${resHtml(l)}</td></tr>`;
@@ -144,7 +144,7 @@
         const groups = [...teams.map((tm) => [tm, grs.filter((r) => team(r.aid) === tm)]), ["", grs.filter((r) => !teams.includes(team(r.aid)))]];
         for (const [tm, list] of groups) {
           if (!list.length) continue;
-          if (tm) h += `<tr class="rteam"><td colspan="4">${esc(tm)}</td></tr>`;
+          if (tm) h += `<tr class="rteam"><td colspan="4">${teamDot(tm)}${esc(tm)}</td></tr>`;
           for (const { aid, l } of list.sort((a, b) => b.l.line - a.l.line)) {
             const nm = (PX().players[aid] || {}).name || aid, diff = l.act - l.line;
             const tip = `Line ${n1(l.line)}, actual ${n1(l.act)}: ${l.res}`;
@@ -198,7 +198,7 @@
   function matchRow(m) {
     const pr = m.proj;
     const when = m.state === "in" ? `<span class="live">● ${esc(m.status || "Live")}</span>` : `${esc(fmtDate(m.date))} ${esc(fmtClock(m.start))}`;
-    return `<tr><td data-label="Game"><b>${esc(m.away)}</b> @ <b>${esc(m.home)}</b></td><td data-label="Tip" class="small">${when}</td>
+    return `<tr><td data-label="Game">${teamDot(m.away)}<b>${esc(m.away)}</b> ${m.neu ? "vs" : "@"} ${teamDot(m.home)}<b>${esc(m.home)}</b>${m.neu ? ` <span class="chip" title="Neutral site">N</span>` : ""}</td><td data-label="Tip" class="small">${when}</td>
       <td class="num" data-label="Market spread">${m.sp != null ? `${esc(m.home)} ${sgn(m.sp)}${mvTag(m.sp, m.am_sp)}` : "—"}</td>
       <td class="num" data-label="Model spread">${pr ? `${esc(m.home)} ${sgn(-pr.margin)}` : "—"}</td>
       <td class="num" data-label="Spread lean">${leanTxt(m.gap_sp, m.home, m.away)}</td>
@@ -240,10 +240,10 @@
     const done = (d.matchups || []).filter((m) => m.final).slice(-12).reverse();
     let h = `<div class="panel"><h3>Market vs model: upcoming games with a line</h3><div class="scroll">`;
     if (upcoming.length) {
-      h += `<table class="ptable tmatch"><thead><tr><th>Game</th><th>Tip</th><th class="num" title="Latest DraftKings/FanDuel capture; arrow shows the move since 8 AM">Market spread</th><th class="num" title="Barttorvik adjusted ratings, tempo and an assumed home-court swing">Model spread</th>
-        <th class="num" title="Which side the model likes more than the market, and by how many points">Lean</th><th class="num">Market total</th><th class="num">Model total</th><th class="num">Lean</th><th class="num" title="Average of the two teams' adjusted tempos">Model pace</th></tr></thead><tbody>${upcoming.map(matchRow).join("")}</tbody></table>`;
+      h += `<table class="ptable tmatch"><thead><tr><th>Game</th><th>Tip</th><th class="num" title="Latest DraftKings/FanDuel capture; arrow shows the move since 8 AM">Market spread</th><th class="num" title="Barttorvik adjusted ratings and tempo, plus a home-court swing (none at a neutral site)">Model spread</th>
+        <th class="num" title="Which side the model likes more than the market, and by how many points">Lean</th><th class="num">Market total</th><th class="num">Model total</th><th class="num">Lean</th><th class="num" title="Home tempo x away tempo / league average tempo">Model pace</th></tr></thead><tbody>${upcoming.map(matchRow).join("")}</tbody></table>`;
     } else h += `<div class="body muted">No upcoming Power 4 games with a captured spread or total right now.</div>`;
-    h += `</div><div class="body small muted">Model v${esc(d.model_version || "?")}: Barttorvik's adjusted offense, defense and tempo with a ${d.params ? d.params.hca : 3.5}-point home-court swing (an assumption, not fitted). The lean is a difference from the market, not a pick. Projections are frozen before tip and scored in the scorecard below.
+    h += `</div><div class="body small muted">Model v${esc(d.model_version || "?")}: Barttorvik's adjusted offense, defense and tempo. The margin is stretched by ${d.params ? d.params.stretch : 1.2}, because v1.0 made mismatches too close, and the home team gets ${d.params ? d.params.hca : 3.5} points, except at a neutral site (N). The lean is a difference from the market, not a pick. Projections are frozen before tip and scored in the scorecard below.
       ${tv.asof ? `Ratings from ${esc(fmtDate(tv.asof))}.` : `<b>No Barttorvik ratings saved yet</b>, so there are no model numbers.`}</div></div>`;
 
     h += scorecardHtml(d);
@@ -263,7 +263,7 @@
         if (c[0] === "ou") return `<td class="num" data-label="${c[1]}">${recStr(t.ou)}</td>`;
         return `<td class="num ${["adjo", "adjd", "adjt", "trank"].includes(c[0]) ? "tvcol" : ""}" data-label="${c[1]}">${c[0] === "trank" ? (v == null ? "—" : Math.round(v)) : num(v)}</td>`;
       };
-      h += `<tr><td data-label="Team"><b>${esc(t.abbr)}</b> <span class="muted small">${esc(t.conf || "")}</span></td><td class="num" data-label="G">${s ? s.g : t.season ? "—" : 0}</td>${TCOLS.map(cell).join("")}</tr>`;
+      h += `<tr><td data-label="Team">${teamDot(t.abbr)}<b>${esc(t.abbr)}</b> <span class="muted small">${esc(t.conf || "")}</span></td><td class="num" data-label="G">${s ? s.g : t.season ? "—" : 0}</td>${TCOLS.map(cell).join("")}</tr>`;
     }
     h += `</tbody></table></div>`;
     if (!rows.length) h += `<div class="body muted">No teams for that filter${T.span !== "season" ? ` (a team needs more than ${T.span === "l5" ? 5 : 10} games for that window)` : ""}.</div>`;
@@ -272,7 +272,7 @@
 
     if (done.length) {
       h += `<div class="panel"><h3>Recent finals against the line</h3><div class="scroll"><table class="ptable"><thead><tr><th>Game</th><th class="num">Score</th><th class="num">Spread</th><th class="num">ATS</th><th class="num">Total</th><th class="num">O/U</th></tr></thead><tbody>` +
-        done.map((m) => `<tr><td data-label="Game"><b>${esc(m.away)}</b> @ <b>${esc(m.home)}</b> <span class="muted small">${esc(fmtDate(m.date))}</span></td><td class="num" data-label="Score">${m.as ?? "—"}–${m.hs ?? "—"}</td>
+        done.map((m) => `<tr><td data-label="Game">${teamDot(m.away)}<b>${esc(m.away)}</b> ${m.neu ? "vs" : "@"} ${teamDot(m.home)}<b>${esc(m.home)}</b> <span class="muted small">${esc(fmtDate(m.date))}</span></td><td class="num" data-label="Score">${m.as ?? "—"}–${m.hs ?? "—"}</td>
           <td class="num" data-label="Spread">${m.sp != null ? `${esc(m.home)} ${sgn(m.sp)}` : "—"}</td><td class="num" data-label="ATS">${m.ats === "home" ? esc(m.home) : m.ats === "away" ? esc(m.away) : m.ats ? "push" : "—"}</td>
           <td class="num" data-label="Total">${m.tot != null ? n1(m.tot) : "—"}</td><td class="num" data-label="O/U">${m.ou ? m.ou[0].toUpperCase() + m.ou.slice(1) : "—"}</td></tr>`).join("") + `</tbody></table></div></div>`;
     }
@@ -293,7 +293,7 @@
   function viewLog() {
     const run = D.cbb_run;
     const label = { ok: ["ok", "OK"], failed: ["out", "Failed"], no_key: ["dtd", "Waiting for API key"], skipped: ["other", "Skipped"] };
-    const names = { results_yesterday: "yesterday's games", games_today: "today's games", games_tomorrow: "tomorrow's games", boxscores: "box scores", teamstats: "team box scores", torvik: "Barttorvik ratings", projlog: "model projections", props: "points props" };
+    const names = { results_yesterday: "yesterday's games", games_today: "today's games", games_tomorrow: "tomorrow's games", boxscores: "box scores", teamstats: "team box scores", torvik: "Barttorvik ratings", projlog: "model projections", colors: "team colors", props: "points props" };
     let h = `<div class="grid2"><div class="panel"><h3>Last college data pull</h3><div class="body">`;
     if (run) {
       h += `<div class="kv"><div>Finished</div><div>${fmtTime(run.finished_at)} (${ago(run.finished_at)})</div><div>Game date</div><div>${fmtDate(run.game_date)}</div>
@@ -335,7 +335,7 @@
       <p><b>AVG / L5 / HIT / Trend.</b> Same as the NBA tab (season average, last-5 average, how many of the last ${HIT_N} games went over <i>today's</i> line (not the lines he had in those games; games with no line are simply marked "no line" in the game log), last ${TREND.lastN} vs season ±${TREND.pct}%), but computed over the games Dime tracks: Power 4 games since opening night (Nov 2). A mid-major player's numbers only include his games against Power 4 teams, and a Power 4 player's games against other opponents (such as Division II exhibitions) aren't counted.</p>
       <p><b>Players with "no games yet"</b> have a line but no tracked box score (first game, a transfer or a freshman). They're matched to ESPN's roster; stats appear after their first game.</p>
       <p><b>Teams tab.</b> <i>Our numbers</i> (Pace through dFTr) are summed from ESPN box scores over the Power 4 games Dime tracks, so they are raw, not opponent-adjusted. Possessions = FGA - OREB + TO + 0.475 x FTA, averaged across both teams; Pace is per 40 minutes (overtime is scaled out). ORtg and DRtg are points per 100 possessions; eFG%, TO%, OR% and FTr are the four factors, with the d-prefixed columns showing what opponents did against the team. Last 10 and Last 5 use only that team's most recent games. <i>Barttorvik's numbers</i> (AdjO, AdjD, AdjT, T-Rank) are adjusted for opponent quality across all Division I and are saved once a day.</p>
-      <p><b>Market vs model.</b> Model score = both teams' adjusted offense against the other's adjusted defense, scaled by the average of their adjusted tempos, with a home-court swing of ${(TD() && TD().params && TD().params.hca) || 3.5} points added to the home team (assumed, not fitted; neutral-site games are not detected). The lean is model minus market: for the spread, the side the model likes more than the market; for the total, over or under. It is a comparison for context, not a pick. Each game\'s projection is frozen before tip for every model version (kept in <code>data/cbb/projections.csv</code>) and scored against the final result on the Teams tab scorecard; a version is never edited once it has logged projections. ATS and O/U records use the latest captured line, DraftKings first.</p>
+      <p><b>Market vs model.</b> Model score = both teams' adjusted offense against the other's adjusted defense, at a pace of home tempo x away tempo / league tempo. The margin is stretched by ${(TD() && TD().params && TD().params.stretch) || 1.2}, and the home team gets a ${(TD() && TD().params && TD().params.hca) || 3.5}-point swing unless ESPN lists the game as neutral-site. The lean is model minus market: for the spread, the side the model likes more than the market; for the total, over or under. It is a comparison for context, not a pick. Each game\'s projection is frozen before tip for every model version (kept in <code>data/cbb/projections_v2.csv</code>) and scored against the final result on the Teams tab scorecard; a version is never edited once it has logged projections. ATS and O/U records use the latest captured line, DraftKings first.</p>
       <p class="muted">Data quality: ESPN's feeds are unofficial and can change. Team and player names are matched between ESPN and the sportsbooks by name; anything unmatched is listed in the Log tab. Research tool only — not betting advice.</p>
     </div></div>`;
   }

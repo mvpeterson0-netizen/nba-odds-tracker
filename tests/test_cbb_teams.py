@@ -147,9 +147,37 @@ def test_build_teams_matchups_model_gap_and_ats_ou(tmp_path):
     t = {x["abbr"]: x for x in out["teams"]}
     assert t["AAA"]["ats"] == [1, 0, 0] and t["BBB"]["ats"] == [0, 1, 0] and t["AAA"]["ou"] == [1, 0, 0]
     assert t["AAA"]["season"]["g"] == 3 and t["AAA"]["l5"] is None and t["AAA"]["tv_name"] == "Michigan St."
-    assert out["torvik"]["asof"] == "2026-12-08" and out["model_version"] == tm.MODEL_VERSION == "1.0"
+    assert out["torvik"]["asof"] == "2026-12-08" and out["model_version"] == tm.MODEL_VERSION == "2.0"
 
 
 def test_build_teams_without_ratings_or_box_scores_still_returns(tmp_path):
     out = tm.build_teams(tmp_path, {})
     assert out["teams"] == [] and out["matchups"] == [] and out["torvik"]["asof"] is None
+
+
+def test_match_never_lands_on_a_different_school():
+    names = ["California", "Cal Baptist", "Florida", "FIU", "Florida Atlantic", "South Carolina", "USC Upstate", "LSU", "New Orleans",
+             "Texas A&M", "Texas A&M Corpus Chris", "Albany", "Penn", "Penn St."]
+    idx = torvik.index([{"team": n} for n in names])
+    pick = lambda n, f=torvik.match: (f(n, idx) or {}).get("team")      # noqa: E731
+    for espn_name, want in {"California Baptist Lancers": "Cal Baptist", "California Golden Bears": "California", "Florida International Panthers": "FIU",
+                            "Florida Gators": "Florida", "Florida Atlantic Owls": "Florida Atlantic", "South Carolina Upstate Spartans": "USC Upstate",
+                            "LSU New Orleans Privateers": "New Orleans", "Texas A&M-Corpus Christi Islanders": "Texas A&M Corpus Chris",
+                            "UAlbany Great Danes": "Albany", "Pennsylvania Quakers": "Penn", "Penn State Nittany Lions": "Penn St."}.items():
+        assert pick(espn_name) == want
+    assert pick("Florida Gulf Coast Eagles") is None                                      # not in this file: no rating beats Florida's
+    assert pick("California Baptist Lancers", torvik.match_prefix) == "California"        # v1.0's matcher, kept as it shipped
+
+
+def test_team_colors_fetch_fallback_and_glow(tmp_path):
+    from cbb_tracker import colors
+    games = {"g": {"home": "HOU", "home_id": "248", "away": "ZZZ", "away_id": "999999"},
+             "x": {"home": "DUP", "home_id": "2", "away": "DUP", "away_id": "9"}}
+    assert colors.glow_by_abbr(tmp_path, games) == {"HOU": "#c8102e"}                      # Stix's table; unknown and shared abbreviations left out
+    raw = {"sports": [{"leagues": [{"teams": [{"team": {"id": str(i), "color": "592D82", "alternateColor": "b1b3b3"}} for i in range(120)]
+                                    + [{"team": {"id": "999999", "color": "041e42", "alternateColor": "c5b783"}}]}]}]}
+    now = datetime(2026, 12, 25, 15, tzinfo=timezone.utc)
+    assert colors.run(tmp_path, now, lambda: {"sports": []})["status"] == "bad_file" and not (tmp_path / "team_colors.json").exists()
+    assert colors.run(tmp_path, now, lambda: raw)["status"] == "ok" and colors.run(tmp_path, now, lambda: 1 / 0)["status"] == "have"
+    assert colors.glow_by_abbr(tmp_path, games)["ZZZ"] == "#c5b783"                        # navy is too dark to show: the alternate
+    assert colors.glow(["000000", "ffffff"]) is None
