@@ -8,7 +8,7 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 def test_signals_build_shape():
     d = signals.build(DATA)
     ids = [s["id"] for s in d["signals"]]
-    assert ids == [s["id"] for s in signals.SIGNALS] and len(set(ids)) == len(signals.SIGNALS) == 7
+    assert ids == [s["id"] for s in signals.SIGNALS] and len(set(ids)) == len(signals.SIGNALS) == 9
     for s in d["signals"]:
         assert s["kind"] in ("team", "player") and s["gates"]
         for b in s["bets"]:
@@ -47,3 +47,23 @@ def test_minutes_drop_gate():
     assert signals.minutes_drop(_rows([22, 22, 12, 12, 12], [0] * 5)) is None
     # DNPs (no minutes) do not count as played games
     assert signals.minutes_drop(_rows([22, 22, 22, 0, 12, 12, 12], [0] * 7)) == -10
+
+
+def test_center_side_gate():
+    assert signals.center_side("C", ["POR", 21, 10, 1.0]) == "Over"
+    assert signals.center_side("C", ["POR", 30, 9, 1.0]) is None       # too few graded props behind the rank
+    assert signals.center_side("C", ["POR", 20, 30, 1.0]) is None
+    assert signals.center_side("C", ["DEN", 10, 2, -1.0]) == "Under"
+    assert signals.center_side("C", ["DEN", 11, 20, -1.0]) is None
+    assert signals.center_side("F", ["POR", 30, 20, 1.0]) is None
+    assert signals.center_side("C", None) is None
+
+
+def test_over_signal_grades_the_over():
+    sigs = {s["id"]: s for s in signals.build(DATA)["signals"]}
+    assert sigs["NBA-TH-017"]["bets"] and sigs["NBA-TH-018"]["bets"]
+    for sid, side in (("NBA-TH-017", 1), ("NBA-TH-018", -1)):
+        for b in sigs[sid]["bets"]:
+            assert b["pick"].startswith("Over" if side == 1 else "Under") and b["mk"] == "pts"
+            diff = side * (b["actual"] - b["line"])
+            assert b["res"] == ("W" if diff > 0 else "L" if diff < 0 else "P")
