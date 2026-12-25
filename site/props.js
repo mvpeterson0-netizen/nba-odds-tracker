@@ -246,6 +246,24 @@ function betBox(aid, mk) {
   }).join("");
 }
 
+// ---------- Minutes splits (NBA player pages, stars only) ----------
+// Per-game averages over the games a player reached each minutes mark. Marks are cumulative (30+ includes 36+).
+// Stars = season average of SPLIT_STAR_MIN minutes or more, over at least SPLIT_MIN_G games played.
+const SPLIT_MARKS = [24, 30, 36];
+const SPLIT_STAR_MIN = 30, SPLIT_MIN_G = 5;
+const SPLIT_STATS = [["pts", "Pts"], ["reb", "Reb"], ["ast", "Ast"], ["fg3m", "3PM"]];
+function splitPanel(aid) {
+  const games = played(aid).filter((r) => r.min > 0);
+  if (games.length < SPLIT_MIN_G || mean(games.map((r) => r.min)) < SPLIT_STAR_MIN) return "";
+  const row = (label, g) => `<tr><td>${label}</td><td class="num">${g.length}</td>${[["min"], ...SPLIT_STATS].map(([k]) => {
+    const v = mean(g.map((r) => r[k]).filter((x) => x != null));
+    return `<td class="num">${v == null ? `<span class="na">—</span>` : v.toFixed(1)}</td>`; }).join("")}</tr>`;
+  return `<div class="panel"><h3>Averages by minutes played</h3><div class="scroll"><table class="ltable"><thead><tr><th>Games</th><th class="num">G</th><th class="num">MIN</th>
+    ${SPLIT_STATS.map(([, lab]) => `<th class="num">${lab}</th>`).join("")}</tr></thead><tbody>
+    ${row("All", games)}${SPLIT_MARKS.map((m) => row(`${m}+ min`, games.filter((r) => r.min >= m))).join("")}
+    </tbody></table></div></div>`;
+}
+
 function viewPlayer(aid, sub) {
   aid = decodeURIComponent(aid || "");
   // #/player/<id>/<market> opens with that market selected (applied once per visit, so tabs still work).
@@ -274,6 +292,7 @@ function viewPlayer(aid, sub) {
   const defPanel = MODE === "nba" ? defTrendPanel(aid, mk) : "";
   h += defPanel || `<div class="panel"><h3>${esc(mkAbbr(m))} by game</h3><div class="chart">${chartSVG(aid, mk)}</div>
       <div class="legend"><span><i class="lg-act"></i>Actual</span>${Object.values(myLines).some((ms) => ms[mk]) ? `<span><i class="lg-line"></i>Line</span>` : ""}</div></div>`;
+  if (MODE === "nba") h += splitPanel(aid);
   // game log
   const logs = [...(PX().logs[aid] || [])].reverse();
   // Base box-score columns, plus the selected market's column when it's a combo (PRA, P+R, ...).
@@ -573,6 +592,7 @@ function defTrendPanel(aid, mk) {
 function viewGuide() {
   return `<div class="panel"><h3>How the player board works</h3><div class="body guide">
     <p><b>Lines.</b> DraftKings and FanDuel player props are pulled from PropLine twice per game: at <b>7:00 AM Central</b> on game day (retried until the books post them) and again about <b>1 hour before tip</b>. From 7 AM on game day lines are also refreshed about every 15 minutes until tip (less often on very big slates), so the board shows the newest one; the graded line is still the 1-hour pull, and a game goes back to it once it starts. Until the 1-hour pull lands, the board shows the latest line; the small graph beside each name shows every move since the first capture. The 1-hour line is the one graded. Points, rebounds, assists, threes, PRA and the two-stat combos are pulled from the books. When a book hasn't posted a combo for a player, it is built from his single-stat lines (two-stat: sum + 0.5; PRA: the sum), priced at -110/-110 and graded like any other line. Combos before December 24, 2026 were mostly built this way. Steals and blocks are no longer pulled; earlier captures still show. Their opponent-defense chart uses the player's own average over his earlier games (at least ${AVG_MIN}) in place of a line, and the defense is credited with actual minus that average. Nothing is pulled after tip. DraftKings is the line shown and graded; FanDuel is used when DraftKings has no line for that player and stat. Hover or tap a line to see both books.</p>
+    <p><b>Averages by minutes played.</b> On NBA player pages for players averaging ${SPLIT_STAR_MIN}+ minutes (at least ${SPLIT_MIN_G} games): season averages next to the averages in games where he played ${SPLIT_MARKS.join(", ")} minutes or more. Each mark includes the ones above it. G is the number of games, so check it before reading a row. Short games can come from blowouts, foul trouble or injury, and the table doesn't separate them.</p>
     <p><b>Board.</b> Each player's top row: how the line has moved since it was first captured, his minutes last game, and his season average. Below it, the line (dots) and actual result (bars, green over, red under) for his last 5 games played, then this game's line. On the right is the volume behind the stat for the same 5 games: field goal attempts with free throw attempts under them (points), rebound chances, potential assists, or three-point attempts. The team heading shows the opponent's defense rank by position (30 = worst, 1 = toughest). Combo lines are on player pages.</p>
     <p><b>Amber boxes</b> flag something unusual; they are not picks. Line since open: moved 1+ and 10%+. This game's line against his last one: 15%+ and at least 2 points (1 for rebounds, assists and threes). Minutes: last game 8+ away from his average before it. These cutoffs are a first guess and haven't been tested.</p>
     <p><b>Rebound chances and potential assists</b> are NBA.com tracking numbers, usually about a day behind, so his newest game can be blank. A rebound chance is a rebound he was close enough to go for. A potential assist is a pass to a teammate who shoots right away, made or missed; NBA.com's count can come in below his actual assists.</p>
