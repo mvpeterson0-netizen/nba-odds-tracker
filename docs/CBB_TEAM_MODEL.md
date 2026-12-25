@@ -133,7 +133,7 @@ the change log below. Do not tune a version on the games it is being scored on.
 ## 9. Next
 
 - Judge v2.0 only on games logged after it ships, beside v1.0 on the same games. About 180 games is not enough to separate either from the market.
-- Conference play is a different mix. On the 45 or so Power 4 v Power 4 games the market-fitted stretch was a little lower (1.15) and the home swing smaller (2.4). Recheck both after several weeks of conference games.
+- Conference play is a different mix. On the 40 Power 4 v Power 4 games the market-fitted stretch was a little lower (1.15) and the home swing smaller (2.4). Recheck both after several weeks of conference games.
 - Still untested ideas: injuries, recency weighting, rest and travel.
 
 ## 10. v1.0 review (180 games, 2026-12-09 to 12-23)
