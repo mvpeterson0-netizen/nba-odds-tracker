@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-25T20:55:46+00:00",
+  "finished_at": "2026-12-25T21:00:45+00:00",
   "game_date": "2026-12-25",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -30,12 +30,20 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 84
+      "PROPLINE_API_KEY": 78
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 322,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "status": "ok"
   }
 }
