@@ -17,6 +17,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="icons/dime-180.png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="mobile.css" media="(max-width: 760px)">
+<link rel="stylesheet" href="gameboard.css">
 </head>
 <body>
 <header class="top">
@@ -25,14 +26,8 @@
     <a href="#/board" data-mode="nba" class="on" aria-current="true">NBA</a>
     <a href="#/cbb/board" data-mode="cbb" aria-current="false">CBB</a>
   </div>
-  <nav id="tabs">
-    <a href="#/board" data-tab="board">Board</a>
-    <a href="#/results" data-tab="results">Results</a>
-    <a href="#/signals" data-tab="signals">Signals</a>
-    <a href="#/defense" data-tab="defense">Defense</a>
-    <a href="#/log" data-tab="log">Log &amp; sources</a>
-    <a href="#/guide" data-tab="guide">Guide</a>
-  </nav>
+  <nav id="tabs"></nav>
+  <div id="more-menu" role="menu" aria-label="More pages" hidden></div>
   <div id="status" class="status">Loading…</div>
 </header>
 <div id="stale" class="stale" hidden></div>
@@ -43,9 +38,11 @@
   Research tool only; not betting advice.
 </footer>
 <script src="props.js"></script>
+<script src="gameboard.js"></script>
 <script src="news.js"></script>
 <script src="cbb.js"></script>
 <script src="signals.js"></script>
+<script src="tabbar.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -170,6 +170,16 @@ def bet_links(rows: list[dict], resolve, now: datetime) -> dict:
     return out
 
 
+def line_history(by_time: dict) -> list[list]:
+    """[[captured at, line], ...] for one player, market and book: the first capture, then each change."""
+    hist: list[list] = []
+    for t, sides in sorted(by_time.items()):
+        v = _f(next(iter(sides.values()))["point"])
+        if v is not None and (not hist or hist[-1][1] != v):
+            hist.append([t, v])
+    return hist
+
+
 def build(data_dir: Path, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     caps = read_captures(data_dir) + refresh.upcoming_rows(data_dir / "refresh" / "moves", now)
@@ -200,6 +210,8 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
     logs: dict[str, list] = defaultdict(list)
     by_game_name: dict[tuple[str, str], str] = {}     # (game_id, norm name) -> athlete id
     name_idx: dict[str, set] = defaultdict(set)        # norm name -> athlete ids
+    from . import tracking        # rebound chances (rc) and potential assists (pot); blank until published
+    track = tracking.load(data_dir)
     seen = set()
     for r in sorted(box, key=lambda r: r.get("start_utc") or ""):
         aid = r.get("athlete_id")
@@ -213,7 +225,9 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
                           "why": r.get("dnp_reason") if not played else "",
                           "min": _f(r.get("min")), "pts": _f(r.get("pts")), "reb": _f(r.get("reb")),
                           "ast": _f(r.get("ast")), "fg3m": _f(r.get("fg3m")),
-                          "stl": _f(r.get("stl")), "blk": _f(r.get("blk"))})
+                          "stl": _f(r.get("stl")), "blk": _f(r.get("blk")),
+                          "fga": _f(r.get("fga")), "fta": _f(r.get("fta")), "fg3a": _f(r.get("fg3a")),
+                          **track.get((r["game_id"], aid), {})})
         e = logs[aid][-1]
         add = lambda *k: None if any(e[x] is None for x in k) else sum(e[x] for x in k)
         e["pra"], e["pr"], e["pa"], e["ra"] = add("pts", "reb", "ast"), add("pts", "reb"), add("pts", "ast"), add("reb", "ast")
@@ -319,6 +333,8 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
             continue
         obj = {**per_book[prim], "book": prim, "alt": {b: v for b, v in per_book.items() if b != prim}}
         grade(obj, aid, gid, mk)
+        if obj["res"] == "pending":      # every change since the first capture, for the Board's "since open" graph
+            obj["hist"] = line_history(snaps[(ev, prim, mk, pl)])
         lines[aid][gid] = {**lines[aid].get(gid, {}), mk: obj}
 
     # ---- estimated combo lines where the real one is missing
@@ -353,6 +369,22 @@ def build(data_dir: Path, now: datetime | None = None) -> dict:
     except Exception:
         links = {}
 
+    # ---- latest pre-game spread per upcoming game (home team's number), DraftKings then FanDuel
+    spreads: dict[str, tuple] = {}
+    for f in sorted((data_dir / "odds_log").glob("*.csv"))[-2:]:
+        for r in _read(f):
+            if r["market"] != "spreads" or r["book"] not in BOOK_ORDER or r["in_play"] == "True" or r["outcome"] != r["home_team"]:
+                continue
+            if r["commence_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+                continue
+            key = (-BOOK_ORDER.index(r["book"]), r["fetched_at"])
+            if r["event_id"] not in spreads or key >= spreads[r["event_id"]][0]:
+                spreads[r["event_id"]] = (key, r)
+    for _, r in spreads.values():
+        gid = game_for(r["home_team"], r["away_team"], r["commence_utc"])
+        if gid:
+            games[gid]["sp"] = _f(r["point"])
+
     pull_log = _read(data_dir / "pull_log.csv")
     return {
         "generated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -386,6 +418,27 @@ def trim_past(d: dict, now: datetime | None = None) -> dict:
     return d
 
 
+BOARD_GAMES = 5
+BOARD_MARKETS = ("player_points", "player_rebounds", "player_assists", "player_threes")
+
+
+def board_lines(d: dict, recent: dict) -> dict:
+    """{aid: {market: {game id: line}}}: each listed player's lines in his last few played games before each game on the
+    board, so the Board can draw them without loading the older-results file."""
+    out: dict = {}
+    for aid, by_game in recent.items():
+        played = sorted((r for r in d["logs"].get(aid, []) if r["p"]), key=lambda r: r["d"] or "")
+        want = set()
+        for gid in by_game:
+            day = (d["games"].get(gid) or {}).get("date") or "9999"
+            want |= {r["g"] for r in [r for r in played if (r["d"] or "") < day][-BOARD_GAMES:]}
+        for gid in want:
+            for mk, line in (d["lines"].get(aid, {}).get(gid) or {}).items():
+                if mk in BOARD_MARKETS and line.get("line") is not None:
+                    out.setdefault(aid, {}).setdefault(mk, {})[gid] = line["line"]
+    return out
+
+
 def split_history(d: dict, now: datetime | None = None) -> tuple[dict, dict]:
     """(what the app loads up front, what it loads only when older results are opened).
 
@@ -403,6 +456,7 @@ def split_history(d: dict, now: datetime | None = None) -> tuple[dict, dict]:
         history["defense"] = d["defense"]
     core = {k: v for k, v in d.items() if k != "defense"}
     core["lines"] = recent
+    core["last"] = board_lines(d, recent)
     core["logs"] = {a: v for a, v in d["logs"].items() if a in recent}
     core["history_v"] = hashlib.sha1(json.dumps(history, sort_keys=True).encode()).hexdigest()[:10]
     return core, history
@@ -422,6 +476,7 @@ def main(argv: list[str] | None = None) -> int:
     d = build(data_dir)
     from . import defense          # frozen opponent-defense ranks (data/defense/), written by the collection run
     d["defense"] = defense.load(data_dir)
+    d["def_board"] = defense.board(d, datetime.now(timezone.utc))
     write_site(d, out_dir, "props")
     print(f"props.json: {len(d['players'])} players, {sum(len(v) for v in d['lines'].values())} player-games with lines, "
           f"unmatched games {len(d['unmatched']['games'])}, players {len(d['unmatched']['players'])}")

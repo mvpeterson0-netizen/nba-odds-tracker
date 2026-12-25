@@ -16,7 +16,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import boxscores, build, defense, espn, odds, props, updates
+from . import boxscores, build, defense, espn, odds, props, updates, tracking
 
 log = logging.getLogger("nba_tracker")
 
@@ -96,6 +96,14 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
         status["boxscores"] = "failed"
         extra_info["boxscores"] = {"error": f"{type(e).__name__}: {e}"[:500]}
         log.exception("boxscores failed")
+
+    # Rebound chances and potential assists (Board volume chart). Optional extra: never fails the run.
+    try:
+        extra_info["tracking"] = tracking.run(out)
+        status["tracking"] = extra_info["tracking"]["status"]
+    except Exception as e:
+        status["tracking"] = "failed"
+        log.exception("tracking failed: %s", e)
 
     # Player updates (notes icon): ESPN news headlines + updates built from data already collected.
     # Optional extras: a failure is logged and shown on the Log tab, but never fails the run.

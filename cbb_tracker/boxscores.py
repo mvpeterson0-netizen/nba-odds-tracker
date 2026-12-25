@@ -21,7 +21,7 @@ from typing import Callable
 from nba_tracker.boxscores import parse_summary as _nba_parse_summary
 from nba_tracker.http import get_json
 
-from . import espn
+from . import espn, shots
 
 log = logging.getLogger(__name__)
 
@@ -34,9 +34,12 @@ FIELDS = ["game_id", "game_date", "start_utc", "team_id", "team", "opp", "home_a
           "position", "starter", "played", "dnp_reason", "min", "pts"]
 
 
+NO_TEAM = {"team_id": None, "abbr": None}      # catch-up only needs player ids and attempts
+
+
 def parse_summary(summary: dict, game: dict) -> list[dict]:
-    """Box score rows for one finished game (points only)."""
-    return [{k: r.get(k) for k in FIELDS} for r in _nba_parse_summary(summary, game)]
+    """Box score rows for one finished game (points; shot attempts go to shots.csv)."""
+    return [{k: r.get(k) for k in FIELDS + ["fga", "fta"]} for r in _nba_parse_summary(summary, game)]
 
 
 class Scoreboards:
@@ -169,6 +172,11 @@ def run(data_dir: Path, today: date, sb: Scoreboards, today_games: list[dict]) -
             if new:
                 w.writeheader()
             w.writerows(new_rows)
+        shots.append(data_dir, new_rows)
+    try:                                        # shot attempts are an extra: they never stop the box scores
+        shots.catch_up(data_dir, today, lambda gid: parse_summary(get_json(f"{espn.SITE}/summary", {"event": gid})[0], {"game_id": gid, "home": NO_TEAM, "away": NO_TEAM}))
+    except Exception as e:
+        log.warning("cbb shots catch-up failed: %s", e)
     # A game ESPN still can't give us a box score for after SETTLE_DAYS is dropped rather than retried forever.
     stale = (today - timedelta(days=SETTLE_DAYS)).isoformat()
     giveup = {g["game_id"] for g in todo if g["game_id"] in problems and str(g.get("date")) <= stale}

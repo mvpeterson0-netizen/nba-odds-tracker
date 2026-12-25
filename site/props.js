@@ -8,8 +8,7 @@ const R = (path) => `#/${MODE === "cbb" ? "cbb/" : ""}${path}`;       // in-app 
 
 const TREND = { minGames: 3, lastN: 3, pct: 15 };   // trend arrow: last 3 games vs season avg, ±15%
 const HIT_N = 10;                                   // hit rate window (games played)
-const P = { day: 0, game: "", q: "", pmk: {}, rf: { mk: "player_points" }, dmk: "player_points", dall: false, bset: "core", subFrom: "" };   // day: -1 yesterday, 0 today, 1 tomorrow
-let P_TYPING = null;
+const P = { day: 0, game: "", q: "", pmk: {}, rf: { mk: "player_points" }, dmk: "player_points", dall: false, subFrom: "" };   // day: -1 yesterday, 0 today, 1 tomorrow
 
 const PX = () => (MODE === "cbb" ? D.cbb : D.props);
 const mkById = (id) => PX().markets.find((m) => m.id === id);
@@ -137,93 +136,7 @@ function gameHeader(gid) {
 }
 
 // ---------- Board ----------
-function viewBoard() {
-  if (!PX()) return `<p class="muted">Player prop data isn't available yet. It's built on each scheduled run — check the <a href="#/log">Log</a>.</p>`;
-  const date = dayET(P.day);
-  const all = propRows(date);
-  const gids = [...new Set([...all.map((r) => r.gid), ...gamesOn(date)])].sort((a, b) => String(gameOf(a).start).localeCompare(String(gameOf(b).start)));
-  if (P.game && !gids.includes(P.game)) P.game = "";
-  const q = P.q.trim().toLowerCase();
-  const pl = (aid) => PX().players[aid] || { name: aid };
-  let rows = all.filter((r) => (!P.game || r.gid === P.game) && (!q || pl(r.aid).name.toLowerCase().includes(q)));
-
-  let h = `<div class="dayseg">${DAYS.map(([o, l]) => `<button data-pday="${o}" class="${P.day === o ? "on" : ""}">${l}<span>${fmtDate(dayET(o))}</span></button>`).join("")}</div>`;
-  // Game chips filter to one game; tap the selected chip again to show every game.
-  if (gids.length) h += `<div class="gamebar">` + gids.map((g) => `<button class="gchip ${P.game === g ? "on" : ""}" data-pgid="${esc(g)}"><b>${esc(gLabel(g))}</b><span class="muted small">${gameOf(g).final ? "Final" : esc(fmtClock(gameOf(g).start))}</span></button>`).join("") + `</div>`;
-  h += `<div class="filters fsearch"><input type="search" id="p-q" placeholder="Search player" aria-label="Search player" value="${esc(P.q)}"></div>`;
-  if (!gids.length) return h + `<p class="muted">No NBA games ${P.day < 0 ? "were played" : "scheduled"} on ${fmtDate(date)}.</p>`;
-  const filtered = !!q;
-  const waiting = gids.filter((g) => !all.some((r) => r.gid === g) && (!P.game || P.game === g));
-  if (!rows.length && (filtered || !waiting.length)) return h + `<p class="muted">${filtered ? "No players match that search." : "No prop lines were captured for this date."}</p>`;
-
-  const phoneView = !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
-  if (phoneView) h += `<div class="bgrid-top"><div class="seg">${[["core", "Core"], ["combo", "Combos"]].map(([k, l]) => `<button data-bset="${k}" class="${P.bset === k ? "on" : ""}">${l}</button>`).join("")}</div>
-    ${P.day < 0 || ONE_PULL() ? "" : `<span class="muted small"><span class="amdot">•</span> = ${AM()} line</span>`}</div>`;
-  // group: game -> player -> markets
-  const byGame = new Map();
-  for (const r of rows) {
-    if (!byGame.has(r.gid)) byGame.set(r.gid, new Map());
-    const m = byGame.get(r.gid);
-    if (!m.has(r.aid)) m.set(r.aid, []);
-    m.get(r.aid).push(r);
-  }
-  const phone = !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
-  for (const gid of gids.filter((g) => byGame.has(g) || (!filtered && waiting.includes(g)))) {
-    if (!byGame.has(gid)) {
-      h += `<section class="mgame"><div class="mgame-h">${gameHeader(gid)}</div><p class="muted small">${linesDueText(gid)}</p></section>`;
-      continue;
-    }
-    const plist = [...byGame.get(gid).entries()].sort((a, b) => {
-      const pa = a[1].find((x) => x.mk === "player_points"), pb = b[1].find((x) => x.mk === "player_points");
-      return (pb ? pb.l.line : 0) - (pa ? pa.l.line : 0);
-    });
-    h += `<section class="mgame"><div class="mgame-h">${gameHeader(gid)}</div>`;
-    if (phone) {
-      // Team grid: one row per player, one cell per market (line big; season avg, or actual once graded, small).
-      const COLS = P.bset === "combo" ? MK_ORDER.slice(4, 8) : MK_ORDER.slice(0, 4);
-      const g = gameOf(gid);
-      const teams = [g.away, g.home].filter(Boolean);
-      const order = [...teams, ...new Set(plist.map(([aid]) => pl(aid).team).filter((t) => !teams.includes(t)))];
-      h += `<table class="bgrid"><thead><tr><th>Player</th>${COLS.map((mk) => `<th>${esc(mkById(mk).short)}</th>`).join("")}</tr></thead><tbody>`;
-      for (const tm of order) {
-        const tp = plist.filter(([aid]) => (pl(aid).team || "") === (tm || ""));
-        if (!tp.length) continue;
-        h += `<tr class="rteam"><td colspan="${COLS.length + 1}">${esc(tm || "")}</td></tr>`;
-        for (const [aid, rs] of tp) {
-          const p = pl(aid), by = Object.fromEntries(rs.map((r) => [r.mk, r.l]));
-          const pHref = `#/player/${encodeURIComponent(aid)}`;
-          h += `<tr><td class="bname"><a href="${pHref}">${face(aid, p.name)}<span class="nm">${esc(p.name)}</span>${updIcon(aid)}</a></td>` + COLS.map((mk) => {
-            const l = by[mk], href = `${pHref}/${mk}`;
-            if (!l) return `<td class="bc na"><a href="${href}" aria-label="${esc(p.name)}">—</a></td>`;
-            const tip = esc(lineTip(l));
-            if (l.res === "void") return `<td class="bc void" title="${tip}"><a href="${href}"><b>${n1(l.line)}</b><small>DNP</small></a></td>`;
-            if (l.res && l.res !== "pending") return `<td class="bc ${l.res}" title="${tip}"><a href="${href}"><b>${n1(l.line)}</b><small>act ${n1(l.act)}</small></a></td>`;
-            const f = form(aid, mk, date, l.line);
-            const cls = f.avg == null ? "" : f.avg > l.line ? "above" : f.avg < l.line ? "below" : "";
-            return `<td class="bc ${cls}${l.pt === "morning" && !ONE_PULL() ? " am" : ""}" title="${tip}"><a href="${href}"><b>${n1(l.line)}</b><small>${f.avg == null ? "no games" : "avg " + n1(f.avg)}</small></a></td>`;
-          }).join("") + `</tr>`;
-        }
-      }
-      h += `</tbody></table>`;
-    } else {
-      h += `<div class="panel scroll"><table class="ptable"><thead><tr><th>Player</th><th>Mkt</th><th class="num">Line</th><th class="num">Over/Under</th><th>Book</th>
-        <th class="num" title="Season average, games played">AVG</th><th class="num" title="Last 5 games played">L5</th><th class="num" title="Over this line, last ${HIT_N} games played">HIT</th><th>Trend</th><th class="num">Actual</th><th>Result</th></tr></thead><tbody>`;
-      for (const [aid, rs] of plist) {
-        const p = pl(aid);
-        rs.sort((a, b) => MK_ORDER.indexOf(a.mk) - MK_ORDER.indexOf(b.mk)).forEach((r, i) => {
-          const f = form(aid, r.mk, date, r.l.line);
-          h += `<tr class="${i === 0 ? "plr" : ""}">${i === 0 ? `<td rowspan="${rs.length}" class="pcell"><a class="pc-a" href="#/player/${encodeURIComponent(aid)}">${face(aid, p.name)}<b>${esc(p.name)}</b></a> ${updIcon(aid)}<div class="muted small">${esc(p.team || "")}${p.pos ? " · " + esc(p.pos) : ""}${p.nolog ? " · no games yet" : ""}</div></td>` : ""}
-            <td>${esc(mkById(r.mk).short)}</td><td class="num" title="${esc(lineTip(r.l))}"><a class="lnk" href="#/player/${encodeURIComponent(aid)}/${r.mk}">${lineCell(r.l)}</a></td><td class="num">${lineOdds(r.l)}</td><td class="muted">${bookShort(r.l.book)}</td>
-            <td class="num">${n1(f.avg)}</td><td class="num">${n1(f.l5)}</td><td class="num">${hitHtml(f)}</td><td>${trendHtml(f)}</td>
-            <td class="num">${r.l.act != null ? `<b>${n1(r.l.act)}</b>` : ""}</td><td>${resHtml(r.l)}</td></tr>`;
-        });
-      }
-      h += `</tbody></table></div>`;
-    }
-    h += `</section>`;
-  }
-  return h;
-}
+const viewBoard = () => window.DIME_BOARD.view();      // gameboard.js
 
 // ---------- Player page ----------
 // Games with captured lines that haven't been played yet (no box score, not final): today's game,
@@ -659,7 +572,10 @@ function defTrendPanel(aid, mk) {
 // ---------- Guide ----------
 function viewGuide() {
   return `<div class="panel"><h3>How the player board works</h3><div class="body guide">
-    <p><b>Lines.</b> DraftKings and FanDuel player props are pulled from PropLine twice per game: at <b>7:00 AM Central</b> on game day (retried until the books post them) and again about <b>1 hour before tip</b>. From 7 AM on game day lines are also refreshed about every 15 minutes until tip (less often on very big slates), so the board shows the newest one; the graded line is still the 1-hour pull, and a game goes back to it once it starts. Until the 1-hour pull lands, the board shows the 7 AM line with an <span class="chip amchip">7 AM</span> chip; after it, ▲/▼ shows how far the line moved since 7 AM. The 1-hour line is the one graded. Points, rebounds, assists, threes, PRA and the two-stat combos are pulled from the books. When a book hasn't posted a combo for a player, it is built from his single-stat lines (two-stat: sum + 0.5; PRA: the sum), priced at -110/-110 and graded like any other line. Combos before December 24, 2026 were mostly built this way. Steals and blocks are no longer pulled; earlier captures still show. Their opponent-defense chart uses the player's own average over his earlier games (at least ${AVG_MIN}) in place of a line, and the defense is credited with actual minus that average. Nothing is pulled after tip. DraftKings is the line shown and graded; FanDuel is used when DraftKings has no line for that player and stat. Hover or tap a line to see both books.</p>
+    <p><b>Lines.</b> DraftKings and FanDuel player props are pulled from PropLine twice per game: at <b>7:00 AM Central</b> on game day (retried until the books post them) and again about <b>1 hour before tip</b>. From 7 AM on game day lines are also refreshed about every 15 minutes until tip (less often on very big slates), so the board shows the newest one; the graded line is still the 1-hour pull, and a game goes back to it once it starts. Until the 1-hour pull lands, the board shows the latest line; the small graph beside each name shows every move since the first capture. The 1-hour line is the one graded. Points, rebounds, assists, threes, PRA and the two-stat combos are pulled from the books. When a book hasn't posted a combo for a player, it is built from his single-stat lines (two-stat: sum + 0.5; PRA: the sum), priced at -110/-110 and graded like any other line. Combos before December 24, 2026 were mostly built this way. Steals and blocks are no longer pulled; earlier captures still show. Their opponent-defense chart uses the player's own average over his earlier games (at least ${AVG_MIN}) in place of a line, and the defense is credited with actual minus that average. Nothing is pulled after tip. DraftKings is the line shown and graded; FanDuel is used when DraftKings has no line for that player and stat. Hover or tap a line to see both books.</p>
+    <p><b>Board.</b> Each player's top row: how the line has moved since it was first captured, his minutes last game, and his season average. Below it, the line (dots) and actual result (bars, green over, red under) for his last 5 games played, then this game's line. On the right is the volume behind the stat for the same 5 games: field goal attempts with free throw attempts under them (points), rebound chances, potential assists, or three-point attempts. The team heading shows the opponent's defense rank by position (30 = worst, 1 = toughest). Combo lines are on player pages.</p>
+    <p><b>Amber boxes</b> flag something unusual; they are not picks. Line since open: moved 1+ and 10%+. This game's line against his last one: 15%+ and at least 2 points (1 for rebounds, assists and threes). Minutes: last game 8+ away from his average before it. These cutoffs are a first guess and haven't been tested.</p>
+    <p><b>Rebound chances and potential assists</b> are NBA.com tracking numbers, usually about a day behind, so his newest game can be blank. A rebound chance is a rebound he was close enough to go for. A potential assist is a pass to a teammate who shoots right away, made or missed; NBA.com's count can come in below his actual assists.</p>
     <p><b>Grading.</b> Once the game is final, the actual stat from ESPN's box score is compared with the line: over, under or push. A player who had a line but didn't play is <i>void</i>, with ESPN's reason when it gives one.</p>
     <p><b>Results filters.</b> The Results tab has one filter, Market (points, rebounds, assists, threes made, steals, blocks). The page is season to date: one row per player with an over–under record for that market (and the average of actual − line). The market summary above it always shows every market.</p>
     <p><b>Defense.</b> For every graded player-game, the opponent's defense is credited with actual minus line. Each team's average of that, by position and market, ranks all 30 defenses: 30 = worst (gives up the most over the books' lines), 1 = toughest. A team's average is pulled toward zero as if it had ${DEF_K} extra games at exactly the line, so a defense with few games can't jump to the extremes and one with none sits in the middle. That is why every game on a player's chart gets a rank, even early on or for centers (few graded games per team). On player pages the rank is frozen: a snapshot is saved for each game date (using only earlier games) and never rewritten, so a game keeps the rank it had on the day it was played even as defenses change; snapshots for dates before this feature existed were rebuilt from the data afterward, and a game on a future date shows a preview until its date arrives. Hollow markers (*) on the player chart mean fewer than ${DEF_THIN_N} earlier games at that position, so treat them as a rough lean. Greyed rows on the Defense tab have fewer than ${DEF_MIN_N} graded player-games. Early in the season these samples are small.</p>
@@ -686,7 +602,6 @@ window.STIX_PROPS = {
     const on = (id, ev, fn) => { const el = document.getElementById(id); if (el) el.addEventListener(ev, fn); };
     document.querySelectorAll("[data-pgid]").forEach((b) => b.addEventListener("click", () => { P.game = P.game === b.dataset.pgid ? "" : b.dataset.pgid; render(); }));
     document.querySelectorAll("[data-pday]").forEach((b) => b.addEventListener("click", () => { P.day = Number(b.dataset.pday); P.game = ""; render(); }));
-    document.querySelectorAll("[data-bset]").forEach((b) => b.addEventListener("click", () => { P.bset = b.dataset.bset; render(); }));
     on("r-mk", "change", (e) => { P.rf.mk = e.target.value; render(); });
     on("d-mk", "change", (e) => { P.dmk = e.target.value; render(); });
     document.querySelectorAll("[data-dmk]").forEach((b) => b.addEventListener("click", () => { P.dmk = b.dataset.dmk; render(); }));
@@ -695,7 +610,7 @@ window.STIX_PROPS = {
       const x = b.closest("tr").nextElementSibling, open = x.hidden;
       x.hidden = !open; b.setAttribute("aria-expanded", String(open)); b.closest("tr").classList.toggle("open", open);
     }));
-    on("p-q", "input", (e) => { P.q = e.target.value; clearTimeout(P_TYPING); P_TYPING = setTimeout(() => { render(); const el = document.getElementById("p-q"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 200); });
+    if (!tab || tab === "board") window.DIME_BOARD.bind();
     document.querySelectorAll("[data-pmk]").forEach((b) => b.addEventListener("click", () => { P.pmk[decodeURIComponent(arg)] = b.dataset.pmk; render(); }));
     const onTab = document.querySelector(".mtabs button.on");
     if (onTab && onTab.scrollIntoView) onTab.scrollIntoView({ block: "nearest", inline: "center" });

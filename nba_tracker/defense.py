@@ -15,10 +15,11 @@ from __future__ import annotations
 
 import json
 import math
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
-from .build import MARKETS
+from .build import BOARD_MARKETS, MARKETS
 
 AVG_MARKETS = ("player_steals", "player_blocks")   # no book lines: baseline is the player's average over earlier games
 AVG_MIN = 3                            # played games needed before a player has a baseline
@@ -102,6 +103,18 @@ def avg_snapshot(props: dict, day: str) -> dict[str, list[list]]:
     ent = avg_entries(props)
     teams = sorted({t for g in props["games"].values() for t in (g.get("home"), g.get("away")) if t})
     return {f"{mk}|{p}": table(ent.get(f"{mk}|{p}", []), teams, day) for mk in AVG_MARKETS for p in POS}
+
+
+def board(props: dict, now: datetime) -> dict[str, dict]:
+    """{date: {"<market>|<pos>": {team: rank}}} for the Board's yesterday, today and tomorrow: the frozen ranks once a date
+    has them, the standings so far until then."""
+    today = now.astimezone(ZoneInfo("America/New_York")).date()
+    out = {}
+    for n in (-1, 0, 1):
+        day = (today + timedelta(days=n)).isoformat()
+        ranks = (props.get("defense", {}).get(day) or {}).get("r") or snapshot(props, day)
+        out[day] = {f"{mk}|{p}": {r[0]: r[1] for r in ranks.get(f"{mk}|{p}", []) if r[2]} for mk in BOARD_MARKETS for p in POS}
+    return out
 
 
 def _ready(props: dict, day: str) -> bool:
