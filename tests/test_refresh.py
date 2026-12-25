@@ -22,7 +22,7 @@ def test_refresh_keeps_only_changes_and_never_touches_the_record(tmp_path, monke
     monkeypatch.setattr(props, "_get", fake_get)
     moves = tmp_path / "refresh" / "moves"
     for i, v in enumerate((20.5, 20.5, 21.5)):
-        now = NOW + timedelta(minutes=15 * i)
+        now = NOW + timedelta(hours=i)
         point["v"] = v
         props.save_events(tmp_path, [EVENT], now)
         refresh.run(tmp_path, [("PROPLINE_API_KEY", "k")], now)
@@ -33,10 +33,10 @@ def test_refresh_keeps_only_changes_and_never_touches_the_record(tmp_path, monke
 
 
 def test_interval_stretches_when_requests_are_short():
-    starts = [NOW + timedelta(hours=8)] * 10                                      # 10 games, 32 runs each before the reset
+    starts = [NOW + timedelta(hours=8)] * 10                                      # 10 games, 8 runs each before the reset
     assert refresh.step_for(starts, 1000, NOW)[0] == 1
-    step, used = refresh.step_for(starts, 100, NOW)
-    assert step == 4 and used <= 100
+    step, used = refresh.step_for(starts, 20, NOW)
+    assert step == 4 and used <= 20
     assert refresh.step_for(starts, 0, NOW) == (0, 0)
 
 

@@ -10,7 +10,12 @@ on:
     - cron: "1 12 * * *"   # 7:01 AM CDT
     - cron: "1 13 * * *"   # 7:01 AM CST (also 8:01 AM CDT, college morning pull)
     - cron: "1 14 * * *"   # 8:01 AM CST (college morning pull)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run now, even if this hour already had a run"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["nba_tracker/**", "cbb_tracker/**", "tests/**", "site/**", "requirements*.txt", ".github/workflows/**"]
@@ -26,7 +31,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # One data run per clock hour, however often the triggers fire (saves PropLine requests). Code pushes and
+  # "force" always run.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: data/refresh
+      - id: check
+        env:
+          EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          last=$(jq -r '.summary.at // ""' data/refresh/state.json 2>/dev/null || true)
+          run=true
+          if [ "$EVENT" != "push" ] && [ "$FORCE" != "true" ] && [ "${last:0:13}" = "$(date -u +%Y-%m-%dT%H)" ]; then
+            run=false
+          fi
+          echo "last run: ${last:-none}; run=$run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
   update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:

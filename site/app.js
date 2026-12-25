@@ -97,7 +97,7 @@ function viewLog() {
       <tr><td data-label="Data">Rebound chances, potential assists</td><td data-label="Source"><a href="https://sportsdataverse.org">SportsDataverse</a> copy of NBA.com tracking</td><td class="note">CC BY 4.0. Refreshed once a morning and usually about a day behind. Potential assists come from the change in season totals; a game that can't be separated stays blank.</td></tr>
       <tr><td data-label="Data">Sportsbook odds</td><td data-label="Source"><a href="https://prop-line.com/docs">PropLine</a></td><td class="note">US books; moneyline, spread, total in American odds. Each pull is one request against the daily limit. No-vig % = each book's two moneyline prices normalized to 100%, averaged across books.</td></tr>
     </tbody></table>
-    <p class="muted small">Lines are pulled at 7:00 AM Central for the NBA (and about 1 hour before each tip) and 8:00 AM Central for college, then refreshed about every 15 minutes until tip; ESPN data refreshes on every run. Code and raw data: <a href="https://github.com/${esc(repo())}">github.com/${esc(repo())}</a></p>
+    <p class="muted small">Lines are pulled at 7:00 AM Central for the NBA (and about 1 hour before each tip) and 8:00 AM Central for college, then refreshed about every hour until tip; ESPN data refreshes on every run. Code and raw data: <a href="https://github.com/${esc(repo())}">github.com/${esc(repo())}</a></p>
   </div></div>`;
   return h;
 }
