@@ -147,6 +147,19 @@
       "data_needs": "data/defense/<date>.json player_points|C ranks (earlier games only); box-score position",
       "metric_source": "site/data/signals.json (nba_tracker/signals.py); Signals tab",
       "notes": "Discovery evidence only before the freeze date. 2026-10-22 to 2026-12-23, mostly DraftKings: Under 146-103 (58.6%), +9.8% ROI on 249 bets, interval -2% to +21%. Unders on all centers: 434-385, -0.1%. Found after viewing the data, so post-hoc. The defense's average vs. line did not predict the next result (r = 0.00, 592 props). Records after the freeze are the prospective test. Definition frozen: change only by adding a new versioned thesis."
+    },
+    {
+      "id": "NBA-TH-019",
+      "title": "Player tier x defense tier",
+      "question": "Do prop Overs or Unders on top-quartile (or bottom-quartile) players beat the vig against bad or good defenses vs. their position?",
+      "created": "2026-12-24",
+      "origin": "2026-12-24 conversation with Michael (project doc claude/NBA_player_tier_vs_defense_2026-12-24.md)",
+      "status": "needs_data",
+      "scope": "player props: Points, Rebounds, Assists, Threes",
+      "signal_type": "player",
+      "data_needs": "More graded props. Uses player_games.csv season averages from earlier games and data/defense/<date>.json ranks",
+      "metric_source": null,
+      "notes": "Backtest evidence only, no frozen rule and no signal. Games through 2026-12-23. Points, top quartile by season average: Over vs. rank 21-30 169-192, -11.8% ROI; Under vs. rank 1-10 185-160, +0.9%. Bottom quartile: Over vs. rank 21-30 192-195, -6.6%; Under vs. rank 1-10 176-151, +1.3%. Best of 96 market x tier x defense x side cells was +6.4%, below the +7.1% a typical random shuffle produces. Not supported as an edge."
     }
   ]
 }
