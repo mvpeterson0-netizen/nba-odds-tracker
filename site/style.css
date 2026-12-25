@@ -388,3 +388,23 @@ th.sortable { cursor: pointer; white-space: nowrap; user-select: none; } th.sort
 .mp-h.tglow .face.lg { width: 72px; height: 72px; border-color: color-mix(in srgb, var(--glow) 60%, transparent); background: color-mix(in srgb, var(--glow) 30%, var(--panel)); }
 .mp-h.tglow .muted { color: var(--ink); }
 .tdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: var(--glow); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 18%, transparent); }
+
+/* Player page: line-vs-defense chart, one column per game */
+.dt-h small { font-weight: 400; color: var(--muted); font-size: 12px; float: right; }
+.dtrend { max-width: 560px; margin: 0 auto; padding: 10px 4px 12px; font-variant-numeric: tabular-nums; }
+.dtrend svg { width: 100%; height: auto; display: block; }
+.dtrow { display: grid; text-align: center; align-items: center; font-size: 13px; padding: 3px 0; }
+.dt-opp, .dt-margin { font-weight: 700; }
+.dt-line { color: var(--muted); }
+.dt-over { color: var(--over); } .dt-under { color: var(--under); }
+.dt-cap { font-size: 12px; color: var(--muted); padding: 8px 8px 2px; }
+.dtrank { margin: 0 3px; padding: 4px 0; border-radius: 6px; font-weight: 700; color: var(--def); background: color-mix(in srgb, var(--def) 18%, transparent); }
+.dtrank.soft { background: var(--def); color: var(--bg); }
+.ltable tr.avgrow td { font-weight: 700; border-top: 2px solid var(--muted); }
+.logmore { display: block; width: 100%; min-height: 44px; border: 0; border-top: 1px solid var(--line); background: none; color: var(--accent); font: inherit; cursor: pointer; }
+@media (max-width: 760px) {
+  .ltable.glog { font-size: 13px; }
+  .ltable.glog th, .ltable.glog td { padding: 6px 2px; white-space: nowrap; }
+  .ltable.glog td[colspan] { white-space: normal; }
+  .ltable.glog th:first-child, .ltable.glog td:first-child { padding-left: 8px; }
+}
