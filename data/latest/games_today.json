@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T20:30:58+00:00",
+  "fetched_at": "2026-12-26T21:00:47+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-26",
@@ -8,11 +8,11 @@
       "game_id": "401910187",
       "start_utc": "2026-12-26T18:00Z",
       "short_name": "POR @ WSH",
-      "state": "in",
-      "status": "19.0 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "19.0",
+      "clock": "12:00",
       "venue": "Capital One Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -26,9 +26,9 @@
         "abbr": "WSH",
         "name": "Washington Wizards",
         "score": 123,
-        "winner": null,
-        "record": "11-20",
-        "home_record": "6-9",
+        "winner": true,
+        "record": "12-20",
+        "home_record": "7-9",
         "away_record": "5-11",
         "leaders": {
           "points": {
@@ -37,7 +37,7 @@
           },
           "rebounds": {
             "player": "Alex Sarr",
-            "value": "11"
+            "value": "10"
           },
           "assists": {
             "player": "Trae Young",
@@ -45,7 +45,7 @@
           },
           "rating": {
             "player": "Alex Sarr",
-            "value": "24 PTS, 11 REB, 3 STL, 4 BLK"
+            "value": "24 PTS, 10 REB, 4 STL, 4 BLK"
           }
         }
       },
@@ -53,11 +53,11 @@
         "team_id": "22",
         "abbr": "POR",
         "name": "Portland Trail Blazers",
-        "score": 112,
-        "winner": null,
-        "record": "17-13",
+        "score": 113,
+        "winner": false,
+        "record": "17-14",
         "home_record": "7-6",
-        "away_record": "10-7",
+        "away_record": "10-8",
         "leaders": {
           "points": {
             "player": "Ja Morant",
@@ -73,7 +73,7 @@
           },
           "rating": {
             "player": "Ja Morant",
-            "value": "35 PTS, 7 REB, 9 AST"
+            "value": "35 PTS, 8 REB, 9 AST"
           }
         }
       },
@@ -83,11 +83,11 @@
       "game_id": "401910188",
       "start_utc": "2026-12-26T20:30Z",
       "short_name": "CHA @ ATL",
-      "state": "pre",
-      "status": "12/26 - 3:30 PM EST",
+      "state": "in",
+      "status": "3:22 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "3:22",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -97,27 +97,27 @@
         "team_id": "1",
         "abbr": "ATL",
         "name": "Atlanta Hawks",
-        "score": 0,
+        "score": 32,
         "winner": null,
         "record": "18-11",
         "home_record": "8-6",
         "away_record": "10-5",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Nickeil Alexander-Walker",
-            "value": "20.8"
+          "points": {
+            "player": "Luguentz Dort",
+            "value": "11"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Dyson Daniels",
-            "value": "8.2"
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Dyson Daniels",
-            "value": "5.9"
+            "value": "4"
           },
           "rating": {
-            "player": "Nickeil Alexander-Walker",
-            "value": "20.8 PPG, 3.4 RPG, 3.0 APG, 1.1 SPG, 0.5 BPG"
+            "player": "Luguentz Dort",
+            "value": "11 PTS"
           }
         }
       },
@@ -125,36 +125,31 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 0,
+        "score": 27,
         "winner": null,
         "record": "11-18",
         "home_record": "8-9",
         "away_record": "3-9",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Brandon Miller",
-            "value": "19.5"
-          },
-          "reboundsPerGame": {
-            "player": "Naz Reid",
-            "value": "8.6"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "Dennis Schroder",
-            "value": "4.0"
+            "value": "11"
+          },
+          "rebounds": {
+            "player": "Brandon Miller",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Brandon Miller",
+            "value": "2"
           },
           "rating": {
-            "player": "Naz Reid",
-            "value": "17.2 PPG, 8.6 RPG, 2.6 APG, 0.9 SPG, 0.7 BPG"
+            "player": "Dennis Schroder",
+            "value": "11 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "ATL -5.5",
-        "spread": -5.5,
-        "over_under": 211.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910189",
@@ -390,7 +385,7 @@
         "provider": "DraftKings",
         "details": "ORL -3.5",
         "spread": -3.5,
-        "over_under": 215.5
+        "over_under": 216.5
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-26T20:31:15+00:00",
+  "finished_at": "2026-12-26T21:01:00+00:00",
   "game_date": "2026-12-26",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -17,10 +17,10 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 26,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
@@ -30,12 +30,20 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 773
+      "PROPLINE_API_KEY": 760
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Indiana Pacers @ Utah Jazz",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 286,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "status": "ok"
   }
 }
