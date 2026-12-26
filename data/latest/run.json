@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-26T00:01:22+00:00",
+  "finished_at": "2026-12-26T00:31:04+00:00",
   "game_date": "2026-12-25",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,7 +9,7 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "not_due",
+    "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -25,25 +25,20 @@
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "not_due"
+    "status": "ok",
+    "reb_rows": 0,
+    "ast_rows": 0,
+    "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 997
+      "PROPLINE_API_KEY": 991
     },
-    "pulled": [
-      {
-        "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 352,
-        "markets": 8
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "due": 1,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "status": "ok"
   }
 }
