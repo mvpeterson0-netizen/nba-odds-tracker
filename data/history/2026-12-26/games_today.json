@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T23:00:49+00:00",
+  "fetched_at": "2026-12-26T23:30:53+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-26",
@@ -87,7 +87,7 @@
       "status": "Final",
       "completed": true,
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "venue": "State Farm Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -156,10 +156,10 @@
       "start_utc": "2026-12-26T22:00Z",
       "short_name": "IND @ UTAH",
       "state": "in",
-      "status": "3:35 - 2nd",
+      "status": "8:52 - 3rd",
       "completed": false,
-      "period": 2,
-      "clock": "3:35",
+      "period": 3,
+      "clock": "8:52",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -172,7 +172,7 @@
         "team_id": "26",
         "abbr": "UTAH",
         "name": "Utah Jazz",
-        "score": 42,
+        "score": 54,
         "winner": null,
         "record": "8-23",
         "home_record": "3-12",
@@ -180,7 +180,7 @@
         "leaders": {
           "points": {
             "player": "Lauri Markkanen",
-            "value": "8"
+            "value": "11"
           },
           "rebounds": {
             "player": "Jaxson Hayes",
@@ -188,11 +188,11 @@
           },
           "assists": {
             "player": "Keyonte George",
-            "value": "3"
+            "value": "5"
           },
           "rating": {
-            "player": "Brice Sensabaugh",
-            "value": "7 PTS"
+            "player": "Keyonte George",
+            "value": "8 PTS"
           }
         }
       },
@@ -200,27 +200,27 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 50,
+        "score": 73,
         "winner": null,
         "record": "13-17",
         "home_record": "6-7",
         "away_record": "7-9",
         "leaders": {
           "points": {
-            "player": "Andrew Nembhard",
-            "value": "9"
+            "player": "Kelly Oubre Jr.",
+            "value": "11"
           },
           "rebounds": {
-            "player": "Kelly Oubre Jr.",
-            "value": "5"
+            "player": "Ivica Zubac",
+            "value": "9"
           },
           "assists": {
-            "player": "Andrew Nembhard",
-            "value": "3"
+            "player": "Pascal Siakam",
+            "value": "4"
           },
           "rating": {
-            "player": "Andrew Nembhard",
-            "value": "9 PTS"
+            "player": "Ivica Zubac",
+            "value": "10 PTS, 9 REB"
           }
         }
       },
@@ -230,11 +230,11 @@
       "game_id": "401910190",
       "start_utc": "2026-12-26T23:00Z",
       "short_name": "NO @ BKN",
-      "state": "pre",
-      "status": "12/26 - 6:00 PM EST",
+      "state": "in",
+      "status": "2:20 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "2:20",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -247,27 +247,27 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 0,
+        "score": 23,
         "winner": null,
         "record": "11-19",
         "home_record": "4-11",
         "away_record": "7-8",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Julius Randle",
-            "value": "22.1"
+            "value": "9"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Day'Ron Sharpe",
-            "value": "7.9"
+            "value": "3"
           },
-          "assistsPerGame": {
-            "player": "Julius Randle",
-            "value": "4.3"
+          "assists": {
+            "player": "Day'Ron Sharpe",
+            "value": "4"
           },
           "rating": {
             "player": "Julius Randle",
-            "value": "22.1 PPG, 6.6 RPG, 4.3 APG, 1.0 SPG, 0.1 BPG"
+            "value": "9 PTS"
           }
         }
       },
@@ -275,36 +275,31 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 0,
+        "score": 21,
         "winner": null,
         "record": "8-24",
         "home_record": "4-15",
         "away_record": "4-9",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Zion Williamson",
-            "value": "22.5"
+          "points": {
+            "player": "Jalen Green",
+            "value": "7"
           },
-          "reboundsPerGame": {
-            "player": "Yves Missi",
-            "value": "7.6"
+          "rebounds": {
+            "player": "Michael Porter Jr.",
+            "value": "3"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jeremiah Fears",
-            "value": "5.3"
+            "value": "1"
           },
           "rating": {
-            "player": "Zion Williamson",
-            "value": "22.5 PPG, 5.5 RPG, 3.0 APG, 1.5 SPG, 0.9 BPG"
+            "player": "Jalen Green",
+            "value": "7 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "BKN -2.5",
-        "spread": -2.5,
-        "over_under": 221.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910191",
@@ -363,8 +358,8 @@
             "value": "19.3"
           },
           "reboundsPerGame": {
-            "player": "RJ Barrett",
-            "value": "5.9"
+            "player": "Jakob Poeltl",
+            "value": "7.2"
           },
           "assistsPerGame": {
             "player": "Immanuel Quickley",
@@ -377,10 +372,10 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ORL -4.5",
         "spread": -4.5,
-        "over_under": 216.5
+        "over_under": 215.5
       }
     },
     {
@@ -454,7 +449,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "DET -4.5",
         "spread": 4.5,
         "over_under": 225.5
@@ -535,7 +530,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "DAL -2.5",
         "spread": -2.5,
         "over_under": 220.5
@@ -614,7 +609,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MEM -9.5",
         "spread": 9.5,
         "over_under": 222.5
