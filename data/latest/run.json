@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-26T12:00:57+00:00",
+  "finished_at": "2026-12-26T13:00:58+00:00",
   "game_date": "2026-12-26",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,11 +9,11 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "not_due",
+    "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -25,16 +25,76 @@
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "not_due"
+    "status": "ok",
+    "reb_rows": 0,
+    "ast_rows": 0,
+    "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 903
+      "PROPLINE_API_KEY": 889
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Portland Trail Blazers @ Washington Wizards",
+        "type": "morning",
+        "status": "ok",
+        "rows": 356,
+        "markets": 8
+      },
+      {
+        "matchup": "Charlotte Hornets @ Atlanta Hawks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 344,
+        "markets": 8
+      },
+      {
+        "matchup": "Indiana Pacers @ Utah Jazz",
+        "type": "morning",
+        "status": "ok",
+        "rows": 264,
+        "markets": 8
+      },
+      {
+        "matchup": "New Orleans Pelicans @ Brooklyn Nets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 342,
+        "markets": 8
+      },
+      {
+        "matchup": "Toronto Raptors @ Orlando Magic",
+        "type": "morning",
+        "status": "ok",
+        "rows": 304,
+        "markets": 8
+      },
+      {
+        "matchup": "Phoenix Suns @ Dallas Mavericks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 312,
+        "markets": 8
+      },
+      {
+        "matchup": "Detroit Pistons @ Chicago Bulls",
+        "type": "morning",
+        "status": "ok",
+        "rows": 252,
+        "markets": 8
+      },
+      {
+        "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 334,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
+    "due": 8,
     "pregame_pulled": false,
     "status": "ok"
   }
