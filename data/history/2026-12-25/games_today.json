@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T01:01:09+00:00",
+  "fetched_at": "2026-12-26T01:31:09+00:00",
   "source": "espn",
   "count": 5,
   "game_date": "2026-12-25",
@@ -227,11 +227,11 @@
       "game_id": "401909100",
       "start_utc": "2026-12-26T01:00Z",
       "short_name": "OKC @ MIN",
-      "state": "pre",
-      "status": "12/25 - 8:00 PM EST",
+      "state": "in",
+      "status": "3:38 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "3:38",
       "venue": "Target Center",
       "neutral_site": false,
       "broadcasts": [
@@ -242,27 +242,27 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 0,
+        "score": 20,
         "winner": null,
         "record": "21-10",
         "home_record": "10-7",
         "away_record": "11-3",
         "leaders": {
-          "pointsPerGame": {
-            "player": "LaMelo Ball",
-            "value": "19.1"
+          "points": {
+            "player": "Jaden McDaniels",
+            "value": "6"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Rudy Gobert",
-            "value": "10.4"
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "LaMelo Ball",
-            "value": "6.5"
+          "assists": {
+            "player": "Ayo Dosunmu",
+            "value": "3"
           },
           "rating": {
-            "player": "LaMelo Ball",
-            "value": "19.1 PPG, 4.3 RPG, 6.5 APG, 1.4 SPG, 0.2 BPG"
+            "player": "Jaden McDaniels",
+            "value": "6 PTS"
           }
         }
       },
@@ -270,36 +270,31 @@
         "team_id": "25",
         "abbr": "OKC",
         "name": "Oklahoma City Thunder",
-        "score": 0,
+        "score": 22,
         "winner": null,
         "record": "16-14",
         "home_record": "8-5",
         "away_record": "8-9",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "30.5"
+            "value": "11"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Isaiah Hartenstein",
-            "value": "11.1"
+            "value": "3"
           },
-          "assistsPerGame": {
-            "player": "Shai Gilgeous-Alexander",
-            "value": "5.1"
+          "assists": {
+            "player": "Alex Caruso",
+            "value": "2"
           },
           "rating": {
             "player": "Shai Gilgeous-Alexander",
-            "value": "30.5 PPG, 4.1 RPG, 5.1 APG, 1.0 SPG, 0.9 BPG"
+            "value": "11 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "MIN -4.5",
-        "spread": -4.5,
-        "over_under": 223.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401909101",
