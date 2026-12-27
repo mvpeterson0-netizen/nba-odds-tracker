@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T00:30:44+00:00",
+  "fetched_at": "2026-12-27T01:00:43+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-26",
@@ -155,11 +155,11 @@
       "game_id": "401910189",
       "start_utc": "2026-12-26T22:00Z",
       "short_name": "IND @ UTAH",
-      "state": "in",
-      "status": "6.6 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "6.6",
+      "clock": "12:00",
       "venue": "Delta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -173,9 +173,9 @@
         "abbr": "UTAH",
         "name": "Utah Jazz",
         "score": 114,
-        "winner": null,
-        "record": "8-23",
-        "home_record": "3-12",
+        "winner": false,
+        "record": "8-24",
+        "home_record": "3-13",
         "away_record": "5-11",
         "leaders": {
           "points": {
@@ -183,8 +183,8 @@
             "value": "19"
           },
           "rebounds": {
-            "player": "Lauri Markkanen",
-            "value": "8"
+            "player": "Ace Bailey",
+            "value": "9"
           },
           "assists": {
             "player": "Keyonte George",
@@ -200,11 +200,11 @@
         "team_id": "11",
         "abbr": "IND",
         "name": "Indiana Pacers",
-        "score": 117,
-        "winner": null,
-        "record": "13-17",
-        "home_record": "6-7",
-        "away_record": "7-9",
+        "score": 118,
+        "winner": true,
+        "record": "14-17",
+        "home_record": "6-8",
+        "away_record": "8-9",
         "leaders": {
           "points": {
             "player": "Pascal Siakam",
@@ -231,10 +231,10 @@
       "start_utc": "2026-12-26T23:00Z",
       "short_name": "NO @ BKN",
       "state": "in",
-      "status": "8:35 - 3rd",
+      "status": "9:21 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "8:35",
+      "period": 4,
+      "clock": "9:21",
       "venue": "Barclays Center",
       "neutral_site": false,
       "broadcasts": [
@@ -247,27 +247,27 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 64,
+        "score": 87,
         "winner": null,
         "record": "11-19",
         "home_record": "4-11",
         "away_record": "7-8",
         "leaders": {
           "points": {
-            "player": "Trey Murphy III",
-            "value": "19"
+            "player": "Julius Randle",
+            "value": "24"
           },
           "rebounds": {
-            "player": "Day'Ron Sharpe",
-            "value": "6"
+            "player": "Julius Randle",
+            "value": "8"
           },
           "assists": {
             "player": "Day'Ron Sharpe",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
             "player": "Trey Murphy III",
-            "value": "19 PTS"
+            "value": "24 PTS"
           }
         }
       },
@@ -275,7 +275,7 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 64,
+        "score": 82,
         "winner": null,
         "record": "8-24",
         "home_record": "4-15",
@@ -283,7 +283,7 @@
         "leaders": {
           "points": {
             "player": "Zion Williamson",
-            "value": "16"
+            "value": "21"
           },
           "rebounds": {
             "player": "Michael Porter Jr.",
@@ -295,7 +295,7 @@
           },
           "rating": {
             "player": "Zion Williamson",
-            "value": "16 PTS"
+            "value": "21 PTS"
           }
         }
       },
@@ -306,10 +306,10 @@
       "start_utc": "2026-12-27T00:00Z",
       "short_name": "TOR @ ORL",
       "state": "in",
-      "status": "4:07 - 1st",
+      "status": "6:10 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "4:07",
+      "period": 2,
+      "clock": "6:10",
       "venue": "Kia Center",
       "neutral_site": false,
       "broadcasts": [
@@ -319,27 +319,27 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 19,
+        "score": 33,
         "winner": null,
         "record": "15-14",
         "home_record": "3-9",
         "away_record": "12-5",
         "leaders": {
           "points": {
-            "player": "Tristan da Silva",
-            "value": "8"
+            "player": "Desmond Bane",
+            "value": "14"
           },
           "rebounds": {
             "player": "Nikola Vucevic",
-            "value": "4"
+            "value": "6"
           },
           "assists": {
-            "player": "Anthony Black",
+            "player": "Desmond Bane",
             "value": "2"
           },
           "rating": {
-            "player": "Wendell Carter Jr.",
-            "value": "3 PTS"
+            "player": "Desmond Bane",
+            "value": "14 PTS"
           }
         }
       },
@@ -347,7 +347,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 11,
+        "score": 37,
         "winner": null,
         "record": "12-18",
         "home_record": "7-8",
@@ -355,19 +355,19 @@
         "leaders": {
           "points": {
             "player": "RJ Barrett",
-            "value": "6"
+            "value": "11"
           },
           "rebounds": {
             "player": "RJ Barrett",
-            "value": "2"
+            "value": "4"
           },
           "assists": {
-            "player": "Ja'Kobe Walter",
+            "player": "Immanuel Quickley",
             "value": "2"
           },
           "rating": {
             "player": "Collin Murray-Boyles",
-            "value": "5 PTS"
+            "value": "9 PTS"
           }
         }
       },
@@ -444,7 +444,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DET -4.5",
         "spread": 4.5,
         "over_under": 225.5
@@ -525,7 +525,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DAL -2.5",
         "spread": -2.5,
         "over_under": 220.5
@@ -604,7 +604,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MEM -9.5",
         "spread": 9.5,
         "over_under": 221.5
