@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-26T23:31:05+00:00",
+  "finished_at": "2026-12-27T00:01:06+00:00",
   "game_date": "2026-12-26",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,7 +9,7 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "not_due",
+    "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -25,17 +25,35 @@
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "not_due"
+    "status": "ok",
+    "reb_rows": 0,
+    "ast_rows": 0,
+    "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 706
+      "PROPLINE_API_KEY": 998
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Phoenix Suns @ Dallas Mavericks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 334,
+        "markets": 8
+      },
+      {
+        "matchup": "Detroit Pistons @ Chicago Bulls",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 314,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 2,
+    "pregame_pulled": true,
     "status": "ok"
   }
 }
