@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T05:00:53+00:00",
+  "fetched_at": "2026-12-27T08:01:00+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-26",
@@ -525,11 +525,11 @@
       "game_id": "401910194",
       "start_utc": "2026-12-27T03:30Z",
       "short_name": "MEM @ LAC",
-      "state": "in",
-      "status": "9:23 - 3rd",
-      "completed": false,
-      "period": 3,
-      "clock": "9:23",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 4,
+      "clock": "12:00",
       "venue": "Intuit Dome",
       "neutral_site": false,
       "broadcasts": [
@@ -541,27 +541,27 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 50,
-        "winner": null,
-        "record": "6-23",
-        "home_record": "5-9",
+        "score": 100,
+        "winner": false,
+        "record": "6-24",
+        "home_record": "5-10",
         "away_record": "1-14",
         "leaders": {
           "points": {
-            "player": "Brook Lopez",
-            "value": "13"
+            "player": "Brandon Ingram",
+            "value": "19"
           },
           "rebounds": {
             "player": "Baba Miller",
-            "value": "7"
+            "value": "10"
           },
           "assists": {
             "player": "Jalen Pickett",
-            "value": "4"
+            "value": "7"
           },
           "rating": {
-            "player": "Brook Lopez",
-            "value": "13 PTS"
+            "player": "Jalen Pickett",
+            "value": "7 PTS, 7 AST"
           }
         }
       },
@@ -569,27 +569,27 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 73,
-        "winner": null,
-        "record": "21-11",
+        "score": 122,
+        "winner": true,
+        "record": "22-11",
         "home_record": "9-8",
-        "away_record": "12-3",
+        "away_record": "13-3",
         "leaders": {
           "points": {
-            "player": "Cedric Coward",
-            "value": "12"
+            "player": "Taylor Hendricks",
+            "value": "23"
           },
           "rebounds": {
             "player": "Cedric Coward",
-            "value": "4"
+            "value": "6"
           },
           "assists": {
             "player": "Cam Spencer",
-            "value": "6"
+            "value": "11"
           },
           "rating": {
             "player": "Cam Spencer",
-            "value": "12 PTS, 6 AST"
+            "value": "20 PTS, 11 AST, 3 STL"
           }
         }
       },
