@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-27T23:01:28+00:00",
+  "finished_at": "2026-12-27T23:31:20+00:00",
   "game_date": "2026-12-27",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,7 +9,7 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "not_due",
+    "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -17,40 +17,28 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 26,
+    "new_games": 0,
+    "player_rows": 0,
     "unparsed": [],
-    "queued": 1,
+    "queued": 0,
     "errors": [],
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "not_due"
+    "status": "ok",
+    "reb_rows": 0,
+    "ast_rows": 0,
+    "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 649
+      "PROPLINE_API_KEY": 639
     },
-    "pulled": [
-      {
-        "matchup": "Atlanta Hawks @ San Antonio Spurs",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 176,
-        "markets": 8
-      },
-      {
-        "matchup": "Portland Trail Blazers @ Detroit Pistons",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 340,
-        "markets": 8
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "due": 2,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "status": "ok"
   }
 }
