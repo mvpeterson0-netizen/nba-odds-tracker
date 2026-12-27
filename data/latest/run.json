@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-27T12:01:01+00:00",
+  "finished_at": "2026-12-27T13:01:17+00:00",
   "game_date": "2026-12-27",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,11 +9,11 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "not_due",
+    "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -25,16 +25,104 @@
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "not_due"
+    "status": "ok",
+    "reb_rows": 0,
+    "ast_rows": 0,
+    "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 905
+      "PROPLINE_API_KEY": 887
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Oklahoma City Thunder @ Houston Rockets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 350,
+        "markets": 8
+      },
+      {
+        "matchup": "Charlotte Hornets @ Miami Heat",
+        "type": "morning",
+        "status": "ok",
+        "rows": 272,
+        "markets": 8
+      },
+      {
+        "matchup": "Brooklyn Nets @ New York Knicks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 296,
+        "markets": 8
+      },
+      {
+        "matchup": "Milwaukee Bucks @ Orlando Magic",
+        "type": "morning",
+        "status": "ok",
+        "rows": 242,
+        "markets": 8
+      },
+      {
+        "matchup": "Washington Wizards @ Cleveland Cavaliers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 324,
+        "markets": 8
+      },
+      {
+        "matchup": "Utah Jazz @ Sacramento Kings",
+        "type": "morning",
+        "status": "ok",
+        "rows": 226,
+        "markets": 8
+      },
+      {
+        "matchup": "Atlanta Hawks @ San Antonio Spurs",
+        "type": "morning",
+        "status": "ok",
+        "rows": 296,
+        "markets": 8
+      },
+      {
+        "matchup": "Portland Trail Blazers @ Detroit Pistons",
+        "type": "morning",
+        "status": "ok",
+        "rows": 244,
+        "markets": 8
+      },
+      {
+        "matchup": "Indiana Pacers @ Denver Nuggets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 304,
+        "markets": 8
+      },
+      {
+        "matchup": "Minnesota Timberwolves @ Golden State Warriors",
+        "type": "morning",
+        "status": "ok",
+        "rows": 302,
+        "markets": 8
+      },
+      {
+        "matchup": "Memphis Grizzlies @ Los Angeles Lakers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 302,
+        "markets": 8
+      },
+      {
+        "matchup": "Philadelphia 76ers @ Los Angeles Clippers",
+        "type": "morning",
+        "status": "ok",
+        "rows": 322,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
+    "due": 12,
     "pregame_pulled": false,
     "status": "ok"
   }
