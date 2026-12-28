@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T03:30:59+00:00",
+  "fetched_at": "2026-12-28T04:00:49+00:00",
   "source": "espn",
   "count": 12,
   "game_date": "2026-12-27",
@@ -599,7 +599,7 @@
       "status": "Final",
       "completed": true,
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "venue": "Ball Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -668,11 +668,11 @@
       "game_id": "401910204",
       "start_utc": "2026-12-28T01:30Z",
       "short_name": "MIN @ GS",
-      "state": "in",
-      "status": "7:26 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "7:26",
+      "clock": "0.0",
       "venue": "Chase Center",
       "neutral_site": false,
       "broadcasts": [
@@ -683,19 +683,19 @@
         "team_id": "9",
         "abbr": "GS",
         "name": "Golden State Warriors",
-        "score": 88,
-        "winner": null,
-        "record": "15-16",
-        "home_record": "10-4",
+        "score": 105,
+        "winner": true,
+        "record": "16-16",
+        "home_record": "11-4",
         "away_record": "5-12",
         "leaders": {
           "points": {
             "player": "Yaxel Lendeborg",
-            "value": "21"
+            "value": "28"
           },
           "rebounds": {
-            "player": "Gui Santos",
-            "value": "7"
+            "player": "Yaxel Lendeborg",
+            "value": "11"
           },
           "assists": {
             "player": "Yaxel Lendeborg",
@@ -703,7 +703,7 @@
           },
           "rating": {
             "player": "Yaxel Lendeborg",
-            "value": "21 PTS, 6 REB"
+            "value": "28 PTS, 11 REB"
           }
         }
       },
@@ -711,27 +711,27 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 89,
-        "winner": null,
-        "record": "21-11",
+        "score": 104,
+        "winner": false,
+        "record": "21-12",
         "home_record": "10-8",
-        "away_record": "11-3",
+        "away_record": "11-4",
         "leaders": {
           "points": {
             "player": "Jaden McDaniels",
-            "value": "18"
+            "value": "22"
           },
           "rebounds": {
             "player": "Rudy Gobert",
-            "value": "11"
+            "value": "15"
           },
           "assists": {
             "player": "LaMelo Ball",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
-            "player": "Rudy Gobert",
-            "value": "15 PTS, 11 REB"
+            "player": "Jaden McDaniels",
+            "value": "22 PTS"
           }
         }
       },
@@ -742,10 +742,10 @@
       "start_utc": "2026-12-28T02:00Z",
       "short_name": "PHI @ LAC",
       "state": "in",
-      "status": "4:46 - 3rd",
+      "status": "6:15 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "4:46",
+      "period": 4,
+      "clock": "6:15",
       "venue": "Intuit Dome",
       "neutral_site": false,
       "broadcasts": [
@@ -756,7 +756,7 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 71,
+        "score": 100,
         "winner": null,
         "record": "6-24",
         "home_record": "5-10",
@@ -764,19 +764,19 @@
         "leaders": {
           "points": {
             "player": "Brook Lopez",
-            "value": "17"
+            "value": "18"
           },
           "rebounds": {
             "player": "Brook Lopez",
-            "value": "7"
+            "value": "8"
           },
           "assists": {
             "player": "Aaron Gordon",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Brook Lopez",
-            "value": "17 PTS, 7 REB"
+            "value": "18 PTS, 8 REB"
           }
         }
       },
@@ -784,7 +784,7 @@
         "team_id": "20",
         "abbr": "PHI",
         "name": "Philadelphia 76ers",
-        "score": 77,
+        "score": 98,
         "winner": null,
         "record": "20-11",
         "home_record": "11-6",
@@ -792,11 +792,11 @@
         "leaders": {
           "points": {
             "player": "Tyrese Maxey",
-            "value": "29"
+            "value": "33"
           },
           "rebounds": {
-            "player": "Jaylen Brown",
-            "value": "7"
+            "player": "Joel Embiid",
+            "value": "8"
           },
           "assists": {
             "player": "Tyrese Maxey",
@@ -804,7 +804,7 @@
           },
           "rating": {
             "player": "Tyrese Maxey",
-            "value": "29 PTS, 7 AST, 3 STL"
+            "value": "33 PTS, 7 AST, 3 STL"
           }
         }
       },
@@ -815,10 +815,10 @@
       "start_utc": "2026-12-28T02:00Z",
       "short_name": "MEM @ LAL",
       "state": "in",
-      "status": "9:39 - 3rd",
+      "status": "10:34 - 4th",
       "completed": false,
-      "period": 3,
-      "clock": "9:39",
+      "period": 4,
+      "clock": "10:34",
       "venue": "crypto.com Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -831,7 +831,7 @@
         "team_id": "13",
         "abbr": "LAL",
         "name": "Los Angeles Lakers",
-        "score": 54,
+        "score": 89,
         "winner": null,
         "record": "23-8",
         "home_record": "10-5",
@@ -839,19 +839,19 @@
         "leaders": {
           "points": {
             "player": "Austin Reaves",
-            "value": "17"
+            "value": "34"
           },
           "rebounds": {
             "player": "Walker Kessler",
-            "value": "6"
+            "value": "8"
           },
           "assists": {
             "player": "Austin Reaves",
-            "value": "5"
+            "value": "8"
           },
           "rating": {
             "player": "Austin Reaves",
-            "value": "17 PTS"
+            "value": "34 PTS, 8 AST"
           }
         }
       },
@@ -859,7 +859,7 @@
         "team_id": "29",
         "abbr": "MEM",
         "name": "Memphis Grizzlies",
-        "score": 59,
+        "score": 75,
         "winner": null,
         "record": "22-11",
         "home_record": "9-8",
@@ -867,19 +867,19 @@
         "leaders": {
           "points": {
             "player": "Cedric Coward",
-            "value": "13"
+            "value": "16"
           },
           "rebounds": {
             "player": "Zach Edey",
-            "value": "6"
+            "value": "8"
           },
           "assists": {
             "player": "Cam Spencer",
             "value": "4"
           },
           "rating": {
-            "player": "Cam Spencer",
-            "value": "11 PTS"
+            "player": "Cedric Coward",
+            "value": "16 PTS"
           }
         }
       },
