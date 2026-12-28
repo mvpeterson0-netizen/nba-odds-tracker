@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-28T04:01:06+00:00",
+  "finished_at": "2026-12-28T04:31:10+00:00",
   "game_date": "2026-12-27",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,7 +9,7 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "not_due",
+    "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -17,20 +17,23 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 25,
+    "new_games": 2,
+    "player_rows": 52,
     "unparsed": [],
-    "queued": 1,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "not_due"
+    "status": "ok",
+    "reb_rows": 0,
+    "ast_rows": 0,
+    "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 948
+      "PROPLINE_API_KEY": 944
     },
     "pulled": [],
     "errors": [],
