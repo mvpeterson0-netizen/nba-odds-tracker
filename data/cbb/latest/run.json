@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-28T20:01:16+00:00",
+  "finished_at": "2026-12-28T20:31:10+00:00",
   "game_date": "2026-12-28",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -35,9 +35,8 @@
     "errors": []
   },
   "torvik": {
-    "status": "ok",
-    "file": "2026-12-28.csv",
-    "rows": 365
+    "status": "have_today",
+    "file": "2026-12-28.csv"
   },
   "colors": {
     "status": "have",
@@ -46,48 +45,11 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 717
+      "PROPLINE_API_KEY": 702
     },
-    "pulled": [
-      {
-        "matchup": "Gardner-Webb Runnin\u00b4 Bulldogs @ Kentucky Wildcats",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Jackson State Tigers @ Ole Miss Rebels",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Mississippi Valley State Delta Devils @ Texas Tech Red Raiders",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "ULM Warhawks @ Oklahoma Sooners",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Washington State Cougars @ LSU Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Incarnate Word Cardinals @ Arizona Wildcats",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 174,
+    "events": 177,
     "p4_events": 32,
     "unmatched": [
       "Charleston Southern @ Old Dominion",
@@ -106,6 +68,8 @@
       "Emerson @ UMass Lowell",
       "Georgian Court @ Delaware",
       "Spartanburg Methodist @ UNC Asheville",
+      "Bryant & Stratton (OH) @ Ohio",
+      "Michigan-Dearborn @ Central Michigan",
       "Coppin St. @ UMBC",
       "Columbia @ University at Albany",
       "Radford @ Maryland",
@@ -117,11 +81,9 @@
       "Siena @ Fairfield",
       "Northwestern St. @ Stephen F. Austin",
       "UIC @ Murray St.",
-      "Chicago St. @ Northwestern",
-      "Omaha @ Kansas St.",
-      "Illinois St. @ Evansville"
+      "Chicago St. @ Northwestern"
     ],
-    "due": 6,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
