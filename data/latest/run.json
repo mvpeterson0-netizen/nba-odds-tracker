@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-28T13:01:05+00:00",
+  "finished_at": "2026-12-28T14:01:01+00:00",
   "game_date": "2026-12-28",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -13,7 +13,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,47 +26,18 @@
   },
   "tracking": {
     "status": "ok",
-    "reb_rows": 0,
-    "ast_rows": 0,
+    "reb_rows": 170,
+    "ast_rows": 170,
     "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 896
+      "PROPLINE_API_KEY": 887
     },
-    "pulled": [
-      {
-        "matchup": "New Orleans Pelicans @ Toronto Raptors",
-        "type": "morning",
-        "status": "ok",
-        "rows": 372,
-        "markets": 8
-      },
-      {
-        "matchup": "Cleveland Cavaliers @ Boston Celtics",
-        "type": "morning",
-        "status": "ok",
-        "rows": 380,
-        "markets": 8
-      },
-      {
-        "matchup": "Golden State Warriors @ Phoenix Suns",
-        "type": "morning",
-        "status": "ok",
-        "rows": 350,
-        "markets": 8
-      },
-      {
-        "matchup": "Minnesota Timberwolves @ Denver Nuggets",
-        "type": "morning",
-        "status": "ok",
-        "rows": 268,
-        "markets": 8
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "due": 4,
+    "due": 0,
     "pregame_pulled": false,
     "status": "ok"
   }
