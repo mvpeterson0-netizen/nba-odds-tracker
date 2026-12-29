@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-29T16:01:27+00:00",
+  "finished_at": "2026-12-29T17:01:32+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "colors": "ok",
     "props": "ok",
     "projlog": "ok"
@@ -35,7 +35,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-29.csv",
+    "rows": 365
   },
   "colors": {
     "status": "have",
@@ -44,15 +46,9 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 635
+      "PROPLINE_API_KEY": 562
     },
     "pulled": [
-      {
-        "matchup": "Virginia Cavaliers @ Clemson Tigers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
       {
         "matchup": "Houston Christian Huskies @ Oklahoma State Cowboys",
         "type": "morning",
@@ -212,7 +208,7 @@
     ],
     "errors": [],
     "events": 162,
-    "p4_events": 30,
+    "p4_events": 29,
     "unmatched": [
       "Harvard @ Bryant",
       "Stonehill @ Dartmouth",
@@ -245,22 +241,19 @@
       "Fresno St. @ UC Irvine",
       "Southern Illinois @ Arizona St."
     ],
-    "due": 27,
+    "due": 26,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 1
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 2,
-    "torvik_asof": "2026-12-28",
+    "logged": 0,
+    "torvik_asof": "2026-12-29",
     "unmatched": []
   }
 }
