@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-29T19:01:16+00:00",
+  "finished_at": "2026-12-29T20:01:17+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,21 +17,21 @@
     "teamstats": "ok",
     "torvik": "ok",
     "colors": "ok",
-    "props": "ok",
+    "props": "failed",
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 34,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -45,7 +45,7 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 421
+      "PROPLINE_API_KEY": 357
     },
     "pulled": [
       {
@@ -95,12 +95,6 @@
         "type": "morning",
         "status": "empty",
         "rows": 0
-      },
-      {
-        "matchup": "North Carolina State Wolfpack @ Miami-Florida Hurricanes",
-        "type": "morning",
-        "status": "ok",
-        "rows": 14
       },
       {
         "matchup": "Texas-Rio Grande Valley Vaqueros @ Arkansas Razorbacks",
@@ -159,7 +153,7 @@
       {
         "matchup": "South Dakota Coyotes @ Iowa Hawkeyes",
         "type": "morning",
-        "status": "empty",
+        "status": "failed",
         "rows": 0
       },
       {
@@ -182,11 +176,9 @@
       }
     ],
     "errors": [],
-    "events": 182,
+    "events": 213,
     "p4_events": 26,
     "unmatched": [
-      "Bryant & Stratton (OH) @ Ohio",
-      "Michigan-Dearborn @ Central Michigan",
       "Texas Southern @ Texas A&M-San Antonio",
       "Aquinas College @ Bowling Green",
       "Coppin St. @ UMBC",
@@ -214,16 +206,18 @@
       "Princeton @ Saint Mary's",
       "Pepperdine @ Loyola Marymount",
       "South Dakota St. @ Nevada",
-      "Air Force @ Utah"
+      "Air Force @ Utah",
+      "Yale @ San Francisco",
+      "Chattanooga @ Western Carolina"
     ],
-    "due": 22,
+    "due": 21,
     "pregame_pulled": false,
     "lines": {
       "status": "not_due",
       "morning_due": false,
       "pregame_due": 0
     },
-    "status": "ok"
+    "status": "failed"
   },
   "projlog": {
     "status": "ok",
