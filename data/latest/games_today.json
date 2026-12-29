@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T00:31:16+00:00",
+  "fetched_at": "2026-12-29T01:00:50+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-28",
@@ -8,11 +8,11 @@
       "game_id": "401910207",
       "start_utc": "2026-12-29T00:30Z",
       "short_name": "NO @ TOR",
-      "state": "pre",
-      "status": "12/28 - 7:30 PM EST",
+      "state": "in",
+      "status": "3:16 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "3:16",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -24,27 +24,27 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 0,
+        "score": 22,
         "winner": null,
         "record": "12-19",
         "home_record": "7-8",
         "away_record": "5-11",
         "leaders": {
-          "pointsPerGame": {
-            "player": "RJ Barrett",
-            "value": "19.7"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Jakob Poeltl",
-            "value": "7.3"
+            "value": "8"
           },
-          "assistsPerGame": {
+          "rebounds": {
+            "player": "Jakob Poeltl",
+            "value": "2"
+          },
+          "assists": {
             "player": "Immanuel Quickley",
-            "value": "7.0"
+            "value": "4"
           },
           "rating": {
-            "player": "Immanuel Quickley",
-            "value": "17.8 PPG, 3.8 RPG, 7.0 APG, 0.9 SPG, 0.0 BPG"
+            "player": "Jakob Poeltl",
+            "value": "8 PTS"
           }
         }
       },
@@ -52,36 +52,31 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 0,
+        "score": 19,
         "winner": null,
         "record": "8-25",
         "home_record": "4-15",
         "away_record": "4-10",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Zion Williamson",
-            "value": "22.7"
+          "points": {
+            "player": "Michael Porter Jr.",
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Yves Missi",
-            "value": "7.5"
+          "rebounds": {
+            "player": "DeAndre Jordan",
+            "value": "3"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jeremiah Fears",
-            "value": "5.2"
+            "value": "3"
           },
           "rating": {
-            "player": "Zion Williamson",
-            "value": "22.7 PPG, 5.5 RPG, 3.0 APG, 1.6 SPG, 0.9 BPG"
+            "player": "Michael Porter Jr.",
+            "value": "5 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "TOR -4.5",
-        "spread": -4.5,
-        "over_under": 223.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910208",
@@ -154,7 +149,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BOS -9.5",
         "spread": -9.5,
         "over_under": 221.5
@@ -235,10 +230,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "PHX -8.5",
         "spread": -8.5,
-        "over_under": 220.5
+        "over_under": 219.5
       }
     },
     {
@@ -313,10 +308,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DEN -6.5",
         "spread": -6.5,
-        "over_under": 230.5
+        "over_under": 229.5
       }
     }
   ]

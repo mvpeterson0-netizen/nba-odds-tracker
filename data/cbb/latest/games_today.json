@@ -1,19 +1,103 @@
 {
-  "fetched_at": "2026-12-29T00:31:31+00:00",
+  "fetched_at": "2026-12-29T01:01:12+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-28",
   "division_i_games": 36,
   "rows": [
     {
+      "game_id": "401921138",
+      "start_utc": "2026-12-29T00:30Z",
+      "short_name": "MVSU @ TTU",
+      "state": "in",
+      "status": "6:52 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "6:52",
+      "venue": "United Supermarkets Arena",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "2641",
+        "abbr": "TTU",
+        "name": "Texas Tech Red Raiders",
+        "score": 31,
+        "winner": null,
+        "record": "9-3",
+        "home_record": "7-0",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Donovan Atwell",
+            "value": "10"
+          },
+          "rebounds": {
+            "player": "Jamichael Stillwell",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Dra Gibbs-Lawhorn",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Donovan Atwell",
+            "value": "10 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 16,
+        "loc": "Texas Tech",
+        "nick": "Red Raiders"
+      },
+      "away": {
+        "team_id": "2400",
+        "abbr": "MVSU",
+        "name": "Mississippi Valley State Delta Devils",
+        "score": 14,
+        "winner": null,
+        "record": "0-12",
+        "home_record": "0-0",
+        "away_record": "0-12",
+        "leaders": {
+          "points": {
+            "player": "Tymias Williams",
+            "value": "4"
+          },
+          "rebounds": {
+            "player": "Gabriel Martinez",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Eli Pippins",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Tymias Williams",
+            "value": "4 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Mississippi Valley State",
+        "nick": "Delta Devils"
+      },
+      "espn_line": null,
+      "date": "2026-12-28",
+      "p4": true
+    },
+    {
       "game_id": "401921041",
       "start_utc": "2026-12-29T00:00Z",
       "short_name": "JKST @ MISS",
       "state": "in",
-      "status": "7:46 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "7:46",
+      "clock": "0:00",
       "venue": "The Sandy and John Black Pavilion at Ole Miss",
       "neutral_site": false,
       "broadcasts": [
@@ -23,15 +107,15 @@
         "team_id": "145",
         "abbr": "MISS",
         "name": "Ole Miss Rebels",
-        "score": 25,
+        "score": 42,
         "winner": null,
         "record": "12-1",
         "home_record": "6-0",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Corey Stephenson",
-            "value": "6"
+            "player": "Ilias Kamardine",
+            "value": "11"
           },
           "rebounds": {
             "player": "Corey Stephenson",
@@ -39,11 +123,11 @@
           },
           "assists": {
             "player": "Ilias Kamardine",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Ilias Kamardine",
-            "value": "6 PTS"
+            "value": "11 PTS, 3 STL"
           }
         },
         "conf_id": "23",
@@ -56,7 +140,7 @@
         "team_id": "2296",
         "abbr": "JKST",
         "name": "Jackson State Tigers",
-        "score": 11,
+        "score": 21,
         "winner": null,
         "record": "2-11",
         "home_record": "0-0",
@@ -64,19 +148,19 @@
         "leaders": {
           "points": {
             "player": "Mike Williams",
-            "value": "7"
+            "value": "10"
           },
           "rebounds": {
-            "player": "Nikk Williams",
-            "value": "2"
+            "player": "Dorian McMillian",
+            "value": "3"
           },
           "assists": {
-            "player": "Jayden Williams",
+            "player": "Nikk Williams",
             "value": "1"
           },
           "rating": {
-            "player": "Mike Williams",
-            "value": "7 PTS"
+            "player": "Dorian McMillian",
+            "value": "6 PTS"
           }
         },
         "conf_id": "26",
@@ -94,10 +178,10 @@
       "start_utc": "2026-12-29T00:00Z",
       "short_name": "GWEB @ UK",
       "state": "in",
-      "status": "6:26 - 1st",
+      "status": "20:00 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "6:26",
+      "period": 2,
+      "clock": "20:00",
       "venue": "Rupp Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +191,7 @@
         "team_id": "96",
         "abbr": "UK",
         "name": "Kentucky Wildcats",
-        "score": 26,
+        "score": 39,
         "winner": null,
         "record": "10-3",
         "home_record": "8-1",
@@ -115,19 +199,19 @@
         "leaders": {
           "points": {
             "player": "Alex Wilkins",
-            "value": "8"
+            "value": "11"
           },
           "rebounds": {
             "player": "Malachi Moreno",
-            "value": "4"
+            "value": "8"
           },
           "assists": {
             "player": "Alex Wilkins",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
             "player": "Kam Williams",
-            "value": "6 PTS"
+            "value": "8 PTS"
           }
         },
         "conf_id": "23",
@@ -140,27 +224,27 @@
         "team_id": "2241",
         "abbr": "GWEB",
         "name": "Gardner-Webb Runnin' Bulldogs",
-        "score": 22,
+        "score": 29,
         "winner": null,
         "record": "4-10",
         "home_record": "4-3",
         "away_record": "0-7",
         "leaders": {
           "points": {
-            "player": "Jamias Ferere",
-            "value": "5"
+            "player": "Mikhail Pocknett",
+            "value": "6"
           },
           "rebounds": {
             "player": "Sam Nosakhare",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
             "player": "DJ Daniel",
             "value": "2"
           },
           "rating": {
-            "player": "Jamias Ferere",
-            "value": "5 PTS"
+            "player": "Mikhail Pocknett",
+            "value": "6 PTS"
           }
         },
         "conf_id": "6",
@@ -174,95 +258,14 @@
       "p4": true
     },
     {
-      "game_id": "401921138",
-      "start_utc": "2026-12-29T00:30Z",
-      "short_name": "MVSU @ TTU",
-      "state": "pre",
-      "status": "12/28 - 7:30 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "United Supermarkets Arena",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "2641",
-        "abbr": "TTU",
-        "name": "Texas Tech Red Raiders",
-        "score": 0,
-        "winner": null,
-        "record": "9-3",
-        "home_record": "7-0",
-        "away_record": "0-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Dra Gibbs-Lawhorn",
-            "value": "14.1"
-          },
-          "reboundsPerGame": {
-            "player": "Jamichael Stillwell",
-            "value": "8.3"
-          },
-          "assistsPerGame": {
-            "player": "Cruz Davis",
-            "value": "4.6"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 16,
-        "loc": "Texas Tech",
-        "nick": "Red Raiders"
-      },
-      "away": {
-        "team_id": "2400",
-        "abbr": "MVSU",
-        "name": "Mississippi Valley State Delta Devils",
-        "score": 0,
-        "winner": null,
-        "record": "0-12",
-        "home_record": "0-0",
-        "away_record": "0-12",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Tymias Williams",
-            "value": "11.8"
-          },
-          "reboundsPerGame": {
-            "player": "Tymias Williams",
-            "value": "6.2"
-          },
-          "assistsPerGame": {
-            "player": "Eli Pippins",
-            "value": "4.1"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Mississippi Valley State",
-        "nick": "Delta Devils"
-      },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "TTU -37.5",
-        "spread": -37.5,
-        "over_under": 132.5
-      },
-      "date": "2026-12-28",
-      "p4": true
-    },
-    {
       "game_id": "401906799",
       "start_utc": "2026-12-29T00:30Z",
       "short_name": "CAM @ MSST",
-      "state": "pre",
-      "status": "12/28 - 7:30 PM EST",
+      "state": "in",
+      "status": "7:16 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "7:16",
       "venue": "Humphrey Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -272,23 +275,27 @@
         "team_id": "344",
         "abbr": "MSST",
         "name": "Mississippi State Bulldogs",
-        "score": 0,
+        "score": 28,
         "winner": null,
         "record": "9-4",
         "home_record": "6-0",
         "away_record": "1-1",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Josh Hubbard",
-            "value": "17.8"
+          "points": {
+            "player": "Kimani Hamilton",
+            "value": "8"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Tristan Reed",
-            "value": "7.5"
+            "value": "5"
           },
-          "assistsPerGame": {
-            "player": "Josh Hubbard",
-            "value": "3.5"
+          "assists": {
+            "player": "Kimani Hamilton",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Kimani Hamilton",
+            "value": "8 PTS"
           }
         },
         "conf_id": "23",
@@ -301,23 +308,27 @@
         "team_id": "2097",
         "abbr": "CAM",
         "name": "Campbell Fighting Camels",
-        "score": 0,
+        "score": 23,
         "winner": null,
         "record": "6-7",
         "home_record": "2-0",
         "away_record": "4-7",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Lance Waddles",
-            "value": "18.3"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Nordin Kapic",
-            "value": "5.8"
+            "value": "5"
           },
-          "assistsPerGame": {
-            "player": "AJ Wright Jr.",
-            "value": "5.5"
+          "rebounds": {
+            "player": "Sentinel Moore",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Jack Browder",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Nordin Kapic",
+            "value": "5 PTS"
           }
         },
         "conf_id": "10",
@@ -326,12 +337,7 @@
         "loc": "Campbell",
         "nick": "Fighting Camels"
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "MSST -18.5",
-        "spread": -18.5,
-        "over_under": 152.5
-      },
+      "espn_line": null,
       "date": "2026-12-28",
       "p4": true
     },
@@ -408,10 +414,10 @@
         "nick": "Cougars"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LSU -19.5",
         "spread": -19.5,
-        "over_under": 151.5
+        "over_under": 150.5
       },
       "date": "2026-12-28",
       "p4": true
@@ -489,7 +495,7 @@
         "nick": "Warhawks"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OU -27.5",
         "spread": -27.5,
         "over_under": 142.5
@@ -570,9 +576,9 @@
         "nick": "Cardinals"
       },
       "espn_line": {
-        "provider": "Draft Kings",
-        "details": "ARIZ -36.5",
-        "spread": -36.5,
+        "provider": "DraftKings",
+        "details": "ARIZ -37.5",
+        "spread": -37.5,
         "over_under": 153.5
       },
       "date": "2026-12-28",
@@ -651,7 +657,7 @@
         "nick": "Big Red"
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "WASH -16.5",
         "spread": -16.5,
         "over_under": 162.5

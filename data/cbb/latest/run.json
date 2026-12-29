@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-29T00:31:35+00:00",
+  "finished_at": "2026-12-29T01:01:16+00:00",
   "game_date": "2026-12-28",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -45,15 +45,20 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 973
+      "PROPLINE_API_KEY": 954
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Incarnate Word Cardinals @ Arizona Wildcats",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 174,
-    "p4_events": 29,
+    "events": 172,
+    "p4_events": 27,
     "unmatched": [
-      "West Florida @ Tarleton St.",
-      "UL Monroe @ Oklahoma",
       "Cornell @ Washington",
       "Harvard @ Bryant",
       "Stonehill @ Dartmouth",
@@ -81,23 +86,25 @@
       "Illinois St. @ Evansville",
       "Denver @ Colorado",
       "Pacific @ Utah State",
-      "Fresno St. @ UC Irvine"
+      "Fresno St. @ UC Irvine",
+      "Southern Illinois @ Arizona St.",
+      "Valparaiso @ Bradley"
     ],
-    "due": 0,
+    "due": 1,
     "pregame_pulled": false,
     "lines": {
-      "status": "empty",
+      "status": "ok",
       "morning_due": false,
       "pregame_due": 1,
       "pull_type": "pregame",
-      "rows": 0,
+      "rows": 8,
       "credits_last": 1
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-28",
     "unmatched": []
   }
