@@ -1,10 +1,94 @@
 {
-  "fetched_at": "2026-12-29T22:01:01+00:00",
+  "fetched_at": "2026-12-29T22:31:01+00:00",
   "source": "espn",
   "count": 32,
   "game_date": "2026-12-29",
   "division_i_games": 77,
   "rows": [
+    {
+      "game_id": "401921752",
+      "start_utc": "2026-12-29T22:00Z",
+      "short_name": "BCU @ CIN",
+      "state": "in",
+      "status": "7:32 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "7:32",
+      "venue": "Fifth Third Arena (OH)",
+      "neutral_site": false,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home": {
+        "team_id": "2132",
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "score": 31,
+        "winner": null,
+        "record": "12-1",
+        "home_record": "8-1",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "MJ Collins Jr.",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Tyler Tejada",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Elijah Perryman",
+            "value": "3"
+          },
+          "rating": {
+            "player": "MJ Collins Jr.",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": null,
+        "loc": "Cincinnati",
+        "nick": "Bearcats"
+      },
+      "away": {
+        "team_id": "2065",
+        "abbr": "BCU",
+        "name": "Bethune-Cookman Wildcats",
+        "score": 11,
+        "winner": null,
+        "record": "2-11",
+        "home_record": "1-0",
+        "away_record": "1-10",
+        "leaders": {
+          "points": {
+            "player": "Vuk Boskovic",
+            "value": "6"
+          },
+          "rebounds": {
+            "player": "Vuk Boskovic",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Jameel Morris",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Vuk Boskovic",
+            "value": "6 PTS"
+          }
+        },
+        "conf_id": "26",
+        "conf": null,
+        "rank": null,
+        "loc": "Bethune-Cookman",
+        "nick": "Wildcats"
+      },
+      "espn_line": null,
+      "date": "2026-12-29",
+      "p4": true
+    },
     {
       "game_id": "401925102",
       "start_utc": "2026-12-29T19:00Z",
@@ -258,87 +342,6 @@
       "p4": true
     },
     {
-      "game_id": "401921752",
-      "start_utc": "2026-12-29T22:00Z",
-      "short_name": "BCU @ CIN",
-      "state": "pre",
-      "status": "12/29 - 5:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Fifth Third Arena (OH)",
-      "neutral_site": false,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home": {
-        "team_id": "2132",
-        "abbr": "CIN",
-        "name": "Cincinnati Bearcats",
-        "score": 0,
-        "winner": null,
-        "record": "12-1",
-        "home_record": "8-1",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Tyler Tejada",
-            "value": "14.9"
-          },
-          "reboundsPerGame": {
-            "player": "Tyler Tejada",
-            "value": "4.6"
-          },
-          "assistsPerGame": {
-            "player": "Elijah Perryman",
-            "value": "4.8"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": null,
-        "loc": "Cincinnati",
-        "nick": "Bearcats"
-      },
-      "away": {
-        "team_id": "2065",
-        "abbr": "BCU",
-        "name": "Bethune-Cookman Wildcats",
-        "score": 0,
-        "winner": null,
-        "record": "2-11",
-        "home_record": "1-0",
-        "away_record": "1-10",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Mari Jordan",
-            "value": "13.3"
-          },
-          "reboundsPerGame": {
-            "player": "Mari Jordan",
-            "value": "4.8"
-          },
-          "assistsPerGame": {
-            "player": "Jaylen Jones",
-            "value": "3.5"
-          }
-        },
-        "conf_id": "26",
-        "conf": null,
-        "rank": null,
-        "loc": "Bethune-Cookman",
-        "nick": "Wildcats"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "CIN -22.5",
-        "spread": -22.5,
-        "over_under": 147.5
-      },
-      "date": "2026-12-29",
-      "p4": true
-    },
-    {
       "game_id": "401906778",
       "start_utc": "2026-12-29T23:00Z",
       "short_name": "LIU @ FLA",
@@ -411,10 +414,10 @@
         "nick": "Sharks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "FLA -40.5",
         "spread": -40.5,
-        "over_under": 147.5
+        "over_under": 146.5
       },
       "date": "2026-12-29",
       "p4": true
@@ -492,10 +495,10 @@
         "nick": "Hornets"
       },
       "espn_line": {
-        "provider": "DraftKings",
-        "details": "RUTG -28.5",
-        "spread": -28.5,
-        "over_under": 150.5
+        "provider": "Draft Kings",
+        "details": "RUTG -29.5",
+        "spread": -29.5,
+        "over_under": 149.5
       },
       "date": "2026-12-29",
       "p4": true
@@ -573,9 +576,9 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
-        "details": "SC -26.5",
-        "spread": -26.5,
+        "provider": "Draft Kings",
+        "details": "SC -25.5",
+        "spread": -25.5,
         "over_under": 141.5
       },
       "date": "2026-12-29",
@@ -654,7 +657,7 @@
         "nick": "Orange"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "SYR -2.5",
         "spread": 2.5,
         "over_under": 152.5
@@ -735,10 +738,10 @@
         "nick": "Highlanders"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MD -21.5",
         "spread": -21.5,
-        "over_under": 144.5
+        "over_under": 143.5
       },
       "date": "2026-12-29",
       "p4": true
@@ -816,7 +819,7 @@
         "nick": "Redhawks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ILL -28.5",
         "spread": -28.5,
         "over_under": 168.5
@@ -897,9 +900,9 @@
         "nick": "Spartans"
       },
       "espn_line": {
-        "provider": "DraftKings",
-        "details": "TENN -30.5",
-        "spread": -30.5,
+        "provider": "Draft Kings",
+        "details": "TENN -29.5",
+        "spread": -29.5,
         "over_under": 139.5
       },
       "date": "2026-12-29",
@@ -978,7 +981,7 @@
         "nick": "Delta Devils"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BAY -36.5",
         "spread": -36.5,
         "over_under": 144.5
@@ -1059,10 +1062,10 @@
         "nick": "Ospreys"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UGA -25.5",
         "spread": -25.5,
-        "over_under": 168.5
+        "over_under": 169.5
       },
       "date": "2026-12-29",
       "p4": true
@@ -1140,7 +1143,7 @@
         "nick": "Lions"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TEX -36.5",
         "spread": -36.5,
         "over_under": 155.5
@@ -1221,7 +1224,7 @@
         "nick": "Quakers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MSU -24.5",
         "spread": -24.5,
         "over_under": 153.5
@@ -1302,7 +1305,7 @@
         "nick": "Braves"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "VAN -48.5",
         "spread": -48.5,
         "over_under": 166.5
@@ -1383,7 +1386,7 @@
         "nick": "Privateers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "KU -37.5",
         "spread": -37.5,
         "over_under": 155.5
@@ -1464,7 +1467,7 @@
         "nick": "Wolfpack"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MIA -8.5",
         "spread": -8.5,
         "over_under": 150.5
@@ -1545,7 +1548,7 @@
         "nick": "Panthers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TA&M -36.5",
         "spread": -36.5,
         "over_under": 164.5
@@ -1626,10 +1629,10 @@
         "nick": "Vaqueros"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ARK -23.5",
         "spread": -23.5,
-        "over_under": 145.5
+        "over_under": 144.5
       },
       "date": "2026-12-29",
       "p4": true
@@ -1707,7 +1710,7 @@
         "nick": "Cougars"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "NU -15.5",
         "spread": -15.5,
         "over_under": 134.5
@@ -1788,7 +1791,7 @@
         "nick": "Golden Eagles"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TCU -23.5",
         "spread": -23.5,
         "over_under": 152.5
@@ -1869,7 +1872,7 @@
         "nick": "Roadrunners"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "MINN -21.5",
         "spread": -21.5,
         "over_under": 147.5
@@ -1950,7 +1953,7 @@
         "nick": "Mavericks"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "KSU -18.5",
         "spread": -18.5,
         "over_under": 147.5
@@ -2031,7 +2034,7 @@
         "nick": "Wildcats"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ISU -36.5",
         "spread": -36.5,
         "over_under": 136.5
@@ -2112,7 +2115,7 @@
         "nick": "Pioneers"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "COLO -13.5",
         "spread": -13.5,
         "over_under": 145.5
@@ -2193,7 +2196,7 @@
         "nick": "Bears"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "AUB -40.5",
         "spread": -40.5,
         "over_under": 155.5
@@ -2274,7 +2277,7 @@
         "nick": "Coyotes"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "IOWA -21.5",
         "spread": -21.5,
         "over_under": 133.5
@@ -2355,7 +2358,7 @@
         "nick": "Salukis"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ASU -18.5",
         "spread": -18.5,
         "over_under": 147.5
@@ -2436,7 +2439,7 @@
         "nick": "Aztecs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UCLA -9.5",
         "spread": -9.5,
         "over_under": 146.5
@@ -2517,7 +2520,7 @@
         "nick": "Falcons"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UTAH -11.5",
         "spread": -11.5,
         "over_under": 162.5
@@ -2598,7 +2601,7 @@
         "nick": "Bulldogs"
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "ALA -25.5",
         "spread": -25.5,
         "over_under": 169.5
