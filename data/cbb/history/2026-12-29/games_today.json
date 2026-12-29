@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T20:31:00+00:00",
+  "fetched_at": "2026-12-29T21:01:09+00:00",
   "source": "espn",
   "count": 32,
   "game_date": "2026-12-29",
@@ -9,11 +9,11 @@
       "game_id": "401925102",
       "start_utc": "2026-12-29T19:00Z",
       "short_name": "AMCC @ HOU",
-      "state": "in",
-      "status": "8:36 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "8:36",
+      "clock": "0:00",
       "venue": "Fertitta Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "248",
         "abbr": "HOU",
         "name": "Houston Cougars",
-        "score": 73,
-        "winner": null,
-        "record": "12-1",
-        "home_record": "6-0",
+        "score": 95,
+        "winner": true,
+        "record": "13-1",
+        "home_record": "7-0",
         "away_record": "0-0",
         "leaders": {
           "points": {
             "player": "Chase McCarty",
-            "value": "16"
+            "value": "28"
           },
           "rebounds": {
             "player": "Arafan Diane",
-            "value": "8"
+            "value": "9"
           },
           "assists": {
-            "player": "Corey Hadnot II",
-            "value": "5"
+            "player": "Dedan Thomas Jr.",
+            "value": "7"
           },
           "rating": {
-            "player": "Arafan Diane",
-            "value": "10 PTS, 8 REB, 3 BLK"
+            "player": "Chase McCarty",
+            "value": "28 PTS"
           }
         },
         "conf_id": "8",
@@ -56,11 +56,11 @@
         "team_id": "357",
         "abbr": "AMCC",
         "name": "Texas A&M-Corpus Christi Islanders",
-        "score": 45,
-        "winner": null,
-        "record": "7-6",
+        "score": 58,
+        "winner": false,
+        "record": "7-7",
         "home_record": "4-0",
-        "away_record": "3-6",
+        "away_record": "3-7",
         "leaders": {
           "points": {
             "player": "Daniel Michelini-Jackson",
@@ -93,11 +93,11 @@
       "game_id": "401919046",
       "start_utc": "2026-12-29T19:00Z",
       "short_name": "HCU @ OKST",
-      "state": "in",
-      "status": "10:28 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "10:28",
+      "clock": "0:00",
       "venue": "Gallagher-Iba Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -107,27 +107,27 @@
         "team_id": "197",
         "abbr": "OKST",
         "name": "Oklahoma State Cowboys",
-        "score": 72,
-        "winner": null,
-        "record": "10-3",
-        "home_record": "8-0",
+        "score": 87,
+        "winner": true,
+        "record": "11-3",
+        "home_record": "9-0",
         "away_record": "0-1",
         "leaders": {
           "points": {
-            "player": "Julius Halaifonua",
-            "value": "12"
+            "player": "Luka Bogavac",
+            "value": "13"
           },
           "rebounds": {
-            "player": "Julius Halaifonua",
-            "value": "5"
+            "player": "Anthony Felesi",
+            "value": "8"
           },
           "assists": {
             "player": "Luka Bogavac",
-            "value": "4"
+            "value": "5"
           },
           "rating": {
-            "player": "Benjamin Ahmed",
-            "value": "10 PTS"
+            "player": "Luka Bogavac",
+            "value": "13 PTS, 6 REB"
           }
         },
         "conf_id": "8",
@@ -140,15 +140,15 @@
         "team_id": "2277",
         "abbr": "HCU",
         "name": "Houston Christian Huskies",
-        "score": 31,
-        "winner": null,
-        "record": "9-4",
+        "score": 52,
+        "winner": false,
+        "record": "9-5",
         "home_record": "5-1",
-        "away_record": "3-3",
+        "away_record": "3-4",
         "leaders": {
           "points": {
             "player": "Max Alexander",
-            "value": "7"
+            "value": "16"
           },
           "rebounds": {
             "player": "D'Aundre Samuels",
@@ -159,8 +159,8 @@
             "value": "2"
           },
           "rating": {
-            "player": "Shawn Simmons II",
-            "value": "5 PTS"
+            "player": "Max Alexander",
+            "value": "16 PTS, 4 STL"
           }
         },
         "conf_id": "25",
@@ -2034,7 +2034,7 @@
         "provider": "DraftKings",
         "details": "ISU -36.5",
         "spread": -36.5,
-        "over_under": 135.5
+        "over_under": 136.5
       },
       "date": "2026-12-29",
       "p4": true
