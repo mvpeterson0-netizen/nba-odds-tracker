@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-29T18:01:42+00:00",
+  "finished_at": "2026-12-29T19:01:16+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -45,32 +45,14 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 488
+      "PROPLINE_API_KEY": 421
     },
     "pulled": [
-      {
-        "matchup": "Houston Christian Huskies @ Oklahoma State Cowboys",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Texas A&M Corpus Christi Islanders @ Houston Cougars",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
       {
         "matchup": "Bethune-Cookman Wildcats @ Cincinnati Bearcats",
         "type": "morning",
         "status": "empty",
         "rows": 0
-      },
-      {
-        "matchup": "Syracuse Orange @ Florida State Seminoles",
-        "type": "morning",
-        "status": "ok",
-        "rows": 4
       },
       {
         "matchup": "LIU Sharks @ Florida Gators",
@@ -117,8 +99,8 @@
       {
         "matchup": "North Carolina State Wolfpack @ Miami-Florida Hurricanes",
         "type": "morning",
-        "status": "empty",
-        "rows": 0
+        "status": "ok",
+        "rows": 14
       },
       {
         "matchup": "Texas-Rio Grande Valley Vaqueros @ Arkansas Razorbacks",
@@ -197,24 +179,12 @@
         "type": "morning",
         "status": "empty",
         "rows": 0
-      },
-      {
-        "matchup": "Air Force Falcons @ Utah Runnin' Utes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
       }
     ],
     "errors": [],
-    "events": 171,
-    "p4_events": 29,
+    "events": 182,
+    "p4_events": 26,
     "unmatched": [
-      "Harvard @ Bryant",
-      "Stonehill @ Dartmouth",
-      "Saint Elizabeth @ NJIT",
-      "Emerson @ UMass Lowell",
-      "Georgian Court @ Delaware",
-      "Spartanburg Methodist @ UNC Asheville",
       "Bryant & Stratton (OH) @ Ohio",
       "Michigan-Dearborn @ Central Michigan",
       "Texas Southern @ Texas A&M-San Antonio",
@@ -238,23 +208,26 @@
       "Denver @ Colorado",
       "Pacific @ Utah State",
       "Fresno St. @ UC Irvine",
-      "Southern Illinois @ Arizona St."
+      "Southern Illinois @ Arizona St.",
+      "Valparaiso @ Bradley",
+      "Lamar @ Boise St.",
+      "Princeton @ Saint Mary's",
+      "Pepperdine @ Loyola Marymount",
+      "South Dakota St. @ Nevada",
+      "Air Force @ Utah"
     ],
-    "due": 26,
+    "due": 22,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 2,
-      "pull_type": "pregame",
-      "rows": 16,
-      "credits_last": 1
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 4,
+    "logged": 0,
     "torvik_asof": "2026-12-29",
     "unmatched": []
   }
