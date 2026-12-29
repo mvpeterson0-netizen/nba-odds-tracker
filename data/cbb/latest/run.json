@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-29T23:01:51+00:00",
+  "finished_at": "2026-12-29T23:30:59+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,7 +17,7 @@
     "teamstats": "ok",
     "torvik": "ok",
     "colors": "ok",
-    "props": "failed",
+    "props": "ok",
     "projlog": "ok"
   },
   "boxscores": {
@@ -45,112 +45,26 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 121
+      "PROPLINE_API_KEY": 103
     },
     "pulled": [
       {
-        "matchup": "Norfolk State Spartans @ Tennessee Volunteers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Mississippi Valley State Delta Devils @ Baylor Bears",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "North Florida Ospreys @ Georgia Bulldogs",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Seattle Redhawks @ Illinois Fighting Illini",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Texas-Rio Grande Valley Vaqueros @ Arkansas Razorbacks",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "New Hampshire Wildcats @ Iowa State Cyclones",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Alcorn State Braves @ Vanderbilt Commodores",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "UTSA Roadrunners @ Minnesota Golden Gophers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "LSU New Orleans Privateers @ Kansas Jayhawks",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
         "matchup": "Oral Roberts Golden Eagles @ TCU Horned Frogs",
         "type": "morning",
-        "status": "failed",
-        "rows": 0
-      },
-      {
-        "matchup": "Penn Quakers @ Michigan State Spartans",
-        "type": "morning",
         "status": "empty",
         "rows": 0
       },
       {
-        "matchup": "Prairie View A&M Panthers @ Texas A&M Aggies",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "East Texas A&M Lions @ Texas Longhorns",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Morgan State Bears @ Auburn Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "San Diego State Aztecs @ UCLA Bruins",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Samford Bulldogs @ Alabama Crimson Tide",
+        "matchup": "South Dakota Coyotes @ Iowa Hawkeyes",
         "type": "morning",
         "status": "empty",
         "rows": 0
       }
     ],
     "errors": [],
-    "events": 235,
+    "events": 263,
     "p4_events": 21,
     "unmatched": [
-      "Columbia @ University at Albany",
-      "Radford @ Maryland",
       "Northern Iowa @ Belmont",
       "Marist @ Mount St. Mary's",
       "Drake @ Indiana St.",
@@ -178,23 +92,22 @@
       "Temple @ Rice",
       "Boston University @ Loyola Maryland",
       "Army @ Holy Cross",
-      "Stanford @ Notre Dame"
+      "Stanford @ Notre Dame",
+      "Culver-Stockton @ Western Illinois",
+      "Oregon @ Ohio St."
     ],
-    "due": 16,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 4,
-      "pull_type": "pregame",
-      "rows": 32,
-      "credits_last": 1
+      "pregame_due": 0
     },
-    "status": "failed"
+    "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 8,
+    "logged": 0,
     "torvik_asof": "2026-12-29",
     "unmatched": []
   }
