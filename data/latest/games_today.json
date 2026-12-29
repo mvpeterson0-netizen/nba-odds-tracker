@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T01:00:50+00:00",
+  "fetched_at": "2026-12-29T01:30:48+00:00",
   "source": "espn",
   "count": 4,
   "game_date": "2026-12-28",
@@ -9,10 +9,10 @@
       "start_utc": "2026-12-29T00:30Z",
       "short_name": "NO @ TOR",
       "state": "in",
-      "status": "3:16 - 1st",
+      "status": "5:01 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "3:16",
+      "period": 2,
+      "clock": "5:01",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -24,7 +24,7 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 22,
+        "score": 36,
         "winner": null,
         "record": "12-19",
         "home_record": "7-8",
@@ -32,11 +32,11 @@
         "leaders": {
           "points": {
             "player": "Jakob Poeltl",
-            "value": "8"
+            "value": "12"
           },
           "rebounds": {
-            "player": "Jakob Poeltl",
-            "value": "2"
+            "player": "Collin Murray-Boyles",
+            "value": "5"
           },
           "assists": {
             "player": "Immanuel Quickley",
@@ -44,7 +44,7 @@
           },
           "rating": {
             "player": "Jakob Poeltl",
-            "value": "8 PTS"
+            "value": "12 PTS"
           }
         }
       },
@@ -52,27 +52,27 @@
         "team_id": "3",
         "abbr": "NO",
         "name": "New Orleans Pelicans",
-        "score": 19,
+        "score": 39,
         "winner": null,
         "record": "8-25",
         "home_record": "4-15",
         "away_record": "4-10",
         "leaders": {
           "points": {
-            "player": "Michael Porter Jr.",
-            "value": "5"
+            "player": "Saddiq Bey",
+            "value": "9"
           },
           "rebounds": {
-            "player": "DeAndre Jordan",
-            "value": "3"
+            "player": "Derik Queen",
+            "value": "4"
           },
           "assists": {
             "player": "Jeremiah Fears",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
-            "player": "Michael Porter Jr.",
-            "value": "5 PTS"
+            "player": "Saddiq Bey",
+            "value": "9 PTS"
           }
         }
       },
@@ -82,11 +82,11 @@
       "game_id": "401910208",
       "start_utc": "2026-12-29T01:00Z",
       "short_name": "CLE @ BOS",
-      "state": "pre",
-      "status": "12/28 - 8:00 PM EST",
+      "state": "in",
+      "status": "3:41 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "3:41",
       "venue": "TD Garden",
       "neutral_site": false,
       "broadcasts": [
@@ -96,27 +96,27 @@
         "team_id": "2",
         "abbr": "BOS",
         "name": "Boston Celtics",
-        "score": 0,
+        "score": 19,
         "winner": null,
         "record": "23-8",
         "home_record": "13-2",
         "away_record": "10-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jayson Tatum",
-            "value": "27.8"
+          "points": {
+            "player": "Paul George",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Neemias Queta",
-            "value": "7.7"
+          "rebounds": {
+            "player": "Paul George",
+            "value": "3"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jayson Tatum",
-            "value": "6.9"
+            "value": "4"
           },
           "rating": {
-            "player": "Jayson Tatum",
-            "value": "27.8 PPG, 7.0 RPG, 6.9 APG, 1.1 SPG, 0.7 BPG"
+            "player": "Paul George",
+            "value": "6 PTS"
           }
         }
       },
@@ -124,36 +124,31 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 13,
         "winner": null,
         "record": "15-17",
         "home_record": "10-8",
         "away_record": "5-9",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Donovan Mitchell",
-            "value": "25.3"
+          "points": {
+            "player": "Sam Merrill",
+            "value": "3"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Jarrett Allen",
-            "value": "8.4"
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "James Harden",
-            "value": "6.7"
+          "assists": {
+            "player": "Jarrett Allen",
+            "value": "2"
           },
           "rating": {
-            "player": "Donovan Mitchell",
-            "value": "25.3 PPG, 4.2 RPG, 5.2 APG, 1.6 SPG, 0.4 BPG"
+            "player": "Jarrett Allen",
+            "value": "2 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "BOS -9.5",
-        "spread": -9.5,
-        "over_under": 221.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910209",
@@ -311,7 +306,7 @@
         "provider": "DraftKings",
         "details": "DEN -6.5",
         "spread": -6.5,
-        "over_under": 229.5
+        "over_under": 230.5
       }
     }
   ]

@@ -1,19 +1,103 @@
 {
-  "fetched_at": "2026-12-29T01:01:12+00:00",
+  "fetched_at": "2026-12-29T01:31:01+00:00",
   "source": "espn",
   "count": 8,
   "game_date": "2026-12-28",
   "division_i_games": 36,
   "rows": [
     {
+      "game_id": "401921814",
+      "start_utc": "2026-12-29T01:00Z",
+      "short_name": "WSU @ LSU",
+      "state": "in",
+      "status": "7:07 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "7:07",
+      "venue": "Pete Maravich Assembly Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home": {
+        "team_id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": 26,
+        "winner": null,
+        "record": "12-0",
+        "home_record": "8-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Brice Dessert",
+            "value": "11"
+          },
+          "rebounds": {
+            "player": "Brice Dessert",
+            "value": "7"
+          },
+          "assists": {
+            "player": "Brice Dessert",
+            "value": "1"
+          },
+          "rating": {
+            "player": "Brice Dessert",
+            "value": "11 PTS, 7 REB"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 4,
+        "loc": "LSU",
+        "nick": "Tigers"
+      },
+      "away": {
+        "team_id": "265",
+        "abbr": "WSU",
+        "name": "Washington State Cougars",
+        "score": 15,
+        "winner": null,
+        "record": "6-9",
+        "home_record": "3-2",
+        "away_record": "0-5",
+        "leaders": {
+          "points": {
+            "player": "Tyler Kropp",
+            "value": "5"
+          },
+          "rebounds": {
+            "player": "Jaylen Harrell",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Lazerek Houston",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Tyler Kropp",
+            "value": "5 PTS"
+          }
+        },
+        "conf_id": "21",
+        "conf": null,
+        "rank": null,
+        "loc": "Washington State",
+        "nick": "Cougars"
+      },
+      "espn_line": null,
+      "date": "2026-12-28",
+      "p4": true
+    },
+    {
       "game_id": "401921138",
       "start_utc": "2026-12-29T00:30Z",
       "short_name": "MVSU @ TTU",
       "state": "in",
-      "status": "6:52 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "6:52",
+      "clock": "0:00",
       "venue": "United Supermarkets Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +107,7 @@
         "team_id": "2641",
         "abbr": "TTU",
         "name": "Texas Tech Red Raiders",
-        "score": 31,
+        "score": 45,
         "winner": null,
         "record": "9-3",
         "home_record": "7-0",
@@ -31,19 +115,19 @@
         "leaders": {
           "points": {
             "player": "Donovan Atwell",
-            "value": "10"
+            "value": "13"
           },
           "rebounds": {
-            "player": "Jamichael Stillwell",
-            "value": "3"
+            "player": "Bassala Bagayoko",
+            "value": "6"
           },
           "assists": {
             "player": "Dra Gibbs-Lawhorn",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Donovan Atwell",
-            "value": "10 PTS"
+            "value": "13 PTS"
           }
         },
         "conf_id": "8",
@@ -56,27 +140,27 @@
         "team_id": "2400",
         "abbr": "MVSU",
         "name": "Mississippi Valley State Delta Devils",
-        "score": 14,
+        "score": 26,
         "winner": null,
         "record": "0-12",
         "home_record": "0-0",
         "away_record": "0-12",
         "leaders": {
           "points": {
-            "player": "Tymias Williams",
-            "value": "4"
+            "player": "Matt Anglo",
+            "value": "7"
           },
           "rebounds": {
             "player": "Gabriel Martinez",
-            "value": "2"
+            "value": "3"
           },
           "assists": {
-            "player": "Eli Pippins",
-            "value": "1"
+            "player": "Tymias Williams",
+            "value": "2"
           },
           "rating": {
             "player": "Tymias Williams",
-            "value": "4 PTS"
+            "value": "6 PTS"
           }
         },
         "conf_id": "26",
@@ -94,10 +178,10 @@
       "start_utc": "2026-12-29T00:00Z",
       "short_name": "JKST @ MISS",
       "state": "in",
-      "status": "Halftime",
+      "status": "11:35 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "11:35",
       "venue": "The Sandy and John Black Pavilion at Ole Miss",
       "neutral_site": false,
       "broadcasts": [
@@ -107,7 +191,7 @@
         "team_id": "145",
         "abbr": "MISS",
         "name": "Ole Miss Rebels",
-        "score": 42,
+        "score": 70,
         "winner": null,
         "record": "12-1",
         "home_record": "6-0",
@@ -115,19 +199,19 @@
         "leaders": {
           "points": {
             "player": "Ilias Kamardine",
-            "value": "11"
+            "value": "18"
           },
           "rebounds": {
-            "player": "Corey Stephenson",
-            "value": "3"
-          },
-          "assists": {
             "player": "Ilias Kamardine",
             "value": "4"
           },
+          "assists": {
+            "player": "Adam Clark",
+            "value": "9"
+          },
           "rating": {
             "player": "Ilias Kamardine",
-            "value": "11 PTS, 3 STL"
+            "value": "18 PTS, 4 STL"
           }
         },
         "conf_id": "23",
@@ -140,7 +224,7 @@
         "team_id": "2296",
         "abbr": "JKST",
         "name": "Jackson State Tigers",
-        "score": 21,
+        "score": 30,
         "winner": null,
         "record": "2-11",
         "home_record": "0-0",
@@ -148,19 +232,19 @@
         "leaders": {
           "points": {
             "player": "Mike Williams",
-            "value": "10"
+            "value": "18"
           },
           "rebounds": {
             "player": "Dorian McMillian",
-            "value": "3"
+            "value": "4"
           },
           "assists": {
             "player": "Nikk Williams",
             "value": "1"
           },
           "rating": {
-            "player": "Dorian McMillian",
-            "value": "6 PTS"
+            "player": "Mike Williams",
+            "value": "18 PTS"
           }
         },
         "conf_id": "26",
@@ -178,10 +262,10 @@
       "start_utc": "2026-12-29T00:00Z",
       "short_name": "GWEB @ UK",
       "state": "in",
-      "status": "20:00 - 2nd",
+      "status": "7:44 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "20:00",
+      "clock": "7:44",
       "venue": "Rupp Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -191,27 +275,27 @@
         "team_id": "96",
         "abbr": "UK",
         "name": "Kentucky Wildcats",
-        "score": 39,
+        "score": 59,
         "winner": null,
         "record": "10-3",
         "home_record": "8-1",
         "away_record": "1-0",
         "leaders": {
           "points": {
-            "player": "Alex Wilkins",
-            "value": "11"
+            "player": "Kam Williams",
+            "value": "21"
           },
           "rebounds": {
             "player": "Malachi Moreno",
-            "value": "8"
+            "value": "10"
           },
           "assists": {
             "player": "Alex Wilkins",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Kam Williams",
-            "value": "8 PTS"
+            "value": "21 PTS"
           }
         },
         "conf_id": "23",
@@ -224,27 +308,27 @@
         "team_id": "2241",
         "abbr": "GWEB",
         "name": "Gardner-Webb Runnin' Bulldogs",
-        "score": 29,
+        "score": 48,
         "winner": null,
         "record": "4-10",
         "home_record": "4-3",
         "away_record": "0-7",
         "leaders": {
           "points": {
-            "player": "Mikhail Pocknett",
-            "value": "6"
+            "player": "Seth Brown",
+            "value": "11"
           },
           "rebounds": {
             "player": "Sam Nosakhare",
-            "value": "5"
+            "value": "8"
           },
           "assists": {
-            "player": "DJ Daniel",
-            "value": "2"
+            "player": "David Gaymon",
+            "value": "4"
           },
           "rating": {
-            "player": "Mikhail Pocknett",
-            "value": "6 PTS"
+            "player": "David Gaymon",
+            "value": "7 PTS"
           }
         },
         "conf_id": "6",
@@ -262,10 +346,10 @@
       "start_utc": "2026-12-29T00:30Z",
       "short_name": "CAM @ MSST",
       "state": "in",
-      "status": "7:16 - 1st",
+      "status": "Halftime",
       "completed": false,
       "period": 1,
-      "clock": "7:16",
+      "clock": "0:00",
       "venue": "Humphrey Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -275,7 +359,7 @@
         "team_id": "344",
         "abbr": "MSST",
         "name": "Mississippi State Bulldogs",
-        "score": 28,
+        "score": 42,
         "winner": null,
         "record": "9-4",
         "home_record": "6-0",
@@ -283,19 +367,19 @@
         "leaders": {
           "points": {
             "player": "Kimani Hamilton",
-            "value": "8"
+            "value": "10"
           },
           "rebounds": {
             "player": "Tristan Reed",
-            "value": "5"
+            "value": "10"
           },
           "assists": {
-            "player": "Kimani Hamilton",
-            "value": "1"
+            "player": "Tajuan Simpkins",
+            "value": "2"
           },
           "rating": {
-            "player": "Kimani Hamilton",
-            "value": "8 PTS"
+            "player": "Tristan Reed",
+            "value": "8 PTS, 10 REB"
           }
         },
         "conf_id": "23",
@@ -308,27 +392,27 @@
         "team_id": "2097",
         "abbr": "CAM",
         "name": "Campbell Fighting Camels",
-        "score": 23,
+        "score": 36,
         "winner": null,
         "record": "6-7",
         "home_record": "2-0",
         "away_record": "4-7",
         "leaders": {
           "points": {
-            "player": "Nordin Kapic",
-            "value": "5"
+            "player": "Rashawn Inglemon",
+            "value": "10"
           },
           "rebounds": {
             "player": "Sentinel Moore",
-            "value": "5"
+            "value": "6"
           },
           "assists": {
             "player": "Jack Browder",
-            "value": "2"
+            "value": "3"
           },
           "rating": {
-            "player": "Nordin Kapic",
-            "value": "5 PTS"
+            "player": "Jack Browder",
+            "value": "8 PTS"
           }
         },
         "conf_id": "10",
@@ -342,95 +426,14 @@
       "p4": true
     },
     {
-      "game_id": "401921814",
-      "start_utc": "2026-12-29T01:00Z",
-      "short_name": "WSU @ LSU",
-      "state": "pre",
-      "status": "12/28 - 8:00 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Pete Maravich Assembly Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home": {
-        "team_id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": 0,
-        "winner": null,
-        "record": "12-0",
-        "home_record": "8-0",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Donovan Dent",
-            "value": "15.3"
-          },
-          "reboundsPerGame": {
-            "player": "Michael Ruzic",
-            "value": "7.1"
-          },
-          "assistsPerGame": {
-            "player": "Donovan Dent",
-            "value": "8.5"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 4,
-        "loc": "LSU",
-        "nick": "Tigers"
-      },
-      "away": {
-        "team_id": "265",
-        "abbr": "WSU",
-        "name": "Washington State Cougars",
-        "score": 0,
-        "winner": null,
-        "record": "6-9",
-        "home_record": "3-2",
-        "away_record": "0-5",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Jaylen Harrell",
-            "value": "11.7"
-          },
-          "reboundsPerGame": {
-            "player": "Ronnie Harrison",
-            "value": "6.7"
-          },
-          "assistsPerGame": {
-            "player": "Lazerek Houston",
-            "value": "4.0"
-          }
-        },
-        "conf_id": "21",
-        "conf": null,
-        "rank": null,
-        "loc": "Washington State",
-        "nick": "Cougars"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "LSU -19.5",
-        "spread": -19.5,
-        "over_under": 150.5
-      },
-      "date": "2026-12-28",
-      "p4": true
-    },
-    {
       "game_id": "401906814",
       "start_utc": "2026-12-29T01:00Z",
       "short_name": "ULM @ OU",
-      "state": "pre",
-      "status": "12/28 - 8:00 PM EST",
+      "state": "in",
+      "status": "6:04 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "6:04",
       "venue": "Lloyd Noble Center",
       "neutral_site": false,
       "broadcasts": [
@@ -440,23 +443,27 @@
         "team_id": "201",
         "abbr": "OU",
         "name": "Oklahoma Sooners",
-        "score": 0,
+        "score": 29,
         "winner": null,
         "record": "8-5",
         "home_record": "6-2",
         "away_record": "0-1",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Xzayvier Brown",
-            "value": "15.2"
+            "value": "8"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Derrion Reid",
-            "value": "5.3"
+            "value": "4"
           },
-          "assistsPerGame": {
+          "assists": {
+            "player": "Khani Rooths",
+            "value": "2"
+          },
+          "rating": {
             "player": "Xzayvier Brown",
-            "value": "4.5"
+            "value": "8 PTS"
           }
         },
         "conf_id": "23",
@@ -469,23 +476,27 @@
         "team_id": "2433",
         "abbr": "ULM",
         "name": "UL Monroe Warhawks",
-        "score": 0,
+        "score": 19,
         "winner": null,
         "record": "3-11",
         "home_record": "2-3",
         "away_record": "1-7",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Dayjaun Anderson",
-            "value": "18.1"
+            "value": "8"
           },
-          "reboundsPerGame": {
+          "rebounds": {
+            "player": "Mike White",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Mike White",
+            "value": "3"
+          },
+          "rating": {
             "player": "Dayjaun Anderson",
-            "value": "5.8"
-          },
-          "assistsPerGame": {
-            "player": "Phillip Tillman",
-            "value": "2.8"
+            "value": "8 PTS"
           }
         },
         "conf_id": "27",
@@ -494,12 +505,7 @@
         "loc": "UL Monroe",
         "nick": "Warhawks"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "OU -27.5",
-        "spread": -27.5,
-        "over_under": 142.5
-      },
+      "espn_line": null,
       "date": "2026-12-28",
       "p4": true
     },
