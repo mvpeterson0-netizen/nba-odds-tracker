@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T01:01:13+00:00",
+  "finished_at": "2026-12-30T01:31:19+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -22,7 +22,7 @@
   },
   "boxscores": {
     "new_games": 2,
-    "player_rows": 61,
+    "player_rows": 62,
     "unparsed": [],
     "queued": 2,
     "errors": [],
@@ -45,37 +45,12 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 922
+      "PROPLINE_API_KEY": 906
     },
-    "pulled": [
-      {
-        "matchup": "South Dakota Coyotes @ Iowa Hawkeyes",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Morgan State Bears @ Auburn Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "San Diego State Aztecs @ UCLA Bruins",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Samford Bulldogs @ Alabama Crimson Tide",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 260,
-    "p4_events": 7,
+    "events": 268,
+    "p4_events": 5,
     "unmatched": [
       "Pacific @ Utah State",
       "Fresno St. @ UC Irvine",
@@ -108,21 +83,18 @@
       "Davidson @ Duquesne",
       "Richmond @ George Mason"
     ],
-    "due": 4,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 2,
-      "pull_type": "pregame",
-      "rows": 16,
-      "credits_last": 1
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 4,
+    "logged": 0,
     "torvik_asof": "2026-12-29",
     "unmatched": []
   }
