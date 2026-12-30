@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T20:31:05+00:00",
+  "fetched_at": "2026-12-30T21:01:24+00:00",
   "source": "espn",
   "count": 9,
   "game_date": "2026-12-30",
@@ -9,11 +9,11 @@
       "game_id": "401926066",
       "start_utc": "2026-12-30T19:00Z",
       "short_name": "NHVN @ NEB",
-      "state": "in",
-      "status": "3:45 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "3:45",
+      "clock": "0:00",
       "venue": "Pinnacle Bank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -23,10 +23,10 @@
         "team_id": "158",
         "abbr": "NEB",
         "name": "Nebraska Cornhuskers",
-        "score": 89,
-        "winner": null,
-        "record": "12-1",
-        "home_record": "6-1",
+        "score": 93,
+        "winner": true,
+        "record": "13-1",
+        "home_record": "7-1",
         "away_record": "2-0",
         "leaders": {
           "points": {
@@ -56,15 +56,15 @@
         "team_id": "2441",
         "abbr": "NHVN",
         "name": "New Haven Chargers",
-        "score": 45,
-        "winner": null,
-        "record": "6-8",
+        "score": 53,
+        "winner": false,
+        "record": "6-9",
         "home_record": "5-2",
-        "away_record": "0-6",
+        "away_record": "0-7",
         "leaders": {
           "points": {
-            "player": "Kheni Briggs",
-            "value": "13"
+            "player": "Teshaun Steele",
+            "value": "14"
           },
           "rebounds": {
             "player": "Teshaun Steele",
@@ -72,11 +72,11 @@
           },
           "assists": {
             "player": "Teshaun Steele",
-            "value": "3"
+            "value": "4"
           },
           "rating": {
             "player": "Teshaun Steele",
-            "value": "12 PTS, 6 REB"
+            "value": "14 PTS, 6 REB"
           }
         },
         "conf_id": "19",
@@ -84,90 +84,6 @@
         "rank": null,
         "loc": "New Haven",
         "nick": "Chargers"
-      },
-      "espn_line": null,
-      "date": "2026-12-30",
-      "p4": true
-    },
-    {
-      "game_id": "401918097",
-      "start_utc": "2026-12-30T19:00Z",
-      "short_name": "STAN @ ND",
-      "state": "in",
-      "status": "7:11 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "7:11",
-      "venue": "Purcell Pavilion",
-      "neutral_site": false,
-      "broadcasts": [
-        "ACC Network"
-      ],
-      "home": {
-        "team_id": "87",
-        "abbr": "ND",
-        "name": "Notre Dame Fighting Irish",
-        "score": 54,
-        "winner": null,
-        "record": "11-3",
-        "home_record": "8-2",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Braeden Shrewsberry",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Brady Koehler",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Braeden Smith",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Braeden Shrewsberry",
-            "value": "17 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Notre Dame",
-        "nick": "Fighting Irish"
-      },
-      "away": {
-        "team_id": "24",
-        "abbr": "STAN",
-        "name": "Stanford Cardinal",
-        "score": 36,
-        "winner": null,
-        "record": "10-4",
-        "home_record": "10-0",
-        "away_record": "0-2",
-        "leaders": {
-          "points": {
-            "player": "Evan Stinson",
-            "value": "14"
-          },
-          "rebounds": {
-            "player": "Aidan Cammann",
-            "value": "4"
-          },
-          "assists": {
-            "player": "Nick Townsend",
-            "value": "3"
-          },
-          "rating": {
-            "player": "Evan Stinson",
-            "value": "14 PTS"
-          }
-        },
-        "conf_id": "2",
-        "conf": "ACC",
-        "rank": null,
-        "loc": "Stanford",
-        "nick": "Cardinal"
       },
       "espn_line": null,
       "date": "2026-12-30",
@@ -252,6 +168,90 @@
         "rank": null,
         "loc": "Toledo",
         "nick": "Rockets"
+      },
+      "espn_line": null,
+      "date": "2026-12-30",
+      "p4": true
+    },
+    {
+      "game_id": "401918097",
+      "start_utc": "2026-12-30T19:00Z",
+      "short_name": "STAN @ ND",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Purcell Pavilion",
+      "neutral_site": false,
+      "broadcasts": [
+        "ACC Network"
+      ],
+      "home": {
+        "team_id": "87",
+        "abbr": "ND",
+        "name": "Notre Dame Fighting Irish",
+        "score": 60,
+        "winner": true,
+        "record": "12-3",
+        "home_record": "9-2",
+        "away_record": "0-0",
+        "leaders": {
+          "points": {
+            "player": "Braeden Shrewsberry",
+            "value": "19"
+          },
+          "rebounds": {
+            "player": "Bryce Ruglass Dortch",
+            "value": "11"
+          },
+          "assists": {
+            "player": "Braeden Smith",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Brady Koehler",
+            "value": "17 PTS, 9 REB"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Notre Dame",
+        "nick": "Fighting Irish"
+      },
+      "away": {
+        "team_id": "24",
+        "abbr": "STAN",
+        "name": "Stanford Cardinal",
+        "score": 49,
+        "winner": false,
+        "record": "10-5",
+        "home_record": "10-0",
+        "away_record": "0-3",
+        "leaders": {
+          "points": {
+            "player": "Evan Stinson",
+            "value": "14"
+          },
+          "rebounds": {
+            "player": "Aidan Cammann",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Evan Stinson",
+            "value": "3"
+          },
+          "rating": {
+            "player": "Evan Stinson",
+            "value": "14 PTS"
+          }
+        },
+        "conf_id": "2",
+        "conf": "ACC",
+        "rank": null,
+        "loc": "Stanford",
+        "nick": "Cardinal"
       },
       "espn_line": null,
       "date": "2026-12-30",
@@ -414,7 +414,7 @@
         "provider": "Draft Kings",
         "details": "UNC -5.5",
         "spread": -5.5,
-        "over_under": 155.5
+        "over_under": 156.5
       },
       "date": "2026-12-30",
       "p4": true
