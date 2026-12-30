@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T00:31:49+00:00",
+  "finished_at": "2026-12-30T01:01:13+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,21 +17,21 @@
     "teamstats": "ok",
     "torvik": "ok",
     "colors": "ok",
-    "props": "failed",
+    "props": "ok",
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 31,
+    "new_games": 2,
+    "player_rows": 61,
     "unparsed": [],
-    "queued": 1,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 1,
+    "new_games": 2,
     "unparsed": [],
-    "queued": 1,
+    "queued": 2,
     "errors": []
   },
   "torvik": {
@@ -45,32 +45,38 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 956
+      "PROPLINE_API_KEY": 922
     },
     "pulled": [
       {
-        "matchup": "Oral Roberts Golden Eagles @ TCU Horned Frogs",
+        "matchup": "South Dakota Coyotes @ Iowa Hawkeyes",
         "type": "morning",
         "status": "empty",
         "rows": 0
       },
       {
-        "matchup": "South Dakota Coyotes @ Iowa Hawkeyes",
+        "matchup": "Morgan State Bears @ Auburn Tigers",
         "type": "morning",
-        "status": "failed",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "San Diego State Aztecs @ UCLA Bruins",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Samford Bulldogs @ Alabama Crimson Tide",
+        "type": "morning",
+        "status": "empty",
         "rows": 0
       }
     ],
     "errors": [],
-    "events": 265,
-    "p4_events": 17,
+    "events": 260,
+    "p4_events": 7,
     "unmatched": [
-      "New Orleans @ Kansas City",
-      "UIC @ Murray St.",
-      "Chicago St. @ Northwestern",
-      "Omaha @ Kansas St.",
-      "Illinois St. @ Evansville",
-      "Denver @ Colorado",
       "Pacific @ Utah State",
       "Fresno St. @ UC Irvine",
       "Southern Illinois @ Arizona St.",
@@ -94,23 +100,29 @@
       "American @ Lehigh",
       "Northern Illinois @ Youngstown St.",
       "East Tennessee St. @ Mercer",
-      "USC @ Purdue"
+      "USC @ Purdue",
+      "St. John's @ Providence",
+      "Furman @ VMI",
+      "Tennessee Tech @ Wofford",
+      "Rhode Island @ Saint Joseph's",
+      "Davidson @ Duquesne",
+      "Richmond @ George Mason"
     ],
-    "due": 2,
+    "due": 4,
     "pregame_pulled": false,
     "lines": {
-      "status": "failed",
+      "status": "ok",
       "morning_due": false,
       "pregame_due": 2,
       "pull_type": "pregame",
-      "rows": 0,
+      "rows": 16,
       "credits_last": 1
     },
-    "status": "failed"
+    "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 4,
     "torvik_asof": "2026-12-29",
     "unmatched": []
   }
