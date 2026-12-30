@@ -15,6 +15,7 @@ Grading (same rules as the NFL tracker):
 from __future__ import annotations
 
 from . import refresh
+from .names import clean_player
 from .props import read_captures
 
 import csv
@@ -84,11 +85,12 @@ BOOK_ORDER = ["draftkings", "fanduel"]
 
 # Book spelling -> ESPN spelling, both already normalized.
 NAME_ALIASES = {"cam johnson": "cameron johnson", "carlton carrington": "bub carrington",
-                "herb jones": "herbert jones", "ron holland": "ronald holland"}
+                "herb jones": "herbert jones", "ron holland": "ronald holland", "kameron taylor": "kam taylor",
+                "alexandre sarr": "alex sarr", "nicolas claxton": "nic claxton"}
 
 
 def norm_name(n: str) -> str:
-    s = unicodedata.normalize("NFKD", str(n or "")).encode("ascii", "ignore").decode().lower()
+    s = unicodedata.normalize("NFKD", clean_player(n)).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z ]", "", s.replace("-", " "))
     name = " ".join(w for w in s.split() if w not in {"jr", "sr", "ii", "iii", "iv", "v"})
     return NAME_ALIASES.get(name, name)
@@ -111,7 +113,11 @@ def _read(path: Path) -> list[dict]:
     if not path.exists():
         return []
     with path.open(newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        if r.get("player"):          # saved captures keep the name as sent; every reader gets it without the tag
+            r["player"] = clean_player(r["player"])
+    return rows
 
 
 def _json(path: Path, default):

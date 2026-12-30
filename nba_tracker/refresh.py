@@ -28,6 +28,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import odds, props
+from .names import clean_player
 from .props import (BOOKS, CAPTURE_FIELDS, CENTRAL, CORE, NBA_MORNING_AT, MORNING_AT, _append_csv, _credits, _read_csv, iso,
                     parse_event_links, parse_event_props, parse_iso, read_captures, save_links, utcnow)
 
@@ -49,6 +50,8 @@ def upcoming_rows(folder: Path, now: datetime) -> list[dict]:
         for r in _read_csv(f):
             try:
                 if parse_iso(r["commence_utc"]) > now:
+                    if r.get("player"):
+                        r["player"] = clean_player(r["player"])
                     rows.append(r)
             except (KeyError, ValueError):
                 continue

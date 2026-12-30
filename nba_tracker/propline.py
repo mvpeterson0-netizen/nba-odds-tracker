@@ -12,6 +12,8 @@ from __future__ import annotations
 from typing import Any
 from urllib.parse import quote
 
+from .names import clean_player
+
 BASE = "https://api.prop-line.com/v1/sports"
 
 
@@ -48,6 +50,8 @@ def _event(ev: dict) -> dict:
             for o in m.get("outcomes") or []:
                 if o.get("price") is None:
                     continue
+                if o.get("description"):          # the player's name on prop markets
+                    o = {**o, "description": clean_player(o["description"])}
                 link = o.get("link") or slip_link(bk.get("key"), o)
                 outs.append({**o, "link": link} if link else o)
             if outs:
