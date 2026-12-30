@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T14:01:12+00:00",
+  "finished_at": "2026-12-30T15:01:30+00:00",
   "game_date": "2026-12-30",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "colors": "ok",
     "props": "ok",
     "projlog": "ok"
@@ -35,7 +35,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-30.csv",
+    "rows": 365
   },
   "colors": {
     "status": "have",
@@ -44,15 +46,9 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 779
+      "PROPLINE_API_KEY": 761
     },
     "pulled": [
-      {
-        "matchup": "Toledo Rockets @ Michigan Wolverines",
-        "type": "morning",
-        "status": "ok",
-        "rows": 6
-      },
       {
         "matchup": "New Haven Chargers @ Nebraska Cornhuskers",
         "type": "morning",
@@ -101,22 +97,19 @@
       "Tulane @ UAB",
       "Colorado St. @ Wisconsin"
     ],
-    "due": 3,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
-      "morning_due": true,
-      "pregame_due": 0,
-      "pull_type": "morning",
-      "rows": 24,
-      "credits_last": 1
+      "status": "not_due",
+      "morning_due": false,
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 6,
-    "torvik_asof": "2026-12-29",
+    "logged": 0,
+    "torvik_asof": "2026-12-30",
     "unmatched": []
   }
 }
