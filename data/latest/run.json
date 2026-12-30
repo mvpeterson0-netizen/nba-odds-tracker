@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T12:01:13+00:00",
+  "finished_at": "2026-12-30T13:01:29+00:00",
   "game_date": "2026-12-30",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -13,7 +13,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -33,11 +33,54 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 804
+      "PROPLINE_API_KEY": 792
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "New Orleans Pelicans @ Detroit Pistons",
+        "type": "morning",
+        "status": "ok",
+        "rows": 380,
+        "markets": 8
+      },
+      {
+        "matchup": "Washington Wizards @ Toronto Raptors",
+        "type": "morning",
+        "status": "ok",
+        "rows": 262,
+        "markets": 8
+      },
+      {
+        "matchup": "Boston Celtics @ Chicago Bulls",
+        "type": "morning",
+        "status": "ok",
+        "rows": 338,
+        "markets": 8
+      },
+      {
+        "matchup": "New York Knicks @ Utah Jazz",
+        "type": "morning",
+        "status": "ok",
+        "rows": 354,
+        "markets": 8
+      },
+      {
+        "matchup": "Philadelphia 76ers @ Phoenix Suns",
+        "type": "morning",
+        "status": "ok",
+        "rows": 356,
+        "markets": 8
+      },
+      {
+        "matchup": "Houston Rockets @ Golden State Warriors",
+        "type": "morning",
+        "status": "ok",
+        "rows": 354,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
+    "due": 6,
     "pregame_pulled": false,
     "status": "ok"
   }
