@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T17:01:11+00:00",
+  "fetched_at": "2026-12-30T18:01:17+00:00",
   "source": "espn",
   "count": 9,
   "game_date": "2026-12-30",
@@ -9,10 +9,10 @@
       "game_id": "401925736",
       "start_utc": "2026-12-30T17:00Z",
       "short_name": "TOL @ MICH",
-      "state": "pre",
-      "status": "12/30 - 12:00 PM EST",
+      "state": "in",
+      "status": "Halftime",
       "completed": false,
-      "period": 0,
+      "period": 1,
       "clock": "0:00",
       "venue": "Crisler Center",
       "neutral_site": false,
@@ -23,23 +23,27 @@
         "team_id": "130",
         "abbr": "MICH",
         "name": "Michigan Wolverines",
-        "score": 0,
+        "score": 42,
         "winner": null,
         "record": "8-5",
         "home_record": "6-0",
         "away_record": "0-2",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Trey McKenney",
-            "value": "16.7"
+            "value": "10"
           },
-          "reboundsPerGame": {
-            "player": "J.P. Estrella",
-            "value": "7.2"
+          "rebounds": {
+            "player": "Trey McKenney",
+            "value": "7"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Elliot Cadeau",
-            "value": "7.0"
+            "value": "6"
+          },
+          "rating": {
+            "player": "Elliot Cadeau",
+            "value": "10 PTS, 6 AST"
           }
         },
         "conf_id": "7",
@@ -52,23 +56,27 @@
         "team_id": "2649",
         "abbr": "TOL",
         "name": "Toledo Rockets",
-        "score": 0,
+        "score": 26,
         "winner": null,
         "record": "6-6",
         "home_record": "3-2",
         "away_record": "3-4",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Mynor Strong",
-            "value": "15.8"
-          },
-          "reboundsPerGame": {
-            "player": "Austin Parks",
-            "value": "6.3"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "Sean Jones",
-            "value": "5.8"
+            "value": "8"
+          },
+          "rebounds": {
+            "player": "Jaylan Ouwinga",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Mynor Strong",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Sean Jones",
+            "value": "8 PTS"
           }
         },
         "conf_id": "14",
@@ -77,12 +85,7 @@
         "loc": "Toledo",
         "nick": "Rockets"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "MICH -24.5",
-        "spread": -24.5,
-        "over_under": 168.5
-      },
+      "espn_line": null,
       "date": "2026-12-30",
       "p4": true
     },
@@ -405,7 +408,7 @@
         "provider": "DraftKings",
         "details": "UNC -5.5",
         "spread": -5.5,
-        "over_under": 156.5
+        "over_under": 155.5
       },
       "date": "2026-12-30",
       "p4": true
@@ -486,7 +489,7 @@
         "provider": "DraftKings",
         "details": "PUR -2.5",
         "spread": -2.5,
-        "over_under": 143.5
+        "over_under": 144.5
       },
       "date": "2026-12-30",
       "p4": true
@@ -567,7 +570,7 @@
         "provider": "DraftKings",
         "details": "DUKE -20.5",
         "spread": 20.5,
-        "over_under": 154.5
+        "over_under": 153.5
       },
       "date": "2026-12-30",
       "p4": true

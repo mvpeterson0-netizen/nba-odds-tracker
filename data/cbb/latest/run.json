@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T17:01:13+00:00",
+  "finished_at": "2026-12-30T18:01:22+00:00",
   "game_date": "2026-12-30",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -45,7 +45,7 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 722
+      "PROPLINE_API_KEY": 703
     },
     "pulled": [
       {
@@ -62,10 +62,9 @@
       }
     ],
     "errors": [],
-    "events": 234,
+    "events": 235,
     "p4_events": 2,
     "unmatched": [
-      "Chattanooga @ Western Carolina",
       "Temple @ Rice",
       "Boston University @ Loyola Maryland",
       "Army @ Holy Cross",
@@ -94,20 +93,24 @@
       "IU Indy @ Northern Kentucky",
       "Saint Louis @ Fordham",
       "Tulane @ UAB",
-      "Colorado St. @ Wisconsin"
+      "Colorado St. @ Wisconsin",
+      "South Florida @ Tulsa"
     ],
     "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 1,
+      "pull_type": "pregame",
+      "rows": 8,
+      "credits_last": 1
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 2,
     "torvik_asof": "2026-12-30",
     "unmatched": []
   }
