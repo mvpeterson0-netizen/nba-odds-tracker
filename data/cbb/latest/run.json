@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T01:31:19+00:00",
+  "finished_at": "2026-12-30T02:01:16+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -21,17 +21,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 2,
-    "player_rows": 62,
+    "new_games": 3,
+    "player_rows": 90,
     "unparsed": [],
-    "queued": 2,
+    "queued": 3,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 2,
+    "new_games": 3,
     "unparsed": [],
-    "queued": 2,
+    "queued": 3,
     "errors": []
   },
   "torvik": {
@@ -45,18 +45,26 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 906
+      "PROPLINE_API_KEY": 887
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Diego State Aztecs @ UCLA Bruins",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Samford Bulldogs @ Alabama Crimson Tide",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 268,
+    "events": 262,
     "p4_events": 5,
     "unmatched": [
-      "Pacific @ Utah State",
-      "Fresno St. @ UC Irvine",
-      "Southern Illinois @ Arizona St.",
-      "Valparaiso @ Bradley",
-      "Lamar @ Boise St.",
       "Princeton @ Saint Mary's",
       "Pepperdine @ Loyola Marymount",
       "South Dakota St. @ Nevada",
@@ -81,20 +89,28 @@
       "Tennessee Tech @ Wofford",
       "Rhode Island @ Saint Joseph's",
       "Davidson @ Duquesne",
-      "Richmond @ George Mason"
+      "Richmond @ George Mason",
+      "La Salle @ Dayton",
+      "Robert Morris @ Purdue Fort Wayne",
+      "The Citadel @ UNC Greensboro",
+      "Wright St. @ Cleveland St.",
+      "Milwaukee @ Detroit Mercy"
     ],
-    "due": 0,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 1
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 4,
     "torvik_asof": "2026-12-29",
     "unmatched": []
   }
