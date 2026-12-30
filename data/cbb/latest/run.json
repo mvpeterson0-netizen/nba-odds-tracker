@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-30T00:02:25+00:00",
+  "finished_at": "2026-12-30T00:31:49+00:00",
   "game_date": "2026-12-29",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -17,21 +17,21 @@
     "teamstats": "ok",
     "torvik": "ok",
     "colors": "ok",
-    "props": "ok",
+    "props": "failed",
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 31,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -45,82 +45,26 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 982
+      "PROPLINE_API_KEY": 956
     },
     "pulled": [
       {
-        "matchup": "Texas-Rio Grande Valley Vaqueros @ Arkansas Razorbacks",
+        "matchup": "Oral Roberts Golden Eagles @ TCU Horned Frogs",
         "type": "morning",
         "status": "empty",
         "rows": 0
       },
       {
-        "matchup": "New Hampshire Wildcats @ Iowa State Cyclones",
+        "matchup": "South Dakota Coyotes @ Iowa Hawkeyes",
         "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Alcorn State Braves @ Vanderbilt Commodores",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "UTSA Roadrunners @ Minnesota Golden Gophers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "LSU New Orleans Privateers @ Kansas Jayhawks",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Penn Quakers @ Michigan State Spartans",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Prairie View A&M Panthers @ Texas A&M Aggies",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "East Texas A&M Lions @ Texas Longhorns",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Morgan State Bears @ Auburn Tigers",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "San Diego State Aztecs @ UCLA Bruins",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Samford Bulldogs @ Alabama Crimson Tide",
-        "type": "morning",
-        "status": "empty",
+        "status": "failed",
         "rows": 0
       }
     ],
     "errors": [],
-    "events": 262,
+    "events": 265,
     "p4_events": 17,
     "unmatched": [
-      "Iona @ Merrimack",
-      "Northwestern St. @ Stephen F. Austin",
       "New Orleans @ Kansas City",
       "UIC @ Murray St.",
       "Chicago St. @ Northwestern",
@@ -148,23 +92,25 @@
       "Seton Hall @ DePaul",
       "California @ North Carolina",
       "American @ Lehigh",
-      "Northern Illinois @ Youngstown St."
+      "Northern Illinois @ Youngstown St.",
+      "East Tennessee St. @ Mercer",
+      "USC @ Purdue"
     ],
-    "due": 11,
+    "due": 2,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "failed",
       "morning_due": false,
-      "pregame_due": 10,
+      "pregame_due": 2,
       "pull_type": "pregame",
-      "rows": 80,
+      "rows": 0,
       "credits_last": 1
     },
-    "status": "ok"
+    "status": "failed"
   },
   "projlog": {
     "status": "ok",
-    "logged": 19,
+    "logged": 0,
     "torvik_asof": "2026-12-29",
     "unmatched": []
   }
