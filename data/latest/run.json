@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-31T16:00:58+00:00",
+  "finished_at": "2026-12-31T17:01:22+00:00",
   "game_date": "2026-12-31",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -33,12 +33,20 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 844
+      "PROPLINE_API_KEY": 827
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Antonio Spurs @ Charlotte Hornets",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 364,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 1,
+    "pregame_pulled": true,
     "status": "ok"
   }
 }
