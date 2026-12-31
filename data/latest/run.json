@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-31T13:01:02+00:00",
+  "finished_at": "2026-12-31T14:01:06+00:00",
   "game_date": "2026-12-31",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -13,7 +13,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "ok",
+    "odds": "not_due",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -26,82 +26,18 @@
   },
   "tracking": {
     "status": "ok",
-    "reb_rows": 0,
-    "ast_rows": 0,
+    "reb_rows": 201,
+    "ast_rows": 201,
     "errors": []
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 885
+      "PROPLINE_API_KEY": 876
     },
-    "pulled": [
-      {
-        "matchup": "San Antonio Spurs @ Charlotte Hornets",
-        "type": "morning",
-        "status": "ok",
-        "rows": 368,
-        "markets": 8
-      },
-      {
-        "matchup": "Milwaukee Bucks @ Atlanta Hawks",
-        "type": "morning",
-        "status": "ok",
-        "rows": 386,
-        "markets": 8
-      },
-      {
-        "matchup": "Los Angeles Clippers @ Cleveland Cavaliers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 344,
-        "markets": 8
-      },
-      {
-        "matchup": "Orlando Magic @ Indiana Pacers",
-        "type": "morning",
-        "status": "ok",
-        "rows": 386,
-        "markets": 8
-      },
-      {
-        "matchup": "Denver Nuggets @ Minnesota Timberwolves",
-        "type": "morning",
-        "status": "ok",
-        "rows": 398,
-        "markets": 8
-      },
-      {
-        "matchup": "Brooklyn Nets @ Sacramento Kings",
-        "type": "morning",
-        "status": "ok",
-        "rows": 292,
-        "markets": 8
-      },
-      {
-        "matchup": "Los Angeles Lakers @ New Orleans Pelicans",
-        "type": "morning",
-        "status": "ok",
-        "rows": 254,
-        "markets": 8
-      },
-      {
-        "matchup": "Miami Heat @ Oklahoma City Thunder",
-        "type": "morning",
-        "status": "ok",
-        "rows": 322,
-        "markets": 8
-      },
-      {
-        "matchup": "New York Knicks @ Phoenix Suns",
-        "type": "morning",
-        "status": "ok",
-        "rows": 312,
-        "markets": 8
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "due": 9,
+    "due": 0,
     "pregame_pulled": false,
     "status": "ok"
   }
