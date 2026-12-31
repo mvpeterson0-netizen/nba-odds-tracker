@@ -1,15 +1,15 @@
 {
-  "finished_at": "2026-12-31T19:01:24+00:00",
+  "finished_at": "2026-12-31T20:01:15+00:00",
   "game_date": "2026-12-31",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
     "games_today": "ok",
     "results_yesterday": "ok",
-    "games_tomorrow": "failed",
+    "games_tomorrow": "ok",
     "standings": "ok",
-    "injuries": "failed",
-    "boxscores": "failed",
-    "tracking": "ok",
+    "injuries": "ok",
+    "boxscores": "ok",
+    "tracking": "not_due",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -17,44 +17,32 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "error": "PermanentFetchError: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+    "new_games": 0,
+    "player_rows": 0,
+    "unparsed": [],
+    "queued": 0,
+    "errors": [],
+    "rosters_fetched": 0
   },
   "tracking": {
-    "status": "ok",
-    "reb_rows": 0,
-    "ast_rows": 0,
-    "errors": []
+    "status": "not_due"
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 794
+      "PROPLINE_API_KEY": 780
     },
     "pulled": [
       {
-        "matchup": "Milwaukee Bucks @ Atlanta Hawks",
+        "matchup": "Denver Nuggets @ Minnesota Timberwolves",
         "type": "pregame",
         "status": "ok",
-        "rows": 306,
-        "markets": 8
-      },
-      {
-        "matchup": "Los Angeles Clippers @ Cleveland Cavaliers",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 346,
-        "markets": 8
-      },
-      {
-        "matchup": "Orlando Magic @ Indiana Pacers",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 368,
+        "rows": 398,
         "markets": 8
       }
     ],
     "errors": [],
-    "due": 3,
+    "due": 1,
     "pregame_pulled": true,
     "status": "ok"
   }
