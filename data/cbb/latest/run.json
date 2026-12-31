@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-31T17:01:25+00:00",
+  "finished_at": "2026-12-31T18:01:22+00:00",
   "game_date": "2026-12-31",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -15,7 +15,7 @@
     "games_tomorrow": "ok",
     "boxscores": "ok",
     "teamstats": "ok",
-    "torvik": "failed",
+    "torvik": "ok",
     "colors": "ok",
     "props": "ok",
     "projlog": "ok"
@@ -35,7 +35,9 @@
     "errors": []
   },
   "torvik": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://barttorvik.com/2027_team_results.csv"
+    "status": "ok",
+    "file": "2026-12-31.csv",
+    "rows": 365
   },
   "colors": {
     "status": "have",
@@ -44,19 +46,13 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 826
+      "PROPLINE_API_KEY": 811
     },
     "pulled": [],
     "errors": [],
     "events": 221,
     "p4_events": 0,
     "unmatched": [
-      "Bowie St. @ Howard",
-      "Regent @ Hampton",
-      "Sarah Lawrence @ Columbia",
-      "Monmouth @ Stony Brook",
-      "Southern Miss @ Georgia St.",
-      "Troy @ Appalachian St.",
       "Concordia (NE) @ North Dakota St.",
       "Park University-Gilbert @ Omaha",
       "Austin Peay @ Queen's University",
@@ -80,7 +76,13 @@
       "Cal State Bakersfield @ Utah Valley",
       "Florida International @ New Mexico St.",
       "North Florida @ Abilene Christian",
-      "Southeast Missouri St. @ Eastern Illinois"
+      "Southeast Missouri St. @ Eastern Illinois",
+      "Life Pacific @ San Diego St.",
+      "Middle Tennessee @ Jacksonville St.",
+      "Cal Poly @ UC Riverside",
+      "Eastern Kentucky @ West Florida",
+      "Southern Utah @ Eastern Washington",
+      "Marquette @ Creighton"
     ],
     "due": 0,
     "pregame_pulled": false,
@@ -94,7 +96,7 @@
   "projlog": {
     "status": "ok",
     "logged": 0,
-    "torvik_asof": "2026-12-30",
+    "torvik_asof": "2026-12-31",
     "unmatched": []
   }
 }
