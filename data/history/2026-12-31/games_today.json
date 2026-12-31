@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T23:00:49+00:00",
+  "fetched_at": "2026-12-31T23:31:04+00:00",
   "source": "espn",
   "count": 9,
   "game_date": "2026-12-31",
@@ -302,10 +302,10 @@
       "start_utc": "2026-12-31T21:00Z",
       "short_name": "DEN @ MIN",
       "state": "in",
-      "status": "10:27 - 4th",
+      "status": "32.5 - 4th",
       "completed": false,
       "period": 4,
-      "clock": "10:27",
+      "clock": "32.5",
       "venue": "Target Center",
       "neutral_site": false,
       "broadcasts": [
@@ -315,7 +315,7 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 86,
+        "score": 112,
         "winner": null,
         "record": "22-12",
         "home_record": "10-8",
@@ -323,11 +323,11 @@
         "leaders": {
           "points": {
             "player": "LaMelo Ball",
-            "value": "19"
+            "value": "23"
           },
           "rebounds": {
             "player": "Rudy Gobert",
-            "value": "9"
+            "value": "16"
           },
           "assists": {
             "player": "Jaden McDaniels",
@@ -335,7 +335,7 @@
           },
           "rating": {
             "player": "Rudy Gobert",
-            "value": "12 PTS, 9 REB, 3 BLK"
+            "value": "18 PTS, 16 REB, 4 BLK"
           }
         }
       },
@@ -343,7 +343,7 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 92,
+        "score": 119,
         "winner": null,
         "record": "18-13",
         "home_record": "6-7",
@@ -351,19 +351,19 @@
         "leaders": {
           "points": {
             "player": "Jamal Murray",
-            "value": "30"
+            "value": "32"
           },
           "rebounds": {
-            "player": "Cameron Johnson",
-            "value": "5"
+            "player": "Nikola Jokic",
+            "value": "9"
           },
           "assists": {
             "player": "Jamal Murray",
-            "value": "6"
+            "value": "8"
           },
           "rating": {
-            "player": "Jamal Murray",
-            "value": "30 PTS, 6 AST"
+            "player": "Cameron Johnson",
+            "value": "25 PTS, 6 AST, 3 STL"
           }
         }
       },
@@ -373,11 +373,11 @@
       "game_id": "401910231",
       "start_utc": "2026-12-31T23:00Z",
       "short_name": "BKN @ SAC",
-      "state": "pre",
-      "status": "12/31 - 6:00 PM EST",
+      "state": "in",
+      "status": "2:01 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "2:01",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -388,27 +388,27 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 0,
+        "score": 26,
         "winner": null,
         "record": "4-27",
         "home_record": "2-16",
         "away_record": "2-11",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
             "player": "Darius Acuff Jr.",
-            "value": "24.6"
+            "value": "7"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Domantas Sabonis",
-            "value": "12.6"
+            "value": "4"
           },
-          "assistsPerGame": {
-            "player": "Darius Acuff Jr.",
-            "value": "7.1"
+          "assists": {
+            "player": "Domantas Sabonis",
+            "value": "3"
           },
           "rating": {
-            "player": "Darius Acuff Jr.",
-            "value": "24.6 PPG, 3.5 RPG, 7.1 APG, 0.8 SPG, 0.3 BPG"
+            "player": "Domantas Sabonis",
+            "value": "6 PTS"
           }
         }
       },
@@ -416,36 +416,31 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 0,
+        "score": 21,
         "winner": null,
         "record": "12-21",
         "home_record": "5-11",
         "away_record": "7-10",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Julius Randle",
-            "value": "22.6"
+          "points": {
+            "player": "Trey Murphy III",
+            "value": "8"
           },
-          "reboundsPerGame": {
-            "player": "Day'Ron Sharpe",
-            "value": "8.0"
+          "rebounds": {
+            "player": "Danny Wolf",
+            "value": "2"
           },
-          "assistsPerGame": {
-            "player": "Julius Randle",
-            "value": "4.2"
+          "assists": {
+            "player": "Trey Murphy III",
+            "value": "1"
           },
           "rating": {
-            "player": "Julius Randle",
-            "value": "22.6 PPG, 6.7 RPG, 4.2 APG, 1.0 SPG, 0.1 BPG"
+            "player": "Trey Murphy III",
+            "value": "8 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "BKN -5.5",
-        "spread": 5.5,
-        "over_under": 224.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910232",
@@ -508,8 +503,8 @@
             "value": "36.2"
           },
           "reboundsPerGame": {
-            "player": "Walker Kessler",
-            "value": "11.4"
+            "player": "Luka Doncic",
+            "value": "6.3"
           },
           "assistsPerGame": {
             "player": "Luka Doncic",
@@ -525,7 +520,7 @@
         "provider": "Draft Kings",
         "details": "LAL -10.5",
         "spread": 10.5,
-        "over_under": 225.5
+        "over_under": 226.5
       }
     },
     {
@@ -683,7 +678,7 @@
         "provider": "Draft Kings",
         "details": "PHX -1.5",
         "spread": -1.5,
-        "over_under": 211.5
+        "over_under": 212.5
       }
     }
   ]
