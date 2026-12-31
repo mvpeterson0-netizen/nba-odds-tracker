@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-31T00:01:06+00:00",
+  "finished_at": "2026-12-31T00:31:23+00:00",
   "game_date": "2026-12-30",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -9,7 +9,7 @@
     "standings": "ok",
     "injuries": "ok",
     "boxscores": "ok",
-    "tracking": "ok",
+    "tracking": "not_due",
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
@@ -25,28 +25,17 @@
     "rosters_fetched": 0
   },
   "tracking": {
-    "status": "ok",
-    "reb_rows": 0,
-    "ast_rows": 0,
-    "errors": []
+    "status": "not_due"
   },
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 998
+      "PROPLINE_API_KEY": 987
     },
-    "pulled": [
-      {
-        "matchup": "Boston Celtics @ Chicago Bulls",
-        "type": "pregame",
-        "status": "ok",
-        "rows": 382,
-        "markets": 8
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "due": 1,
-    "pregame_pulled": true,
+    "due": 0,
+    "pregame_pulled": false,
     "status": "ok"
   }
 }
