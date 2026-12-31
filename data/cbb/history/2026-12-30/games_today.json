@@ -1,103 +1,19 @@
 {
-  "fetched_at": "2026-12-31T03:01:06+00:00",
+  "fetched_at": "2026-12-31T03:31:21+00:00",
   "source": "espn",
   "count": 9,
   "game_date": "2026-12-30",
   "division_i_games": 51,
   "rows": [
     {
-      "game_id": "401920899",
-      "start_utc": "2026-12-31T01:00Z",
-      "short_name": "CSU @ WIS",
-      "state": "in",
-      "status": "1:33 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "1:33",
-      "venue": "Kohl Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home": {
-        "team_id": "275",
-        "abbr": "WIS",
-        "name": "Wisconsin Badgers",
-        "score": 62,
-        "winner": null,
-        "record": "8-5",
-        "home_record": "6-1",
-        "away_record": "1-1",
-        "leaders": {
-          "points": {
-            "player": "Nolan Winter",
-            "value": "21"
-          },
-          "rebounds": {
-            "player": "Nolan Winter",
-            "value": "10"
-          },
-          "assists": {
-            "player": "Hayden Jones",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Nolan Winter",
-            "value": "21 PTS, 10 REB"
-          }
-        },
-        "conf_id": "7",
-        "conf": "Big Ten",
-        "rank": null,
-        "loc": "Wisconsin",
-        "nick": "Badgers"
-      },
-      "away": {
-        "team_id": "36",
-        "abbr": "CSU",
-        "name": "Colorado State Rams",
-        "score": 57,
-        "winner": null,
-        "record": "9-5",
-        "home_record": "7-1",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Jase Butler",
-            "value": "15"
-          },
-          "rebounds": {
-            "player": "Carey Booth",
-            "value": "8"
-          },
-          "assists": {
-            "player": "Josh Pascarelli",
-            "value": "4"
-          },
-          "rating": {
-            "player": "Jase Butler",
-            "value": "15 PTS"
-          }
-        },
-        "conf_id": "21",
-        "conf": null,
-        "rank": null,
-        "loc": "Colorado State",
-        "nick": "Rams"
-      },
-      "espn_line": null,
-      "date": "2026-12-30",
-      "p4": true
-    },
-    {
       "game_id": "401918099",
       "start_utc": "2026-12-31T01:00Z",
       "short_name": "LOU @ VT",
-      "state": "in",
-      "status": "4:35 - 2nd",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 2,
-      "clock": "4:35",
+      "clock": "0:00",
       "venue": "Cassell Coliseum",
       "neutral_site": false,
       "broadcasts": [
@@ -107,27 +23,27 @@
         "team_id": "259",
         "abbr": "VT",
         "name": "Virginia Tech Hokies",
-        "score": 71,
-        "winner": null,
-        "record": "11-3",
-        "home_record": "8-1",
+        "score": 80,
+        "winner": false,
+        "record": "11-4",
+        "home_record": "8-2",
         "away_record": "0-1",
         "leaders": {
           "points": {
             "player": "Jaylen Curry",
-            "value": "18"
+            "value": "21"
           },
           "rebounds": {
             "player": "Amani Hansberry",
-            "value": "6"
+            "value": "7"
           },
           "assists": {
             "player": "Butta Johnson",
             "value": "3"
           },
           "rating": {
-            "player": "Jaylen Curry",
-            "value": "18 PTS"
+            "player": "Butta Johnson",
+            "value": "17 PTS"
           }
         },
         "conf_id": "2",
@@ -140,27 +56,27 @@
         "team_id": "97",
         "abbr": "LOU",
         "name": "Louisville Cardinals",
-        "score": 71,
-        "winner": null,
-        "record": "9-4",
+        "score": 84,
+        "winner": true,
+        "record": "10-4",
         "home_record": "5-1",
-        "away_record": "0-2",
+        "away_record": "1-2",
         "leaders": {
           "points": {
-            "player": "De'Shayne Montgomery",
-            "value": "14"
+            "player": "Jackson Shelstad",
+            "value": "16"
           },
           "rebounds": {
             "player": "Flory Bidunga",
             "value": "8"
           },
           "assists": {
-            "player": "Flory Bidunga",
-            "value": "4"
+            "player": "Jackson Shelstad",
+            "value": "5"
           },
           "rating": {
-            "player": "De'Shayne Montgomery",
-            "value": "14 PTS"
+            "player": "Flory Bidunga",
+            "value": "15 PTS, 8 REB"
           }
         },
         "conf_id": "2",
@@ -756,6 +672,90 @@
         "rank": null,
         "loc": "California",
         "nick": "Golden Bears"
+      },
+      "espn_line": null,
+      "date": "2026-12-30",
+      "p4": true
+    },
+    {
+      "game_id": "401920899",
+      "start_utc": "2026-12-31T01:00Z",
+      "short_name": "CSU @ WIS",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Kohl Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home": {
+        "team_id": "275",
+        "abbr": "WIS",
+        "name": "Wisconsin Badgers",
+        "score": 69,
+        "winner": true,
+        "record": "9-5",
+        "home_record": "7-1",
+        "away_record": "1-1",
+        "leaders": {
+          "points": {
+            "player": "Nolan Winter",
+            "value": "21"
+          },
+          "rebounds": {
+            "player": "Nolan Winter",
+            "value": "10"
+          },
+          "assists": {
+            "player": "Hayden Jones",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Nolan Winter",
+            "value": "21 PTS, 10 REB"
+          }
+        },
+        "conf_id": "7",
+        "conf": "Big Ten",
+        "rank": null,
+        "loc": "Wisconsin",
+        "nick": "Badgers"
+      },
+      "away": {
+        "team_id": "36",
+        "abbr": "CSU",
+        "name": "Colorado State Rams",
+        "score": 61,
+        "winner": false,
+        "record": "9-6",
+        "home_record": "7-1",
+        "away_record": "0-2",
+        "leaders": {
+          "points": {
+            "player": "Jase Butler",
+            "value": "15"
+          },
+          "rebounds": {
+            "player": "Carey Booth",
+            "value": "9"
+          },
+          "assists": {
+            "player": "Jase Butler",
+            "value": "4"
+          },
+          "rating": {
+            "player": "Jase Butler",
+            "value": "15 PTS"
+          }
+        },
+        "conf_id": "21",
+        "conf": null,
+        "rank": null,
+        "loc": "Colorado State",
+        "nick": "Rams"
       },
       "espn_line": null,
       "date": "2026-12-30",
