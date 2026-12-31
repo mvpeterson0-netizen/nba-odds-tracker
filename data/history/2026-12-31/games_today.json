@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:01:07+00:00",
+  "fetched_at": "2026-12-31T19:01:18+00:00",
   "source": "espn",
   "count": 9,
   "game_date": "2026-12-31",
@@ -8,11 +8,11 @@
       "game_id": "401910226",
       "start_utc": "2026-12-31T18:00Z",
       "short_name": "SA @ CHA",
-      "state": "pre",
-      "status": "12/31 - 1:00 PM EST",
+      "state": "in",
+      "status": "5:12 - 2nd",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 2,
+      "clock": "5:12",
       "venue": "Spectrum Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,27 +23,27 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 0,
+        "score": 47,
         "winner": null,
         "record": "14-18",
         "home_record": "9-9",
         "away_record": "5-9",
         "leaders": {
-          "pointsPerGame": {
+          "points": {
+            "player": "Grayson Allen",
+            "value": "11"
+          },
+          "rebounds": {
             "player": "Brandon Miller",
-            "value": "19.9"
+            "value": "4"
           },
-          "reboundsPerGame": {
-            "player": "Moussa Diabate",
-            "value": "10.0"
-          },
-          "assistsPerGame": {
-            "player": "Dennis Schroder",
-            "value": "4.2"
+          "assists": {
+            "player": "Naz Reid",
+            "value": "3"
           },
           "rating": {
-            "player": "Naz Reid",
-            "value": "17.8 PPG, 8.7 RPG, 2.6 APG, 1.0 SPG, 0.7 BPG"
+            "player": "Grayson Allen",
+            "value": "11 PTS"
           }
         }
       },
@@ -51,36 +51,31 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 0,
+        "score": 42,
         "winner": null,
         "record": "29-6",
         "home_record": "13-4",
         "away_record": "16-2",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Victor Wembanyama",
-            "value": "31.7"
-          },
-          "reboundsPerGame": {
-            "player": "Victor Wembanyama",
-            "value": "12.5"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "Stephon Castle",
-            "value": "6.9"
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Victor Wembanyama",
+            "value": "5"
+          },
+          "assists": {
+            "player": "Stephon Castle",
+            "value": "6"
           },
           "rating": {
-            "player": "Victor Wembanyama",
-            "value": "31.7 PPG, 12.5 RPG, 2.9 APG, 1.3 SPG, 3.7 BPG"
+            "player": "Stephon Castle",
+            "value": "17 PTS, 6 AST"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "SA -8.5",
-        "spread": 8.5,
-        "over_under": 204.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910227",
@@ -312,9 +307,9 @@
       },
       "espn_line": {
         "provider": "Draft Kings",
-        "details": "IND -2.5",
-        "spread": -2.5,
-        "over_under": 217.5
+        "details": "IND -1.5",
+        "spread": -1.5,
+        "over_under": 216.5
       }
     },
     {

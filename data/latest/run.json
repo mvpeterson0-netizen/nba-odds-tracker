@@ -1,14 +1,14 @@
 {
-  "finished_at": "2026-12-31T18:01:20+00:00",
+  "finished_at": "2026-12-31T19:01:24+00:00",
   "game_date": "2026-12-31",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
     "games_today": "ok",
     "results_yesterday": "ok",
-    "games_tomorrow": "ok",
+    "games_tomorrow": "failed",
     "standings": "ok",
-    "injuries": "ok",
-    "boxscores": "ok",
+    "injuries": "failed",
+    "boxscores": "failed",
     "tracking": "ok",
     "espn_news": "ok",
     "updates": "ok",
@@ -17,12 +17,7 @@
     "defense_ranks": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
-    "unparsed": [],
-    "queued": 0,
-    "errors": [],
-    "rosters_fetched": 0
+    "error": "PermanentFetchError: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
   },
   "tracking": {
     "status": "ok",
@@ -33,12 +28,34 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 812
+      "PROPLINE_API_KEY": 794
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Milwaukee Bucks @ Atlanta Hawks",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 306,
+        "markets": 8
+      },
+      {
+        "matchup": "Los Angeles Clippers @ Cleveland Cavaliers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 346,
+        "markets": 8
+      },
+      {
+        "matchup": "Orlando Magic @ Indiana Pacers",
+        "type": "pregame",
+        "status": "ok",
+        "rows": 368,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
-    "pregame_pulled": false,
+    "due": 3,
+    "pregame_pulled": true,
     "status": "ok"
   }
 }
