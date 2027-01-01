@@ -149,6 +149,17 @@ def test_build_teams_matchups_model_gap_and_ats_ou(tmp_path):
     assert t["AAA"]["season"]["g"] == 3 and t["AAA"]["l5"] is None and t["AAA"]["tv_name"] == "Michigan St."
     assert out["torvik"]["asof"] == "2026-12-08" and out["model_version"] == tm.MODEL_VERSION == "2.0"
 
+    assert set(out["previews"]) == {"up"} and out["previews"]["up"] == up["proj"]      # unplayed games only, same model line
+    assert all(t[x]["tv"][f"{k}_rk"] >= 1 for x in ("AAA", "BBB") for k in ("adjoe", "adjde", "adjt"))
+    better = min(("AAA", "BBB"), key=lambda x: t[x]["tv"]["adjde"])                    # fewer points allowed ranks higher
+    other = "BBB" if better == "AAA" else "AAA"
+    assert t[better]["tv"]["adjde_rk"] < t[other]["tv"]["adjde_rk"]
+
+    # no captured line: still previewed, not a matchup, and an early ESPN line never turns into one
+    games["up"]["early"] = {"sp": -2.5, "tot": 149.5}
+    out = tm.build_teams(tmp_path, {**cbb, "game_lines": {}}, datetime(2026, 12, 8, 20, tzinfo=timezone.utc))
+    assert set(out["previews"]) == {"up"} and out["matchups"] == []
+
 
 def test_build_teams_without_ratings_or_box_scores_still_returns(tmp_path):
     out = tm.build_teams(tmp_path, {})

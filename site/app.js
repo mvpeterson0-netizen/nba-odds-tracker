@@ -122,8 +122,8 @@ function propsLog(px = D.props) {
 
 // ---------- router ----------
 // NBA:  #/board  #/results  #/signals  #/defense  #/log  #/guide  #/player/<id>[/<market>]
-// CBB:  #/cbb/board  #/cbb/teams  #/cbb/results  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
-const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 points · 2026–27" };
+// CBB:  #/cbb/board (the Slate)  #/cbb/game/<id>  #/cbb/players  #/cbb/teams  #/cbb/results  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
+const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 college · 2026–27" };
 const FOOT = {
   nba: `Games, results and player news: ESPN public data feeds (unofficial; can change without notice).
     Lines: <a href="https://prop-line.com">PropLine</a> (props: DraftKings, FanDuel), captured about 3 hours before tip — not closing lines.
@@ -140,6 +140,7 @@ const hashFor = (m) => (m === "cbb" ? "#/cbb/board" : "#/board");
 function setMode(m) {
   if (m !== MODE) { P.game = ""; P.q = ""; }          // game ids and searches don't carry across sections
   MODE = m;
+  document.body.classList.toggle("cbb", m === "cbb");          // Saturday-stage look (stage.css)
   try { localStorage.setItem("dime-mode", m); } catch { /* private mode: just don't remember */ }
   document.querySelectorAll("#mode a").forEach((a) => { const on = a.dataset.mode === m; a.classList.toggle("on", on); a.setAttribute("aria-current", on ? "true" : "false"); });
   const sub = document.getElementById("brand-sub"); if (sub) sub.textContent = SUB[m];
@@ -192,7 +193,7 @@ function render() {
   if (mode === "nba" && ["games", "odds", "standings", "injuries"].includes(tab)) { location.replace("#/board"); return; }   // removed pages
   const modeChanged = mode !== MODE;
   setMode(mode);
-  const active = tab === "player" ? "board" : tab || "board";
+  const active = tab === "player" ? (mode === "cbb" ? "players" : "board") : tab === "game" ? "board" : tab || "board";
   drawTabs(active);
   if (modeChanged) renderStatus();
   if (modeChanged && mode === "cbb" && D.cbb !== undefined) refresh();   // it isn't re-fetched while hidden: catch up now

@@ -146,6 +146,18 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
             unmatched.append(t.get("name") or ab)
         teams.append(row)
     tv_of = {t["abbr"]: t.get("tv") for t in teams}
+    # National rank of each adjusted rating, 1 = best (tempo: 1 = fastest)
+    for k, rev in (("adjoe", True), ("adjde", False), ("adjt", True)):
+        order = sorted((t[k] for t in tv_rows if t.get(k) is not None), reverse=rev)
+        for t in teams:
+            if (t.get("tv") or {}).get(k) is not None:
+                t["tv"][f"{k}_rk"] = order.index(t["tv"][k]) + 1
+
+    def projected(g: dict) -> dict | None:
+        h, a = tv_of.get(g.get("home")), tv_of.get(g.get("away"))
+        if not h or not a:
+            return None
+        return models.project(models.CURRENT, h, a, avg_eff, {"avg_adjt": avg_adjt, "neutral": bool(g.get("neu"))})
 
     # ---- matchups: every game with a captured line
     ats, ou = defaultdict(lambda: [0, 0, 0]), defaultdict(lambda: [0, 0, 0])
@@ -158,10 +170,9 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
              "final": bool(g.get("final")), "hs": g.get("hs"), "as": g.get("as"), "state": g.get("state"), "status": g.get("status"),
              "sp": line.get("sp"), "tot": line.get("tot"), "book": line.get("book"),
              "am_sp": (line.get("am") or {}).get("sp"), "am_tot": (line.get("am") or {}).get("tot"), "mb": line.get("mb")}
-        h, a = tv_of.get(g["home"]), tv_of.get(g["away"])
         if g.get("neu"):
             m["neu"] = True
-        pr = models.project(models.CURRENT, h, a, avg_eff, {"avg_adjt": avg_adjt, "neutral": bool(g.get("neu"))}) if h and a else None
+        pr = projected(g)
         if pr:
             m["proj"] = pr
             if m["sp"] is not None:
@@ -195,6 +206,8 @@ def build_teams(data_dir: Path, cbb: dict, now: datetime | None = None) -> dict:
         "team_games": sum(len(v) for v in paired.values()) // 2,
         "teams": [t for t in teams if t["season"] or t.get("tv")],
         "matchups": matchups,
+        # model line for every game not yet played, with or without a market line (Slate, matchup page)
+        "previews": {gid: p for gid, g in (cbb.get("games") or {}).items() if not g.get("final") and (p := projected(g))},
     }
 
 
