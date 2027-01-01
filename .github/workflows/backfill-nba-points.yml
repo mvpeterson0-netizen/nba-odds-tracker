@@ -1,0 +1,24 @@
+name: Backfill 2025-26 NBA points lines (one time)
+on:
+  push:
+    branches: [backfill/nba-points-2025-26]
+    paths: [tools/backfill_nba_points.py, .github/workflows/backfill-nba-points.yml]
+permissions:
+  contents: write
+concurrency:
+  group: backfill-nba-points
+  cancel-in-progress: false
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: backfill/nba-points-2025-26
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          python3 tools/backfill_nba_points.py
+        env:
+          ODDS_API_KEY_20K: ${{ secrets.ODDS_API_KEY_20K }}
