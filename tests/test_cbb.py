@@ -439,6 +439,33 @@ def test_game_lines_spread_is_espn_homes_when_the_feed_swaps_the_teams():
     assert gl["sp"] == -5.5 and gl["am"]["sp"] == -5.0 and gl["swap"] is True
 
 
+@pytest.mark.parametrize("home, away, names, want", [
+    ("Kentucky Wildcats", "Gardner-Webb Runnin\u00b4 Bulldogs", ["Gardner-Webb", "Kentucky"], "Kentucky"),
+    ("South Carolina Gamecocks", "South Carolina State Bulldogs", ["South Carolina State", "South Carolina"], "South Carolina"),
+    ("South Carolina State Bulldogs", "South Carolina Gamecocks", ["South Carolina State", "South Carolina"], "South Carolina State"),
+    ("Miami-Florida Hurricanes", "North Carolina State Wolfpack", ["NC State", "Miami FL"], "Miami FL"),     # only the away name is recognized
+    ("Arkansas Razorbacks", "Texas-Rio Grande Valley Vaqueros", ["UT Rio Grande Valley", "Arkansas"], "Arkansas"),
+    ("Duke Blue Devils", "Kansas Jayhawks", ["Duke Blue Devils", "Kansas Jayhawks"], "Duke Blue Devils"),    # full names, as before 12/28
+    ("Duke Blue Devils", "Kansas Jayhawks", ["Foo", "Bar"], None),                                           # no guess
+    ("Duke Blue Devils", "Kansas Jayhawks", [], None),
+])
+def test_home_outcome_with_school_only_names(home, away, names, want):
+    from cbb_tracker.teams import home_outcome
+    assert home_outcome(names, home, away) == want
+    assert home_outcome(names[::-1], home, away) == want
+
+
+def test_game_lines_spread_from_school_only_names():
+    from cbb_tracker.build import _game_lines
+    mr = [{"game_id": "g", "start_utc": "2026-12-29T00:00Z", "home": {"name": "Kentucky Wildcats"}, "away": {"name": "Duke Blue Devils"}}]
+    for h, a, swap in (("Kentucky Wildcats", "Duke Blue Devils", False), ("Duke Blue Devils", "Kentucky Wildcats", True)):
+        caps = [{"event_id": "e", "commence_utc": "2026-12-29T00:00:00Z", "minutes_before": "58", "captured_at": "2026-12-28T23:02:00Z",
+                 "home_team": h, "away_team": a, "book": "draftkings", "market": "spreads", "name": n, "point": p, "price": "-110",
+                 "pull_type": "pregame"} for n, p in (("Duke", "-3.5"), ("Kentucky", "3.5"))]
+        gl = _game_lines(caps, mr, {})["g"]
+        assert gl["sp"] == 3.5 and bool(gl.get("swap")) is swap
+
+
 def test_build_game_lines_home_spread_total_and_movement(tmp_path):
     from cbb_tracker.build import _game_lines
     caps = []

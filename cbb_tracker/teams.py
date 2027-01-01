@@ -64,6 +64,27 @@ def same_team(a: str, b: str) -> int:
     return 1 if _loose(ka, kb) else 0
 
 
+def _lead(short: str, full: str) -> int:
+    """Words in `short` when it is how `full` starts ("Kentucky" -> "Kentucky Wildcats"), else 0."""
+    a, b = team_key(short).split(), team_key(full).split()
+    return len(a) if a and b[:len(a)] == a else 0
+
+
+def home_outcome(names: list[str], home: str, away: str) -> str | None:
+    """Which of a game's spread outcome names is the home team's. Since 2026-12-28 the feed names outcomes by school only
+    ("Kentucky") while the event keeps the full name ("Kentucky Wildcats"), sometimes with its own spelling for one side
+    ("Miami FL", "UT Rio Grande Valley"). So both names are placed together, and knowing one side settles the other.
+    None when they can't be told apart: a missing spread beats one with the wrong sign."""
+    names = list(dict.fromkeys(names))
+    if home in names:
+        return home
+    if len(names) != 2:
+        return names[0] if len(names) == 1 and _lead(names[0], home) > _lead(names[0], away) else None
+    x, y = names
+    as_listed, flipped = _lead(x, home) + _lead(y, away), _lead(y, home) + _lead(x, away)
+    return None if as_listed == flipped else x if as_listed > flipped else y
+
+
 def _t(s):
     try:
         return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
