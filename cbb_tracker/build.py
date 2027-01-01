@@ -22,7 +22,7 @@ from nba_tracker.refresh import upcoming_rows
 from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, line_history, norm_name, write_site
 
 from . import colors, shots
-from .teams import find_game, is_swapped
+from .teams import find_game, home_outcome, is_swapped
 
 MARKETS = [{"id": "player_points", "short": "PTS", "label": "Points", "stat": "pts"}]
 MK = "player_points"
@@ -30,11 +30,12 @@ ET = ZoneInfo("America/New_York")
 KEEP_DAYS = 2      # games without lines are dropped from the site file once they are older than this
 
 
-def _snap(rows: list[dict], home: str) -> dict:
+def _snap(rows: list[dict], home: str, away: str) -> dict:
     """One capture's rows (both markets) -> {sp: home spread, spp: its price, tot: total, op/up: over/under prices}."""
     out: dict = {}
+    mine = home_outcome([r["name"] for r in rows if r["market"] == "spreads"], home, away)
     for r in rows:
-        if r["market"] == "spreads" and r["name"] == home:
+        if r["market"] == "spreads" and mine is not None and r["name"] == mine:
             out["sp"], out["spp"] = _f(r["point"]), _f(r["price"])
         elif r["market"] == "totals" and r["name"] == "Over":
             out["tot"], out["op"] = _f(r["point"]), _f(r["price"])
@@ -56,18 +57,18 @@ def _game_lines(caps: list[dict], match_rows: list[dict], games: dict) -> dict:
             continue
         # The spread kept is ESPN's home team's, so find that team under the odds feed's name for it.
         swap = is_swapped(hit["home"]["name"], hit["away"]["name"], first["home_team"], first["away_team"])
-        home = first["away_team"] if swap else first["home_team"]
+        home, away = (first["away_team"], first["home_team"]) if swap else (first["home_team"], first["away_team"])
         per = {}
         for book, by_time in books.items():
             times = sorted(by_time)
-            cur = _snap(by_time[times[-1]], home)
+            cur = _snap(by_time[times[-1]], home, away)
             if "sp" not in cur and "tot" not in cur:
                 continue
             cur.update({"cap": times[-1], "mb": int(_f(by_time[times[-1]][0]["minutes_before"]) or 0),
                         "pt": by_time[times[-1]][0].get("pull_type") or "pregame"})
             am_t = next((t for t in times if by_time[t][0].get("pull_type") == "morning"), None)
             if am_t and am_t != times[-1]:
-                cur["am"] = _snap(by_time[am_t], home)
+                cur["am"] = _snap(by_time[am_t], home, away)
             per[book] = cur
         prim = next((b for b in BOOK_ORDER if b in per), None)
         if prim:
