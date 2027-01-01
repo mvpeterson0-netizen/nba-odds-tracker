@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T23:31:04+00:00",
+  "fetched_at": "2027-01-01T00:00:47+00:00",
   "source": "espn",
   "count": 9,
   "game_date": "2026-12-31",
@@ -301,11 +301,11 @@
       "game_id": "401910230",
       "start_utc": "2026-12-31T21:00Z",
       "short_name": "DEN @ MIN",
-      "state": "in",
-      "status": "32.5 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "32.5",
+      "clock": "0.0",
       "venue": "Target Center",
       "neutral_site": false,
       "broadcasts": [
@@ -315,10 +315,10 @@
         "team_id": "16",
         "abbr": "MIN",
         "name": "Minnesota Timberwolves",
-        "score": 112,
-        "winner": null,
-        "record": "22-12",
-        "home_record": "10-8",
+        "score": 114,
+        "winner": false,
+        "record": "22-13",
+        "home_record": "10-9",
         "away_record": "12-4",
         "leaders": {
           "points": {
@@ -330,12 +330,12 @@
             "value": "16"
           },
           "assists": {
-            "player": "Jaden McDaniels",
+            "player": "Cody Williams",
             "value": "5"
           },
           "rating": {
             "player": "Rudy Gobert",
-            "value": "18 PTS, 16 REB, 4 BLK"
+            "value": "20 PTS, 16 REB, 4 BLK"
           }
         }
       },
@@ -343,11 +343,11 @@
         "team_id": "7",
         "abbr": "DEN",
         "name": "Denver Nuggets",
-        "score": 119,
-        "winner": null,
-        "record": "18-13",
+        "score": 123,
+        "winner": true,
+        "record": "19-13",
         "home_record": "6-7",
-        "away_record": "11-6",
+        "away_record": "13-6",
         "leaders": {
           "points": {
             "player": "Jamal Murray",
@@ -355,7 +355,7 @@
           },
           "rebounds": {
             "player": "Nikola Jokic",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Jamal Murray",
@@ -363,7 +363,7 @@
           },
           "rating": {
             "player": "Cameron Johnson",
-            "value": "25 PTS, 6 AST, 3 STL"
+            "value": "27 PTS, 6 AST"
           }
         }
       },
@@ -374,10 +374,10 @@
       "start_utc": "2026-12-31T23:00Z",
       "short_name": "BKN @ SAC",
       "state": "in",
-      "status": "2:01 - 1st",
+      "status": "2:22 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "2:01",
+      "period": 2,
+      "clock": "2:22",
       "venue": "Golden 1 Center",
       "neutral_site": false,
       "broadcasts": [
@@ -388,7 +388,7 @@
         "team_id": "23",
         "abbr": "SAC",
         "name": "Sacramento Kings",
-        "score": 26,
+        "score": 49,
         "winner": null,
         "record": "4-27",
         "home_record": "2-16",
@@ -396,19 +396,19 @@
         "leaders": {
           "points": {
             "player": "Darius Acuff Jr.",
-            "value": "7"
+            "value": "11"
           },
           "rebounds": {
             "player": "Domantas Sabonis",
-            "value": "4"
+            "value": "5"
           },
           "assists": {
-            "player": "Domantas Sabonis",
+            "player": "Darius Acuff Jr.",
             "value": "3"
           },
           "rating": {
             "player": "Domantas Sabonis",
-            "value": "6 PTS"
+            "value": "8 PTS"
           }
         }
       },
@@ -416,7 +416,7 @@
         "team_id": "17",
         "abbr": "BKN",
         "name": "Brooklyn Nets",
-        "score": 21,
+        "score": 56,
         "winner": null,
         "record": "12-21",
         "home_record": "5-11",
@@ -424,19 +424,19 @@
         "leaders": {
           "points": {
             "player": "Trey Murphy III",
-            "value": "8"
+            "value": "14"
           },
           "rebounds": {
             "player": "Danny Wolf",
-            "value": "2"
+            "value": "4"
           },
           "assists": {
-            "player": "Trey Murphy III",
-            "value": "1"
+            "player": "Mikel Brown Jr.",
+            "value": "3"
           },
           "rating": {
             "player": "Trey Murphy III",
-            "value": "8 PTS"
+            "value": "14 PTS"
           }
         }
       },
@@ -517,7 +517,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LAL -10.5",
         "spread": 10.5,
         "over_under": 226.5
@@ -596,7 +596,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OKC -2.5",
         "spread": -2.5,
         "over_under": 226.5
@@ -675,10 +675,10 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
-        "details": "PHX -1.5",
-        "spread": -1.5,
-        "over_under": 212.5
+        "provider": "DraftKings",
+        "details": "NY -1.5",
+        "spread": 1.5,
+        "over_under": 214.5
       }
     }
   ]
