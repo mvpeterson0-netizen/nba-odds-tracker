@@ -1,0 +1,23 @@
+name: Backfill 2025-26 box scores (one time, free)
+on:
+  push:
+    branches: [backfill/nba-points-2025-26]
+    paths: [tools/backfill_box_2025_26.py, .github/workflows/backfill-box.yml]
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: backfill/nba-points-2025-26
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          python3 tools/backfill_box_2025_26.py
