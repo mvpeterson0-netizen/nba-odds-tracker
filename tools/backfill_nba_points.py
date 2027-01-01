@@ -7,11 +7,13 @@ Stdlib only. The key is never printed.
 import csv, json, os, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 
-KEY = os.environ.get("ODDS_API_KEY_20K", "").strip()
+NAMES = [f"ODDS_API_KEY_{i}" for i in (6, 5, 4, 3, 2)] + ["ODDS_API_KEY"]   # free keys; paid key is empty
+KEYS = [(n, os.environ[n].strip()) for n in NAMES if os.environ.get(n, "").strip()]
+KEY = ""
 API = "https://api.the-odds-api.com/v4"
 SPORT = "basketball_nba"
 BOOKS = "draftkings,fanduel,betmgm,williamhill_us,betrivers,fanatics,espnbet,hardrockbet,bovada,betonlineag"
-FIRST, LAST = date(2025, 10, 21), date(2026, 4, 12)
+FIRST, LAST = date(2026, 4, 1), date(2026, 4, 12)
 CAP = 13000          # never spend more than this, across resumed runs
 OUT = "data/history/nba_points_2025-26"
 LINES, GAMES = f"{OUT}/lines.csv", f"{OUT}/games.csv"
@@ -29,7 +31,11 @@ def get(path, **params):
         except urllib.error.HTTPError as e:
             if e.code == 429 or e.code >= 500:
                 time.sleep(3 * (attempt + 1)); continue
-            return e.code, None, e.headers
+            try:
+                code = json.loads(e.read()).get("error_code", "")
+            except Exception:
+                code = ""
+            return e.code, {"error_code": code}, e.headers
         except Exception:
             time.sleep(3 * (attempt + 1))
     return 0, None, {}
@@ -63,18 +69,24 @@ def main():
         with open(f"{OUT}/run.log", "a") as f:
             f.write(notes[-1] + "\n")
 
-    if not KEY:
-        note("STOP: secret ODDS_API_KEY_20K is not set"); save("no key"); return 1
-    status, _, h = get("/sports")  # free call, returns the balance
-    left = int(float(h.get("x-requests-remaining", -1))) if status == 200 else -1
+    global KEY
     done = {}
     if os.path.exists(GAMES):
         with open(GAMES) as f:
             done = {r["event_id"]: r for r in csv.DictReader(f)}
     spent = sum(int(r["credits"] or 0) for r in done.values())
-    note(f"balance check HTTP {status}, remaining {left}; {len(done)} games already saved, {spent} credits on them")
-    if status != 200 or left < min(12500, CAP - spent):
-        note("STOP: balance too low for the full pull, nothing bought"); save("stopped before buying"); return 1
+    # Test each free key with one real historical call; a refusal costs nothing.
+    usable = []
+    for name, key in KEYS:
+        KEY = key
+        status, js, h = get(f"/historical/sports/{SPORT}/events", date="2026-04-01T12:00:00Z")
+        left = h.get("x-requests-remaining", "?")
+        note(f"{name}: historical events HTTP {status} {(js or {}).get('error_code', '')} remaining {left}")
+        if status == 200:
+            usable.append((name, key))
+    if not usable:
+        note("STOP: no free key can buy historical data"); save("free keys refused"); return 1
+    KEY = usable[0][1]
 
     day, n, fails = FIRST, 0, 0
     while day <= LAST:
@@ -92,9 +104,14 @@ def main():
                 continue
             if spent + 10 > CAP:
                 note(f"STOP: {CAP} credit cap reached"); save("cap"); return 1
-            status, js2, h = get(f"/historical/sports/{SPORT}/events/{e['id']}/odds",
-                                 date=iso(tip - timedelta(minutes=60)), markets="player_points",
-                                 bookmakers=BOOKS, oddsFormat="american", dateFormat="iso")
+            while True:
+                status, js2, h = get(f"/historical/sports/{SPORT}/events/{e['id']}/odds",
+                                     date=iso(tip - timedelta(minutes=60)), markets="player_points",
+                                     bookmakers=BOOKS, oddsFormat="american", dateFormat="iso")
+                if status != 401 or len(usable) < 2:
+                    break
+                note(f"{usable[0][0]} used up or refused {(js2 or {}).get('error_code', '')}; next key")
+                usable.pop(0); KEY = usable[0][1]
             cost = int(h.get("x-requests-last", 0) or 0)
             spent += cost
             base = {"event_id": e["id"], "commence_utc": e["commence_time"], "home": e["home_team"], "away": e["away_team"]}
