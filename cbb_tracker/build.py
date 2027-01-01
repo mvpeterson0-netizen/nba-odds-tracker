@@ -19,7 +19,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from nba_tracker.refresh import upcoming_rows
-from nba_tracker.build import BOOK_ORDER, _f, _json, _read, bet_links, line_history, norm_name, write_site
+from nba_tracker.build import BOOK_ORDER, SLIP_RE, _f, _json, _read, bet_links, line_history, norm_name, write_site
 
 from . import colors, shots
 from .teams import find_game, home_outcome, is_swapped
@@ -82,6 +82,45 @@ def _game_lines(caps: list[dict], match_rows: list[dict], games: dict) -> dict:
             out[hit["game_id"]] = {**per[prim], "book": prim, "alt": {b: v for b, v in per.items() if b != prim}}
             if swap:
                 out[hit["game_id"]]["swap"] = True      # the score of rows logged before this was handled needs it (model_score.py)
+    return out
+
+
+def _game_bets(rows: list[dict], match_rows: list[dict], now: datetime) -> dict:
+    """Newest FanDuel / DraftKings price and bet-slip link for games that haven't tipped (lines.save_links):
+    {gid: {book: {cap, h, a, o, u}}}, each side {pt, price, url}. h/a are ESPN's home and away team. The two books can name
+    teams differently, so sides are settled per book, and a pair whose numbers don't mirror each other is left out."""
+    by: dict[str, dict] = defaultdict(lambda: defaultdict(list))
+    for r in rows:
+        try:
+            if datetime.fromisoformat(r["commence_utc"].replace("Z", "+00:00")) > now and r["book"] in SLIP_RE:
+                by[r["event_id"]][r["book"]].append(r)
+        except (KeyError, ValueError, AttributeError):
+            continue
+    out: dict[str, dict] = {}
+    for books in by.values():
+        first = next(iter(books.values()))[0]
+        hit = find_game(first["home_team"], first["away_team"], first["commence_utc"], match_rows)
+        if not hit:
+            continue
+        home, away = first["home_team"], first["away_team"]
+        if is_swapped(hit["home"]["name"], hit["away"]["name"], home, away):
+            home, away = away, home
+        for book, rs in books.items():
+            spreads = [r for r in rs if r["market"] == "spreads"]
+            mine = home_outcome([r["name"] for r in spreads], home, away)
+            e: dict = {}
+            for r in rs:
+                key = {"Over": "o", "Under": "u"}.get(r["name"]) if r["market"] == "totals" else \
+                    None if mine is None else "h" if r["name"] == mine else "a"
+                pt, price = _f(r["point"]), _f(r["price"])
+                if key and pt is not None and price is not None:
+                    url = r.get("outcome_link") or ""
+                    e[key] = {"pt": pt, "price": price, "url": url if SLIP_RE[book].match(url) else None}
+            for x, y, sign in (("h", "a", -1), ("o", "u", 1)):
+                if x in e and y in e and e[x]["pt"] != sign * e[y]["pt"]:
+                    del e[x], e[y]
+            if e:
+                out.setdefault(hit["game_id"], {})[book] = {"cap": rs[0]["captured_at"], **e}
     return out
 
 
@@ -240,6 +279,7 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
         "links": bet_links(_read(data_dir / "prop_links.csv"),
                            lambda ev, commence, player: slip_ids.get((ev, norm_name(player or ""))), now),
         "game_lines": game_lines,
+        "game_bets": _game_bets(_read(data_dir / "game_links.csv"), match_rows, now),
         "glow": colors.glow_by_abbr(data_dir, games),
         "pulls": pull_log[-60:],
         "unmatched": {"games": sorted(unmatched_games), "players": sorted(unmatched_players)},

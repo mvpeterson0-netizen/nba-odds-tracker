@@ -484,6 +484,54 @@ def test_early_line_only_when_espn_has_one():
     assert build._early(None) is None and build._early({"spread": None}) is None
 
 
+def _link_row(book, market, name, point, price, url="auto", ev="e1", start="2026-11-05T00:30:00Z"):
+    good = {"fanduel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.1&selectionId=7",
+            "draftkings": "https://sportsbook.draftkings.com/?outcomes=0HC1P250_1"}[book]
+    return {"captured_at": "2026-11-04T20:00:00Z", "event_id": ev, "commence_utc": start, "home_team": "Duke Blue Devils",
+            "away_team": "Grambling Tigers", "book": book, "market": market, "name": name, "point": str(point), "price": str(price),
+            "outcome_link": good if url == "auto" else url}
+
+
+def test_game_bets_sides_per_book_links_checked_and_tipped_games_dropped():
+    now = datetime(2026, 11, 4, 20, 5, tzinfo=UTC)
+    rows = [_link_row("fanduel", "spreads", "Duke Blue Devils", -7.5, -110), _link_row("fanduel", "spreads", "Grambling Tigers", 7.5, -110),
+            _link_row("draftkings", "spreads", "Duke", -7, -115), _link_row("draftkings", "spreads", "Grambling", 7, -105, url="https://evil.example/x"),
+            _link_row("fanduel", "totals", "Over", 150.5, -110), _link_row("fanduel", "totals", "Under", 151.5, -110),      # don't mirror: dropped
+            _link_row("draftkings", "totals", "Over", 151, -108)]
+    game = {"game_id": "g1", "start_utc": "2026-11-05T00:30:00Z", "home": {"name": "Duke Blue Devils"}, "away": {"name": "Grambling Tigers"}}
+    b = build._game_bets(rows, [game], now)["g1"]
+    assert b["fanduel"]["h"]["pt"] == -7.5 and b["fanduel"]["a"]["pt"] == 7.5 and "o" not in b["fanduel"]
+    assert b["draftkings"]["h"]["pt"] == -7 and b["draftkings"]["a"] == {"pt": 7.0, "price": -105.0, "url": None}
+    assert b["draftkings"]["o"]["url"].startswith("https://sportsbook.draftkings.com/")
+    swapped = {**game, "home": game["away"], "away": game["home"]}                       # ESPN lists them the other way round
+    assert build._game_bets(rows, [swapped], now)["g1"]["draftkings"]["a"]["pt"] == -7
+    assert build._game_bets(rows, [game], now + timedelta(hours=6)) == {}
+
+
+def test_save_links_replaces_pulled_games_and_drops_tipped(tmp_path):
+    now = datetime(2026, 11, 4, 20, tzinfo=UTC)
+    lines.save_links(tmp_path, [_link_row("fanduel", "totals", "Over", 150, -110, ev=e, start=s) for e, s in
+                                (("a", "2026-11-05T00:30:00Z"), ("b", "2026-11-05T01:30:00Z"), ("c", "2026-11-04T21:00:00Z"))], now)
+    lines.save_links(tmp_path, [], now)
+    lines.save_links(tmp_path, [_link_row("fanduel", "totals", "Over", 149, -110, ev="a")], now + timedelta(hours=2))
+    got = {r["event_id"]: r["point"] for r in csv.DictReader((tmp_path / "game_links.csv").open())}
+    assert got == {"a": "149", "b": "150"}
+
+
+def test_lines_run_asks_for_ids_and_falls_back_without_them(tmp_path, monkeypatch):
+    seen = []
+
+    def fake_get(url, params, timeout=25):
+        seen.append("includeBookIds" in params)
+        return (422, None, {}) if "includeBookIds" in params else (200, [bulk_event("e1")], {})
+
+    monkeypatch.setattr(props, "_get", fake_get)
+    e1 = odds_event("e1", "Duke Blue Devils", "Grambling Tigers", "2026-11-05T00:30:00Z")
+    assert lines.run(tmp_path, [("K", "k1")], [(e1, {"p4": True})], {"K": 20000}, NOW)["status"] == "ok" and seen == [True, False]
+    assert "outcome_link" not in (tmp_path / "line_captures.csv").read_text().splitlines()[0]
+    assert "outcome_link" in (tmp_path / "game_links.csv").read_text().splitlines()[0]
+
+
 # ---------------------------------------------------------------- credit report
 
 def test_credit_report_counts_college_spend_by_day_and_type(tmp_path):

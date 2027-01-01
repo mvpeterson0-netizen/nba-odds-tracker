@@ -232,13 +232,18 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
     for name, evs, base, markets, folder in (("nba_props", nba, props.BASE, CORE, data_dir),
                                              ("cbb_props", college, cbb.BASE, cbb.MARKETS, cbb_dir)):
         if name == "cbb_props" and college and due(last.get("cbb_lines"), steps["cbb_lines"], now):
-            body = api.get(f"{cbb.BASE}/odds", bookmakers=",".join(BOOKS), markets=",".join(cbb_lines.MARKETS))
+            body = api.get(f"{cbb.BASE}/odds", bookmakers=",".join(BOOKS), markets=",".join(cbb_lines.MARKETS),
+                           includeBookIds="true")
             if isinstance(body, list):
                 path = cbb_dir / "refresh" / "line_moves" / f"{today}.csv"
                 rows = cbb_lines.parse_rows(body, {e["id"]: PULL_TYPE for e in college}, iso(now), now)
                 history = _read_csv(cbb_dir / "line_captures.csv") + _read_csv(path)
                 new = changed(rows, history, ("event_id", "book", "market"), ("name", "point", "price"))
                 _append_csv(path, cbb_lines.LINE_FIELDS, new)
+                try:        # links are optional
+                    cbb_lines.save_links(cbb_dir, rows, now)
+                except Exception as e:
+                    log.warning("refresh cbb game links failed: %s", type(e).__name__)
                 summary["changed_rows"] += len(new)
                 last["cbb_lines"] = iso(now)
         ids = {e["id"] for e in evs}
