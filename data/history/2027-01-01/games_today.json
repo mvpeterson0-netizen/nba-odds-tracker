@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T22:00:38+00:00",
+  "fetched_at": "2027-01-01T22:31:03+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2027-01-01",
@@ -8,11 +8,11 @@
       "game_id": "401910235",
       "start_utc": "2027-01-01T22:00Z",
       "short_name": "SA @ WSH",
-      "state": "pre",
-      "status": "1/1 - 5:00 PM EST",
+      "state": "in",
+      "status": "1:51 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "1:51",
       "venue": "Capital One Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -24,27 +24,27 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 0,
+        "score": 27,
         "winner": null,
         "record": "12-22",
         "home_record": "7-9",
         "away_record": "5-13",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Trae Young",
-            "value": "17.4"
+          "points": {
+            "player": "Bilal Coulibaly",
+            "value": "9"
           },
-          "reboundsPerGame": {
-            "player": "AJ Dybantsa",
-            "value": "7.0"
+          "rebounds": {
+            "player": "Bub Carrington",
+            "value": "3"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Trae Young",
-            "value": "9.1"
+            "value": "4"
           },
           "rating": {
-            "player": "Trae Young",
-            "value": "17.4 PPG, 2.7 RPG, 9.1 APG, 1.2 SPG, 0.1 BPG"
+            "player": "Bilal Coulibaly",
+            "value": "9 PTS"
           }
         }
       },
@@ -52,36 +52,31 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 0,
+        "score": 29,
         "winner": null,
         "record": "30-6",
         "home_record": "13-4",
         "away_record": "17-2",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Victor Wembanyama",
-            "value": "31.7"
-          },
-          "reboundsPerGame": {
-            "player": "Victor Wembanyama",
-            "value": "12.6"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "Dylan Harper",
-            "value": "4.9"
+            "value": "7"
+          },
+          "rebounds": {
+            "player": "Carter Bryant",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Dylan Harper",
+            "value": "3"
           },
           "rating": {
-            "player": "Victor Wembanyama",
-            "value": "31.7 PPG, 12.6 RPG, 2.9 APG, 1.3 SPG, 3.8 BPG"
+            "player": "Dylan Harper",
+            "value": "7 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "SA -11.5",
-        "spread": 11.5,
-        "over_under": 215.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910236",
@@ -152,7 +147,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "DET -6.5",
         "spread": -6.5,
         "over_under": 213.5
@@ -230,7 +225,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "TOR -9.5",
         "spread": -9.5,
         "over_under": 217.5
@@ -309,7 +304,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "PHI -11.5",
         "spread": 11.5,
         "over_under": 229.5
@@ -389,7 +384,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "HOU -13.5",
         "spread": -13.5,
         "over_under": 219.5
@@ -468,7 +463,7 @@
         }
       },
       "espn_line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "BOS -8.5",
         "spread": 8.5,
         "over_under": 224.5
