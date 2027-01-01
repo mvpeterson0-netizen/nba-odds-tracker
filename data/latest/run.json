@@ -1,5 +1,5 @@
 {
-  "finished_at": "2027-01-01T12:00:59+00:00",
+  "finished_at": "2027-01-01T13:01:09+00:00",
   "game_date": "2027-01-01",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "sources": {
@@ -13,7 +13,7 @@
     "espn_news": "ok",
     "updates": "ok",
     "props": "ok",
-    "odds": "not_due",
+    "odds": "ok",
     "defense_ranks": "ok"
   },
   "boxscores": {
@@ -33,11 +33,54 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 912
+      "PROPLINE_API_KEY": 900
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "San Antonio Spurs @ Washington Wizards",
+        "type": "morning",
+        "status": "ok",
+        "rows": 306,
+        "markets": 8
+      },
+      {
+        "matchup": "Orlando Magic @ Detroit Pistons",
+        "type": "morning",
+        "status": "ok",
+        "rows": 380,
+        "markets": 8
+      },
+      {
+        "matchup": "Los Angeles Clippers @ Toronto Raptors",
+        "type": "morning",
+        "status": "ok",
+        "rows": 258,
+        "markets": 8
+      },
+      {
+        "matchup": "Philadelphia 76ers @ Milwaukee Bucks",
+        "type": "morning",
+        "status": "ok",
+        "rows": 214,
+        "markets": 8
+      },
+      {
+        "matchup": "Dallas Mavericks @ Houston Rockets",
+        "type": "morning",
+        "status": "ok",
+        "rows": 312,
+        "markets": 8
+      },
+      {
+        "matchup": "Boston Celtics @ Utah Jazz",
+        "type": "morning",
+        "status": "ok",
+        "rows": 344,
+        "markets": 8
+      }
+    ],
     "errors": [],
-    "due": 0,
+    "due": 6,
     "pregame_pulled": false,
     "status": "ok"
   }
