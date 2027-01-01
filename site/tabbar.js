@@ -1,10 +1,10 @@
 "use strict";
-// Tabs: Board, Results, Signals, Defense and More+ (college: Board, Teams, Results, More+). On phones they float at the bottom, as on Stix;
+// Tabs: Board, Results, Signals, Defense and More+ (college: Slate, Teams, Players, Results, More+). On phones they float at the bottom, as on Stix;
 // everything else is in the More+ menu. app.js calls DIME_TABS.draw(mode, active page) on every screen change.
 (function () {
   const TABS = {
     nba: { main: [["board", "Board"], ["results", "Results"], ["signals", "Signals"], ["defense", "Defense"]], more: [["log", "Log & sources"], ["guide", "Guide"]] },
-    cbb: { main: [["board", "Board"], ["teams", "Teams"], ["results", "Results"]], more: [["log", "Log"], ["guide", "Guide"]] },
+    cbb: { main: [["board", "Slate"], ["teams", "Teams"], ["players", "Players"], ["results", "Results"]], more: [["log", "Log"], ["guide", "Guide"]] },
   };
   const ICON = {
     board: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M7.5 9v6M16.5 9v6"/>',
@@ -12,6 +12,7 @@
     signals: '<g fill="currentColor" stroke="none"><rect x="3" y="13" width="4.6" height="8" rx="1.5"/><rect x="9.7" y="8" width="4.6" height="13" rx="1.5"/><rect x="16.4" y="3" width="4.6" height="18" rx="1.5"/></g>',
     defense: '<path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 7.9-7.5 9.8-4.4-1.9-7.5-5.2-7.5-9.8V5.8z"/>',
     teams: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15.5 5.6a3.2 3.2 0 0 1 0 5.8M17.5 14c2.1.7 3.5 2.5 3.5 5"/>',
+    players: '<circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c0-4 3.3-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/>',
     more: '<path d="M4 7h16M4 12h16M4 17h16"/>',
   };
   const svg = (k) => `<svg class="tb-ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;

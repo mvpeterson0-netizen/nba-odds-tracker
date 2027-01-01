@@ -274,14 +274,14 @@ function viewPlayer(aid, sub) {
   // #/player/<id>/<market> opens with that market selected (applied once per visit, so tabs still work).
   if (sub && location.hash !== P.subFrom && PX() && mkById(sub)) { P.pmk[aid] = sub; P.subFrom = location.hash; }
   const p = PX() && PX().players[aid];
-  if (!p) return `<p>Player not found. <a href="${R("board")}">Back to the board</a></p>`;
+  if (!p) return `<p>Player not found. <a href="${R(MODE === "cbb" ? "players" : "board")}">Back to the players</a></p>`;
   const mk = P.pmk[aid] || "player_points", m = mkById(mk);
   const myLines = PX().lines[aid] || {};
   const upcoming = Object.keys(myLines).filter((g) => !gameOf(g).final).sort((a, b) => String(gameOf(a).start).localeCompare(String(gameOf(b).start)))[0];
   const curG = upcoming || Object.keys(myLines).sort((a, b) => String(gameOf(b).start).localeCompare(String(gameOf(a).start)))[0];
   const cur = curG ? myLines[curG][mk] : null;
   const f = form(aid, mk, curG ? gameOf(curG).date : null, cur ? cur.line : null);
-  let h = `<div class="mplayer"><div class="mp-top"><a href="${R("board")}" class="mback" id="m-back">‹ Board</a></div>
+  let h = `<div class="mplayer"><div class="mp-top"><a href="${R(MODE === "cbb" ? "players" : "board")}" class="mback" id="m-back">‹ ${MODE === "cbb" ? "Back" : "Board"}</a></div>
     <div class="mp-h${teamGlow(p.team) ? " tglow" : ""}"${teamGlow(p.team) ? ` style="--glow:${teamGlow(p.team)}"` : ""}>${face(aid, p.name, "lg")}<div><h2>${esc(p.name)} ${updIcon(aid)}</h2><div class="muted">${esc(p.team || "")}${p.pos ? " · " + esc(p.pos) : ""}</div>${curG ? `<div class="small">${gameHeader(curG)}</div>` : ""}</div></div>
     ${PX().markets.length > 1 ? `<div class="mtabs">${PX().markets.map((x) => `<button data-pmk="${x.id}" class="${x.id === mk ? "on" : ""}">${esc(mkAbbr(x))}</button>`).join("")}</div>` : ""}
     <div class="mtiles">

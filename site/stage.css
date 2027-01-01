@@ -1,0 +1,50 @@
+/* College side ("Saturday stage"): black and orange, split team colors, hand-lettered signs. Everything is scoped to body.cbb. */
+@font-face { font-family: "Dime Stage"; src: url(fonts/anton.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Dime Num"; src: url(fonts/barlow-condensed-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Dime Sign"; src: url(fonts/permanent-marker.woff2) format("woff2"); font-display: swap; }
+body.cbb { --accent: #b84a00; --stage: #ff7a1a; --glow: #ff7a1a; --num: "Dime Num", "Arial Narrow", sans-serif; --dsp: "Dime Stage", Impact, sans-serif; }
+@media (prefers-color-scheme: dark) { body.cbb { --bg: #0c0d10; --panel: #17191e; --line: #2c3038; --accent: #ff8a33; --chip: #22252c; --muted: #a6abb5; --hover: #1e2127; } }
+body.cbb::before { background: linear-gradient(180deg, color-mix(in srgb, var(--stage) 9%, transparent), transparent 40%); }
+body.cbb .brand { font-family: var(--dsp); font-weight: 400; letter-spacing: .3px; }
+body.cbb .brand .muted { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body.cbb .modeseg a.on { background: var(--stage); color: #1a0a00; }
+.slate, .matchup { max-width: 640px; margin: 0 auto; font-variant-numeric: tabular-nums; }
+.slate .dayseg { background: color-mix(in srgb, var(--ink) 9%, transparent); border-color: transparent; }
+.slate .dayseg button.on { background: color-mix(in srgb, var(--ink) 20%, transparent); color: var(--ink); } .slate .dayseg button.on span { color: var(--ink); }
+.sl-chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -12px 10px; padding: 0 12px; } .sl-chips::-webkit-scrollbar { display: none; }
+.sl-chips button { flex: none; border-radius: 4px; padding: 7px 12px; font-size: 13px; font-weight: 600; color: var(--muted); background: var(--panel); min-height: 36px; }
+.sl-chips button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+/* matchup banner */
+.st-link, .st-link:hover { display: block; color: inherit; text-decoration: none; }
+.st-hero { position: relative; overflow: hidden; height: 178px; border-radius: 5px; margin-bottom: 12px; color: #fff; background: linear-gradient(104deg, var(--ac) 0 49.5%, var(--stage) 49.6% 50.4%, var(--hc) 50.5%); }
+.st-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% -10%, rgba(255,255,255,.3), transparent 55%), repeating-linear-gradient(90deg, transparent 0 14px, rgba(0,0,0,.07) 14px 16px); }
+.st-tag { position: absolute; top: 0; left: 50%; transform: translateX(-50%); background: var(--stage); color: #1a0a00; font: 400 13px/1 var(--dsp); padding: 7px 14px 8px; white-space: nowrap; z-index: 1; } .st-tag .live { color: inherit; font: inherit; }
+.st-big { position: absolute; top: 34px; font: 400 52px/1 var(--dsp); text-shadow: 0 3px 0 rgba(0,0,0,.35); } .st-big.a { left: 16px; } .st-big.h { right: 16px; text-align: right; }
+.st-big small { display: block; font: 700 15px/1.2 var(--num); letter-spacing: .4px; text-shadow: none; margin-top: 4px; min-height: 18px; }
+.st-sign { position: absolute; bottom: 11px; background: #fbfaf4; color: #17181c; font: 400 13px/1.1 "Dime Sign", "Comic Sans MS", cursive; padding: 7px 9px; text-align: center; box-shadow: 0 3px 6px rgba(0,0,0,.5); }
+.st-sign.a { left: 13px; transform: rotate(-3deg); } .st-sign.h { right: 13px; transform: rotate(2.5deg); } .st-sign.m { left: 50%; bottom: 15px; transform: translateX(-50%) rotate(-.6deg); font-size: 15px; white-space: nowrap; }
+.st-h { font: 400 17px/1.2 var(--dsp); letter-spacing: .3px; margin: 20px 0 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; } .st-h small { font: 400 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 0; color: var(--muted); }
+/* game list */
+.sl-sort { display: flex; gap: 14px; margin: 2px 2px 6px; } .sl-sort button { border: 0; background: none; padding: 8px 0; font-size: 13px; color: var(--muted); border-radius: 0; } .sl-sort button.on { color: var(--ink); font-weight: 700; box-shadow: inset 0 -2px 0 var(--stage); }
+.sl-cols, .sl-g { display: grid; grid-template-columns: minmax(0, 1fr) 84px 58px; column-gap: 6px; }
+.sl-cols { padding: 0 11px 5px; font-size: 12px; color: var(--muted); } .sl-cols span + span { text-align: right; }
+a.sl-g, a.sl-g:hover { align-items: center; color: var(--ink); text-decoration: none; background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 8px 10px; margin-bottom: 7px; }
+.sl-t { display: flex; align-items: center; gap: 6px; height: 23px; min-width: 0; } .sl-t b { font: 700 18px/1 var(--num); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .sl-t small { font-size: 11.5px; color: var(--muted); flex: none; } .sl-t em { margin-left: auto; font: 700 18px/1 var(--num); }
+.sl-d { width: 6px; height: 16px; border-radius: 2px; flex: none; background: var(--glow); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 22%, transparent); }
+.sl-w { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.sl-c { text-align: right; } .sl-c b { display: block; font: 700 17px/1.15 var(--num); white-space: nowrap; } .sl-c b.off { color: var(--muted); } .sl-c small { display: block; font-size: 11.5px; line-height: 1.25; color: var(--muted); }
+.sl-note { font-size: 12px; line-height: 1.4; color: var(--muted); margin: 8px 2px; }
+.sl-none { text-align: center; padding: 48px 12px; } .sl-none b { display: block; font: 400 20px/1.3 var(--dsp); margin-bottom: 14px; } .sl-none button { background: var(--stage); color: #1a0a00; border: 0; font-weight: 700; padding: 11px 18px; border-radius: 5px; }
+/* matchup page */
+.matchup .mback { display: inline-block; padding: 4px 0 10px; font-weight: 600; } .mu-ven { margin: -4px 2px 10px; font-size: 12px; color: var(--muted); }
+.mu-tiles, .mu-mv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; } .mu-tiles.two, .mu-mv { grid-template-columns: 1fr 1fr; }
+.mu-tiles > div, .mu-mv > div { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 8px 9px; min-width: 0; } .mu-tiles small, .mu-mv small { display: block; font-size: 11.5px; color: var(--muted); }
+.mu-tiles b, .mu-mv b { display: block; font: 700 21px/1.2 var(--num); white-space: nowrap; } .mu-mv b { font-size: 18px; } .mu-mv i { color: var(--muted); font-style: normal; } .mu-tiles em { font-style: normal; font-weight: 600; font-size: 11.5px; line-height: 1.25; display: block; color: var(--accent); }
+.mu-tog { display: flex; border: 1px solid var(--line); border-radius: 5px; overflow: hidden; } .mu-tog button { flex: 1 1 0; min-width: 0; border: 0; border-radius: 0; padding: 9px 4px; font-size: 13px; font-weight: 600; color: var(--muted); background: var(--panel); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .mu-tog button.on { background: var(--ink); color: var(--bg); }
+.mu-key { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); padding: 7px 1px 2px; }
+.mu-f { display: grid; grid-template-columns: 40px minmax(0, 1fr) 108px minmax(0, 1fr) 40px; gap: 6px; align-items: center; min-height: 40px; border-bottom: 1px solid var(--line); } .mu-f b { font: 700 17px/1 var(--num); } .mu-f b:last-child { text-align: right; } .mu-f b.win::after { content: " ▲"; font-size: 9px; color: var(--over); }
+.mu-f span { text-align: center; font-size: 13px; line-height: 1.2; } .mu-f small { display: block; font-size: 11px; color: var(--muted); }
+.mu-f i { position: relative; height: 9px; border-radius: 4px; background: var(--line); overflow: hidden; } .mu-f i::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: var(--w); background: var(--c); border-radius: 4px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 30%, transparent); } .mu-f i.l::before { left: auto; right: 0; }
+.mu-l5 { display: grid; grid-template-columns: 62px repeat(5, minmax(0, 1fr)); gap: 4px; margin-bottom: 6px; } .mu-l5 > div { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; text-align: center; padding: 7px 0; } .mu-l5 > div:first-child { background: none; border: 0; text-align: left; padding: 2px 0; }
+.mu-l5 b { display: block; font: 700 15px/1.15 var(--num); white-space: nowrap; } .mu-l5 .ok b { color: var(--over); } .mu-l5 small { display: block; font-size: 11px; line-height: 1.25; color: var(--muted); } .mu-no { grid-column: 2 / -1; align-self: center; }
+.mu-pl a { display: flex; justify-content: space-between; align-items: center; min-height: 42px; border-bottom: 1px solid var(--line); color: var(--ink); } .mu-pl small { color: var(--muted); } .mu-pl b { font: 700 18px/1 var(--num); }

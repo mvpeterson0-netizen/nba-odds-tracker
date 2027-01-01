@@ -44,6 +44,13 @@ def _snap(rows: list[dict], home: str, away: str) -> dict:
     return out
 
 
+def _early(line: dict | None) -> dict | None:
+    """ESPN's own DraftKings line (home team's spread, total), often up the day before Dime's 8 AM pull. Shown as an early
+    line until a captured one exists; never stored, graded or used by the model scorecard."""
+    sp, tot = (line or {}).get("spread"), (line or {}).get("over_under")
+    return {"sp": sp, "tot": tot} if sp is not None or tot is not None else None
+
+
 def _game_lines(caps: list[dict], match_rows: list[dict], games: dict) -> dict:
     by_ev: dict[str, dict] = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
     for c in caps:
@@ -100,7 +107,11 @@ def build(data_dir: Path, now: datetime | None = None, refreshed: bool = True) -
                           "hc": h.get("conf"), "ac": a.get("conf"), "hr": h.get("rank"), "ar": a.get("rank"),
                           "final": bool(g.get("completed")) or cur.get("final", False),
                           "state": g.get("state"), "status": g.get("status"),
-                          "neu": bool(g.get("neutral_site")) if g.get("neutral_site") is not None else cur.get("neu")}
+                          "neu": bool(g.get("neutral_site")) if g.get("neutral_site") is not None else cur.get("neu"),
+                          # for the Slate and matchup pages (site/slate.js); display only
+                          "ven": g.get("venue"), "tv": (g.get("broadcasts") or [None])[0],
+                          "hloc": h.get("loc"), "aloc": a.get("loc"), "hrec": h.get("record"), "arec": a.get("record"), "hhr": h.get("home_record"), "aar": a.get("away_record"),
+                          "early": _early(g.get("espn_line"))}
 
     # ---- players and game logs from box scores
     players: dict[str, dict] = {}

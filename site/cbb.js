@@ -49,7 +49,7 @@
   // Power 4 games with no points line: most of a day's games, since books only post props for some.
   function bareHtml(bare) {
     const why = P.day < 0 ? "No player-points lines were captured for these games."
-      : "Books post props for only some games. Dime checks at 8:00 AM Central on game day (and about hourly until props post); a game moves up to the board once a points line posts. Spread and total, when posted, show beside each game.";
+      : "Books post props for only some games. Dime checks at 8:00 AM Central on game day (and about hourly until props post); a game moves up once a points line posts.";
     return `<section class="mgame"><div class="mgame-h"><b>No points lines</b> <span class="muted small">${bare.length} game${bare.length === 1 ? "" : "s"}</span></div>
       <p class="muted small">${why}</p><ul class="nolines">${bare.map((g) => `<li><b>${esc(gLabel(g))}</b> ${confChips(g)} <span class="muted small">${gameStatus(g)}</span> ${glineHtml(g)}</li>`).join("")}</ul></section>`;
   }
@@ -260,7 +260,8 @@
   function viewGuide() {
     return `<div class="panel"><h3>How the college board works</h3><div class="body guide">
       <p><b>What's tracked.</b> Power 4 games (ACC, Big Ten, Big 12, SEC), and only <b>player points</b>. By default a game counts when at least one team is Power 4, so a Power 4 team against a mid-major is included; the Log tab shows which setting is live. Conferences come from ESPN's current membership. Ranks (#) are ESPN's AP-style ranks for the top 25.</p>
-      <p><b>Board.</b> Each player's top row: line move since the first capture, minutes last game, average over the games Dime tracks. Below it, the line (dots) and actual points (bars) for his last 5 tracked games, then this game's line; on the right, his field goal attempts with free throw attempts under them. Amber boxes flag a line that moved 1+ and 10%+ since open, a line 2+ points and 15%+ off his last one, or last game's minutes 8+ away from his average before it. They are not picks, and the cutoffs haven't been tested.</p>
+      <p><b>Slate.</b> Every Power 4 game for the day with the market spread and total, and the model's line under each. Before the 8 AM pull a game may show an <i>early</i> line, which is DraftKings' number from ESPN; it is for reference and is never graded. Tap a game for its matchup page: each offense against the other defense, pace, line movement and the last five games against the spread. Ranks there are among Power 4 teams, except efficiency, which is national.</p>
+      <p><b>Players.</b> Each player's top row: line move since the first capture, minutes last game, average over the games Dime tracks. Below it, the line (dots) and actual points (bars) for his last 5 tracked games, then this game's line; on the right, his field goal attempts with free throw attempts under them. Amber boxes flag a line that moved 1+ and 10%+ since open, a line 2+ points and 15%+ off his last one, or last game's minutes 8+ away from his average before it. They are not picks, and the cutoffs haven't been tested.</p>
       <p><b>Player lines.</b> DraftKings and FanDuel points props from PropLine, pulled <b>once per game, at 8:00 AM Central</b> on game day (re-checked about hourly until the books post them, up to tip). Books post college props for only some games, so many games show under "No points lines". That morning line is the one graded; it is not updated later, so it can differ from the closing line. DraftKings is shown and graded; FanDuel is used when DraftKings has no line for that player.</p>
       <p><b>Game lines.</b> Each game's spread (shown for the home team) and total come from the same books, captured at <b>8:00 AM Central</b> and again about <b>1 hour before tip</b>. The header shows the latest capture, with ▲/▼ for the move since 8 AM. They are for context only and are not graded.</p>
       <p><b>Grading.</b> Once the game is final, the player's actual points from ESPN's box score are compared with the line: over, under or push. A player with a line who didn't play is <i>void</i>. Results hides voids and pushes, like the NBA.</p>
@@ -277,13 +278,17 @@
     render(tab, arg, sub) {
       if (tab !== "player") P.subFrom = "";
       if (tab === "player") return window.STIX_PROPS.render("player", arg, sub);
-      if (!tab || tab === "board") return window.DIME_BOARD.view();
+      if (!tab || tab === "board") return window.DIME_SLATE.view();
+      if (tab === "game") return window.DIME_SLATE.game(arg);
+      if (tab === "players") return window.DIME_BOARD.view();
       if (tab === "teams") return viewTeams();
       if (tab === "results") return viewResults();
       if (tab === "log") return viewLog();
       if (tab === "guide") return viewGuide();
       return null;
     },
-    bind(tab, arg) { if (tab === "teams") bindTeams(); else window.STIX_PROPS.bind(tab, arg); },
+    bind(tab, arg) { if (tab === "teams") bindTeams();
+      else if (!tab || tab === "board" || tab === "game") window.DIME_SLATE.bind(tab);
+      else window.STIX_PROPS.bind(tab === "players" ? "board" : tab, arg); },
   };
 })();

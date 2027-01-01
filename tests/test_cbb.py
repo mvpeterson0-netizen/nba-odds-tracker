@@ -478,6 +478,12 @@ def test_build_game_lines_home_spread_total_and_movement(tmp_path):
     assert gl["g1"]["am"]["sp"] == -7.5 and gl["g1"]["am"]["tot"] == 151.5
 
 
+def test_early_line_only_when_espn_has_one():
+    assert build._early({"spread": -2.5, "over_under": 153.5}) == {"sp": -2.5, "tot": 153.5}
+    assert build._early({"over_under": 150}) == {"sp": None, "tot": 150}
+    assert build._early(None) is None and build._early({"spread": None}) is None
+
+
 # ---------------------------------------------------------------- credit report
 
 def test_credit_report_counts_college_spend_by_day_and_type(tmp_path):

@@ -50,8 +50,10 @@ and bar automated access.
 
 ## College basketball (CBB)
 
-The **NBA | CBB** toggle in the header opens a sister section: **Power 4 games** (ACC, Big Ten, Big 12, SEC) and **player
-points** only, styled like the NBA side (Board, Results, player pages, Log, Guide). Code is in `cbb_tracker/`, data in
+The **NBA | CBB** toggle in the header opens a sister section for **Power 4 games** (ACC, Big Ten, Big 12, SEC): a **Slate** of
+each day's games with market and model spread/total, a **matchup page** per game, Teams, Players (**player points** only),
+Results, Log and Guide. Slate and matchup page: `site/slate.js`; college look: `site/stage.css` (scoped to `body.cbb`), fonts in
+`site/fonts/` with their licenses. A game with no captured line yet may show ESPN's DraftKings number marked as early; it is never graded. Code is in `cbb_tracker/`, data in
 `data/cbb/`, front end in `site/cbb.js`; it runs as its own step after the NBA pull, so a college failure never stops NBA data.
 
 - Games, rankings, conferences, box scores, rosters: ESPN men's college basketball feeds. Power 4 comes from each team's ESPN
