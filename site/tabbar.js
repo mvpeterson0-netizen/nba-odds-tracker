@@ -3,8 +3,8 @@
 // everything else is in the More+ menu. app.js calls DIME_TABS.draw(mode, active page) on every screen change.
 (function () {
   const TABS = {
-    nba: { main: [["board", "Board"], ["results", "Results"], ["signals", "Signals"], ["defense", "Defense"]], more: [["log", "Log & sources"], ["guide", "Guide"]] },
-    cbb: { main: [["board", "Slate"], ["teams", "Teams"], ["players", "Players"], ["results", "Results"]], more: [["log", "Log"], ["guide", "Guide"]] },
+    nba: { main: [["board", "Board"], ["results", "Results"], ["signals", "Signals"], ["defense", "Defense"]], more: [["picks", "My picks"], ["account", "Account"], ["log", "Log & sources"], ["guide", "Guide"]] },
+    cbb: { main: [["board", "Slate"], ["teams", "Teams"], ["players", "Players"], ["results", "Results"]], more: [["account", "Account"], ["log", "Log"], ["guide", "Guide"]] },
   };
   const ICON = {
     board: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M7.5 9v6M16.5 9v6"/>',

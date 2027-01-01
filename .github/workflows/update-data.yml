@@ -102,6 +102,13 @@ jobs:
           PROPLINE_API_KEY: ${{ secrets.PROPLINE_API_KEY }}
         run: python -m nba_tracker.refresh
 
+      - name: Send tip times to the accounts database (locks picks at tip)
+        # Optional: skipped without the secret, and a failure never stops the data from publishing.
+        continue-on-error: true
+        env:
+          DIME_SYNC_KEY: ${{ secrets.DIME_SYNC_KEY }}
+        run: python -m nba_tracker.accounts
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"

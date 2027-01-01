@@ -1,0 +1,27 @@
+/* Account page, My picks and the pick buttons (class names follow Stix's) */
+.pickbox { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.pk-btns { display: flex; gap: 8px; }
+.pk-btn { flex: 1; min-height: 44px; font-size: 15px; font-weight: 600; }
+.pk-btn.on { border: 2px solid var(--accent); color: var(--accent); }
+.pk-err { color: var(--under); margin: 4px 0; } .ac-ok { color: var(--over); }
+.pk-page h2 { margin: 2px 0 8px; font-size: 20px; } .pk-page { max-width: 720px; }
+.pk-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
+.pk-stat { border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--panel); }
+.pk-stat span { display: block; font-size: 12px; color: var(--muted); } .pk-stat b { font-size: 18px; white-space: nowrap; }
+@media (max-width: 480px) { .pk-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pk-up { color: var(--over); } .pk-down { color: var(--under); }
+.pk-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.pk-row:first-child { border-top: 0; }
+.pk-end { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex: none; }
+.pk-res { font-size: 12px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line); }
+.pk-res.win { color: var(--over); border-color: var(--over); font-weight: 600; } .pk-res.loss { color: var(--under); border-color: var(--under); font-weight: 600; }
+.pk-del { min-width: 44px; min-height: 44px; }
+.ac, .pk-page .panel { max-width: 720px; } .ac { max-width: 560px; }
+.ac-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin: 8px 0; }
+.ac-form label { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 200px; }
+.ac-form input[type=number], .ac-form input[type=date] { font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); width: 100%; box-sizing: border-box; }
+.ac button { min-height: 44px; }
+.ac-form .ac-check { flex-direction: row; align-items: center; gap: 8px; font-size: 15px; } .ac-check input { width: 20px; height: 20px; }
+.ac-gis { min-height: 44px; max-width: 360px; margin: 6px 0; } .ac-google { width: 100%; max-width: 360px; font-weight: 600; }
+.ac-link { border: 0; background: none; color: var(--accent); padding: 4px 0; text-decoration: underline; } .ac-red, .ac-danger { color: var(--under); }
+.ac-danger { border-color: var(--under); font-weight: 600; } .ac-del { border: 1px solid var(--under); border-radius: 8px; padding: 8px 12px; }

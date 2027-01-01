@@ -121,18 +121,18 @@ function propsLog(px = D.props) {
 }
 
 // ---------- router ----------
-// NBA:  #/board  #/results  #/signals  #/defense  #/log  #/guide  #/player/<id>[/<market>]
-// CBB:  #/cbb/board (the Slate)  #/cbb/game/<id>  #/cbb/players  #/cbb/teams  #/cbb/results  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
+// NBA:  #/board  #/results  #/signals  #/defense  #/picks  #/account  #/log  #/guide  #/player/<id>[/<market>]
+// CBB:  #/cbb/board (the Slate)  #/cbb/game/<id>  #/cbb/players  #/cbb/teams  #/cbb/results  #/cbb/account  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
 const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 college · 2026–27" };
 const FOOT = {
   nba: `Games, results and player news: ESPN public data feeds (unofficial; can change without notice).
     Lines: <a href="https://prop-line.com">PropLine</a> (props: DraftKings, FanDuel), captured about 3 hours before tip — not closing lines.
     Rebound chances and potential assists: NBA.com tracking via <a href="https://sportsdataverse.org">SportsDataverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
-    Research tool only; not betting advice.`,
+    Research tool only; not betting advice. <a href="privacy.html">Privacy</a>`,
   cbb: `Power 4 men's college basketball. Games, rankings and box scores: ESPN public data feeds (unofficial; can change without notice).
     Player points: <a href="https://prop-line.com">PropLine</a> (DraftKings, FanDuel), pulled at 8 AM Central. Spread and total: 8 AM Central and about 1 hour before tip. Both refresh until tip.
     Earlier games' shot attempts: <a href="https://sportsdataverse.org">SportsDataverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
-    Research tool only; not betting advice.`,
+    Research tool only; not betting advice. <a href="privacy.html">Privacy</a>`,
 };
 const savedMode = () => { try { return localStorage.getItem("dime-mode") === "cbb" ? "cbb" : "nba"; } catch { return "nba"; } };
 const hashFor = (m) => (m === "cbb" ? "#/cbb/board" : "#/board");
@@ -214,7 +214,8 @@ function render() {
     }
     return;
   }
-  const views = mode === "nba" ? { log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : {};
+  const account = () => (window.DIME_ACCOUNT ? window.DIME_ACCOUNT.view() : `<p class="pad">Accounts didn't load. Try refreshing.</p>`);
+  const views = mode === "nba" ? { account, picks: () => (window.DIME_PICKS ? window.DIME_PICKS.view() : account()), log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : { account };
   const home = R("board");
   let propsView = false;
   try {
@@ -224,6 +225,7 @@ function render() {
     if (mode === "nba" && tab === "results" && html != null) html += thesisRegistryHtml();
     app.innerHTML = html ?? `<p class="pad">Page not found. <a href="${home}">Back to the board</a>.</p>`;
   } catch (e) { console.error(e); app.innerHTML = `<p class="pad">This view hit an error: ${esc(e.message)}. The data may have changed shape — check the <a href="${R("log")}">Log</a>.</p>`; }
+  if (["account", "picks"].includes(tab) && window.DIME_ACCOUNT) window.DIME_ACCOUNT.bind();
   if (propsView) { try { (mode === "cbb" ? window.DIME_CBB : window.STIX_PROPS).bind(tab, arg); } catch (e) { console.error(e); } }
 }
 // ---------- loading + status ----------
@@ -232,7 +234,7 @@ const RUN = () => (MODE === "cbb" ? D.cbb_run : D.run);          // run summary 
 // Older results (lines before yesterday) are a separate file per section, fetched the first time a screen needs them:
 // Results, Defense and player pages. Once opened they stay loaded, and are re-fetched only when their version changes.
 const HIST = {};                        // "props" | "cbb" -> { data, loading, failed }
-const NEEDS_HISTORY = ["results", "defense", "player"];
+const NEEDS_HISTORY = ["results", "defense", "player", "picks"];
 function mergeHistory(name) {
   const core = D[name], h = HIST[name] && HIST[name].data;
   if (!core || !h || h.v !== core.history_v || core.history_loaded) return;
@@ -318,6 +320,7 @@ async function refresh() {
   }
   window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
   render();
+  if (window.DIME_PICKS) window.DIME_PICKS.ready();
   status();
   setInterval(refresh, 5 * 60 * 1000);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") refresh(); });

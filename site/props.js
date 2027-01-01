@@ -291,6 +291,7 @@ function viewPlayer(aid, sub) {
       <div><span>HIT</span>${hitHtml(f)}<small>${cur ? `over ${n1(cur.line)}` : "over line"}</small></div>
       <div><span>TREND</span>${trendHtml(f, true)}</div>
     </div>
+    ${window.DIME_PICKS ? window.DIME_PICKS.box(aid, mk) : ""}
     ${betBox(aid, mk)}
   `;
   // NBA: the line-vs-opponent-defense chart replaces the plain "by game" chart; fall back to the plain one when it can't be drawn

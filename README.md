@@ -121,3 +121,16 @@ Dime keeps a versioned NBA research registry in `data/research/theses.json`. The
 When an authorized coding assistant (ChatGPT, Claude Code, or another repo-aware agent) is used to discuss a concrete, testable NBA prop hypothesis, it should check the registry for duplicates and append a new immutable `NBA-TH-###` entry without requiring a separate “add this thesis” prompt. Registering a thesis does **not** change the live app model, thresholds, or data-collection spend by itself.
 
 The registry is copied into the deployed site and shown at the bottom of the NBA **Results** tab. Dime currently has no authenticated admin layer, so this display is public. Do not put confidential research content in the registry until server-enforced admin access is added.
+
+## Accounts and My picks
+
+Dime shares Stix's Supabase project, so one Google sign-in works in both apps. The sign-in, 21+ confirmation and unit size are shared;
+picks and usage counts live in Dime's own `dime_*` tables. Access rules and the lock at tip are enforced by the database
+(`supabase/001_dime_accounts.sql`, tested by `tests/test_accounts_sql.py` where Postgres is installed).
+
+One-time setup, before the app update goes live:
+
+1. Supabase > SQL Editor: run `supabase/001_dime_accounts.sql`, then `select public.dime_new_sync_key();` and copy the key it shows.
+2. This repository > Settings > Secrets and variables > Actions: save that key as `DIME_SYNC_KEY`. It can only write Dime's tip times.
+3. Google Cloud > the Stix sign-in client > Authorized JavaScript origins: add the site's address (scheme and host only).
+4. Supabase > Authentication > URL Configuration > Redirect URLs: add the site's full address (used by the backup sign-in).
