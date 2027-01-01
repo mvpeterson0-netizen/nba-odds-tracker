@@ -56,6 +56,29 @@
       ${sa ? `<span class="st-sign a">${twoLine(sa)}</span>` : ""}<span class="st-sign m">${mid}</span>${sh ? `<span class="st-sign h">${twoLine(sh)}</span>` : ""}</div>`;
   }
 
+  // ---------- bets: each side of the spread and total at the better of FanDuel and DraftKings ----------
+  const BN = { fanduel: "FanDuel", draftkings: "DraftKings" };
+  const BETS = { sp: [["a", 1], ["h", 1]], tot: [["o", -1], ["u", 1]] };                     // side, and whether a higher number is better for it
+  const bets = (gid) => { const g = gameOf(gid); return started(g) || !g.start || new Date(g.start) <= new Date() ? {} : (PX().game_bets || {})[gid] || {}; };
+  const canBet = (gid, mk) => Object.values(bets(gid)).some((b) => BETS[mk].some(([s]) => b[s] && b[s].url));
+  // Books offering a side, best first: better number, then better price. [book, {pt, price, url}]
+  const ranked = (gid, s, hi) => SLIP_BOOKS.filter(([b]) => (bets(gid)[b] || {})[s]).map(([b, , ok]) => { const x = bets(gid)[b][s]; return [b, { ...x, url: ok.test(x.url || "") ? x.url : null }]; })
+    .sort(([, x], [, y]) => hi * (y.pt - x.pt) || y.price - x.price);
+  function betRows(gid, mk) {
+    const g = gameOf(gid), num = (x) => (mk === "tot" ? n1(x.pt) : x.pt === 0 ? "PK" : sg(x.pt));
+    const name = { a: esc(g.away), h: esc(g.home), o: "Over", u: "Under" };
+    return BETS[mk].map(([s, hi]) => {
+      const r = ranked(gid, s, hi);
+      if (!r.length) return "";
+      const [x, y] = [r[0][1], r[1] && r[1][1]];
+      const why = !y ? "only book" : x.pt !== y.pt ? (y.price > x.price ? "better number, lower payout" : "better number") : x.price !== y.price ? "better price" : "same at both";
+      const btn = ([b, v], best) => { const t = `<b>${best ? name[s] + " " : ""}${num(v)} <i>${am(v.price)}</i></b><small>${BN[b]}${best ? ` · ${why}` : ""}${v.url ? " ↗" : " · no link"}</small>`;
+        return v.url ? `<a class="bt-b${best ? " best" : ""}" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="${name[s]} ${num(v)} ${am(v.price)}, open ${BN[b]} slip">${t}</a>` : `<span class="bt-b off">${t}</span>`; };
+      return `<div class="bt-r${y ? "" : " one"}">${r.map((v, i) => btn(v, i === 0)).join("")}</div>`;
+    }).join("");
+  }
+  const betNote = (gid) => { const c = Object.values(bets(gid)).map((b) => b.cap).sort(); return `<p class="sl-note">Prices as of ${esc(fmtTime(c[0]))}. Each button opens that book with the bet on the slip, at its current line. If DraftKings has moved its line, the bet may not load.</p>`; };
+
   // ---------- Slate ----------
   function gameOfDay(gids) {
     const v = (id) => { const g = gameOf(id); return (g.ar || 40) + (g.hr || 40); };
@@ -72,10 +95,13 @@
     const g = gameOf(gid), m = market(gid), p = started(g) ? null : proj(gid), r = g.final ? graded(gid) || {} : {};
     const team = ([s, ab, rk, rec, pts]) => `<span class="sl-t"><i class="sl-d" style="--glow:${teamGlow(ab) || "var(--muted)"}"></i>${rk ? `<small>${rk}</small>` : ""}<b>${esc(school(g, s))}</b>${started(g) ? `<em>${pts ?? ""}</em>` : `<small>${esc(rec || "")}</small>`}</span>`;
     const cov = r.ats ? (r.ats === "push" ? "push" : `${esc(r.ats === "home" ? g.home : g.away)} covered`) : "";
-    const cell = (top, sub) => `<span class="sl-c"><b class="${top ? "" : "off"}">${top || "—"}</b>${sub}</span>`;
-    return `<a class="sl-g" href="${R(`game/${encodeURIComponent(gid)}`)}"><span>${sides(g).map(team).join("")}<span class="sl-w">${[when(g), started(g) ? "" : esc(g.tv || ""), g.neu ? "neutral site" : "", p ? `pace ${Math.round(p.poss)}` : "", market(gid).early ? "early line" : ""].filter(Boolean).join(" · ")}</span></span>` +
-      cell(fav(g, m.sp), p ? `<small>model</small><small>${fav(g, -p.margin)}</small>` : `<small>${cov}</small>`) +
-      cell(m.tot != null ? n1(m.tot) : "", p ? `<small>model</small><small>${f1(p.total)}</small>` : `<small>${r.ou ? esc(r.ou) : ""}</small>`) + `</a>`;
+    const open = (mk) => S.bet === `${gid}|${mk}`;
+    const cell = (mk, top, sub) => { const t = `<b class="${top ? "" : "off"}">${top || "—"}</b>${sub}`;
+      return canBet(gid, mk) ? `<button class="sl-c bet${open(mk) ? " on" : ""}" data-bet="${esc(gid)}|${mk}" aria-expanded="${open(mk)}" aria-label="Bet the ${mk === "sp" ? "spread" : "total"}, ${esc(gLabel(gid))}">${t}</button>` : `<span class="sl-c">${t}</span>`; };
+    const panel = ["sp", "tot"].filter((mk) => open(mk) && canBet(gid, mk)).map((mk) => `<div class="sl-panel">${betRows(gid, mk)}${betNote(gid)}</div>`).join("");
+    return `<div class="sl-g"><a class="sl-main" href="${R(`game/${encodeURIComponent(gid)}`)}">${sides(g).map(team).join("")}<span class="sl-w">${[when(g), started(g) ? "" : esc(g.tv || ""), g.neu ? "neutral site" : "", p ? `pace ${Math.round(p.poss)}` : "", market(gid).early ? "early line" : ""].filter(Boolean).join(" · ")}</span></a>` +
+      cell("sp", fav(g, m.sp), p ? `<small>model</small><small>${fav(g, -p.margin)}</small>` : `<small>${cov}</small>`) +
+      cell("tot", m.tot != null ? n1(m.tot) : "", p ? `<small>model</small><small>${f1(p.total)}</small>` : `<small>${r.ou ? esc(r.ou) : ""}</small>`) + panel + `</div>`;
   }
   function view() {
     if (!PX()) return `<p class="muted pad">No college data yet.</p>`;
@@ -95,6 +121,7 @@
     h += `<div class="sl-sort" role="group" aria-label="Sort games">${Object.entries(SORTS).map(([k, [l]]) => `<button data-ss="${k}" class="${S.sort === k ? "on" : ""}">${l}</button>`).join("")}</div>
       <div class="sl-cols"><span>${gids.length} game${gids.length === 1 ? "" : "s"}</span><span>Spread</span><span>Total</span></div><div class="sl-list">${gids.map(row).join("")}</div>`;
     const un = gids.filter((id) => !started(gameOf(id))), early = un.some((id) => market(id).early), none = un.some((id) => market(id).sp == null && market(id).tot == null);
+    if (un.some((id) => canBet(id, "sp") || canBet(id, "tot"))) h += `<p class="sl-note">Tap an outlined spread or total to bet it at the better of FanDuel and DraftKings.</p>`;
     if (none || early) h += `<p class="sl-note">${none ? "Lines are pulled at 8 AM Central on game day, then refreshed until tip. " : ""}${early ? "Early lines are DraftKings' numbers from ESPN and are not graded. " : ""}The model is experimental, not a pick.</p>`;
     return h + `</div>`;
   }
@@ -134,6 +161,7 @@
     } else if (g.final && (r.sp != null || r.tot != null)) {
       o += `<div class="mu-tiles two">${r.sp != null ? tile("Spread", fav(g, r.sp), r.ats === "push" ? "push" : r.ats ? `${esc(r.ats === "home" ? g.home : g.away)} covered` : "") : ""}${r.tot != null ? tile("Total", n1(r.tot), r.ou ? esc(r.ou[0].toUpperCase() + r.ou.slice(1)) : "") : ""}</div>`;
     }
+    if (canBet(gid, "sp") || canBet(gid, "tot")) o += `<h3 class="st-h">Bet <small>best line first</small></h3><div class="mu-bet">${betRows(gid, "sp")}${betRows(gid, "tot")}</div>${betNote(gid)}`;
     const aw = S.ball === "away", off = aw ? a : h, def = aw ? h : a, oa = aw ? g.away : g.home, da = aw ? g.home : g.away, co = teamGlow(oa) || "var(--accent)", cd = teamGlow(da) || "var(--muted)";
     o += `<h3 class="st-h">Where it's won <small>rank, longer bar = better</small></h3>
       <div class="mu-tog" role="group" aria-label="Offense shown"><button data-ball="away" class="${aw ? "on" : ""}">${esc(school(g, "a"))} ball</button><button data-ball="home" class="${aw ? "" : "on"}">${esc(school(g, "h"))} ball</button></div>
@@ -159,8 +187,9 @@
     all("[data-pday]", (d) => { P.day = Number(d.pday); P.game = ""; });
     all("[data-sf]", (d) => { S.f = d.sf; });
     all("[data-ss]", (d) => { S.sort = d.ss; });
+    all("[data-bet]", (d) => { S.bet = S.bet === d.bet ? null : d.bet; });
     all("[data-ball]", (d) => { S.ball = d.ball; });
-    document.querySelectorAll(".sl-g, .st-link").forEach((a) => a.addEventListener("click", () => { S.y = window.scrollY; S.ball = "away"; }));
+    document.querySelectorAll(".sl-main, .st-link").forEach((a) => a.addEventListener("click", () => { S.y = window.scrollY; S.ball = "away"; }));
     if (tab !== "game" && S.y != null) { const y = S.y; S.y = null; setTimeout(() => window.scrollTo(0, y), 0); }     // back from a game: same spot
     const back = document.getElementById("m-back");
     if (back) back.addEventListener("click", (e) => { if (S.y != null) { e.preventDefault(); history.back(); } });

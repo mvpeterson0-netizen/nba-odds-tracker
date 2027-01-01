@@ -9,18 +9,20 @@ the Power 4 games matched on ESPN.
 data/cbb/line_captures.csv  every price captured (append-only)
 data/cbb/lines_log.csv      every call, with credits used and left (append-only)
 data/cbb/lines_state.json   what has been captured already
+data/cbb/game_links.csv     newest FanDuel / DraftKings price and bet-slip link per game (rewritten, for the bet buttons)
 Credits are shared with the NBA; this never spends credits the NBA pre-game pulls need.
 """
 
 from __future__ import annotations
 
+import csv
 import json
 import logging
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
-from nba_tracker.props import (BOOKS, CENTRAL, MORNING_AT, PREGAME_WINDOW, _append_csv, _credits, choose_key, iso, parse_iso,
+from nba_tracker.props import (BOOKS, CENTRAL, MORNING_AT, PREGAME_WINDOW, _append_csv, _credits, _read_csv, choose_key, iso, parse_iso,
                                utcnow)
 
 log = logging.getLogger(__name__)
@@ -29,6 +31,8 @@ MARKETS = ["spreads", "totals"]
 RETRY_EMPTY = timedelta(minutes=55)
 LINE_FIELDS = ["captured_at", "event_id", "commence_utc", "minutes_before", "home_team", "away_team", "book", "market",
                "name", "point", "price", "pull_type"]
+LINK_FIELDS = ["captured_at", "event_id", "commence_utc", "home_team", "away_team", "book", "market", "name", "point", "price",
+               "outcome_link"]
 LOG_FIELDS = ["at", "pull_type", "events", "p4_games", "rows", "status", "credits_last", "credits_remaining", "key", "note"]
 
 
@@ -65,8 +69,32 @@ def parse_rows(events: list[dict], targets: dict[str, str], captured_at: str, no
                     rows.append({"captured_at": captured_at, "event_id": ev["id"], "commence_utc": ev["commence_time"],
                                  "minutes_before": mins, "home_team": ev.get("home_team"), "away_team": ev.get("away_team"),
                                  "book": bk.get("key"), "market": m.get("key"), "name": o.get("name"),
-                                 "point": o.get("point"), "price": o.get("price"), "pull_type": ptype})
+                                 "point": o.get("point"), "price": o.get("price"), "pull_type": ptype,
+                                 "outcome_link": o.get("link")})      # only saved by save_links
     return rows
+
+
+def save_links(data_dir: Path, rows: list[dict], now: datetime) -> None:
+    """Replace the saved prices and links of every game in this pull and drop games that have tipped. Outcomes without a
+    link stay in, so the two books' prices can still be compared. A pull with no rows leaves the file alone."""
+    if not rows:
+        return
+    path = data_dir / "game_links.csv"
+    fresh = {r["event_id"] for r in rows}
+    keep = []
+    for r in _read_csv(path):
+        try:
+            if r["event_id"] not in fresh and parse_iso(r["commence_utc"]) > now:
+                keep.append(r)
+        except (KeyError, ValueError):
+            continue
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    with tmp.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=LINK_FIELDS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(keep + rows)
+    tmp.replace(path)
 
 
 def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict, dict]], remaining: dict, now: datetime) -> dict:
@@ -98,8 +126,10 @@ def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict,
             note = note or "no key with enough credits left"
             break
         tried.add(lab)
-        code, resp, h = _get(f"{BASE}/odds", {"apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "markets": ",".join(MARKETS),
-                                              "oddsFormat": "american"})
+        params = {"apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "markets": ",".join(MARKETS), "oddsFormat": "american"}
+        code, resp, h = _get(f"{BASE}/odds", {**params, "includeBookIds": "true"})
+        if code in (400, 422):                # the ids only feed the bet buttons: never lose the lines over them
+            code, resp, h = _get(f"{BASE}/odds", params)
         last, rem_after = _credits(h)
         if rem_after is not None:
             remaining[lab] = rem_after
@@ -129,6 +159,10 @@ def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict,
                 note = "no lines posted yet"
         state["pregame"] = sorted(set(state["pregame"]) | (pre & got))
         _append_csv(data_dir / "line_captures.csv", LINE_FIELDS, rows)
+        try:
+            save_links(data_dir, rows, now)
+        except Exception as e:                # links are optional
+            log.warning("cbb game links failed: %s", type(e).__name__)
     status = "ok" if rows else ("empty" if body is not None else ("no_credits" if note.startswith("no key") else "failed"))
     _append_csv(data_dir / "lines_log.csv", LOG_FIELDS, [{
         "at": now_s, "pull_type": ptype, "events": len(body or []), "p4_games": len({r["event_id"] for r in rows}), "rows": len(rows),
