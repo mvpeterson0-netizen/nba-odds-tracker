@@ -73,7 +73,7 @@
     const team = ([s, ab, rk, rec, pts]) => `<span class="sl-t"><i class="sl-d" style="--glow:${teamGlow(ab) || "var(--muted)"}"></i>${rk ? `<small>${rk}</small>` : ""}<b>${esc(school(g, s))}</b>${started(g) ? `<em>${pts ?? ""}</em>` : `<small>${esc(rec || "")}</small>`}</span>`;
     const cov = r.ats ? (r.ats === "push" ? "push" : `${esc(r.ats === "home" ? g.home : g.away)} covered`) : "";
     const cell = (top, sub) => `<span class="sl-c"><b class="${top ? "" : "off"}">${top || "—"}</b>${sub}</span>`;
-    return `<a class="sl-g" href="${R(`game/${encodeURIComponent(gid)}`)}"><span>${sides(g).map(team).join("")}<span class="sl-w">${[when(g), started(g) ? "" : esc(g.tv || ""), g.neu ? "neutral site" : "", p ? `pace ${Math.round(p.poss)}` : ""].filter(Boolean).join(" · ")}</span></span>` +
+    return `<a class="sl-g" href="${R(`game/${encodeURIComponent(gid)}`)}"><span>${sides(g).map(team).join("")}<span class="sl-w">${[when(g), started(g) ? "" : esc(g.tv || ""), g.neu ? "neutral site" : "", p ? `pace ${Math.round(p.poss)}` : "", market(gid).early ? "early line" : ""].filter(Boolean).join(" · ")}</span></span>` +
       cell(fav(g, m.sp), p ? `<small>model</small><small>${fav(g, -p.margin)}</small>` : `<small>${cov}</small>`) +
       cell(m.tot != null ? n1(m.tot) : "", p ? `<small>model</small><small>${f1(p.total)}</small>` : `<small>${r.ou ? esc(r.ou) : ""}</small>`) + `</a>`;
   }
