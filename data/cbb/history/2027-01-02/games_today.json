@@ -1,19 +1,103 @@
 {
-  "fetched_at": "2027-01-02T20:30:56+00:00",
+  "fetched_at": "2027-01-02T21:01:21+00:00",
   "source": "espn",
   "count": 32,
   "game_date": "2027-01-02",
   "division_i_games": 144,
   "rows": [
     {
+      "game_id": "401902304",
+      "start_utc": "2027-01-02T20:30Z",
+      "short_name": "SC @ LSU",
+      "state": "in",
+      "status": "5:07 - 1st",
+      "completed": false,
+      "period": 1,
+      "clock": "5:07",
+      "venue": "Pete Maravich Assembly Center",
+      "neutral_site": false,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home": {
+        "team_id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": 29,
+        "winner": null,
+        "record": "13-0",
+        "home_record": "9-0",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Skyy Clark",
+            "value": "10"
+          },
+          "rebounds": {
+            "player": "Brice Dessert",
+            "value": "4"
+          },
+          "assists": {
+            "player": "Skyy Clark",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Skyy Clark",
+            "value": "10 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": 4,
+        "loc": "LSU",
+        "nick": "Tigers"
+      },
+      "away": {
+        "team_id": "2579",
+        "abbr": "SC",
+        "name": "South Carolina Gamecocks",
+        "score": 24,
+        "winner": null,
+        "record": "12-2",
+        "home_record": "9-1",
+        "away_record": "1-0",
+        "leaders": {
+          "points": {
+            "player": "Juan Fernandez",
+            "value": "9"
+          },
+          "rebounds": {
+            "player": "Davion Hannah",
+            "value": "2"
+          },
+          "assists": {
+            "player": "Jakub Necas",
+            "value": "2"
+          },
+          "rating": {
+            "player": "Juan Fernandez",
+            "value": "9 PTS"
+          }
+        },
+        "conf_id": "23",
+        "conf": "SEC",
+        "rank": null,
+        "loc": "South Carolina",
+        "nick": "Gamecocks"
+      },
+      "espn_line": null,
+      "date": "2027-01-02",
+      "p4": true
+    },
+    {
       "game_id": "401918100",
       "start_utc": "2027-01-02T19:15Z",
       "short_name": "CAL @ DUKE",
       "state": "in",
-      "status": "Halftime",
+      "status": "9:32 - 2nd",
       "completed": false,
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "9:32",
       "venue": "Cameron Indoor Stadium",
       "neutral_site": false,
       "broadcasts": [
@@ -23,7 +107,7 @@
         "team_id": "150",
         "abbr": "DUKE",
         "name": "Duke Blue Devils",
-        "score": 47,
+        "score": 66,
         "winner": null,
         "record": "12-2",
         "home_record": "6-1",
@@ -31,19 +115,19 @@
         "leaders": {
           "points": {
             "player": "John Blackwell",
-            "value": "10"
+            "value": "16"
           },
           "rebounds": {
             "player": "Cameron Williams",
-            "value": "6"
+            "value": "10"
           },
           "assists": {
-            "player": "Cayden Boozer",
-            "value": "3"
+            "player": "John Blackwell",
+            "value": "4"
           },
           "rating": {
             "player": "John Blackwell",
-            "value": "10 PTS"
+            "value": "16 PTS"
           }
         },
         "conf_id": "2",
@@ -56,7 +140,7 @@
         "team_id": "25",
         "abbr": "CAL",
         "name": "California Golden Bears",
-        "score": 26,
+        "score": 37,
         "winner": null,
         "record": "11-4",
         "home_record": "9-2",
@@ -67,12 +151,12 @@
             "value": "9"
           },
           "rebounds": {
-            "player": "Lee Dort",
-            "value": "3"
+            "player": "Amier Ali",
+            "value": "5"
           },
           "assists": {
             "player": "Semetri Carr",
-            "value": "1"
+            "value": "2"
           },
           "rating": {
             "player": "Semetri Carr",
@@ -90,98 +174,14 @@
       "p4": true
     },
     {
-      "game_id": "401922776",
-      "start_utc": "2027-01-02T18:30Z",
-      "short_name": "WVU @ KU",
-      "state": "in",
-      "status": "4:54 - 2nd",
-      "completed": false,
-      "period": 2,
-      "clock": "4:54",
-      "venue": "Allen Fieldhouse",
-      "neutral_site": false,
-      "broadcasts": [
-        "CBS"
-      ],
-      "home": {
-        "team_id": "2305",
-        "abbr": "KU",
-        "name": "Kansas Jayhawks",
-        "score": 78,
-        "winner": null,
-        "record": "12-2",
-        "home_record": "7-0",
-        "away_record": "0-1",
-        "leaders": {
-          "points": {
-            "player": "Tre White",
-            "value": "17"
-          },
-          "rebounds": {
-            "player": "Trey Kaufman-Renn",
-            "value": "9"
-          },
-          "assists": {
-            "player": "Taylen Kinney",
-            "value": "6"
-          },
-          "rating": {
-            "player": "Tre White",
-            "value": "17 PTS"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 12,
-        "loc": "Kansas",
-        "nick": "Jayhawks"
-      },
-      "away": {
-        "team_id": "277",
-        "abbr": "WVU",
-        "name": "West Virginia Mountaineers",
-        "score": 53,
-        "winner": null,
-        "record": "12-2",
-        "home_record": "8-0",
-        "away_record": "0-0",
-        "leaders": {
-          "points": {
-            "player": "Miles Sadler",
-            "value": "16"
-          },
-          "rebounds": {
-            "player": "Mouhamed Sylla",
-            "value": "8"
-          },
-          "assists": {
-            "player": "Miles Sadler",
-            "value": "5"
-          },
-          "rating": {
-            "player": "Mouhamed Sylla",
-            "value": "10 PTS, 8 REB"
-          }
-        },
-        "conf_id": "8",
-        "conf": "Big 12",
-        "rank": 22,
-        "loc": "West Virginia",
-        "nick": "Mountaineers"
-      },
-      "espn_line": null,
-      "date": "2027-01-02",
-      "p4": true
-    },
-    {
       "game_id": "401921782",
       "start_utc": "2027-01-02T19:00Z",
       "short_name": "USC @ IU",
       "state": "in",
-      "status": "12:00 - 2nd",
+      "status": "3:45 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "12:00",
+      "clock": "3:45",
       "venue": "Simon Skjodt Assembly Hall",
       "neutral_site": false,
       "broadcasts": [
@@ -191,7 +191,7 @@
         "team_id": "84",
         "abbr": "IU",
         "name": "Indiana Hoosiers",
-        "score": 48,
+        "score": 65,
         "winner": null,
         "record": "14-0",
         "home_record": "10-0",
@@ -199,11 +199,11 @@
         "leaders": {
           "points": {
             "player": "Aiden Sherrell",
-            "value": "14"
+            "value": "16"
           },
           "rebounds": {
-            "player": "Aiden Sherrell",
-            "value": "8"
+            "player": "Samet Yigitoglu",
+            "value": "11"
           },
           "assists": {
             "player": "Markus Burton",
@@ -211,7 +211,7 @@
           },
           "rating": {
             "player": "Aiden Sherrell",
-            "value": "14 PTS, 8 REB"
+            "value": "16 PTS, 10 REB"
           }
         },
         "conf_id": "7",
@@ -224,7 +224,7 @@
         "team_id": "30",
         "abbr": "USC",
         "name": "USC Trojans",
-        "score": 47,
+        "score": 63,
         "winner": null,
         "record": "13-2",
         "home_record": "7-0",
@@ -232,7 +232,7 @@
         "leaders": {
           "points": {
             "player": "Rodney Rice",
-            "value": "14"
+            "value": "17"
           },
           "rebounds": {
             "player": "Jacob Cofie",
@@ -262,10 +262,10 @@
       "start_utc": "2027-01-02T19:00Z",
       "short_name": "MIA @ PITT",
       "state": "in",
-      "status": "15:06 - 2nd",
+      "status": "4:21 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "15:06",
+      "clock": "4:21",
       "venue": "Petersen Events Center",
       "neutral_site": false,
       "broadcasts": [
@@ -275,7 +275,7 @@
         "team_id": "221",
         "abbr": "PITT",
         "name": "Pittsburgh Panthers",
-        "score": 49,
+        "score": 74,
         "winner": null,
         "record": "13-1",
         "home_record": "8-0",
@@ -283,19 +283,19 @@
         "leaders": {
           "points": {
             "player": "Baye Ndongo",
-            "value": "17"
+            "value": "24"
           },
           "rebounds": {
             "player": "Baye Ndongo",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Naithan George",
-            "value": "8"
+            "value": "11"
           },
           "rating": {
             "player": "Baye Ndongo",
-            "value": "17 PTS, 9 REB"
+            "value": "24 PTS, 10 REB, 3 BLK"
           }
         },
         "conf_id": "2",
@@ -308,7 +308,7 @@
         "team_id": "2390",
         "abbr": "MIA",
         "name": "Miami Hurricanes",
-        "score": 48,
+        "score": 80,
         "winner": null,
         "record": "12-3",
         "home_record": "10-0",
@@ -316,19 +316,19 @@
         "leaders": {
           "points": {
             "player": "Acaden Lewis",
-            "value": "13"
+            "value": "24"
           },
           "rebounds": {
             "player": "Shelton Henderson",
-            "value": "6"
+            "value": "8"
           },
           "assists": {
-            "player": "Shelton Henderson",
-            "value": "3"
+            "player": "Acaden Lewis",
+            "value": "5"
           },
           "rating": {
             "player": "Acaden Lewis",
-            "value": "13 PTS"
+            "value": "24 PTS, 3 STL"
           }
         },
         "conf_id": "2",
@@ -346,10 +346,10 @@
       "start_utc": "2027-01-02T19:00Z",
       "short_name": "ORE @ PSU",
       "state": "in",
-      "status": "14:46 - 2nd",
+      "status": "3:34 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "14:46",
+      "clock": "3:34",
       "venue": "Bryce Jordan Center",
       "neutral_site": false,
       "broadcasts": [
@@ -359,7 +359,7 @@
         "team_id": "213",
         "abbr": "PSU",
         "name": "Penn State Nittany Lions",
-        "score": 55,
+        "score": 75,
         "winner": null,
         "record": "9-5",
         "home_record": "8-1",
@@ -367,19 +367,19 @@
         "leaders": {
           "points": {
             "player": "Ivan Juric",
-            "value": "13"
+            "value": "19"
           },
           "rebounds": {
             "player": "Ivan Juric",
-            "value": "9"
+            "value": "10"
           },
           "assists": {
             "player": "Dasonte Bowen",
-            "value": "3"
+            "value": "7"
           },
           "rating": {
             "player": "Ivan Juric",
-            "value": "13 PTS, 9 REB"
+            "value": "19 PTS, 10 REB"
           }
         },
         "conf_id": "7",
@@ -392,7 +392,7 @@
         "team_id": "2483",
         "abbr": "ORE",
         "name": "Oregon Ducks",
-        "score": 52,
+        "score": 73,
         "winner": null,
         "record": "8-6",
         "home_record": "7-1",
@@ -400,19 +400,19 @@
         "leaders": {
           "points": {
             "player": "Fred Payne",
-            "value": "19"
+            "value": "24"
           },
           "rebounds": {
-            "player": "Andrew Meadow",
-            "value": "4"
+            "player": "Dwayne Aristode",
+            "value": "7"
           },
           "assists": {
             "player": "Fred Payne",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "Fred Payne",
-            "value": "19 PTS"
+            "value": "24 PTS, 6 AST"
           }
         },
         "conf_id": "7",
@@ -430,10 +430,10 @@
       "start_utc": "2027-01-02T19:00Z",
       "short_name": "WASH @ MICH",
       "state": "in",
-      "status": "15:54 - 2nd",
+      "status": "7:11 - 2nd",
       "completed": false,
       "period": 2,
-      "clock": "15:54",
+      "clock": "7:11",
       "venue": "Crisler Center",
       "neutral_site": false,
       "broadcasts": [
@@ -443,7 +443,7 @@
         "team_id": "130",
         "abbr": "MICH",
         "name": "Michigan Wolverines",
-        "score": 59,
+        "score": 80,
         "winner": null,
         "record": "9-5",
         "home_record": "7-0",
@@ -451,19 +451,19 @@
         "leaders": {
           "points": {
             "player": "Elliot Cadeau",
-            "value": "20"
+            "value": "23"
           },
           "rebounds": {
-            "player": "J.P. Estrella",
-            "value": "4"
+            "player": "Ricky Liburd",
+            "value": "5"
           },
           "assists": {
             "player": "Elliot Cadeau",
-            "value": "8"
+            "value": "13"
           },
           "rating": {
             "player": "Elliot Cadeau",
-            "value": "20 PTS, 8 AST"
+            "value": "23 PTS, 13 AST, 3 STL"
           }
         },
         "conf_id": "7",
@@ -476,27 +476,27 @@
         "team_id": "264",
         "abbr": "WASH",
         "name": "Washington Huskies",
-        "score": 49,
+        "score": 65,
         "winner": null,
         "record": "8-6",
         "home_record": "7-1",
         "away_record": "0-2",
         "leaders": {
           "points": {
-            "player": "Wini Braga",
-            "value": "13"
+            "player": "LeJuan Watts",
+            "value": "19"
           },
           "rebounds": {
             "player": "LeJuan Watts",
-            "value": "7"
+            "value": "11"
           },
           "assists": {
             "player": "Tayshawn Comer",
-            "value": "5"
+            "value": "6"
           },
           "rating": {
             "player": "LeJuan Watts",
-            "value": "12 PTS, 7 REB"
+            "value": "19 PTS, 11 REB"
           }
         },
         "conf_id": "7",
@@ -588,6 +588,90 @@
         "rank": 11,
         "loc": "Arizona",
         "nick": "Wildcats"
+      },
+      "espn_line": null,
+      "date": "2027-01-02",
+      "p4": true
+    },
+    {
+      "game_id": "401922776",
+      "start_utc": "2027-01-02T18:30Z",
+      "short_name": "WVU @ KU",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "period": 2,
+      "clock": "0:00",
+      "venue": "Allen Fieldhouse",
+      "neutral_site": false,
+      "broadcasts": [
+        "CBS"
+      ],
+      "home": {
+        "team_id": "2305",
+        "abbr": "KU",
+        "name": "Kansas Jayhawks",
+        "score": 90,
+        "winner": true,
+        "record": "13-2",
+        "home_record": "8-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Tre White",
+            "value": "17"
+          },
+          "rebounds": {
+            "player": "Trey Kaufman-Renn",
+            "value": "10"
+          },
+          "assists": {
+            "player": "Taylen Kinney",
+            "value": "6"
+          },
+          "rating": {
+            "player": "Trey Kaufman-Renn",
+            "value": "11 PTS, 10 REB"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 12,
+        "loc": "Kansas",
+        "nick": "Jayhawks"
+      },
+      "away": {
+        "team_id": "277",
+        "abbr": "WVU",
+        "name": "West Virginia Mountaineers",
+        "score": 66,
+        "winner": false,
+        "record": "12-3",
+        "home_record": "8-0",
+        "away_record": "0-1",
+        "leaders": {
+          "points": {
+            "player": "Miles Sadler",
+            "value": "21"
+          },
+          "rebounds": {
+            "player": "Mouhamed Sylla",
+            "value": "8"
+          },
+          "assists": {
+            "player": "Miles Sadler",
+            "value": "5"
+          },
+          "rating": {
+            "player": "Miles Sadler",
+            "value": "21 PTS"
+          }
+        },
+        "conf_id": "8",
+        "conf": "Big 12",
+        "rank": 22,
+        "loc": "West Virginia",
+        "nick": "Mountaineers"
       },
       "espn_line": null,
       "date": "2027-01-02",
@@ -1182,95 +1266,14 @@
       "p4": true
     },
     {
-      "game_id": "401902304",
-      "start_utc": "2027-01-02T20:30Z",
-      "short_name": "SC @ LSU",
-      "state": "pre",
-      "status": "1/2 - 3:30 PM EST",
-      "completed": false,
-      "period": 0,
-      "clock": "0:00",
-      "venue": "Pete Maravich Assembly Center",
-      "neutral_site": false,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home": {
-        "team_id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": 0,
-        "winner": null,
-        "record": "13-0",
-        "home_record": "9-0",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Donovan Dent",
-            "value": "14.7"
-          },
-          "reboundsPerGame": {
-            "player": "Mo Dioubate",
-            "value": "7.1"
-          },
-          "assistsPerGame": {
-            "player": "Donovan Dent",
-            "value": "8.5"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": 4,
-        "loc": "LSU",
-        "nick": "Tigers"
-      },
-      "away": {
-        "team_id": "2579",
-        "abbr": "SC",
-        "name": "South Carolina Gamecocks",
-        "score": 0,
-        "winner": null,
-        "record": "12-2",
-        "home_record": "9-1",
-        "away_record": "1-0",
-        "leaders": {
-          "pointsPerGame": {
-            "player": "Marcus Johnson",
-            "value": "14.2"
-          },
-          "reboundsPerGame": {
-            "player": "Juan Fernandez",
-            "value": "6.6"
-          },
-          "assistsPerGame": {
-            "player": "Kory Mincy",
-            "value": "3.6"
-          }
-        },
-        "conf_id": "23",
-        "conf": "SEC",
-        "rank": null,
-        "loc": "South Carolina",
-        "nick": "Gamecocks"
-      },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "LSU -11.5",
-        "spread": -11.5,
-        "over_under": 149.5
-      },
-      "date": "2027-01-02",
-      "p4": true
-    },
-    {
       "game_id": "401921896",
       "start_utc": "2027-01-02T20:45Z",
       "short_name": "MSU @ NEB",
-      "state": "pre",
-      "status": "1/2 - 3:45 PM EST",
+      "state": "in",
+      "status": "15:36 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0:00",
+      "period": 1,
+      "clock": "15:36",
       "venue": "Pinnacle Bank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -1280,23 +1283,23 @@
         "team_id": "158",
         "abbr": "NEB",
         "name": "Nebraska Cornhuskers",
-        "score": 0,
+        "score": 5,
         "winner": null,
         "record": "13-1",
         "home_record": "7-1",
         "away_record": "2-0",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Braden Frager",
-            "value": "20.7"
+          "points": {
+            "player": "Cale Jacobsen",
+            "value": "3"
           },
-          "reboundsPerGame": {
-            "player": "Damon Wilkinson",
-            "value": "5.4"
+          "rebounds": {
+            "player": "Trevan Leonhardt",
+            "value": "1"
           },
-          "assistsPerGame": {
-            "player": "Taj DeGourville",
-            "value": "4.1"
+          "rating": {
+            "player": "Cale Jacobsen",
+            "value": "3 PTS"
           }
         },
         "conf_id": "7",
@@ -1309,23 +1312,27 @@
         "team_id": "127",
         "abbr": "MSU",
         "name": "Michigan State Spartans",
-        "score": 0,
+        "score": 14,
         "winner": null,
         "record": "13-1",
         "home_record": "9-0",
         "away_record": "1-1",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Jeremy Fears Jr.",
-            "value": "16.1"
+          "points": {
+            "player": "Jasiah Jervis",
+            "value": "6"
           },
-          "reboundsPerGame": {
-            "player": "Cam Ward",
-            "value": "5.4"
+          "rebounds": {
+            "player": "Jordan Scott",
+            "value": "2"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Jeremy Fears Jr.",
-            "value": "9.9"
+            "value": "4"
+          },
+          "rating": {
+            "player": "Jasiah Jervis",
+            "value": "6 PTS"
           }
         },
         "conf_id": "7",
@@ -1334,12 +1341,7 @@
         "loc": "Michigan State",
         "nick": "Spartans"
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "NEB -3.5",
-        "spread": -3.5,
-        "over_under": 150.5
-      },
+      "espn_line": null,
       "date": "2027-01-02",
       "p4": true
     },
@@ -2393,7 +2395,7 @@
         "provider": "DraftKings",
         "details": "OKST -12.5",
         "spread": -12.5,
-        "over_under": 154.5
+        "over_under": 153.5
       },
       "date": "2027-01-02",
       "p4": true

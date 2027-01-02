@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T20:30:40+00:00",
+  "fetched_at": "2027-01-02T21:01:00+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2027-01-02",
@@ -8,11 +8,11 @@
       "game_id": "401910241",
       "start_utc": "2027-01-02T18:00Z",
       "short_name": "CLE @ CHA",
-      "state": "in",
-      "status": "0.1 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "0.1",
+      "clock": "0.0",
       "venue": "Spectrum Center",
       "neutral_site": false,
       "broadcasts": [
@@ -23,14 +23,14 @@
         "abbr": "CHA",
         "name": "Charlotte Hornets",
         "score": 115,
-        "winner": null,
-        "record": "14-19",
-        "home_record": "9-10",
+        "winner": false,
+        "record": "14-20",
+        "home_record": "9-11",
         "away_record": "5-9",
         "leaders": {
           "points": {
             "player": "Brandon Miller",
-            "value": "32"
+            "value": "35"
           },
           "rebounds": {
             "player": "Moussa Diabate",
@@ -42,7 +42,7 @@
           },
           "rating": {
             "player": "Brandon Miller",
-            "value": "32 PTS, 6 REB"
+            "value": "35 PTS, 6 REB"
           }
         }
       },
@@ -50,15 +50,15 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 117,
-        "winner": null,
-        "record": "16-18",
+        "score": 119,
+        "winner": true,
+        "record": "17-18",
         "home_record": "11-8",
-        "away_record": "5-10",
+        "away_record": "6-10",
         "leaders": {
           "points": {
             "player": "Donovan Mitchell",
-            "value": "33"
+            "value": "35"
           },
           "rebounds": {
             "player": "Evan Mobley",
@@ -70,7 +70,7 @@
           },
           "rating": {
             "player": "Donovan Mitchell",
-            "value": "33 PTS"
+            "value": "35 PTS"
           }
         }
       },
@@ -547,7 +547,7 @@
         "provider": "DraftKings",
         "details": "OKC -11.5",
         "spread": -11.5,
-        "over_under": 227.5
+        "over_under": 226.5
       }
     },
     {
