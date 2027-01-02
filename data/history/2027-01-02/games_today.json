@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T18:01:05+00:00",
+  "fetched_at": "2027-01-02T18:46:50+00:00",
   "source": "espn",
   "count": 10,
   "game_date": "2027-01-02",
@@ -8,11 +8,11 @@
       "game_id": "401910241",
       "start_utc": "2027-01-02T18:00Z",
       "short_name": "CLE @ CHA",
-      "state": "pre",
-      "status": "1/2 - 1:00 PM EST",
+      "state": "in",
+      "status": "5:22 - 2nd",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 2,
+      "clock": "5:22",
       "venue": "Spectrum Center",
       "neutral_site": false,
       "broadcasts": [
@@ -22,27 +22,27 @@
         "team_id": "30",
         "abbr": "CHA",
         "name": "Charlotte Hornets",
-        "score": 0,
+        "score": 40,
         "winner": null,
         "record": "14-19",
         "home_record": "9-10",
         "away_record": "5-9",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Brandon Miller",
-            "value": "19.7"
+          "points": {
+            "player": "Naz Reid",
+            "value": "8"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Moussa Diabate",
-            "value": "9.8"
+            "value": "6"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Dennis Schroder",
-            "value": "4.2"
+            "value": "4"
           },
           "rating": {
             "player": "Naz Reid",
-            "value": "17.7 PPG, 8.7 RPG, 2.7 APG, 1.0 SPG, 0.7 BPG"
+            "value": "8 PTS"
           }
         }
       },
@@ -50,36 +50,31 @@
         "team_id": "5",
         "abbr": "CLE",
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 42,
         "winner": null,
         "record": "16-18",
         "home_record": "11-8",
         "away_record": "5-10",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Donovan Mitchell",
-            "value": "25.7"
-          },
-          "reboundsPerGame": {
-            "player": "Evan Mobley",
-            "value": "8.0"
-          },
-          "assistsPerGame": {
+          "points": {
             "player": "James Harden",
-            "value": "6.6"
+            "value": "12"
+          },
+          "rebounds": {
+            "player": "Thomas Bryant",
+            "value": "3"
+          },
+          "assists": {
+            "player": "Evan Mobley",
+            "value": "3"
           },
           "rating": {
-            "player": "Donovan Mitchell",
-            "value": "25.7 PPG, 4.2 RPG, 5.3 APG, 1.6 SPG, 0.3 BPG"
+            "player": "James Harden",
+            "value": "12 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "Draft Kings",
-        "details": "CLE -1.5",
-        "spread": 1.5,
-        "over_under": 216.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910242",
@@ -152,7 +147,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DEN -3.5",
         "spread": -3.5,
         "over_under": 225.5
@@ -231,7 +226,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIN -2.5",
         "spread": 2.5,
         "over_under": 227.5
@@ -310,7 +305,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIA -6.5",
         "spread": 6.5,
         "over_under": 231.5
@@ -389,9 +384,9 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
-        "details": "ATL -6.5",
-        "spread": -6.5,
+        "provider": "DraftKings",
+        "details": "ATL -5.5",
+        "spread": -5.5,
         "over_under": 224.5
       }
     },
@@ -468,7 +463,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LAL -7.5",
         "spread": 7.5,
         "over_under": 230.5
@@ -549,7 +544,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OKC -12.5",
         "spread": -12.5,
         "over_under": 227.5
@@ -627,7 +622,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "GS -7.5",
         "spread": -7.5,
         "over_under": 227.5
@@ -706,7 +701,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "PHX -12.5",
         "spread": -12.5,
         "over_under": 225.5
@@ -785,7 +780,7 @@
         }
       },
       "espn_line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BOS -1.5",
         "spread": 1.5,
         "over_under": 223.5
