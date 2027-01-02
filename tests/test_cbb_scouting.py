@@ -1,7 +1,7 @@
 """Rundown and team profiles: player averages, absences, deciding edge, flags, groups of games, and no network use."""
 import csv
 import json
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timezone, timedelta
 
 from cbb_tracker import boxscores, poll, scouting, teamstats
 from tests.test_cbb_teams import GAME, summary
@@ -30,14 +30,17 @@ def _scout(tmp_path, star_sits=3, sp=7.5, games=8):
             pg.append({"game_id": gid, "athlete_id": aid, "player": name, "position": "G", "team": team, "starter": str(not out), "played": str(not out),
                        "min": "" if out else mins, "pts": "" if out else pts})
         base = {"game_id": gid, "min": 200, "fgm": 24, "fga": 60, "fg3m": 6, "fg3a": 20, "fta": 10, "oreb": 8, "dreb": 20, "tov": 10}
-        tg += [{**base, "team": "ISU", "pts": gs[gid]["hs"]}, {**base, "team": "KU", "pts": gs[gid]["as"], "tov": 25 if i else 10}]
+        side = {"game_date": day, "start_utc": f"{day}T20:00Z"}
+        tg += [{**base, **side, "team_id": "66", "team": "ISU", "pts": gs[gid]["hs"]}, {**base, **side, "team_id": "2305", "team": "KU", "pts": gs[gid]["as"], "tov": 25 if i else 10}]
     gs["next"] = {"date": "2026-12-02", "start": "2026-12-03T01:00Z", "home": "KU", "away": "ISU", "hc": "Big 12", "ac": "Big 12", "hr": 9, "ar": None, "final": False}
     (tmp_path / "games.json").write_text(json.dumps(gs))
     _write(tmp_path / "player_games.csv", pg)
     _write(tmp_path / "team_games.csv", tg)
     (tmp_path / "roster_moves.json").write_text(json.dumps({"players": {"3": {"name": "Jay", "team": "KU", "from": "Iowa State"}}}))
+    (tmp_path / "torvik").mkdir()
+    (tmp_path / "torvik" / "2026-12-02.csv").write_text("team,conf,adjoe,adjde,adjt,barthag\nIowa St.,B12,120,95,68,.95\nKansas,B12,118,96,72,.94\n")
     season = {"g": games, **{k: 50.0 for k in scouting.FACTORS}}
-    teams = {"teams": [{"abbr": a, "name": a, "conf": "Big 12", "season": season, "tv": {"rank": 10, "adjoe": 120.0, "adjde": 95.0, "adjt": 68.0, "adjoe_rk": 5, "adjde_rk": 3, "adjt_rk": r}} for a, r in (("ISU", 10), ("KU", 365))],
+    teams = {"teams": [{"abbr": a, "id": i, "name": nm, "conf": "Big 12", "season": season, "tv": {"rank": 10, "adjoe": 120.0, "adjde": 95.0, "adjt": 68.0, "adjoe_rk": 5, "adjde_rk": 3, "adjt_rk": r}} for a, i, nm, r in (("ISU", "66", "Iowa State Cyclones", 10), ("KU", "2305", "Kansas Jayhawks", 365))],
              "matchups": mu, "torvik": {"teams": 365}}
     return scouting.Scout(tmp_path, {"games": gs}, teams, NOW)
 
@@ -58,7 +61,7 @@ def test_build_covers_profile_recap_and_look_ahead(tmp_path):
     n = d["nights"][0]
     assert n["date"] == "2026-11-27" and len(d["nights"]) == scouting.DAYS_KEPT
     y = n["games"][0]["why"]
-    assert n["games"][0]["flags"] == ["Upset"] and y["t"].startswith("ISU's turnover pressure (#1 P4 [[d_tov]]) was the difference maker. 25 TO forced")
+    assert n["games"][0]["flags"] == ["Upset"] and y["t"].startswith("ISU's turnover pressure (#1 US [[d_tov]]) was the difference maker. 25 TO forced")
     assert y["more"] == ["Also: 16 FTM v 6."]
     assert [(p["name"], p["avg"]) for p in n["games"][0]["top"]["ISU"]] == [("Sub", 10.9)]
     assert n["ex"][0]["name"] == "Jay" and n["ex"][0]["ex"] == "ISU"
@@ -130,3 +133,37 @@ def test_poll_keeps_this_weeks_ranks_and_sweeps_once_a_day(tmp_path):
 def test_year_in_school():
     assert boxscores._year({"experience": {"years": 4, "displayValue": "Senior", "abbreviation": "SR"}}) == "Sr"
     assert boxscores._year({"experience": {"years": 1}}) == "Fr" and boxscores._year({}) is None
+
+
+def test_d1_collects_other_games_and_ranks_by_team_id(tmp_path, monkeypatch):
+    """A day closes once its games are saved, a failing game is given up on, and two schools sharing an abbreviation stay apart."""
+    from cbb_tracker import d1
+    day = d1.boxscores.SEASON_START
+    game = lambda gid, h, a, p4=False, done=True: {"game_id": gid, "date": day.isoformat(), "start_utc": f"{day}T20:00Z", "completed": done, "p4": p4,      # noqa: E731
+                                                   "home": {"team_id": h, "abbr": "SAME", "name": f"School {h}"}, "away": {"team_id": a, "abbr": "SAME", "name": f"School {a}"}}
+    slate = [game("a", "1", "2"), game("bad", "3", "4"), game("big", "5", "6", p4=True)]
+    asked = []
+
+    def fetch(gid):
+        asked.append(gid)
+        if gid == "bad":
+            raise OSError("down")
+        return gid
+    monkeypatch.setattr(d1.teamstats, "team_rows", lambda s, g: [{"game_id": s, "team_id": g[x]["team_id"], "team": "SAME", "fga": 50} for x in ("home", "away")])
+    go = lambda: d1.run(tmp_path, day + timedelta(days=5), lambda d: slate if d == day else [], fetch)      # noqa: E731
+    assert go() == {"new_games": 1, "queued": 1}
+    assert go()["queued"] == 1 and go()["queued"] == 0
+    assert asked.count("a") == 1 and asked.count("bad") == d1.MAX_TRIES and "big" not in asked      # Power 4 games come from team_games.csv
+    assert day.isoformat() in json.loads((tmp_path / "d1_state.json").read_text())["days"]
+    go()
+    assert asked.count("bad") == d1.MAX_TRIES
+    assert (tmp_path / "d1_games.csv").read_text().count("\n") == 3 and len(json.loads((tmp_path / "d1_teams.json").read_text())) == 6
+
+
+def test_national_rows_and_ranks(tmp_path):
+    d = _scout(tmp_path).build()
+    k = d["d1"]["k"]
+    isu, ku = d["d1"]["t"]
+    assert isu[:4] == ["66", "ISU", "Iowa State", "B12"] and isu[4 + k.index("net")] == 25.0 and ku[4 + k.index("net")] == 22.0
+    s = _scout(tmp_path / "b") if (tmp_path / "b").mkdir() is None else None
+    assert s.stat("ISU", "d_tov")["r"] == 1 and s.stat("KU", "d_tov") == {"m": "d_tov", "v": s.us["2305"]["d_tov"], "r": 2, "of": 2}

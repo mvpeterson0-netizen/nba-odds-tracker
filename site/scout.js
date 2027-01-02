@@ -20,8 +20,8 @@
   const clock = (g) => new Date(g.start).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }).replace(":00", "");
   const who = (p) => [p.pos, p.yr].filter(Boolean).map(esc).join(", ");                                     // "G, Sr"
   const rich = (t) => esc(t).replace(/\[\[(\w+)\]\]/g, (_, k) => MT.tag(k));                                  // metric names in sentences
-  // One team metric: "eFG% 57.1  #10 P4"
-  const scope = (x) => `#${x.r} ${x.m.startsWith("adj") ? "US" : "P4"}`;
+  // One team metric: "eFG% 57.1  #40 US"
+  const scope = (x) => `#${x.r} US`;
   const met = (x) => `${MT.tag(x.m)} ${MT.fmt(x.m, x.v)} <span class="rk">${scope(x)}</span>`;
   const ids = (xs) => `<ul class="ru-id">${xs.map((x) => `<li class="${x.g > 0 ? "up" : x.g < 0 ? "dn" : ""}">${met(x)}</li>`).join("")}</ul>`;
   const beat = (k, t) => (t ? `<div class="ru-beat"><b>${k}</b><div>${t}</div></div>` : "");
@@ -151,8 +151,8 @@
     if (t.bench.length) h += `<h3 class="st-h">Bench</h3><div class="ru-card">${players(t.bench)}</div>`;
     if (t.out.length) h += `<h3 class="st-h">Not playing</h3><div class="ru-card">${t.out.map((a) => `<p><b>${pl(a)}</b> ${who(a)}, ${ppg(a.pts)}</p><p class="muted">Missed ${a.missed === 1 ? "last game" : `last ${a.missed}`}. ${esc(ab)} ${a.rec[0]}–${a.rec[1]}.${a.up ? ` ${pl(a.up)} up from ${w0(a.up.was)} to ${ppg(a.up.now)}.` : ""}</p>`).join("")}</div>`;
     const li = (xs, e) => ids(xs) + (xs.length ? "" : `<p class="muted">${e}</p>`);
-    h += `<div class="ru-two tm-sw"><div><h4>Strengths</h4>${li(t.good.map((x) => ({ ...x, g: 1 })), "None in the top 12")}</div><div class="w"><h4>Weak spots</h4>${li(t.bad.map((x) => ({ ...x, g: -1 })), "None in the bottom 12")}</div></div>`;
-    if (t.style.length) h += `<h3 class="st-h">How they play<small>tap for all teams</small></h3><div class="ru-card">${t.style.map((x) => `<button type="button" data-m="${x.m}" class="tm-s ${MT.M[x.m][4] == null ? "nu" : x.r <= 12 ? "hi" : x.r > x.of - 12 ? "lo" : ""}"><span>${MT.M[x.m][0]}</span><strong>${MT.fmt(x.m, x.v)}</strong><em><i style="width:${Math.max(3, 100 * (1 - (x.r - 1) / x.of))}%"></i></em><b>${ord(x.r)}<small> of ${x.of}</small></b></button>`).join("")}</div>`;
+    h += `<div class="ru-two tm-sw"><div><h4>Strengths</h4>${li(t.good.map((x) => ({ ...x, g: 1 })), "None in the top 40")}</div><div class="w"><h4>Weak spots</h4>${li(t.bad.map((x) => ({ ...x, g: -1 })), "None at 250th or lower")}</div></div>`;
+    if (t.style.length) h += `<h3 class="st-h">How they play<small>tap for all teams</small></h3><div class="ru-card">${t.style.map((x) => `<button type="button" data-m="${x.m}" class="tm-s ${MT.M[x.m][4] == null ? "nu" : x.r <= 40 ? "hi" : x.r >= 250 ? "lo" : ""}"><span>${MT.M[x.m][0]}</span><strong>${MT.fmt(x.m, x.v)}</strong><em><i style="width:${Math.max(3, 100 * (1 - (x.r - 1) / x.of))}%"></i></em><b>${ord(x.r)}<small> of ${x.of}</small></b></button>`).join("")}</div>`;
     const rec = (x) => (x[0] + x[1] ? `${x[0]}–${x[1]}` : "—");
     h += `<h3 class="st-h">What wins out<small>W–L</small></h3><div class="ru-card tm-e"><div class="hd"><span>Than the opponent</span><b>Yes</b><b>No</b></div>${Object.entries(AREA).map(([k, [l, m]]) => `<div><span>${k === "efg" ? `Higher ${MT.tag(m)}` : l}</span><b>${rec(t.edge[k].won)}</b><b>${rec(t.edge[k].lost)}</b></div>`).join("")}</div>`;
     if (t.recent.length) h += `<h3 class="st-h">Last five</h3><div class="ru-card">${t.recent.map((gid) => { const g = G(gid), hm = g.home === ab, o = hm ? g.away : g.home, us = hm ? g.hs : g.as, th = hm ? g.as : g.hs; return `<div class="tm-g"><p><b class="${us > th ? "w" : "l"}">${us > th ? "W" : "L"} ${us}–${th}</b> ${g.neu || hm ? "v" : "at"} ${link(o, nm(o))} <small>${fmtDate(g.date)}</small></p>${why(X().why[gid])}</div>`; }).join("")}</div>`;

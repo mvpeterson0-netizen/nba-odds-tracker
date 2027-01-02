@@ -127,11 +127,8 @@
   }
 
   // ---------- matchup page ----------
-  // label, offense stat, defense stat, higher is better for the offense / for the defense
-  const FF = [["Shooting", "efg", "d_efg", 1, 0, "eFG%"], ["Turnovers", "tov", "d_tov", 0, 1, "per 100 plays"], ["Rebounding", "orb", "drb", 1, 1, "off. / def. rebound %"], ["Free throws", "ftr", "d_ftr", 1, 0, "FTA per 100 FGA"]];
-  const MING = 3;                                                     // fewer tracked games than this: no rank
-  const p4s = () => { const d = TD(); return (d._p4 = d._p4 || (d.teams || []).filter((t) => P4.includes(t.conf) && t.season && t.season.g >= MING)); };
-  const rank = (t, k, hi) => { const v = t && t.season && t.season.g >= MING ? t.season[k] : null; return v == null ? null : 1 + p4s().filter((x) => x !== t && x.season[k] != null && (hi ? x.season[k] > v : x.season[k] < v)).length; };
+  // offense stat, the defense stat it meets
+  const FF = [["efg", "d_efg"], ["tov", "d_tov"], ["orb", "drb"], ["ftr", "d_ftr"]];
   function bar(l, ra, rb, n, va, vb, ca, cb) {
     const w = (r) => (r == null ? 0 : Math.max(4, 100 * (1 - (Math.min(r, n) - 1) / n)));
     const win = ra != null && rb != null && ra !== rb ? (ra < rb ? "a" : "b") : "";
@@ -152,7 +149,7 @@
     if (!g || !g.home) return `<p class="pad">That game isn't loaded. <a href="${R("board")}">Back to the slate</a></p>`;
     const m = market(gid), p = started(g) ? null : proj(gid), a = teamOf(g.away) || {}, h = teamOf(g.home) || {}, r = graded(gid) || {};
     const tag = started(g) ? (g.final ? "FINAL" : esc(g.status || "LIVE")) : [when(g), esc(g.tv || "")].filter(Boolean).join(" · ");
-    let o = `<div class="matchup"><a href="${R("board")}" class="mback" id="m-back">‹ Slate</a>${hero(gid, tag)}<p class="mu-ven">${[fmtDate(g.date), esc(g.ven || ""), g.neu ? "neutral site" : ""].filter(Boolean).join(" · ")}</p>`;
+    let o = `<div class="matchup" data-teams="${esc(g.away)},${esc(g.home)}"><a href="${R("board")}" class="mback" id="m-back">‹ Slate</a>${hero(gid, tag)}<p class="mu-ven">${[fmtDate(g.date), esc(g.ven || ""), g.neu ? "neutral site" : ""].filter(Boolean).join(" · ")}</p>`;
     o += window.DIME_SCOUT ? window.DIME_SCOUT.links([g.away, g.home]) : "";
     const tile = (l, b, s) => `<div><small>${l}</small><b>${b}</b><em>${s}</em></div>`;
     if (p) {
@@ -164,14 +161,12 @@
     }
     if (canBet(gid, "sp") || canBet(gid, "tot")) o += `<h3 class="st-h">Bet <small>best line first</small></h3><div class="mu-bet">${betRows(gid, "sp")}${betRows(gid, "tot")}</div>${betNote(gid)}`;
     const aw = S.ball === "away", off = aw ? a : h, def = aw ? h : a, oa = aw ? g.away : g.home, da = aw ? g.home : g.away, co = teamGlow(oa) || "var(--accent)", cd = teamGlow(da) || "var(--muted)";
-    o += `<h3 class="st-h">Where it's won <small>rank</small></h3>
+    o += `<h3 class="st-h">Where it's won <small>US rank</small></h3>
       <div class="mu-tog" role="group" aria-label="Offense shown"><button data-ball="away" class="${aw ? "on" : ""}">${esc(school(g, "a"))} ball</button><button data-ball="home" class="${aw ? "" : "on"}">${esc(school(g, "h"))} ball</button></div>
       <div class="mu-key"><span>${esc(oa)} offense</span><span>${esc(da)} defense</span></div>`;
-    const ot = off.tv || {}, dt = def.tv || {};
+    const ot = off.tv || {}, dt = def.tv || {}, MT = window.DIME_METRICS, uo = MT.find(oa), ud = MT.find(da);
     o += bar(window.DIME_METRICS.tag("adjoe", "AdjO v AdjD"), ot.adjoe_rk ?? null, dt.adjde_rk ?? null, (TD().torvik || {}).teams || 365, ot.adjoe, dt.adjde, co, cd);
-    for (const [, k, dk, hi, dhi] of FF) o += bar(window.DIME_METRICS.tag(k), rank(off, k, hi), rank(def, dk, dhi), p4s().length, (off.season || {})[k], (def.season || {})[dk], co, cd);
-    const few = [[g.away, a], [g.home, h]].filter(([, t]) => !t.season || t.season.g < 8 || !P4.includes(t.conf));
-    o += `${few.length ? `<p class="sl-note">Small sample: ${few.map(([ab, t]) => `${esc(ab)} ${t.season ? t.season.g : 0} games`).join(", ")}.</p>` : ""}`;
+    for (const [k, dk] of FF) o += bar(MT.tag(k), MT.rank(uo, k), MT.rank(ud, dk), MT.count(k), (uo || {})[k], (ud || {})[dk], co, cd);
     o += moveHtml(g, m);
     const rec = (x) => (x ? `${x[0]}–${x[1]}${x[2] ? "–" + x[2] : ""}` : "—");
     o += `<h3 class="st-h">Against the line <small>last 5: points v the spread</small></h3>`;

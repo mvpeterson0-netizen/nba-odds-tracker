@@ -23,6 +23,7 @@ For each Power 4 game with a captured spread and total, it estimates a score, th
 | Market spread and total | PropLine, DraftKings first then FanDuel | `data/cbb/line_captures.csv` | 8 AM Central and about 1 hour before tip |
 | Schedule, scores, team names | ESPN scoreboard | `data/cbb/games.json` | Every run |
 | Our own pace and four factors (display only, **not used by the model**) | ESPN player box scores summed per team | `data/cbb/team_games.csv` | Every run |
+| Box scores for Division I games without a Power 4 team (national ranks only, **not used by the model**) | ESPN player box scores summed per team | `data/cbb/d1_games.csv` | Every run |
 
 Adjusted means Barttorvik has already corrected for opponent quality across all of Division I. Offense and defense are points per
 100 possessions against an average opponent; tempo is possessions per 40 minutes. Their exact adjustment method is Barttorvik's, and
