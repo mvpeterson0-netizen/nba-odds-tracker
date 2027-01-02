@@ -121,7 +121,7 @@ function propsLog(px = D.props) {
 }
 
 // ---------- router ----------
-// NBA:  #/board  #/results  #/signals  #/defense  #/picks  #/account  #/log  #/guide  #/player/<id>[/<market>]
+// NBA:  #/board  #/results  #/signals  #/defense  #/picks  #/account  #/admin  #/log  #/guide  #/player/<id>[/<market>]
 // CBB:  #/cbb/board (the Slate)  #/cbb/game/<id>  #/cbb/rundown  #/cbb/team/<abbr>  #/cbb/players  #/cbb/teams  #/cbb/results  #/cbb/account  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
 const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 college · 2026–27" };
 const FOOT = {
@@ -215,7 +215,7 @@ function render() {
     return;
   }
   const account = () => (window.DIME_ACCOUNT ? window.DIME_ACCOUNT.view() : `<p class="pad">Accounts didn't load. Try refreshing.</p>`);
-  const views = mode === "nba" ? { account, picks: () => (window.DIME_PICKS ? window.DIME_PICKS.view() : account()), log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : { account };
+  const views = mode === "nba" ? { account, admin: () => (window.DIME_ADMIN ? window.DIME_ADMIN.view() : account()), picks: () => (window.DIME_PICKS ? window.DIME_PICKS.view() : account()), log: viewLog, signals: () => (window.DIME_SIGNALS ? window.DIME_SIGNALS.view(arg) : `<p class="pad">Signals didn't load. Try refreshing.</p>`) } : { account };
   const home = R("board");
   let propsView = false;
   try {
@@ -225,7 +225,7 @@ function render() {
     if (mode === "nba" && tab === "results" && html != null) html += thesisRegistryHtml();
     app.innerHTML = html ?? `<p class="pad">Page not found. <a href="${home}">Back to the board</a>.</p>`;
   } catch (e) { console.error(e); app.innerHTML = `<p class="pad">This view hit an error: ${esc(e.message)}. The data may have changed shape — check the <a href="${R("log")}">Log</a>.</p>`; }
-  if (["account", "picks"].includes(tab) && window.DIME_ACCOUNT) window.DIME_ACCOUNT.bind();
+  if (["account", "picks", "admin"].includes(tab) && window.DIME_ACCOUNT) window.DIME_ACCOUNT.bind();
   if (propsView) { try { (mode === "cbb" ? window.DIME_CBB : window.STIX_PROPS).bind(tab, arg); } catch (e) { console.error(e); } }
 }
 // ---------- loading + status ----------

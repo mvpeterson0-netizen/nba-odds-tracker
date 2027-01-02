@@ -229,7 +229,7 @@
       ? `<div class="ac-del"><p class="small"><b>Delete your account?</b> Dime and Stix share one account. This permanently removes your email and every pick <b>in both apps</b>. It can't be undone.</p>
           <button type="button" id="ac-del-yes" class="ac-danger" ${A.busy ? "disabled" : ""}>${A.busy ? "Deleting…" : "Yes, delete everything"}</button> <button type="button" id="ac-del-no">Cancel</button></div>`
       : `<button type="button" id="ac-del" class="ac-link ac-red">Delete my account</button>`;
-    return card("Account", `<p class="small">Signed in as <b>${E(user().email)}</b></p><p><a class="betbtn" href="#/picks">My picks</a> <button type="button" id="ac-out">Sign out</button></p>${note()}`) +
+    return card("Account", `<p class="small">Signed in as <b>${E(user().email)}</b></p><p><a class="betbtn" href="#/picks">My picks</a> ${window.DIME_ADMIN && window.DIME_ADMIN.isAdmin() ? `<a class="betbtn" href="#/admin">Admin</a> ` : ""}<button type="button" id="ac-out">Sign out</button></p>${note()}`) +
       card(`Unit size: $${unitOn().toFixed(2)}`, unitBox()) +
       card("Privacy and help", `<p class="small muted">${help()}</p><p class="small"><a href="privacy.html">What Dime stores</a></p>${del}`);
   }

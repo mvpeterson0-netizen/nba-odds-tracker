@@ -33,7 +33,7 @@
     if (/access_token|error/.test(location.hash) || document.visibilityState === "hidden") { cur = null; return; }
     let parts = location.hash.split("/").slice(1); const cbb = parts[0] === "cbb"; if (cbb) parts = parts.slice(1);
     const n = (parts[0] || "board").replace(/[^a-z]/g, "") || "board";
-    cur = { n: (cbb ? "cbb_" : "") + n, d: n === "player" || n === "game" ? parts[1] : "", at: Date.now() };
+    cur = { n: (cbb ? "cbb_" : "") + n, d: ["player", "game", "team"].includes(n) ? parts[1] : "", at: Date.now() };
   }
   function closeView() { if (cur) push("view", cur.n, cur.d, (Date.now() - cur.at) / 1000); cur = null; }
   window.addEventListener("hashchange", () => { closeView(); openView(); });
