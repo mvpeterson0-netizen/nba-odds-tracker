@@ -110,11 +110,12 @@
     const picker = `<span class="small rl-pick"><button type="button" class="linkbtn" data-sgall="1">Select all</button> · <button type="button" class="linkbtn" data-sgall="0">Clear</button> <span class="muted">${n} selected</span></span>`;
     const dkBtn = f.dkOnly.length ? `<a class="betbtn" href="${E(dkSlipUrl(f.dkOnly))}" target="_blank" rel="noopener">Add ${f.dkOnly.length} not on FanDuel to DraftKings slip ↗</a>` : "";
     if (!n) return `<div class="betbox rl-fd sg-slip">${picker}<span class="betbtn rl-off" aria-disabled="true" style="opacity:.5">Check plays to add them to the FanDuel slip</span></div>`;
-    if (!f.legs.length) return `<div class="betbox rl-fd sg-slip">${picker}${dkBtn || `<span class="betbtn rl-off" aria-disabled="true" style="opacity:.5">None of the checked plays are on FanDuel</span>`}${f.missing.length ? `<span class="muted small rl-fdnote">No slip link for: ${E(f.missing.join(", "))}</span>` : ""}</div>`;
+    const save = window.DIME_PICKS ? window.DIME_PICKS.signalButton(open.filter((p) => pickOf(t.id).has(playKey(p)))) : "";
+    if (!f.legs.length) return `<div class="betbox rl-fd sg-slip">${picker}${save}${dkBtn || `<span class="betbtn rl-off" aria-disabled="true" style="opacity:.5">None of the checked plays are on FanDuel</span>`}${f.missing.length ? `<span class="muted small rl-fdnote">No slip link for: ${E(f.missing.join(", "))}</span>` : ""}</div>`;
     const many = f.chunks.length > 1;
     const btns = f.chunks.map((c, k) => `<a class="betbtn${many ? " rl-slip" : ""}" href="${E(c.url)}" target="_blank" rel="noopener" data-sgfd="${k}" title="Opens FanDuel with ${c.legs.length} bets on the slip">${many ? `Slip ${k + 1} · bets ${c.from}–${c.to} ↗` : `Add ${f.legs.length} checked bet${f.legs.length > 1 ? "s" : ""} to FanDuel slip ↗`}</a>`).join("");
     const caps = f.legs.map((l) => l.cap).filter(Boolean).sort();
-    return `<div class="betbox rl-fd sg-slip">${picker}${many ? `<span class="muted small rl-fdnote">FanDuel takes up to ${FD_SLIP_MAX} bets per link, so these are split into ${f.chunks.length} slips. Open each one.</span><div class="rl-slips">${btns}</div>` : btns}${dkBtn}
+    return `<div class="betbox rl-fd sg-slip">${picker}${many ? `<span class="muted small rl-fdnote">FanDuel takes up to ${FD_SLIP_MAX} bets per link, so these are split into ${f.chunks.length} slips. Open each one.</span><div class="rl-slips">${btns}</div>` : btns}${dkBtn}${save}
       <span class="muted small rl-fdnote">Lines as of ${E(caps.length ? fmtTime(caps[caps.length - 1]) : "the last pull")}. The slip shows each book's current line. Opening a slip doesn't change the record.</span>
       ${f.missing.length ? `<span class="muted small rl-fdnote">No slip link for: ${E(f.missing.join(", "))}</span>` : ""}</div>`;
   }
