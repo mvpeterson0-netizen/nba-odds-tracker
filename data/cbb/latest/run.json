@@ -1,5 +1,5 @@
 {
-  "finished_at": "2027-01-02T19:01:17+00:00",
+  "finished_at": "2027-01-02T20:01:00+00:00",
   "game_date": "2027-01-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -23,17 +23,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 1,
-    "player_rows": 32,
+    "new_games": 5,
+    "player_rows": 150,
     "unparsed": [],
-    "queued": 1,
+    "queued": 5,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 1,
+    "new_games": 5,
     "unparsed": [],
-    "queued": 1,
+    "queued": 5,
     "errors": []
   },
   "torvik": {
@@ -44,7 +44,7 @@
     "teams": 25
   },
   "d1": {
-    "new_games": 1,
+    "new_games": 8,
     "queued": 0
   },
   "colors": {
@@ -54,7 +54,7 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 738
+      "PROPLINE_API_KEY": 731
     },
     "pulled": [
       {
@@ -66,32 +66,14 @@
       {
         "matchup": "Alabama @ Mississippi St.",
         "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Stanford @ Louisville",
-        "type": "morning",
         "status": "ok",
-        "rows": 12
+        "rows": 8
       },
       {
         "matchup": "SMU @ Virginia",
         "type": "morning",
         "status": "empty",
         "rows": 0
-      },
-      {
-        "matchup": "UCLA @ Maryland",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "TCU @ Houston",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
       },
       {
         "matchup": "Colorado @ Oklahoma St.",
@@ -119,8 +101,8 @@
       }
     ],
     "errors": [],
-    "events": 217,
-    "p4_events": 20,
+    "events": 204,
+    "p4_events": 19,
     "unmatched": [
       "New Orleans @ Northwestern St.",
       "Tennessee-Martin @ Lindenwood",
@@ -130,18 +112,21 @@
       "Nicholls St. @ East Texas A&M",
       "Youngstown St. @ IU Indy"
     ],
-    "due": 10,
+    "due": 7,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 6,
+      "pull_type": "pregame",
+      "rows": 48,
+      "credits_last": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 12,
     "torvik_asof": "2027-01-02",
     "unmatched": []
   }
