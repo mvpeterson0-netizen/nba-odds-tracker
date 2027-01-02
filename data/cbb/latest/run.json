@@ -1,5 +1,5 @@
 {
-  "finished_at": "2027-01-02T20:01:00+00:00",
+  "finished_at": "2027-01-02T20:31:03+00:00",
   "game_date": "2027-01-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -23,17 +23,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 5,
-    "player_rows": 150,
+    "new_games": 2,
+    "player_rows": 60,
     "unparsed": [],
-    "queued": 5,
+    "queued": 2,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 5,
+    "new_games": 2,
     "unparsed": [],
-    "queued": 5,
+    "queued": 2,
     "errors": []
   },
   "torvik": {
@@ -44,7 +44,7 @@
     "teams": 25
   },
   "d1": {
-    "new_games": 8,
+    "new_games": 4,
     "queued": 0
   },
   "colors": {
@@ -54,55 +54,12 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 731
+      "PROPLINE_API_KEY": 725
     },
-    "pulled": [
-      {
-        "matchup": "Utah @ UCF",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Alabama @ Mississippi St.",
-        "type": "morning",
-        "status": "ok",
-        "rows": 8
-      },
-      {
-        "matchup": "SMU @ Virginia",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Colorado @ Oklahoma St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Virginia Tech @ Wake Forest",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Auburn @ Texas A&m",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "BYU @ Arizona St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 204,
-    "p4_events": 19,
+    "events": 199,
+    "p4_events": 18,
     "unmatched": [
       "New Orleans @ Northwestern St.",
       "Tennessee-Martin @ Lindenwood",
@@ -112,21 +69,18 @@
       "Nicholls St. @ East Texas A&M",
       "Youngstown St. @ IU Indy"
     ],
-    "due": 7,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 6,
-      "pull_type": "pregame",
-      "rows": 48,
-      "credits_last": 0
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 12,
+    "logged": 0,
     "torvik_asof": "2027-01-02",
     "unmatched": []
   }
