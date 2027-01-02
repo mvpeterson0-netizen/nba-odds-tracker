@@ -238,33 +238,29 @@ def test_run_pulls_points_for_power4_only_and_retries_empties_hourly(tmp_path, m
         hdr = {"x-daily-remaining": "19000", "x-requests-last": "1"}
         if url.endswith("/events"):
             return 200, events, hdr
-        if url.endswith("/odds") and "/events/" not in url:
-            return 200, [], {"x-daily-remaining": "18998", "x-requests-last": "2"}     # bulk spreads/totals: nothing posted
-        if posted["yes"]:
-            return 200, odds_body("e1"), hdr
-        return 200, {"id": "e1", "bookmakers": []}, hdr
+        return 200, [odds_body("e1"), odds_body("e2")] if posted["yes"] else [], hdr     # games with nothing posted are left out
 
     monkeypatch.setattr(props, "_get", fake_get)
     keys = [("ODDS_API_KEY", "k1")]
     s = props.run(tmp_path, keys, games, date(2026, 11, 4), NOW)
-    odds_calls = [u for u, _ in seen if "/events/" in u and u.endswith("/odds")]
-    assert odds_calls == [f"{props.BASE}/events/e1/odds"]                              # the mid-major game is never pulled
-    assert [p["markets"] for u, p in seen if "/events/" in u][-1] == "player_points" and s["status"] == "ok" and s["p4_events"] == 1
+    assert [(u, p["markets"]) for u, p in seen if u.endswith("/odds")] == [(f"{props.BASE}/odds", "player_points,spreads,totals")]
+    assert s["status"] == "ok" and s["p4_events"] == 1
     assert s["pulled"][0]["status"] == "empty"
 
     seen.clear()
     props.run(tmp_path, keys, games, date(2026, 11, 4), NOW + timedelta(minutes=15))   # too soon to ask again
-    assert not [u for u, _ in seen if "/events/" in u and u.endswith("/odds")]
+    assert not [u for u, _ in seen if u.endswith("/odds")]
 
     posted["yes"] = True
     seen.clear()
     s = props.run(tmp_path, keys, games, date(2026, 11, 4), NOW + timedelta(minutes=60))
     assert s["pulled"][0] == {"matchup": "Grambling Tigers @ Duke Blue Devils", "type": "morning", "status": "ok", "rows": 2}
     caps = list(csv.DictReader((tmp_path / "prop_captures.csv").open()))
+    assert {c["event_id"] for c in caps} == {"e1"}                                      # the mid-major game is never kept
     assert {c["market"] for c in caps} == {"player_points"} and {c["pull_type"] for c in caps} == {"morning"}
     seen.clear()
     props.run(tmp_path, keys, games, date(2026, 11, 4), NOW + timedelta(minutes=75))   # captured: not pulled again
-    assert not [u for u, _ in seen if "/events/" in u and u.endswith("/odds")]
+    assert not [u for u, _ in seen if u.endswith("/odds")]
 
 
 def test_run_without_keys_does_nothing(tmp_path):
@@ -413,7 +409,7 @@ def test_lines_run_one_bulk_call_serves_all_due_games_and_logs_credits(tmp_path,
     monkeypatch.setattr(props, "_get", fake_get)
     st = lines.run(tmp_path, [("K", "k1")], [(e1, g), (e2, g)], {"K": 20000}, NOW)
     assert st["status"] == "ok" and st["pull_type"] == "morning" and st["credits_last"] == 1 and len(calls) == 1
-    assert calls[0][0].endswith("/basketball_ncaab/odds") and calls[0][1]["markets"] == "spreads,totals"
+    assert calls[0][0].endswith("/basketball_ncaab/odds") and calls[0][1]["markets"] == "player_points,spreads,totals"
     rows = list(csv.DictReader((tmp_path / "line_captures.csv").open()))
     assert {r["event_id"] for r in rows} == {"e1", "e2"} and {r["market"] for r in rows} == {"spreads", "totals"}   # "other" ignored
     assert lines.run(tmp_path, [("K", "k1")], [(e1, g), (e2, g)], {"K": 19998}, NOW + timedelta(minutes=5))["status"] == "not_due"

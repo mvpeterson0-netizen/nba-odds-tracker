@@ -1,5 +1,5 @@
 {
-  "finished_at": "2027-01-02T15:52:02+00:00",
+  "finished_at": "2027-01-02T16:26:34+00:00",
   "game_date": "2027-01-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -35,9 +35,8 @@
     "errors": []
   },
   "torvik": {
-    "status": "ok",
-    "file": "2027-01-02.csv",
-    "rows": 365
+    "status": "have_today",
+    "file": "2027-01-02.csv"
   },
   "colors": {
     "status": "have",
@@ -46,204 +45,11 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 803
+      "PROPLINE_API_KEY": 770
     },
-    "pulled": [
-      {
-        "matchup": "Arizona @ Iowa St.",
-        "type": "morning",
-        "status": "ok",
-        "rows": 16
-      },
-      {
-        "matchup": "Rutgers @ Purdue",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Ohio St. @ Iowa",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Georgia Tech @ Syracuse",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Kansas St. @ Baylor",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Texas Tech @ Cincinnati",
-        "type": "morning",
-        "status": "ok",
-        "rows": 8
-      },
-      {
-        "matchup": "Clemson @ NC St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Georgia @ Ole Miss",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "West Virginia @ Kansas",
-        "type": "morning",
-        "status": "ok",
-        "rows": 8
-      },
-      {
-        "matchup": "Washington @ Michigan",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "USC @ Indiana",
-        "type": "morning",
-        "status": "ok",
-        "rows": 14
-      },
-      {
-        "matchup": "Miami (FL) @ Pittsburgh",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Oregon @ Penn St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "California @ Duke",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "South Carolina @ LSU",
-        "type": "morning",
-        "status": "ok",
-        "rows": 14
-      },
-      {
-        "matchup": "Virginia Tech @ Wake Forest",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Michigan St. @ Nebraska",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Missouri @ Arkansas",
-        "type": "morning",
-        "status": "ok",
-        "rows": 14
-      },
-      {
-        "matchup": "Utah @ UCF",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Kentucky @ Oklahoma",
-        "type": "morning",
-        "status": "ok",
-        "rows": 14
-      },
-      {
-        "matchup": "North Carolina @ Boston College",
-        "type": "morning",
-        "status": "ok",
-        "rows": 8
-      },
-      {
-        "matchup": "Florida @ Texas",
-        "type": "morning",
-        "status": "ok",
-        "rows": 18
-      },
-      {
-        "matchup": "Alabama @ Mississippi St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Stanford @ Louisville",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "SMU @ Virginia",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "UCLA @ Maryland",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "TCU @ Houston",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Colorado @ Oklahoma St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "Illinois @ Wisconsin",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Vanderbilt @ Tennessee",
-        "type": "morning",
-        "status": "ok",
-        "rows": 12
-      },
-      {
-        "matchup": "Auburn @ Texas A&M",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      },
-      {
-        "matchup": "BYU @ Arizona St.",
-        "type": "morning",
-        "status": "empty",
-        "rows": 0
-      }
-    ],
+    "pulled": [],
     "errors": [],
-    "events": 218,
+    "events": 219,
     "p4_events": 33,
     "unmatched": [
       "Louisiana-Monroe @ Coastal Carolina",
@@ -259,21 +65,18 @@
       "Nicholls St. @ East Texas A&M",
       "Youngstown St. @ IU Indy"
     ],
-    "due": 32,
+    "due": 0,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
-      "morning_due": true,
-      "pregame_due": 6,
-      "pull_type": "morning",
-      "rows": 208,
-      "credits_last": 1
+      "status": "not_due",
+      "morning_due": false,
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 64,
+    "logged": 0,
     "torvik_asof": "2027-01-02",
     "unmatched": []
   }
