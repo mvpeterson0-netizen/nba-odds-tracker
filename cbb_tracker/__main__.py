@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 from nba_tracker.__main__ import envelope, write
 
-from . import boxscores, colors, espn, projlog, props, teamstats, torvik
+from . import boxscores, colors, d1, espn, poll, projlog, props, teamstats, torvik
 
 log = logging.getLogger("cbb_tracker")
 ET = ZoneInfo("America/New_York")
@@ -59,6 +59,8 @@ def run(out: Path, day: date, skip_odds: bool = False) -> int:
 
     for name, call in (("teamstats", lambda: teamstats.run(out)),
                        ("torvik", lambda: torvik.run(out, datetime.now(timezone.utc))),
+                       ("poll", lambda: poll.run(out, day, all_games)),
+                       ("d1", lambda: d1.run(out, day, sb.get)),
                        ("colors", lambda: colors.run(out, datetime.now(timezone.utc)))):
         try:
             extra[name] = call()

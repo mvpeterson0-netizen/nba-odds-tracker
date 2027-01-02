@@ -4,6 +4,7 @@ data/cbb/player_games.csv      one row per player per finished game (append-only
 data/cbb/boxscore_state.json   {"done": [game ids], "days_done": [dates]} so nothing is fetched twice
 data/cbb/games.json            finished games with team names, used to match odds events to box scores
 data/cbb/rosters.json          rosters of teams playing today (players with no box score yet)
+data/cbb/years.json            year in school for every player on those rosters
 
 Unlike the NBA side, college has hundreds of games a day, so a date-range request is too big. Each run
 fetches the scoreboard for every day not yet fully processed (always today and yesterday), oldest first.
@@ -90,10 +91,18 @@ def update_games_index(data_dir: Path, games: list[dict]) -> None:
     path.write_text(json.dumps(dict(sorted(idx.items())), indent=0))
 
 
+def _year(a: dict) -> str | None:
+    """Year in school as Fr, So, Jr or Sr, from ESPN's roster feed."""
+    x = a.get("experience") or {}
+    w = str(x.get("abbreviation") or x.get("displayValue") or "").strip()[:2].title()
+    return w if w in ("Fr", "So", "Jr", "Sr") else {1: "Fr", 2: "So", 3: "Jr", 4: "Sr"}.get(x.get("years"))
+
+
 def update_rosters(data_dir: Path, today_games: list[dict], today: date) -> int:
     """Rosters for the teams in today's Power 4 games, refreshed once a day per team."""
     path = data_dir / "rosters.json"
-    rosters = _load(path, {})
+    data_dir.mkdir(parents=True, exist_ok=True)
+    rosters, years = _load(path, {}), _load(data_dir / "years.json", {})      # years: athlete id -> Fr, So, Jr or Sr
     fetched = 0
     for g in today_games:
         for side in ("home", "away"):
@@ -112,9 +121,10 @@ def update_rosters(data_dir: Path, today_games: list[dict], today: date) -> int:
             rosters[abbr] = {"date": today.isoformat(), "team_id": tid, "players": [
                 {"id": a.get("id"), "name": a.get("displayName") or a.get("fullName"),
                  "pos": (a.get("position") or {}).get("abbreviation")} for a in items if a.get("id")]}
+            years.update({str(a["id"]): y for a in items if a.get("id") and (y := _year(a))})
             fetched += 1
     if fetched:
-        path.parent.mkdir(parents=True, exist_ok=True)
+        (data_dir / "years.json").write_text(json.dumps(dict(sorted(years.items())), indent=0))
         path.write_text(json.dumps(rosters, indent=0))
     return fetched
 

@@ -50,10 +50,10 @@
   function hero(gid, tag) {
     const g = gameOf(gid), m = market(gid);
     const big = ([s, ab, rk, rec]) => `<div class="st-big ${s}">${esc(ab)}<small>${[rk ? `#${rk}` : "", esc(rec || "")].filter(Boolean).join(" · ")}</small></div>`;
-    const mid = started(g) ? `${g.as ?? ""}–${g.hs ?? ""}` : m.sp != null || m.tot != null ? [fav(g, m.sp), m.tot != null ? `O/U ${n1(m.tot)}` : ""].filter(Boolean).join("<br>") : "NO LINE<br>YET";
+    const mid = m.sp != null || m.tot != null ? [fav(g, m.sp), m.tot != null ? `O/U ${n1(m.tot)}` : ""].filter(Boolean).join("<br>") : "NO LINE<br>YET";
     const sa = sign(g, "a"), sh = sign(g, "h");
     return `<div class="st-hero" style="--ac:${color(g.away)};--hc:${color(g.home)}"><span class="st-tag">${tag}</span>${sides(g).map(big).join("")}
-      ${sa ? `<span class="st-sign a">${twoLine(sa)}</span>` : ""}<span class="st-sign m">${mid}</span>${sh ? `<span class="st-sign h">${twoLine(sh)}</span>` : ""}</div>`;
+      ${sa ? `<span class="st-sign a">${twoLine(sa)}</span>` : ""}${started(g) ? `<b class="st-pts a${g.final && g.as < g.hs ? " lo" : ""}">${g.as ?? ""}</b><b class="st-pts h${g.final && g.hs < g.as ? " lo" : ""}">${g.hs ?? ""}</b>` : `<span class="st-sign m">${mid}</span>`}${sh ? `<span class="st-sign h">${twoLine(sh)}</span>` : ""}</div>`;
   }
 
   // ---------- bets: each side of the spread and total at the better of FanDuel and DraftKings ----------
@@ -127,11 +127,8 @@
   }
 
   // ---------- matchup page ----------
-  // label, offense stat, defense stat, higher is better for the offense / for the defense
-  const FF = [["Shooting", "efg", "d_efg", 1, 0, "eFG%"], ["Turnovers", "tov", "d_tov", 0, 1, "per 100 plays"], ["Rebounding", "orb", "drb", 1, 1, "off. / def. rebound %"], ["Free throws", "ftr", "d_ftr", 1, 0, "FTA per 100 FGA"]];
-  const MING = 3;                                                     // fewer tracked games than this: no rank
-  const p4s = () => { const d = TD(); return (d._p4 = d._p4 || (d.teams || []).filter((t) => P4.includes(t.conf) && t.season && t.season.g >= MING)); };
-  const rank = (t, k, hi) => { const v = t && t.season && t.season.g >= MING ? t.season[k] : null; return v == null ? null : 1 + p4s().filter((x) => x !== t && x.season[k] != null && (hi ? x.season[k] > v : x.season[k] < v)).length; };
+  // offense stat, the defense stat it meets
+  const FF = [["efg", "d_efg"], ["tov", "d_tov"], ["orb", "drb"], ["ftr", "d_ftr"]];
   function bar(l, ra, rb, n, va, vb, ca, cb) {
     const w = (r) => (r == null ? 0 : Math.max(4, 100 * (1 - (Math.min(r, n) - 1) / n)));
     const win = ra != null && rb != null && ra !== rb ? (ra < rb ? "a" : "b") : "";
@@ -152,25 +149,24 @@
     if (!g || !g.home) return `<p class="pad">That game isn't loaded. <a href="${R("board")}">Back to the slate</a></p>`;
     const m = market(gid), p = started(g) ? null : proj(gid), a = teamOf(g.away) || {}, h = teamOf(g.home) || {}, r = graded(gid) || {};
     const tag = started(g) ? (g.final ? "FINAL" : esc(g.status || "LIVE")) : [when(g), esc(g.tv || "")].filter(Boolean).join(" · ");
-    let o = `<div class="matchup"><a href="${R("board")}" class="mback" id="m-back">‹ Slate</a>${hero(gid, tag)}<p class="mu-ven">${[fmtDate(g.date), esc(g.ven || ""), g.neu ? "neutral site" : ""].filter(Boolean).join(" · ")}</p>`;
+    let o = `<div class="matchup" data-teams="${esc(g.away)},${esc(g.home)}"><a href="${R("board")}" class="mback" id="m-back">‹ Slate</a>${hero(gid, tag)}<p class="mu-ven">${[fmtDate(g.date), esc(g.ven || ""), g.neu ? "neutral site" : ""].filter(Boolean).join(" · ")}</p>`;
+    o += window.DIME_SCOUT ? window.DIME_SCOUT.links([g.away, g.home]) : "";
     const tile = (l, b, s) => `<div><small>${l}</small><b>${b}</b><em>${s}</em></div>`;
     if (p) {
       const gs = m.sp != null ? p.margin + m.sp : null, gt = m.tot != null ? p.total - m.tot : null;
-      o += `<div class="mu-tiles">${tile("Spread: model", fav(g, -p.margin), gs == null ? "no market line yet" : Math.abs(gs) < 0.05 ? "same as market" : `${esc(gs > 0 ? g.home : g.away)} by ${f1(Math.abs(gs))} v market`)}${tile("Total: model", f1(p.total), gt == null ? "no market total yet" : Math.abs(gt) < 0.05 ? "same as market" : `${gt > 0 ? "Over" : "Under"} by ${f1(Math.abs(gt))}`)}${tile("Projected pace", f1(p.poss), a.tv && h.tv ? `${esc(g.away)} ${Math.round(a.tv.adjt)} · ${esc(g.home)} ${Math.round(h.tv.adjt)}` : "")}</div>
+      o += `<div class="mu-tiles">${tile("Model spread", fav(g, -p.margin), gs == null ? "no market line yet" : Math.abs(gs) < 0.05 ? "same as market" : `${esc(gs > 0 ? g.home : g.away)} by ${f1(Math.abs(gs))} v market`)}${tile("Model total", f1(p.total), gt == null ? "no market total yet" : Math.abs(gt) < 0.05 ? "same as market" : `${gt > 0 ? "Over" : "Under"} by ${f1(Math.abs(gt))}`)}${tile("Projected pace", f1(p.poss), a.tv && h.tv ? `${esc(g.away)} ${Math.round(a.tv.adjt)} · ${esc(g.home)} ${Math.round(h.tv.adjt)}` : "")}</div>
         <p class="sl-note">${m.early ? "Market line is an early DraftKings number from ESPN. " : ""}The model is experimental, not a pick.</p>`;
     } else if (g.final && (r.sp != null || r.tot != null)) {
       o += `<div class="mu-tiles two">${r.sp != null ? tile("Spread", fav(g, r.sp), r.ats === "push" ? "push" : r.ats ? `${esc(r.ats === "home" ? g.home : g.away)} covered` : "") : ""}${r.tot != null ? tile("Total", n1(r.tot), r.ou ? esc(r.ou[0].toUpperCase() + r.ou.slice(1)) : "") : ""}</div>`;
     }
     if (canBet(gid, "sp") || canBet(gid, "tot")) o += `<h3 class="st-h">Bet <small>best line first</small></h3><div class="mu-bet">${betRows(gid, "sp")}${betRows(gid, "tot")}</div>${betNote(gid)}`;
     const aw = S.ball === "away", off = aw ? a : h, def = aw ? h : a, oa = aw ? g.away : g.home, da = aw ? g.home : g.away, co = teamGlow(oa) || "var(--accent)", cd = teamGlow(da) || "var(--muted)";
-    o += `<h3 class="st-h">Where it's won <small>rank, longer bar = better</small></h3>
+    o += `<h3 class="st-h">Where it's won <small>US rank</small></h3>
       <div class="mu-tog" role="group" aria-label="Offense shown"><button data-ball="away" class="${aw ? "on" : ""}">${esc(school(g, "a"))} ball</button><button data-ball="home" class="${aw ? "" : "on"}">${esc(school(g, "h"))} ball</button></div>
       <div class="mu-key"><span>${esc(oa)} offense</span><span>${esc(da)} defense</span></div>`;
-    const ot = off.tv || {}, dt = def.tv || {};
-    o += bar("Efficiency*", ot.adjoe_rk ?? null, dt.adjde_rk ?? null, (TD().torvik || {}).teams || 365, ot.adjoe, dt.adjde, co, cd);
-    for (const [l, k, dk, hi, dhi] of FF) o += bar(l, rank(off, k, hi), rank(def, dk, dhi), p4s().length, (off.season || {})[k], (def.season || {})[dk], co, cd);
-    const few = [[g.away, a], [g.home, h]].filter(([, t]) => !t.season || t.season.g < 8 || !P4.includes(t.conf));
-    o += `<p class="sl-note">*Points per 100 possessions, adjusted for opponent, ranked nationally (Barttorvik). The rest are raw numbers from games Dime tracks, ranked against ${p4s().length} Power 4 teams.${few.length ? ` Small sample: ${few.map(([ab, t]) => `${esc(ab)} ${t.season ? t.season.g : 0} games`).join(", ")}.` : ""}</p>`;
+    const ot = off.tv || {}, dt = def.tv || {}, MT = window.DIME_METRICS, uo = MT.find(oa), ud = MT.find(da);
+    o += bar(window.DIME_METRICS.tag("adjoe", "AdjO v AdjD"), ot.adjoe_rk ?? null, dt.adjde_rk ?? null, (TD().torvik || {}).teams || 365, ot.adjoe, dt.adjde, co, cd);
+    for (const [k, dk] of FF) o += bar(MT.tag(k), MT.rank(uo, k), MT.rank(ud, dk), MT.count(k), (uo || {})[k], (ud || {})[dk], co, cd);
     o += moveHtml(g, m);
     const rec = (x) => (x ? `${x[0]}–${x[1]}${x[2] ? "–" + x[2] : ""}` : "—");
     o += `<h3 class="st-h">Against the line <small>last 5: points v the spread</small></h3>`;
@@ -188,11 +184,12 @@
     all("[data-sf]", (d) => { S.f = d.sf; });
     all("[data-ss]", (d) => { S.sort = d.ss; });
     all("[data-bet]", (d) => { S.bet = S.bet === d.bet ? null : d.bet; });
+    window.DIME_METRICS.bind();
     all("[data-ball]", (d) => { S.ball = d.ball; });
     document.querySelectorAll(".sl-main, .st-link").forEach((a) => a.addEventListener("click", () => { S.y = window.scrollY; S.ball = "away"; }));
     if (tab !== "game" && S.y != null) { const y = S.y; S.y = null; setTimeout(() => window.scrollTo(0, y), 0); }     // back from a game: same spot
     const back = document.getElementById("m-back");
     if (back) back.addEventListener("click", (e) => { if (S.y != null) { e.preventDefault(); history.back(); } });
   }
-  window.DIME_SLATE = { view, game, bind };
+  window.DIME_SLATE = { view, game, bind, hero, color, market, fav };
 })();
