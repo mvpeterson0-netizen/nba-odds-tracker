@@ -1,13 +1,14 @@
 "use strict";
-// Tabs: Board, Results, Signals, Defense and More+ (college: Slate, Teams, Players, Results, More+). On phones they float at the bottom, as on Stix;
+// Tabs: Board, Results, Signals, Defense and More+ (college: Slate, Rundown, Teams, Players, More+). On phones they float at the bottom, as on Stix;
 // everything else is in the More+ menu. app.js calls DIME_TABS.draw(mode, active page) on every screen change.
 (function () {
   const TABS = {
     nba: { main: [["board", "Board"], ["results", "Results"], ["signals", "Signals"], ["defense", "Defense"]], more: [["picks", "My picks"], ["account", "Account"], ["log", "Log & sources"], ["guide", "Guide"]] },
-    cbb: { main: [["board", "Slate"], ["teams", "Teams"], ["players", "Players"], ["results", "Results"]], more: [["account", "Account"], ["log", "Log"], ["guide", "Guide"]] },
+    cbb: { main: [["board", "Slate"], ["rundown", "Rundown"], ["teams", "Teams"], ["players", "Players"]], more: [["results", "Results"], ["account", "Account"], ["log", "Log"], ["guide", "Guide"]] },
   };
   const ICON = {
     board: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M7.5 9v6M16.5 9v6"/>',
+    rundown: '<path d="M4 4.5h16v15H4zM8 9h8M8 12.5h8M8 16h5"/>',
     results: '<path d="M4 6.5l1.5 1.5L8.5 5M4 12.5l1.5 1.5 3-3M4 18.5l1.5 1.5 3-3M12 7h8M12 13h8M12 19h8"/>',
     signals: '<g fill="currentColor" stroke="none"><rect x="3" y="13" width="4.6" height="8" rx="1.5"/><rect x="9.7" y="8" width="4.6" height="13" rx="1.5"/><rect x="16.4" y="3" width="4.6" height="18" rx="1.5"/></g>',
     defense: '<path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 7.9-7.5 9.8-4.4-1.9-7.5-5.2-7.5-9.8V5.8z"/>',

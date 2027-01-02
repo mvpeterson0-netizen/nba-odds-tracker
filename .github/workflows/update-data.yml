@@ -139,6 +139,7 @@ jobs:
           python -m nba_tracker.build data site/data
           python -m cbb_tracker.build data/cbb site/data
           python -m cbb_tracker.team_metrics data/cbb site/data
+          python -m cbb_tracker.scouting data/cbb site/data
           cp data/cbb/latest/run.json site/data/cbb_run.json 2>/dev/null || true
           V=$(cat site/*.html site/*.js site/*.css | sha256sum | cut -c1-10)
           sed -i -E "s/(src|href)=\"([a-z]+\.(js|css))\"/\1=\"\2?v=$V\"/g" site/index.html

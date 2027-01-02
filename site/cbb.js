@@ -169,7 +169,7 @@
     const tv = d.torvik || {};
     const upcoming = (d.matchups || []).filter((m) => !m.final && (m.sp != null || m.tot != null));
     const done = (d.matchups || []).filter((m) => m.final).slice(-12).reverse();
-    let h = `<div class="panel"><h3>Market vs model: upcoming games with a line</h3><div class="scroll">`;
+    let h = (window.DIME_SCOUT ? window.DIME_SCOUT.picker() : "") + `<div class="panel"><h3>Market vs model: upcoming games with a line</h3><div class="scroll">`;
     if (upcoming.length) {
       h += `<table class="ptable tmatch"><thead><tr><th>Game</th><th>Tip</th><th class="num" title="Latest DraftKings/FanDuel capture; arrow shows the move since 8 AM">Market spread</th><th class="num" title="Barttorvik adjusted ratings and tempo, plus a home-court swing (none at a neutral site)">Model spread</th>
         <th class="num" title="Which side the model likes more than the market, and by how many points">Lean</th><th class="num">Market total</th><th class="num">Model total</th><th class="num">Lean</th><th class="num" title="Home tempo x away tempo / league average tempo">Model pace</th></tr></thead><tbody>${upcoming.map(matchRow).join("")}</tbody></table>`;
@@ -194,7 +194,7 @@
         if (c[0] === "ou") return `<td class="num" data-label="${c[1]}">${recStr(t.ou)}</td>`;
         return `<td class="num ${["adjo", "adjd", "adjt", "trank"].includes(c[0]) ? "tvcol" : ""}" data-label="${c[1]}">${c[0] === "trank" ? (v == null ? "—" : Math.round(v)) : num(v)}</td>`;
       };
-      h += `<tr><td data-label="Team">${teamDot(t.abbr)}<b>${esc(t.abbr)}</b> <span class="muted small">${esc(t.conf || "")}</span></td><td class="num" data-label="G">${s ? s.g : t.season ? "—" : 0}</td>${TCOLS.map(cell).join("")}</tr>`;
+      h += `<tr><td data-label="Team">${teamDot(t.abbr)}<b>${window.DIME_SCOUT ? window.DIME_SCOUT.link(t.abbr) : esc(t.abbr)}</b> <span class="muted small">${esc(t.conf || "")}</span></td><td class="num" data-label="G">${s ? s.g : t.season ? "—" : 0}</td>${TCOLS.map(cell).join("")}</tr>`;
     }
     h += `</tbody></table></div>`;
     if (!rows.length) h += `<div class="body muted">No teams for that filter${T.span !== "season" ? ` (a team needs more than ${T.span === "l5" ? 5 : 10} games for that window)` : ""}.</div>`;
@@ -251,6 +251,7 @@
         <tr><td data-label="Data">Box scores, rosters</td><td data-label="Source">ESPN game summary and roster feeds</td><td class="note">Same caveat. Disney's Terms of Use limit use to personal, noncommercial use and bar automated access.</td></tr>
         <tr><td data-label="Data">Team pace and four factors</td><td data-label="Source">Computed here from ESPN's player box scores (shots, free throws, rebounds, turnovers summed per team)</td><td class="note">Same ESPN caveat. ESPN's separate "team turnovers" line is not included, so turnovers can read slightly low.</td></tr>
         <tr><td data-label="Data">Opponent-adjusted offense, defense, tempo</td><td data-label="Source"><a href="https://barttorvik.com/">Barttorvik (T-Rank)</a> team results CSV, saved once a day</td><td class="note">Public file; no terms of use found, so confirm with the site before any use beyond personal. The file's format can change.</td></tr>
+        <tr><td data-label="Data">Rundown and team pages</td><td data-label="Source">Computed here from the files above</td><td class="note">Rebuilt on every run with no odds requests and no AI. Offseason transfers come from a one-time list (<code>data/cbb/roster_moves.json</code>) based on published transfer rankings and team reports.</td></tr>
         <tr><td data-label="Data">Player points lines</td><td data-label="Source"><a href="https://prop-line.com/docs">PropLine</a></td><td class="note">DraftKings and FanDuel, points only (1 request per game pulled). Shares the NBA's daily request limit; the NBA pre-game pulls are never starved.</td></tr>
       </tbody></table></div></div>`;
     return h;
@@ -261,6 +262,8 @@
     return `<div class="panel"><h3>How the college board works</h3><div class="body guide">
       <p><b>What's tracked.</b> Power 4 games (ACC, Big Ten, Big 12, SEC), and only <b>player points</b>. By default a game counts when at least one team is Power 4, so a Power 4 team against a mid-major is included; the Log tab shows which setting is live. Conferences come from ESPN's current membership. Ranks (#) are ESPN's AP-style ranks for the top 25.</p>
       <p><b>Slate.</b> Every Power 4 game for the day with the market spread and total, and the model's line under each. Before the 8 AM pull a game may show an <i>early</i> line, which is DraftKings' number from ESPN; it is for reference and is never graded. Tap an outlined spread or total to open the bet at FanDuel or DraftKings, best line first: the better number, then the better price. Tap a game for its matchup page: each offense against the other defense, pace, line movement and the last five games against the spread. Ranks there are among Power 4 teams, except efficiency, which is national.</p>
+      <p><b>Rundown.</b> <i>Results</i> covers the latest day with games, and the arrows page back through a week. <i>Coming up</i> covers the next day with games. Iowa State and Iowa always come first; each other game appears once under All, in the first group it fits (Top 25, Big Ten, Big 12, rest of the Power 4), and the chips show a whole group. Every sentence is filled in by code from box scores, so it says what the numbers say and nothing about injuries' causes, coaches or off-court news. <i>Points added</i> is points minus what an average Power 4 shooter scores on the same shots; it is scoring only, not defense or passing. The reason given for a result is the winner's biggest edge in shooting, turnovers, offensive rebounds or free throws. <i>Upset</i> means the winner was at least a 6.5-point underdog, or was unranked and beat a ranked team. <i>Out</i> means a regular (20+ minutes a game) didn't play; the box score doesn't say why.</p>
+      <p><b>Team pages.</b> Tap any team. Ranks in brackets are among Power 4 teams, from raw box scores; "in the country" ranks are Barttorvik's and adjust for opponent. Starters are whoever started the last game. TS% is true shooting: points per shooting attempt, counting threes and free throws. <i>What wins out</i> is the team's record when it won or lost each part of the box score. Shooting better than the opponent goes with winning for nearly everyone, so the other rows tell you more about a team's style. "From" names come from a list of major offseason transfers, so a player without one may still be a transfer.</p>
       <p><b>Players.</b> Each player's top row: line move since the first capture, minutes last game, average over the games Dime tracks. Below it, the line (dots) and actual points (bars) for his last 5 tracked games, then this game's line; on the right, his field goal attempts with free throw attempts under them. Amber boxes flag a line that moved 1+ and 10%+ since open, a line 2+ points and 15%+ off his last one, or last game's minutes 8+ away from his average before it. They are not picks, and the cutoffs haven't been tested.</p>
       <p><b>Player lines.</b> DraftKings and FanDuel points props from PropLine, pulled <b>once per game, at 8:00 AM Central</b> on game day (re-checked about hourly until the books post them, up to tip). Books post college props for only some games, so many games show under "No points lines". That morning line is the one graded; it is not updated later, so it can differ from the closing line. DraftKings is shown and graded; FanDuel is used when DraftKings has no line for that player.</p>
       <p><b>Game lines.</b> Each game's spread (shown for the home team) and total come from the same books, captured at <b>8:00 AM Central</b> and again about <b>1 hour before tip</b>. The header shows the latest capture, with ▲/▼ for the move since 8 AM. They are for context only and are not graded.</p>
@@ -282,6 +285,8 @@
       if (tab === "game") return window.DIME_SLATE.game(arg);
       if (tab === "players") return window.DIME_BOARD.view();
       if (tab === "teams") return viewTeams();
+      if (tab === "rundown") return window.DIME_SCOUT.rundown(arg);
+      if (tab === "team") return window.DIME_SCOUT.team(arg);
       if (tab === "results") return viewResults();
       if (tab === "log") return viewLog();
       if (tab === "guide") return viewGuide();
@@ -289,6 +294,7 @@
     },
     bind(tab, arg) { if (tab === "teams") bindTeams();
       else if (!tab || tab === "board" || tab === "game") window.DIME_SLATE.bind(tab);
+      else if (tab === "rundown" || tab === "team") window.DIME_SCOUT.bind();
       else window.STIX_PROPS.bind(tab === "players" ? "board" : tab, arg); },
   };
 })();

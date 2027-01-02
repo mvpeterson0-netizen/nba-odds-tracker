@@ -1,11 +1,13 @@
 """Team box scores for finished Power 4 games, summed from ESPN's player box scores.
 
 data/cbb/team_games.csv   one row per team per finished game (append-only)
+data/cbb/player_stats.csv each player's shooting, rebounds, assists and so on, from the same fetch (append-only)
 data/cbb/team_state.json  {"done": [game ids], "tries": {game id: failed attempts}}
 
 Why a second file: player_games.csv stays points-only, so nothing there is reset. The counting stats (shots, free
 throws, rebounds, turnovers) come from the same ESPN game-summary call; this module fetches it again for each finished
-game in games.json that has no team row yet. That is also the one-off backfill: up to MAX_PER_RUN games per run.
+game in games.json that has no team row (or no player_stats rows) yet. That is also the one-off backfill: up to
+MAX_PER_RUN games per run. All of it is ESPN, so none of it uses odds requests.
 
 Caveat: team totals are the sum of players, so ESPN's separate "team turnovers" line is not included and turnovers can
 read slightly low. Minutes are summed too (200 = a 40-minute game with no overtime), which lets pace be put per 40.
@@ -26,9 +28,10 @@ from . import espn
 
 log = logging.getLogger(__name__)
 
-MAX_PER_RUN = 40          # summaries fetched per run (the 15-minute schedule works through the backlog in a few hours)
+MAX_PER_RUN = 100         # summaries fetched per run (a backlog clears over a few runs; a normal run has only the new finals)
 MAX_TRIES = 3             # a game ESPN keeps failing on is given up on rather than retried forever
 SUM = ["pts", "min", "fgm", "fga", "fg3m", "fg3a", "fta", "oreb", "dreb", "reb", "ast", "stl", "blk", "tov"]
+PLAYER_FIELDS = ["game_id", "athlete_id", "fgm", "fg3m", "fg3a", "oreb", "dreb", "reb", "ast", "stl", "blk", "tov"]     # min, pts: player_games.csv; fga, fta: shots.csv
 FIELDS = ["game_id", "game_date", "start_utc", "team_id", "team", "opp", "home_away", *SUM, "players"]
 
 
@@ -71,18 +74,44 @@ def team_rows(summary: dict, game: dict) -> list[dict]:
     return out if len(out) == 2 else []
 
 
+def player_rows(summary: dict, game: dict) -> list[dict]:
+    """One row per player who played."""
+    return [{k: (int(v) if isinstance(v := r.get(k), float) and v == int(v) else v) for k in PLAYER_FIELDS}
+            for r in _nba_parse_summary(summary, game) if r.get("played") is True and r.get("athlete_id")]
+
+
+def _append(path: Path, fields: list[str], rows: list[dict]) -> None:
+    if not rows:
+        return
+    new = not path.exists()
+    with path.open("a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        if new:
+            w.writeheader()
+        w.writerows(rows)
+
+
+def _game_ids(path: Path) -> set[str]:
+    if not path.exists():
+        return set()
+    with path.open(newline="", encoding="utf-8") as f:
+        return {r["game_id"] for r in csv.DictReader(f)}
+
+
 def run(data_dir: Path, fetch: Callable | None = None, budget: int = MAX_PER_RUN) -> dict:
     fetch = fetch or (lambda gid: get_json(f"{espn.SITE}/summary", {"event": gid})[0])
     state_path, csv_path = data_dir / "team_state.json", data_dir / "team_games.csv"
     state = _load(state_path, {})
     done, tries = set(state.get("done", [])), dict(state.get("tries", {}))
     games = _load(data_dir / "games.json", {})
-    todo = sorted((gid for gid, g in games.items() if g.get("final") and gid not in done and tries.get(gid, 0) < MAX_TRIES),
-                  key=lambda gid: str(games[gid].get("start")))
-    rows, ok, bad, errors = [], [], [], []
+    have = _game_ids(data_dir / "player_stats.csv")
+    todo = sorted((gid for gid, g in games.items() if g.get("final") and (gid not in done or gid not in have) and tries.get(gid, 0) < MAX_TRIES),
+                  key=lambda gid: (gid in done, str(games[gid].get("start"))))
+    rows, prows, ok, bad, errors = [], [], [], [], []
     for gid in todo[:budget]:
         try:
-            tr = team_rows(fetch(gid), game_dict(gid, games[gid]))
+            summary, gd = fetch(gid), game_dict(gid, games[gid])
+            tr = team_rows(summary, gd)
         except Exception as e:
             errors.append(f"{gid}: {type(e).__name__}: {e}"[:200])
             tries[gid] = tries.get(gid, 0) + 1
@@ -91,15 +120,16 @@ def run(data_dir: Path, fetch: Callable | None = None, budget: int = MAX_PER_RUN
             tries[gid] = tries.get(gid, 0) + 1
             bad.append(gid)
             continue
-        rows.extend(tr)
+        if gid not in done:
+            rows.extend(tr)
+        if gid not in have:
+            pr = player_rows(summary, gd)
+            prows.extend(pr)
+            if not pr:                                       # nothing usable: count it as a failed try so it can't be queued forever
+                tries[gid] = tries.get(gid, 0) + 1
         ok.append(gid)
-    if rows:
-        new = not csv_path.exists()
-        with csv_path.open("a", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
-            if new:
-                w.writeheader()
-            w.writerows(rows)
+    _append(csv_path, FIELDS, rows)
+    _append(data_dir / "player_stats.csv", PLAYER_FIELDS, prows)
     if ok or tries != state.get("tries", {}):
         state_path.write_text(json.dumps({"done": sorted(done | set(ok)), "tries": tries}, indent=0), encoding="utf-8")
     log.info("cbb team stats    %d new games, %d unparsed, %d still queued", len(ok), len(bad), max(0, len(todo) - budget))

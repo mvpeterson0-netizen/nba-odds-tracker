@@ -2,7 +2,7 @@
 // Dime front end (NBA props). Reads the JSON the GitHub Action writes to data/. No external libraries.
 
 const FILES = ["run", "props", "updates", "research_theses", "signals"];
-const CBB_FILES = ["cbb", "cbb_run", "cbb_teams"];   // college basketball (cbb.js); loaded the first time the CBB toggle is used
+const CBB_FILES = ["cbb", "cbb_run", "cbb_teams", "cbb_scout"];   // college basketball (cbb.js); loaded the first time the CBB toggle is used
 let MODE = "nba";                       // "nba" | "cbb": the section being shown (props.js and cbb.js read it)
 const D = {};               // file name -> parsed JSON (or null if missing; undefined = not loaded yet)
 let LIVE = null;            // recent workflow runs from the GitHub API (or null)
@@ -122,7 +122,7 @@ function propsLog(px = D.props) {
 
 // ---------- router ----------
 // NBA:  #/board  #/results  #/signals  #/defense  #/picks  #/account  #/log  #/guide  #/player/<id>[/<market>]
-// CBB:  #/cbb/board (the Slate)  #/cbb/game/<id>  #/cbb/players  #/cbb/teams  #/cbb/results  #/cbb/account  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
+// CBB:  #/cbb/board (the Slate)  #/cbb/game/<id>  #/cbb/rundown  #/cbb/team/<abbr>  #/cbb/players  #/cbb/teams  #/cbb/results  #/cbb/account  #/cbb/log  #/cbb/guide  #/cbb/player/<id>
 const SUB = { nba: "NBA props · 2026–27", cbb: "Power 4 college · 2026–27" };
 const FOOT = {
   nba: `Games, results and player news: ESPN public data feeds (unofficial; can change without notice).
@@ -193,7 +193,7 @@ function render() {
   if (mode === "nba" && ["games", "odds", "standings", "injuries"].includes(tab)) { location.replace("#/board"); return; }   // removed pages
   const modeChanged = mode !== MODE;
   setMode(mode);
-  const active = tab === "player" ? (mode === "cbb" ? "players" : "board") : tab === "game" ? "board" : tab || "board";
+  const active = tab === "player" ? (mode === "cbb" ? "players" : "board") : tab === "game" ? "board" : tab === "team" ? "teams" : tab || "board";
   drawTabs(active);
   if (modeChanged) renderStatus();
   if (modeChanged && mode === "cbb" && D.cbb !== undefined) refresh();   // it isn't re-fetched while hidden: catch up now

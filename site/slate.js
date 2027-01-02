@@ -153,6 +153,7 @@
     const m = market(gid), p = started(g) ? null : proj(gid), a = teamOf(g.away) || {}, h = teamOf(g.home) || {}, r = graded(gid) || {};
     const tag = started(g) ? (g.final ? "FINAL" : esc(g.status || "LIVE")) : [when(g), esc(g.tv || "")].filter(Boolean).join(" · ");
     let o = `<div class="matchup"><a href="${R("board")}" class="mback" id="m-back">‹ Slate</a>${hero(gid, tag)}<p class="mu-ven">${[fmtDate(g.date), esc(g.ven || ""), g.neu ? "neutral site" : ""].filter(Boolean).join(" · ")}</p>`;
+    o += window.DIME_SCOUT ? window.DIME_SCOUT.links([g.away, g.home]) : "";
     const tile = (l, b, s) => `<div><small>${l}</small><b>${b}</b><em>${s}</em></div>`;
     if (p) {
       const gs = m.sp != null ? p.margin + m.sp : null, gt = m.tot != null ? p.total - m.tot : null;
@@ -194,5 +195,5 @@
     const back = document.getElementById("m-back");
     if (back) back.addEventListener("click", (e) => { if (S.y != null) { e.preventDefault(); history.back(); } });
   }
-  window.DIME_SLATE = { view, game, bind };
+  window.DIME_SLATE = { view, game, bind, hero, color, market, fav };
 })();
