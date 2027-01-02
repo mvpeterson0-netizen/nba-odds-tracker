@@ -10,10 +10,11 @@ the board and bet-slip links stay current. It is kept apart from the graded reco
   data/cbb/refresh/line_moves/<date>.csv college spread/total, changes only
   data/refresh/state.json                last refresh per game and a summary of the last pass
 
-Requests: PropLine counts every call against a daily limit that resets at 00:00 UTC. Scheduled pulls come first; refresh
-spends only what is left over. If the slate is too big to refresh every run until the reset, the interval is
-stretched (every 2nd, 3rd... half hour) instead of running out early. Tiers in order: NBA game lines, NBA props, college game
-lines, college player points.
+Requests: PropLine counts every call against a daily limit that resets at 00:00 UTC. One request returns a whole sport
+(bulk.py), so a pass costs at most three however many games are on: NBA game lines (more books), NBA props, and college
+spreads, totals and points together. A scheduled pull earlier in the same run already paid for the last two. Scheduled
+pulls come first; refresh spends only what is left of the key's limit and Dime's own daily cap. If that is too little to
+refresh every run until the reset, the interval is stretched (every 2nd, 3rd... half hour) instead of running out early.
 """
 
 from __future__ import annotations
@@ -27,7 +28,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import odds, props
+from . import bulk, odds, props
 from .names import clean_player
 from .props import (BOOKS, CAPTURE_FIELDS, CENTRAL, CORE, NBA_MORNING_AT, MORNING_AT, _append_csv, _credits, _read_csv, iso,
                     parse_event_links, parse_event_props, parse_iso, read_captures, save_links, utcnow)
@@ -93,7 +94,8 @@ def runs_left(now: datetime, until: datetime) -> int:
 
 
 def step_for(starts: list[datetime], spare: float, now: datetime) -> tuple[int, float]:
-    """(refresh every N runs, requests this tier will use before the reset) for one request per game. 0 = can't afford."""
+    """(refresh every N runs, requests this tier will use before the reset) for one request per start time given.
+    0 = can't afford."""
     need = sum(runs_left(now, t) for t in starts)
     if not need or spare <= 0:
         return 0, 0
@@ -142,8 +144,12 @@ class Api:
         self.key, self.remaining, self.stopped, self.calls = key, remaining, False, 0
 
     def get(self, url: str, **params):
-        if self.stopped or (self.remaining is not None and self.remaining <= CUSHION):
-            return None
+        code, body, _ = self.request(url, params)
+        return body if code == 200 else None
+
+    def request(self, url: str, params: dict):
+        if self.stopped or bulk.allowed(self.remaining) <= CUSHION:
+            return 429, None, {}
         code, body, h = props._get(url, {"apiKey": self.key, "oddsFormat": "american", **params})
         self.calls += 1
         _, rem = _credits(h)
@@ -151,15 +157,10 @@ class Api:
             self.remaining = rem
         if code in (401, 429):
             self.stopped = True
-        return body if code == 200 else None
+        return code, body, h
 
 
-def _props_game(api: Api, base: str, ev: dict, markets: list[str], data_dir: Path, history: list[dict],
-                now: datetime) -> int | None:
-    body = api.get(f"{base}/events/{ev['id']}/odds", bookmakers=",".join(BOOKS), markets=",".join(markets),
-                   includeBookIds="true")
-    if not isinstance(body, dict):
-        return None
+def _props_game(body: dict, ev: dict, data_dir: Path, history: list[dict], now: datetime) -> int:
     captured = iso(now)
     mins = int((parse_iso(ev["commence_time"]) - now).total_seconds() // 60)
     rows = parse_event_props(body, captured, mins, PULL_TYPE)
@@ -201,16 +202,18 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
 
     starts = lambda evs: [parse_iso(e["commence_time"]) for e in evs]
     reset = (now + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
-    # Held back: two /events calls on every run until the reset, the scheduled pulls still to come, and the cushion.
-    reserve = 2 * runs_left(now, reset) + 2 * len(nba) + 2 * len(college) + CUSHION
-    spare = float("inf") if rem is None else rem - reserve
+    # Held back: two /events calls on every run until the reset, one graded pull per NBA game, and the cushion.
+    reserve = 2 * runs_left(now, reset) + len(nba) + CUSHION
+    spare = bulk.allowed(rem) - reserve
     steps = {}
-    for name, when in (("nba_lines", [max(starts(nba))] if nba else []), ("nba_props", starts(nba)),
-                       ("cbb_lines", [max(starts(college))] if college else []), ("cbb_props", starts(college))):
-        steps[name], used = step_for(when, spare, now)
+    for name, evs in (("nba_lines", nba), ("nba_props", nba), ("cbb_lines", college)):
+        steps[name], used = step_for([max(starts(evs))] if evs else [], spare, now)      # one request covers every game
         spare -= used
-        if when:
+        if evs:
             summary["every_min"][name] = steps[name] * 30
+    steps["cbb_props"] = steps["cbb_lines"]                  # same request
+    if college:
+        summary["every_min"]["cbb_props"] = summary["every_min"]["cbb_lines"]
     today = now.astimezone(CENTRAL).date().isoformat()
 
     def recent(history, eid):
@@ -229,11 +232,11 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
             summary["changed_rows"] += len(new)
             last["nba_lines"] = iso(now)
 
-    for name, evs, base, markets, folder in (("nba_props", nba, props.BASE, CORE, data_dir),
-                                             ("cbb_props", college, cbb.BASE, cbb.MARKETS, cbb_dir)):
+    for name, evs, source, markets, folder in (
+            ("nba_props", nba, bulk.Bulk(props.BASE, CORE, BOOKS, api.request), CORE, data_dir),
+            ("cbb_props", college, cbb_lines.shared(api.request), cbb.MARKETS, cbb_dir)):
         if name == "cbb_props" and college and due(last.get("cbb_lines"), steps["cbb_lines"], now):
-            body = api.get(f"{cbb.BASE}/odds", bookmakers=",".join(BOOKS), markets=",".join(cbb_lines.MARKETS),
-                           includeBookIds="true")
+            _, body, _ = source.all(api.key, cbb_lines.MARKETS)
             if isinstance(body, list):
                 path = cbb_dir / "refresh" / "line_moves" / f"{today}.csv"
                 rows = cbb_lines.parse_rows(body, {e["id"]: PULL_TYPE for e in college}, iso(now), now)
@@ -252,15 +255,17 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
             continue
         history = [r for r in read_captures(folder) if r.get("event_id") in ids]
         history += [r for r in upcoming_rows(folder / "refresh" / "moves", now) if r.get("event_id") in ids]
+        wanted = [e for e in wanted if not recent(history, e["id"])]
+        code, games, _ = source.all(api.key, markets) if wanted else (0, [], {})
+        if code != 200:                                       # tried again next run; the scheduled pulls have their own fallback
+            continue
+        posted = {str(g.get("id")): g for g in games}
         for ev in wanted:
-            if recent(history, ev["id"]):
-                continue
-            n = _props_game(api, base, ev, markets, folder, history, now)
-            if n is not None:
-                summary["changed_rows"] += n
-                last[f"{name}:{ev['id']}"] = iso(now)
+            body = {**posted.get(str(ev["id"]), {"bookmakers": []}), "id": ev["id"]}
+            summary["changed_rows"] += _props_game(body, ev, folder, history, now)
+            last[f"{name}:{ev['id']}"] = iso(now)
 
-    summary.update(calls=api.calls, requests_left=api.remaining)
+    summary.update(calls=api.calls, requests_left=api.remaining, dime_today=bulk.used(), dime_cap=bulk.DAILY_CAP)
     live = {e["id"] for e in nba + college}
     state = {"last": {k: v for k, v in last.items() if ":" not in k or k.split(":", 1)[1] in live}, "summary": summary}
     state_path.parent.mkdir(parents=True, exist_ok=True)

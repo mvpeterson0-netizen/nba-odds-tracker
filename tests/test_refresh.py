@@ -16,7 +16,7 @@ def test_refresh_keeps_only_changes_and_never_touches_the_record(tmp_path, monke
     point = {"v": 20.5}
 
     def fake_get(url, params, timeout=25.0):
-        body = _odds(point["v"]) if "/events/" in url else []
+        body = [_odds(point["v"])] if "player_points" in params["markets"] else []
         return 200, body, {"x-daily-remaining": "900"}
 
     monkeypatch.setattr(props, "_get", fake_get)

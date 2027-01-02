@@ -61,9 +61,9 @@ totals come from `data/cbb/game_links.csv` (newest FanDuel and DraftKings price 
   `conferenceId` (2 ACC, 7 Big Ten, 8 Big 12, 23 SEC). `P4_MODE` in `cbb_tracker/espn.py`: `"either"` (default; a Power 4 team
   vs a mid-major counts) or `"both"` (Power 4 vs Power 4 only).
 - Player points: PropLine `basketball_ncaab`, `player_points`, DraftKings/FanDuel, pulled **once per game, at 8 AM Central**
-  (retried about hourly until the books post them, up to tip). 1 request per game pulled. That morning
+  (retried about hourly until the books post them, up to tip), from the same request as the spreads and totals. That morning
   line is the graded line; set `PROP_PULLS = ("morning", "pregame")` in `cbb_tracker/props.py` to add a pull ~1 h before tip.
-- Game spreads and totals (`cbb_tracker/lines.py`): one bulk `/odds` call (`spreads,totals`; 1 request however many games it
+- Game spreads and totals (`cbb_tracker/lines.py`): one bulk `/odds` call (player points, spreads and totals; 1 request however many games it
   returns) at **8 AM Central** and again when a Power 4 game is within ~70 min of tip. Shown beside each game, with the move
   since 8 AM; not graded. Raw rows: `data/cbb/line_captures.csv`, calls: `lines_log.csv`.
 - Requests come from the same PropLine key as the NBA (free plan: 1,000 a day); college always leaves a cushion for the NBA pre-game pulls.
@@ -100,7 +100,9 @@ failed; the site shows a warning banner.
 2. Name: `PROPLINE_API_KEY`, value: your key
 3. Next run picks it up automatically — no code change.
 
-Each odds call is one request against the daily limit.
+Each odds call is one request against the daily limit, and one call returns every game in a sport (`nba_tracker/bulk.py`).
+Dime counts its own requests in `data/refresh/usage.json` and stops optional pulls at `DAILY_CAP` (300 a day), because Stix uses the
+same key. The NBA's graded pre-game pull is never stopped by that cap.
 The quota left is saved in `data/latest/odds.json` under `quota`.
 
 ## Run locally

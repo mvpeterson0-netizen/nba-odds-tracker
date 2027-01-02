@@ -8,8 +8,8 @@ Two captures per game:
 
 Each run:
   1. Calls /events — lists upcoming games and reports the requests left today.
-  2. Pulls DraftKings + FanDuel main lines for every game that is due (one request per game:
-     points, rebounds, assists, threes and the four combos).
+  2. Pulls DraftKings + FanDuel main lines for the games that are due: points, rebounds, assists, threes and the
+     four combos, all games in one request (bulk.py).
   3. Appends every price to data/prop_captures/<month>.csv and every attempt to data/pull_log.csv.
      All of them are append-only: captured lines are irreplaceable.
 
@@ -28,6 +28,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+from . import bulk
 from .odds import KEY_VARS
 from .propline import BASE as API, normalize
 
@@ -35,7 +36,7 @@ log = logging.getLogger(__name__)
 
 BASE = f"{API}/basketball_nba"
 COST = 1                                        # requests per call, however many markets
-# Everything pulled, in one request per game. Combos are the books' own lines since 2026-12-24 (PropLine charges per
+# Everything pulled, in one request for every game. Combos are the books' own lines since 2026-12-24 (PropLine charges per
 # request, not per market); build.py still estimates a combo for any player a book didn't post one for.
 CORE = ["player_points", "player_rebounds", "player_assists", "player_threes", "player_points_rebounds_assists",
         "player_points_rebounds", "player_points_assists", "player_rebounds_assists"]
@@ -76,6 +77,7 @@ def parse_iso(s: str) -> datetime:
 
 def _get(url: str, params: dict, timeout: float = 25.0) -> tuple[int, Any, dict]:
     """Single GET without retries (a retry could double-spend credits). Never logs the key."""
+    bulk.count()
     try:
         r = requests.get(url, params=params, timeout=timeout,
                          headers={"User-Agent": "nba-odds-tracker/0.2", "Accept": "application/json"})
@@ -95,6 +97,8 @@ def _credits(h: dict) -> tuple[int | None, int | None]:
         except (TypeError, ValueError):
             return None
     low = {k.lower(): v for k, v in h.items()}
+    if low.get("x-dime-shared"):                    # answered from a request already made and counted
+        return 0, None
     left = num(low.get("x-daily-remaining"))
     return (None if left is None else COST), left
 
@@ -277,8 +281,8 @@ def _days_left(now: datetime) -> float:
 
 def budget(total_remaining: int | None, now: datetime, pull_type: str) -> list[str] | None:
     """Markets to request, or None to skip. Pre-game is always pulled; the morning pull is skipped only when
-    today's requests are nearly used up."""
-    if total_remaining is None or pull_type == "pregame" or total_remaining - GUARD_RESERVE >= COST:
+    today's requests (or Dime's own daily cap) are nearly used up."""
+    if pull_type == "pregame" or bulk.allowed(total_remaining) - GUARD_RESERVE >= COST:
         return list(CORE)
     return None
 
@@ -315,7 +319,8 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
     summary["pregame_pulled"] = False
     log_rows, cap_rows = [], []
 
-    # 2) One request per due game.
+    # 2) Every due game, from one request.
+    shared = bulk.Bulk(BASE, CORE, BOOKS, lambda url, params: _get(url, params))
     for ev, ptype in games:
         start = parse_iso(ev["commence_time"])
         mins = int((start - now).total_seconds() // 60)
@@ -342,15 +347,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], now: datetime | None = None
             tried.add(lab)
             key = dict(keys)[lab]
             captured = iso(utcnow())
-            params = {"apiKey": key, "bookmakers": ",".join(BOOKS), "markets": ",".join(markets),
-                      "oddsFormat": "american"}
-            if LINKS_ENABLED:
-                params["includeBookIds"] = "true"
-            code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", params)
-            if LINKS_ENABLED and code not in (200, 401, 429):
-                # The link option must never cost us a line: if the request fails with it, ask again without.
-                params.pop("includeBookIds", None)
-                code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", params)
+            code, body, h = shared.game(key, ev["id"], markets)
             last, rem_after = _credits(h)
             if rem_after is not None:
                 remaining[lab] = rem_after

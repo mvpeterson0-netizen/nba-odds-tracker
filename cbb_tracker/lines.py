@@ -1,7 +1,7 @@
 """Power 4 game lines (spread and total) from PropLine, in bulk.
 
-One call to /odds returns every upcoming game for the sport: one request however many games come back. We keep only
-the Power 4 games matched on ESPN.
+One call to /odds returns every upcoming game for the sport: one request however many games come back. The same request
+carries the player points (see nba_tracker/bulk.py). We keep only the Power 4 games matched on ESPN.
 
   8 AM   first run at or after 8:00 AM Central on a day with Power 4 games (retried about hourly until some line posts)
   1 hour first run within ~70 minutes of a game's tip; one call serves every game inside that window
@@ -22,6 +22,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
+from nba_tracker import bulk
 from nba_tracker.props import (BOOKS, CENTRAL, MORNING_AT, PREGAME_WINDOW, _append_csv, _credits, _read_csv, choose_key, iso, parse_iso,
                                utcnow)
 
@@ -97,9 +98,17 @@ def save_links(data_dir: Path, rows: list[dict], now: datetime) -> None:
     tmp.replace(path)
 
 
-def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict, dict]], remaining: dict, now: datetime) -> dict:
+def shared(get) -> bulk.Bulk:
+    """The one request all college odds come from: player points, spreads and totals for every game."""
+    from . import props as P
+    return bulk.Bulk(P.BASE, P.MARKETS + MARKETS, BOOKS, get)
+
+
+def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict, dict]], remaining: dict, now: datetime,
+        source: bulk.Bulk | None = None) -> dict:
     from . import props as P          # late import (props imports this module); _get is looked up on props so one patch covers both
-    BASE, credits_ok, _get = P.BASE, P.credits_ok, P._get
+    credits_ok = P.credits_ok
+    source = source or shared(P._get)
 
     path = data_dir / "lines_state.json"
     state = _load(path)
@@ -126,10 +135,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], p4_events: list[tuple[dict,
             note = note or "no key with enough credits left"
             break
         tried.add(lab)
-        params = {"apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "markets": ",".join(MARKETS), "oddsFormat": "american"}
-        code, resp, h = _get(f"{BASE}/odds", {**params, "includeBookIds": "true"})
-        if code in (400, 422):                # the ids only feed the bet buttons: never lose the lines over them
-            code, resp, h = _get(f"{BASE}/odds", params)
+        code, resp, h = source.all(dict(keys)[lab], MARKETS)
         last, rem_after = _credits(h)
         if rem_after is not None:
             remaining[lab] = rem_after
