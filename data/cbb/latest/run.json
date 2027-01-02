@@ -1,5 +1,5 @@
 {
-  "finished_at": "2027-01-02T16:26:34+00:00",
+  "finished_at": "2027-01-02T17:01:28+00:00",
   "game_date": "2027-01-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -45,12 +45,91 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 770
+      "PROPLINE_API_KEY": 760
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Clemson @ NC St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Washington @ Michigan",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Oregon @ Penn St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Utah @ UCF",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Alabama @ Mississippi St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Stanford @ Louisville",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "SMU @ Virginia",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "UCLA @ Maryland",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "TCU @ Houston",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Colorado @ Oklahoma St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Virginia Tech @ Wake Forest",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Auburn @ Texas A&M",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "BYU @ Arizona St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
     "events": 219,
-    "p4_events": 33,
+    "p4_events": 27,
     "unmatched": [
       "Louisiana-Monroe @ Coastal Carolina",
       "South Alabama @ Appalachian St.",
@@ -65,18 +144,21 @@
       "Nicholls St. @ East Texas A&M",
       "Youngstown St. @ IU Indy"
     ],
-    "due": 0,
+    "due": 13,
     "pregame_pulled": false,
     "lines": {
-      "status": "not_due",
+      "status": "ok",
       "morning_due": false,
-      "pregame_due": 0
+      "pregame_due": 2,
+      "pull_type": "pregame",
+      "rows": 16,
+      "credits_last": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 0,
+    "logged": 4,
     "torvik_asof": "2027-01-02",
     "unmatched": []
   }
