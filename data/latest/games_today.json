@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T00:30:43+00:00",
+  "fetched_at": "2027-01-02T01:00:38+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2027-01-01",
@@ -12,7 +12,7 @@
       "status": "Final",
       "completed": true,
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "venue": "Capital One Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -82,11 +82,11 @@
       "game_id": "401910236",
       "start_utc": "2027-01-02T00:30Z",
       "short_name": "ORL @ DET",
-      "state": "pre",
-      "status": "1/1 - 7:30 PM EST",
+      "state": "in",
+      "status": "2:49 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "2:49",
       "venue": "Little Caesars Arena",
       "neutral_site": false,
       "broadcasts": null,
@@ -94,27 +94,27 @@
         "team_id": "8",
         "abbr": "DET",
         "name": "Detroit Pistons",
-        "score": 0,
+        "score": 25,
         "winner": null,
         "record": "20-13",
         "home_record": "9-7",
         "away_record": "11-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Duncan Robinson",
-            "value": "15.1"
+          "points": {
+            "player": "Daniss Jenkins",
+            "value": "11"
           },
-          "reboundsPerGame": {
+          "rebounds": {
             "player": "Ausar Thompson",
-            "value": "8.4"
+            "value": "3"
           },
-          "assistsPerGame": {
+          "assists": {
             "player": "Ausar Thompson",
-            "value": "5.8"
+            "value": "4"
           },
           "rating": {
-            "player": "Ausar Thompson",
-            "value": "11.2 PPG, 8.4 RPG, 5.8 APG, 1.5 SPG, 1.2 BPG"
+            "player": "Daniss Jenkins",
+            "value": "11 PTS"
           }
         }
       },
@@ -122,46 +122,41 @@
         "team_id": "19",
         "abbr": "ORL",
         "name": "Orlando Magic",
-        "score": 0,
+        "score": 16,
         "winner": null,
         "record": "18-15",
         "home_record": "5-9",
         "away_record": "13-6",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Desmond Bane",
-            "value": "19.3"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Wendell Carter Jr.",
-            "value": "8.4"
+            "value": "8"
           },
-          "assistsPerGame": {
+          "rebounds": {
+            "player": "Desmond Bane",
+            "value": "4"
+          },
+          "assists": {
             "player": "Jalen Suggs",
-            "value": "5.3"
+            "value": "4"
           },
           "rating": {
-            "player": "Desmond Bane",
-            "value": "19.3 PPG, 3.4 RPG, 3.1 APG, 0.9 SPG, 0.4 BPG"
+            "player": "Wendell Carter Jr.",
+            "value": "8 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "DET -6.5",
-        "spread": -6.5,
-        "over_under": 213.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910237",
       "start_utc": "2027-01-02T00:30Z",
       "short_name": "LAC @ TOR",
-      "state": "pre",
-      "status": "1/1 - 7:30 PM EST",
+      "state": "in",
+      "status": "3:46 - 1st",
       "completed": false,
-      "period": 0,
-      "clock": "0.0",
+      "period": 1,
+      "clock": "3:46",
       "venue": "Scotiabank Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -172,27 +167,27 @@
         "team_id": "28",
         "abbr": "TOR",
         "name": "Toronto Raptors",
-        "score": 0,
+        "score": 24,
         "winner": null,
         "record": "14-19",
         "home_record": "9-8",
         "away_record": "5-11",
         "leaders": {
-          "pointsPerGame": {
-            "player": "RJ Barrett",
-            "value": "20.6"
-          },
-          "reboundsPerGame": {
+          "points": {
             "player": "Collin Murray-Boyles",
-            "value": "6.0"
+            "value": "7"
           },
-          "assistsPerGame": {
-            "player": "Immanuel Quickley",
-            "value": "7.1"
+          "rebounds": {
+            "player": "Allen Graves",
+            "value": "6"
+          },
+          "assists": {
+            "player": "Jamal Shead",
+            "value": "3"
           },
           "rating": {
-            "player": "RJ Barrett",
-            "value": "20.6 PPG, 5.9 RPG, 4.2 APG, 0.5 SPG, 0.3 BPG"
+            "player": "Collin Murray-Boyles",
+            "value": "7 PTS"
           }
         }
       },
@@ -200,36 +195,31 @@
         "team_id": "12",
         "abbr": "LAC",
         "name": "LA Clippers",
-        "score": 0,
+        "score": 16,
         "winner": null,
         "record": "6-27",
         "home_record": "5-11",
         "away_record": "1-16",
         "leaders": {
-          "pointsPerGame": {
-            "player": "Brook Lopez",
-            "value": "13.0"
+          "points": {
+            "player": "Aaron Gordon",
+            "value": "5"
           },
-          "reboundsPerGame": {
-            "player": "Brook Lopez",
-            "value": "5.0"
+          "rebounds": {
+            "player": "Aaron Gordon",
+            "value": "5"
           },
-          "assistsPerGame": {
-            "player": "Max Strus",
-            "value": "2.7"
+          "assists": {
+            "player": "Brook Lopez",
+            "value": "2"
           },
           "rating": {
-            "player": "Brandon Ingram",
-            "value": "15.8 PPG, 4.4 RPG, 3.9 APG, 0.7 SPG, 0.5 BPG"
+            "player": "Aaron Gordon",
+            "value": "5 PTS"
           }
         }
       },
-      "espn_line": {
-        "provider": "DraftKings",
-        "details": "TOR -9.5",
-        "spread": -9.5,
-        "over_under": 219.5
-      }
+      "espn_line": null
     },
     {
       "game_id": "401910238",
@@ -387,7 +377,7 @@
         "provider": "DraftKings",
         "details": "HOU -13.5",
         "spread": -13.5,
-        "over_under": 218.5
+        "over_under": 219.5
       }
     },
     {
