@@ -10,6 +10,7 @@ from pathlib import Path
 import pytest
 
 SQL = Path(__file__).resolve().parents[1] / "supabase" / "001_dime_accounts.sql"
+ADMIN_SQL = SQL.with_name("002_dime_admin.sql")
 BINS = sorted(glob.glob("/usr/lib/postgresql/*/bin"))
 pytestmark = pytest.mark.skipif(not BINS or not shutil.which("psql"), reason="Postgres not installed")
 
@@ -17,12 +18,16 @@ A, B, KID = ("00000000-0000-4000-8000-00000000000" + c for c in "123")
 STUB = f"""
 create role anon; create role authenticated;
 create schema auth; grant usage on schema auth, public to anon, authenticated;
-create table auth.users (id uuid primary key, email text);
+create table auth.users (id uuid primary key, email text, created_at timestamptz default now());
 create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('test.uid', true), '')::uuid $$;
 alter default privileges in schema public grant all on tables to anon, authenticated;
 alter default privileges in schema public grant all on functions to anon, authenticated;
 create table public.profiles (id uuid primary key references auth.users (id) on delete cascade, age_confirmed_at timestamptz);
-insert into auth.users values ('{A}'), ('{B}'), ('{KID}');
+create table public.admins (user_id uuid primary key references auth.users (id) on delete cascade);
+alter table public.admins enable row level security; revoke all on public.admins from anon, authenticated;
+create function public.is_admin() returns boolean language sql stable security definer set search_path = public as $$
+  select auth.uid() is not null and exists (select 1 from admins where user_id = auth.uid()) $$;
+insert into auth.users (id) values ('{A}'), ('{B}'), ('{KID}');
 insert into public.profiles values ('{A}', now()), ('{B}', now()), ('{KID}', null);
 """
 
@@ -50,6 +55,8 @@ def db(tmp_path_factory):
         q(STUB)
         q(SQL.read_text())
         q(SQL.read_text())                       # safe to re-run
+        q(ADMIN_SQL.read_text())
+        q(ADMIN_SQL.read_text())
         q("insert into dime_games values ('1', 'nba', now() + interval '1 hour'), ('2', 'nba', now() - interval '1 minute'), ('3', 'cbb', now() + interval '1 day')")
         yield q
     finally:
@@ -132,3 +139,28 @@ def test_usage_and_account_deletion(db):
     db(add(subj="del"), uid=B)
     db(f"delete from auth.users where id = '{B}'")
     assert db(f"select (select count(*) from dime_picks where user_id = '{B}') + (select count(*) from dime_events)") == "0"
+
+
+def test_admin_reports_are_admin_only_and_leave_admins_out(db):
+    ann, bob, cat = ("00000000-0000-4000-8000-00000000000" + c for c in "789")          # admin, user, Stix-only user
+    d1, d2, d3 = ("00000000-0000-4000-8000-0000000000d" + c for c in "123")
+    db(f"delete from dime_events; delete from dime_devices; delete from dime_picks; insert into auth.users (id, email) values ('{ann}', 'ann@example.com'), ('{bob}', 'bob@example.com'), ('{cat}', 'cat@example.com');"
+       f"insert into profiles values ('{bob}', now()); insert into admins values ('{ann}')")
+    log = lambda dev, ev, **kw: db(f"select dime_log_events('{dev}', '{json.dumps(ev)}', 'iphone', true)", **kw)
+    for dev, uid in ((d1, ann), (d2, bob)):
+        db(f"select dime_link_device('{dev}')", uid=uid)
+    log(d1, [{"k": "view", "n": "board", "s": 50}], uid=ann)
+    log(d2, [{"k": "view", "n": "player", "d": "99", "s": 30}, {"k": "tap", "n": "pick", "d": "o|player_points|99"}], uid=bob)
+    log(d3, [{"k": "view", "n": "cbb_team", "d": "ISU", "s": 5}], role="anon")
+    db(add(subj="77"), uid=bob)
+    calls = ["dime_admin_traffic()", "dime_admin_users()", f"dime_admin_user_activity('{ann}')"]
+    for c in calls:
+        refused(db, f"select * from {c}", "Not allowed", uid=bob)
+        refused(db, f"select * from {c}", "permission denied", role="anon")
+    t = json.loads(db("select dime_admin_traffic(7)", uid=ann))
+    assert (t["visitors"], t["signed_in"], t["views"], t["secs"], t["picks"], t["pickers"]) == (2, 1, 2, 35, 1, 1)
+    assert len(t["per_day"]) == 7 and t["per_day"][-1]["visitors"] == 2
+    assert t["players"] == [{"id": "99", "visitors": 1, "views": 1}] and t["teams"][0]["id"] == "ISU"
+    assert json.loads(db("select dime_admin_traffic(7, true)", uid=ann))["visitors"] == 3
+    assert db("select string_agg(email || ':' || picks || ':' || views || ':' || is_admin || ':' || age_confirmed, ' ' order by email) from dime_admin_users()", uid=ann) == "ann@example.com:0:1:true:false bob@example.com:1:1:false:true"
+    assert db(f"select string_agg(kind || ' ' || name, ',' order by kind) from dime_admin_user_activity('{bob}')", uid=ann) == "tap pick,view player"

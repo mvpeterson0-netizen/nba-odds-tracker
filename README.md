@@ -136,3 +136,8 @@ One-time setup, before the app update goes live:
 2. This repository > Settings > Secrets and variables > Actions: save that key as `DIME_SYNC_KEY`. It can only write Dime's tip times.
 3. Google Cloud > the Stix sign-in client > Authorized JavaScript origins: add the site's address (scheme and host only).
 4. Supabase > Authentication > URL Configuration > Redirect URLs: add the site's full address (used by the backup sign-in).
+
+### Admin page
+
+`#/admin` (linked from Account for admins) shows visitors, screens, buttons and the people signed in to Dime. Run `supabase/002_dime_admin.sql` once in
+Supabase > SQL Editor to turn it on. Admins are the accounts in Stix's `admins` table.
