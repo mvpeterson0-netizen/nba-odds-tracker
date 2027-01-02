@@ -51,6 +51,32 @@ def test_team_key_handles_known_naming_differences():
     assert same_team("Ohio State Buckeyes", "Ohio St Buckeyes") == 2
 
 
+def _espn(gid, home, away, start="2027-01-02T17:00Z"):
+    return {"game_id": gid, "p4": True, "start_utc": start, "home": {"name": home}, "away": {"name": away}}
+
+
+def test_school_only_event_names_match_the_right_game():
+    """The feed dropped nicknames from event names by 2027-01-02, and no Power 4 game matched."""
+    games = [_espn("isu", "Iowa State Cyclones", "Arizona Wildcats"), _espn("iowa", "Iowa Hawkeyes", "Ohio State Buckeyes"),
+             _espn("ku", "Kansas Jayhawks", "West Virginia Mountaineers"), _espn("nc", "NC State Wolfpack", "Clemson Tigers"),
+             _espn("miss", "Ole Miss Rebels", "Georgia Bulldogs"), _espn("pitt", "Pittsburgh Panthers", "Miami Hurricanes"),
+             _espn("duke", "Duke Blue Devils", "California Golden Bears")]
+    find = lambda h, a: (find_game(h, a, "2027-01-02T17:00:00Z", games) or {}).get("game_id")      # noqa: E731
+    assert find("Iowa St.", "Arizona") == "isu" and find("Iowa", "Ohio St.") == "iowa" and find("Kansas", "West Virginia") == "ku"
+    assert find("NC St.", "Clemson") == "nc" and find("Mississippi", "Georgia") == "miss" and find("Pittsburgh", "Miami FL") == "pitt"
+    assert find("Cal", "Duke") == "duke"                                                     # either way round
+    assert find("Kansas City", "West Virginia") is None                                      # a stray listing seen in the feed
+    assert same_team("Iowa State Cyclones", "Iowa") == 0 and same_team("Miami (OH) RedHawks", "Miami") == 0
+    assert same_team("Texas A&M Aggies", "Texas") == 0 and same_team("Georgia Tech Yellow Jackets", "Georgia") == 0
+
+
+def test_run_fails_loudly_when_no_power4_game_matches_the_feed(tmp_path, monkeypatch):
+    monkeypatch.setattr(props, "_get", lambda url, params, timeout=25: (200, [odds_event("e1", "Zzz", "Yyy", "2026-11-05T00:30:00Z")], {}))
+    games = [_espn(str(i), f"Home {i} Team", f"Away {i} Side", "2026-11-05T00:30Z") for i in range(3)]
+    out = props.run(tmp_path, [("K", "k1")], games, date(2026, 11, 4), datetime(2026, 11, 4, 20, tzinfo=UTC))
+    assert out["status"] == "failed" and "none of 3" in out["errors"][0]
+
+
 def test_find_game_either_orientation_and_fallbacks():
     games = [{"game_id": "g1", "start_utc": "2026-11-05T00:30Z", "home": {"name": "Duke Blue Devils"},
               "away": {"name": "Kansas Jayhawks"}, "p4": True},
