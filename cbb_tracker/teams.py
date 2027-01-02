@@ -25,7 +25,16 @@ ALIASES = {
     "brigham young cougars": "byu cougars",
     "texas christian horned frogs": "tcu horned frogs",
     "southern methodist mustangs": "smu mustangs",
+    # School only, no nickname: how the feed has named events since the week of 2026-12-31.
+    "mississippi": "ole miss", "miami fl": "miami", "cal": "california", "southern california": "usc", "southern cal": "usc",
+    "louisiana state": "lsu", "central florida": "ucf", "pitt": "pittsburgh", "north carolina state": "nc state",
+    "n c state": "nc state", "brigham young": "byu", "texas christian": "tcu", "southern methodist": "smu",
+    "connecticut": "uconn", "liu": "long island university",
 }
+# Right after a school's name, these mean a different school ("Kansas" is not "Kansas City Roos"), not a nickname.
+OTHER_SCHOOL = {"state", "international", "baptist", "upstate", "corpus", "commerce", "tech", "southern", "northern", "eastern",
+                "western", "central", "christian", "atlantic", "gulf", "coast", "valley", "city", "wesleyan", "at", "poly", "a",
+                "oh", "miss", "monroe", "asheville", "greensboro", "wilmington", "marymount", "chicago", "maryland"}
 # Words that say nothing about which school it is.
 GENERIC = {"state", "university", "college", "north", "south", "east", "west", "northern", "southern",
            "eastern", "western", "central", "of", "the", "at", "tech", "a", "m", "am", "and"}
@@ -54,14 +63,20 @@ def _loose(a: str, b: str) -> bool:
     return bool((set(ta[:-1]) & set(tb[:-1])) - GENERIC)
 
 
+def _school(short: str, full: str) -> bool:
+    """`short` is `full` without its nickname: "iowa state" of "iowa state cyclones", but not "iowa"."""
+    a, b = short.split(), full.split()
+    return len(a) < len(b) <= len(a) + 2 and b[:len(a)] == a and b[len(a)] not in OTHER_SCHOOL
+
+
 def same_team(a: str, b: str) -> int:
-    """2 = same after normalizing, 1 = plausibly the same school, 0 = different."""
+    """2 = same after normalizing, 1 = plausibly the same school (or the school without its nickname), 0 = different."""
     ka, kb = team_key(a), team_key(b)
     if not ka or not kb:
         return 0
     if ka == kb:
         return 2
-    return 1 if _loose(ka, kb) else 0
+    return 1 if _loose(ka, kb) or _school(ka, kb) or _school(kb, ka) else 0
 
 
 def _lead(short: str, full: str) -> int:

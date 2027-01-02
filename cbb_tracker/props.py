@@ -128,6 +128,12 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
     p4_events, unmatched = classify(events, games, now, end)
     summary.update({"events": len(events), "p4_events": len(p4_events), "unmatched": unmatched[:30]})
 
+    # Plenty of Power 4 games coming up but none found in the feed means its team names changed again: fail loudly.
+    soon = [g for g in games if g.get("p4") and now < parse_iso(g["start_utc"]) <= now + timedelta(hours=12)]
+    no_match = bool(events) and not p4_events and len(soon) >= 3
+    if no_match:
+        summary["errors"].append(f"none of {len(soon)} upcoming Power 4 games matched the odds feed's team names")
+
     nba.save_events(data_dir, [ev for ev, _ in p4_events], now)
     migrate_columns(data_dir / "prop_captures.csv", CAPTURE_FIELDS)
     migrate_columns(data_dir / "pull_log.csv", PULL_FIELDS)
@@ -212,6 +218,6 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
         log.warning("cbb lines failed: %s", e)
         summary["lines"] = {"status": "failed", "error": f"{type(e).__name__}: {e}"[:300]}
     summary["credits"] = remaining
-    bad = any(p["status"] == "failed" for p in summary["pulled"]) or summary["lines"].get("status") == "failed"
+    bad = no_match or any(p["status"] == "failed" for p in summary["pulled"]) or summary["lines"].get("status") == "failed"
     summary["status"] = "failed" if bad else "ok"
     return summary
