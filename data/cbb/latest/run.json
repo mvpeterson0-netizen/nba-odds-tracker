@@ -1,5 +1,5 @@
 {
-  "finished_at": "2027-01-02T18:47:07+00:00",
+  "finished_at": "2027-01-02T19:01:17+00:00",
   "game_date": "2027-01-02",
   "repo": "mvpeterson0-netizen/nba-odds-tracker",
   "power4": [
@@ -23,17 +23,17 @@
     "projlog": "ok"
   },
   "boxscores": {
-    "new_games": 0,
-    "player_rows": 0,
+    "new_games": 1,
+    "player_rows": 32,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": [],
     "rosters_fetched": 0
   },
   "teamstats": {
-    "new_games": 0,
+    "new_games": 1,
     "unparsed": [],
-    "queued": 0,
+    "queued": 1,
     "errors": []
   },
   "torvik": {
@@ -44,7 +44,7 @@
     "teams": 25
   },
   "d1": {
-    "new_games": 0,
+    "new_games": 1,
     "queued": 0
   },
   "colors": {
@@ -54,15 +54,74 @@
   "props": {
     "keys": 1,
     "credits": {
-      "PROPLINE_API_KEY": 744
+      "PROPLINE_API_KEY": 738
     },
-    "pulled": [],
+    "pulled": [
+      {
+        "matchup": "Utah @ UCF",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Alabama @ Mississippi St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Stanford @ Louisville",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "SMU @ Virginia",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "UCLA @ Maryland",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "TCU @ Houston",
+        "type": "morning",
+        "status": "ok",
+        "rows": 12
+      },
+      {
+        "matchup": "Colorado @ Oklahoma St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Virginia Tech @ Wake Forest",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "Auburn @ Texas A&m",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      },
+      {
+        "matchup": "BYU @ Arizona St.",
+        "type": "morning",
+        "status": "empty",
+        "rows": 0
+      }
+    ],
     "errors": [],
-    "events": 219,
-    "p4_events": 24,
+    "events": 217,
+    "p4_events": 20,
     "unmatched": [
-      "Central Connecticut St. @ Chicago St.",
-      "Ball St. @ UMass",
       "New Orleans @ Northwestern St.",
       "Tennessee-Martin @ Lindenwood",
       "Southern University @ Texas Southern",
@@ -71,21 +130,18 @@
       "Nicholls St. @ East Texas A&M",
       "Youngstown St. @ IU Indy"
     ],
-    "due": 0,
+    "due": 10,
     "pregame_pulled": false,
     "lines": {
-      "status": "ok",
+      "status": "not_due",
       "morning_due": false,
-      "pregame_due": 1,
-      "pull_type": "pregame",
-      "rows": 8,
-      "credits_last": 1
+      "pregame_due": 0
     },
     "status": "ok"
   },
   "projlog": {
     "status": "ok",
-    "logged": 2,
+    "logged": 0,
     "torvik_asof": "2027-01-02",
     "unmatched": []
   }
