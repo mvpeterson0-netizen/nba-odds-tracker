@@ -55,6 +55,9 @@ jobs:
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      # Lets the data steps share one odds answer per sport (nba_tracker/bulk.py). Never committed.
+      DIME_BULK_CACHE: /tmp/dime-bulk-odds
     outputs:
       collect: ${{ steps.collect.outcome }}
       collect_cbb: ${{ steps.collect_cbb.outcome }}

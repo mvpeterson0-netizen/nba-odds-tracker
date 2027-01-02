@@ -26,7 +26,7 @@ def fake_get_factory(calls, odds_codes):
             return 200, EVENTS, {"x-daily-remaining": rem, "x-requests-last": "0"}
         code = odds_codes.pop(0)
         if code == 200:
-            return 200, EVENT_ODDS, {"x-daily-remaining": "396", "x-requests-last": "1"}
+            return 200, [EVENT_ODDS], {"x-daily-remaining": "396", "x-requests-last": "1"}
         return code, None, {}
     return fake_get
 
@@ -37,13 +37,13 @@ def test_pulls_only_due_game_with_richest_key(tmp_path, monkeypatch):
     s = props.run(tmp_path, [("ODDS_API_KEY", "k1"), ("ODDS_API_KEY_2", "k2")], NOW)
     assert s["status"] == "ok" and s["due"] == 1
     odds_calls = [c for c in calls if c[0].endswith("/odds")]
-    assert odds_calls == [(props.BASE + "/events/soon/odds", "k2")]   # k1 has no requests left
+    assert odds_calls == [(props.BASE + "/odds", "k2")]   # k1 has no requests left
     caps = next((tmp_path / "prop_captures").glob("*.csv")).read_text().splitlines()
     assert len(caps) == 3 and "Nikola Jokic" in caps[1] and ",150," in caps[1]  # 150 min before tip
     # Second run: already captured, nothing pulled.
     calls.clear()
     s2 = props.run(tmp_path, [("ODDS_API_KEY", "k1"), ("ODDS_API_KEY_2", "k2")], NOW)
-    assert s2["due"] == 0 and not [c for c in calls if "/events/" in c[0]]   
+    assert s2["due"] == 0 and not [c for c in calls if c[0].endswith("/odds")]
 
 
 def test_falls_back_to_next_key_on_429(tmp_path, monkeypatch):
@@ -100,7 +100,7 @@ def test_empty_logged_once(tmp_path, monkeypatch):
     def empty_get(url, params, timeout=25.0):
         if url.endswith("/events"):
             return 200, EVENTS, {"x-daily-remaining": "400"}
-        return 200, {**EVENT_ODDS, "bookmakers": []}, {"x-daily-remaining": "400", "x-requests-last": "0"}
+        return 200, [{**EVENT_ODDS, "bookmakers": []}], {"x-daily-remaining": "400", "x-requests-last": "0"}
     monkeypatch.setattr(props, "_get", empty_get)
     props.run(tmp_path, [("ODDS_API_KEY", "k")], NOW)
     props.run(tmp_path, [("ODDS_API_KEY", "k")], NOW)
@@ -131,7 +131,7 @@ def test_fanduel_links_requested_and_saved_latest_only(tmp_path, monkeypatch):
         if url.endswith("/markets"):
             return 200, {"bookmakers": []}, {"x-daily-remaining": "400", "x-requests-last": "1"}
         seen.append(params.get("includeBookIds"))
-        return 200, odds, {"x-daily-remaining": "396", "x-requests-last": "1"}
+        return 200, [odds], {"x-daily-remaining": "396", "x-requests-last": "1"}
     monkeypatch.setattr(props, "_get", fake_get)
     props.run(tmp_path, [("ODDS_API_KEY", "k")], NOW)
     assert seen == ["true"]

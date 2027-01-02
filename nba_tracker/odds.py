@@ -11,6 +11,7 @@ import logging
 import os
 from typing import Any
 
+from . import bulk
 from .http import get_json
 from .propline import BASE, normalize
 
@@ -38,6 +39,7 @@ def fetch_odds(key: str, *, markets: str = DEFAULT_MARKETS, links: bool = False)
     params = {"apiKey": key, "bookmakers": GAME_BOOKS, "markets": markets, "oddsFormat": "american"}
     if links:
         params["includeBookIds"] = "true"
+    bulk.count()
     data, headers = get_json(ODDS_URL, params)
     quota = {
         "requests_remaining": headers.get("x-daily-remaining"),

@@ -7,7 +7,7 @@ Add "pregame" to PROP_PULLS to also capture within ~70 minutes of tip.
 Game spreads and totals are separate (lines.py): 8 AM and about 1 hour before tip.
 
 Each run:
-  1. Free /events call with every key: upcoming games, and each key's remaining credits.
+  1. /events call with every key: upcoming games, and each key's remaining requests.
   2. Keeps only events that match a Power 4 game on ESPN's scoreboard (see teams.py). Events that match no ESPN
      game at all are listed in the run summary so a naming mismatch is visible instead of silent.
   3. One call per due game for the points market only (1 credit; an empty answer is free), DraftKings and FanDuel.
@@ -26,7 +26,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from nba_tracker import props as nba
+from nba_tracker import bulk, props as nba
 from nba_tracker.props import (BOOKS, CAPTURE_FIELDS, CENTRAL, MORNING_AT, PREGAME_WINDOW, PULL_FIELDS, _append_csv,
                                _credits, _days_left, _get, choose_key, done_pulls, iso, load_keys, migrate_columns,
                                parse_event_props, parse_iso, utcnow)
@@ -86,7 +86,7 @@ def plan(p4_events: list[tuple[dict, dict]], done: set, last_empty: dict[str, da
 def credits_ok(total: int | None, now: datetime, pull_type: str, cost: int = nba.COST) -> bool:
     """Whether college may make a request now: a cushion of today's requests is always left for the NBA's
     pre-game pulls. Unknown balance: go ahead."""
-    return total is None or total - cost >= nba.GUARD_RESERVE
+    return bulk.allowed(total) - cost >= nba.GUARD_RESERVE
 
 
 def _load_state(path: Path) -> dict[str, datetime]:
@@ -103,6 +103,8 @@ def _save_state(path: Path, empty: dict[str, datetime]) -> None:
 def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: date, now: datetime | None = None) -> dict:
     """One capture pass. `games` are every Division I game on ESPN's yesterday/today/tomorrow scoreboards."""
     now = now or utcnow()
+    from . import lines
+
     summary: dict[str, Any] = {"keys": len(keys), "credits": {}, "pulled": [], "errors": []}
     if not keys:
         summary["status"] = "no_key"
@@ -142,6 +144,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
     live_ids = {e.get("id") for e in events}
     last_empty = {k: v for k, v in _load_state(state_path).items() if k in live_ids}
     due = plan(p4_events, done, last_empty, now)
+    shared = lines.shared(_get)        # points, spreads and totals of every game in one request
     summary["due"], summary["pregame_pulled"] = len(due), False
     log_rows, cap_rows = [], []
 
@@ -168,9 +171,7 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
                 break
             tried.add(lab)
             captured = iso(utcnow())
-            code, body, h = _get(f"{BASE}/events/{ev['id']}/odds", {
-                "apiKey": dict(keys)[lab], "bookmakers": ",".join(BOOKS), "markets": ",".join(MARKETS),
-                "oddsFormat": "american", "includeBookIds": "true"})
+            code, body, h = shared.game(dict(keys)[lab], ev["id"], MARKETS)
             last, rem_after = _credits(h)
             if rem_after is not None:
                 remaining[lab] = rem_after
@@ -211,9 +212,8 @@ def run(data_dir: Path, keys: list[tuple[str, str]], games: list[dict], day: dat
     _append_csv(data_dir / "pull_log.csv", PULL_FIELDS, log_rows)
     _save_state(state_path, last_empty)
     # Game spreads and totals: one bulk call serves every due game. A failure here never stops the props above.
-    from . import lines
     try:
-        summary["lines"] = lines.run(data_dir, keys, p4_events, remaining, now)
+        summary["lines"] = lines.run(data_dir, keys, p4_events, remaining, now, shared)
     except Exception as e:
         log.warning("cbb lines failed: %s", e)
         summary["lines"] = {"status": "failed", "error": f"{type(e).__name__}: {e}"[:300]}
