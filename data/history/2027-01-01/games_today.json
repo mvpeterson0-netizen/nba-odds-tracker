@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T00:00:43+00:00",
+  "fetched_at": "2027-01-02T00:30:43+00:00",
   "source": "espn",
   "count": 6,
   "game_date": "2027-01-01",
@@ -8,11 +8,11 @@
       "game_id": "401910235",
       "start_utc": "2027-01-01T22:00Z",
       "short_name": "SA @ WSH",
-      "state": "in",
-      "status": "9:36 - 4th",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "period": 4,
-      "clock": "9:36",
+      "clock": "0.0",
       "venue": "Capital One Arena",
       "neutral_site": false,
       "broadcasts": [
@@ -24,27 +24,27 @@
         "team_id": "27",
         "abbr": "WSH",
         "name": "Washington Wizards",
-        "score": 78,
-        "winner": null,
-        "record": "12-22",
-        "home_record": "7-9",
+        "score": 101,
+        "winner": false,
+        "record": "12-23",
+        "home_record": "7-10",
         "away_record": "5-13",
         "leaders": {
           "points": {
             "player": "AJ Dybantsa",
-            "value": "22"
+            "value": "23"
           },
           "rebounds": {
             "player": "AJ Dybantsa",
-            "value": "5"
+            "value": "8"
           },
           "assists": {
             "player": "Trae Young",
-            "value": "7"
+            "value": "8"
           },
           "rating": {
             "player": "AJ Dybantsa",
-            "value": "22 PTS"
+            "value": "23 PTS, 8 REB"
           }
         }
       },
@@ -52,15 +52,15 @@
         "team_id": "24",
         "abbr": "SA",
         "name": "San Antonio Spurs",
-        "score": 109,
-        "winner": null,
-        "record": "30-6",
+        "score": 120,
+        "winner": true,
+        "record": "31-6",
         "home_record": "13-4",
-        "away_record": "17-2",
+        "away_record": "18-2",
         "leaders": {
           "points": {
             "player": "Victor Wembanyama",
-            "value": "22"
+            "value": "24"
           },
           "rebounds": {
             "player": "Victor Wembanyama",
@@ -72,7 +72,7 @@
           },
           "rating": {
             "player": "Dylan Harper",
-            "value": "21 PTS, 7 REB, 12 AST"
+            "value": "21 PTS, 9 REB, 12 AST"
           }
         }
       },
@@ -228,7 +228,7 @@
         "provider": "DraftKings",
         "details": "TOR -9.5",
         "spread": -9.5,
-        "over_under": 218.5
+        "over_under": 219.5
       }
     },
     {
@@ -307,7 +307,7 @@
         "provider": "DraftKings",
         "details": "PHI -11.5",
         "spread": 11.5,
-        "over_under": 230.5
+        "over_under": 229.5
       }
     },
     {
@@ -370,16 +370,16 @@
             "value": "10.3"
           },
           "reboundsPerGame": {
-            "player": "Daniel Gafford",
-            "value": "6.3"
+            "player": "Morez Johnson Jr.",
+            "value": "5.4"
           },
           "assistsPerGame": {
             "player": "Naji Marshall",
             "value": "2.8"
           },
           "rating": {
-            "player": "Daniel Gafford",
-            "value": "10.3 PPG, 6.3 RPG, 2.1 APG, 0.9 SPG, 1.5 BPG"
+            "player": "Zaccharie Risacher",
+            "value": "9.7 PPG, 4.3 RPG, 1.1 APG, 1.0 SPG, 0.8 BPG"
           }
         }
       },
@@ -387,7 +387,7 @@
         "provider": "DraftKings",
         "details": "HOU -13.5",
         "spread": -13.5,
-        "over_under": 219.5
+        "over_under": 218.5
       }
     },
     {
