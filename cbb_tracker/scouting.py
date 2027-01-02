@@ -11,7 +11,9 @@ Inputs
   data/cbb/torvik/*.csv                rating movement over the past week
   data/cbb/roster_moves.json           offseason transfers, entered once by hand
 
-"Points added" = points minus what an average Power 4 shooter scores on the same shots. Scoring only: no defense or passing.
+Text style (Michael, 2027-01-02): few words, every number labeled with its metric (PPG, eFG%), no "points a game", whole-number PPG.
+[[efg]] in a sentence marks a metric name: the site shows its short label and explains it when tapped.
+A player's night is measured against that player's own average going into the game.
 """
 
 from __future__ import annotations
@@ -34,18 +36,13 @@ MIN_G = 5                                    # fewer tracked games than this: no
 REG_MIN, REG_G = 20, 4                       # a "regular": 20+ minutes a game over 4+ games
 STRONG, WEAK = 12, 12                        # top or bottom 12 of the Power 4 (about 68 teams)
 
-# key: (label, higher is better (None = just style), phrase when high/good, phrase when low/bad)
-FACTORS = {
-    "efg": ("Shooting", True, "shoots it well", "struggles to shoot"),
-    "tov": ("Ball security", False, "takes care of the ball", "turns it over"),
-    "orb": ("Offensive rebounding", True, "crashes the offensive glass", "gets few second chances"),
-    "ftr": ("Getting to the line", True, "lives at the free-throw line", "rarely gets to the line"),
-    "d_efg": ("Shot defense", False, "makes opponents miss", "gives up good shots"),
-    "d_tov": ("Forcing turnovers", True, "forces turnovers", "doesn't force turnovers"),
-    "drb": ("Defensive rebounding", True, "cleans up the defensive glass", "gives up second chances"),
-    "d_ftr": ("Defending without fouling", False, "defends without fouling", "fouls a lot"),
-    "tpar": ("Three-point volume", None, "lives behind the three-point line", "rarely shoots threes"),
-}
+# key: higher is better? (None = just style). Labels and definitions for these live in site/metrics.js.
+FACTORS = {"efg": True, "tov": False, "orb": True, "ftr": True, "d_efg": False, "d_tov": True, "drb": True, "d_ftr": False,
+           "tpar": None, "ppg": True, "opp_ppg": False}
+TRAITS = ("efg", "tov", "orb", "ftr", "d_efg", "d_tov", "drb", "d_ftr")
+# What a winning edge is called, by the metric behind it
+EDGE = {"efg": "shooting", "d_efg": "shot defense", "tov": "ball security", "d_tov": "turnover pressure", "orb": "offensive rebounding", "drb": "defensive rebounding",
+        "ftr": "foul drawing", "d_ftr": "clean defense"}
 CLASH = [("efg", "d_efg"), ("orb", "drb"), ("tov", "d_tov"), ("ftr", "d_ftr")]
 
 
@@ -79,6 +76,10 @@ def ftm(t: dict) -> float:
     return t["pts"] - 2 * t["fgm"] - t["fg3m"]
 
 
+def whole(v: float) -> str:
+    return str(int(v + 0.5))
+
+
 def ordinal(n: int) -> str:
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
@@ -95,6 +96,8 @@ class Scout:
         self.frm = {a: p for a, p in (self.moves.get("players") or {}).items()}
         self._load_box(data_dir)
         self._load_ranks(data_dir)
+        self.yr = _json(data_dir / "years.json", {})
+        self._avg: dict = {}
 
     # ---------- loading ----------
     def _load_box(self, d: Path) -> None:
@@ -111,12 +114,6 @@ class Scout:
             for s in ("fgm", "fg3m", "fg3a", "reb", "ast", "stl", "blk", "tov"):
                 x[s] = _f((stats.get(k) or {}).get(s))
             self.box[r["game_id"]][r["athlete_id"]] = x
-        pts = tsa = 0.0
-        for g in self.box.values():
-            for x in g.values():
-                if x["played"] and x["fga"] is not None:
-                    pts, tsa = pts + x["pts"], tsa + x["fga"] + 0.44 * (x["fta"] or 0)
-        self.pps = pts / tsa if tsa else 1.0                              # average points per shooting attempt
         self.tg = {(r["game_id"], r["team"]): {k: _f(v) for k, v in r.items() if k not in ("game_id", "team")} for r in _read(d / "team_games.csv")}
         self.sched: dict[str, list[str]] = defaultdict(list)              # team -> finished games in order
         for gid, g in sorted(self.games.items(), key=lambda kv: str(kv[1].get("start"))):
@@ -140,9 +137,17 @@ class Scout:
             if not self.loc.get(ab) and t.get("tv_name"):
                 n = t["tv_name"]
                 self.loc[ab] = n[:-3] + "State" if n.endswith("St.") else n
+        poll = _json(d / "poll.json", {})
+        self.poll = poll.get("ranks") or [] if str(poll.get("date", "")) >= (date.fromisoformat(self.today) - timedelta(days=10)).isoformat() else []
+        if self.poll:                                                     # the full poll, when saved, beats the ranks seen on game listings
+            self.ap = {ab: None for ab in self.ap}
+            for x in self.poll:
+                self.ap[x["abbr"]], self.seen[x["abbr"]] = x["rank"], self.today
+                self.loc[x["abbr"]] = x.get("name") or self.loc.get(x["abbr"])
+                self.rec[x["abbr"]] = self.rec.get(x["abbr"]) or x.get("rec")
         self.p4 = [t for t in self.teams.values() if t.get("conf") in P4 and (t.get("season") or {}).get("g", 0) >= MIN_G]
         self.rk: dict[str, dict[str, int]] = defaultdict(dict)
-        for k, (_, hi, *_r) in FACTORS.items():
+        for k, hi in FACTORS.items():
             vals = [t for t in self.p4 if t["season"].get(k) is not None]
             for t in vals:
                 v = t["season"][k]
@@ -159,9 +164,16 @@ class Scout:
                     self.week[ab] = int(o["rank"] - t["tv"]["rank"])
         self.covered = [ab for ab, t in self.teams.items() if t.get("conf") in P4 or self.ap.get(ab)]
 
+    def short(self, ab: str) -> str:
+        """ISU for teams with a page; the school name for the rest, whose abbreviations are hard to place."""
+        return ab if ab in self.covered else self.name(ab)
+
     def fresh(self, ab: str) -> bool:
         """Is the poll rank current? Teams outside the Power 4 can go weeks between tracked games, and the poll changes weekly."""
         return self.seen.get(ab, "") >= (date.fromisoformat(self.today) - timedelta(days=7)).isoformat()
+
+    def by_time(self) -> list[tuple[str, dict]]:
+        return sorted(self.games.items(), key=lambda kv: (str(kv[1].get("start")), str(kv[1].get("home"))))
 
     def name(self, ab: str) -> str:
         return self.loc.get(ab) or ab
@@ -169,6 +181,11 @@ class Scout:
     # ---------- players ----------
     def roster(self, ab: str, before: str | None = None) -> dict[str, dict]:
         """Season averages per player over the team's finished games (only those tipping before `before`, if given)."""
+        if (ab, before) not in self._avg:
+            self._avg[ab, before] = self._roster(ab, before)
+        return self._avg[ab, before]
+
+    def _roster(self, ab: str, before: str | None) -> dict[str, dict]:
         gids = [g for g in self.sched.get(ab, []) if g in self.box and (before is None or str(self.games[g].get("start")) < before)]
         acc: dict[str, list[dict]] = defaultdict(list)
         for i, gid in enumerate(gids):
@@ -193,6 +210,8 @@ class Scout:
             f = self.frm.get(aid)
             if f and f["team"] == ab:
                 p["from"] = f["from"]
+            if self.yr.get(aid):
+                p["yr"] = self.yr[aid]
             out[aid] = p
         return out
 
@@ -203,7 +222,7 @@ class Scout:
         for p in ros.values():
             if not p["missed"] or p["min"] < REG_MIN or p["g"] < REG_G:
                 continue
-            a = {k: p[k] for k in ("id", "name", "pts", "min", "missed")}
+            a = {k: p[k] for k in ("id", "name", "pos", "yr", "pts", "min", "missed") if p.get(k) is not None}
             wo = gids[-p["missed"]:]
             w = sum(self.won(g, ab) for g in wo)
             a["rec"] = [w, len(wo) - w]
@@ -225,44 +244,41 @@ class Scout:
         return (g["hs"] > g["as"]) == (g["home"] == ab)
 
     # ---------- team profiles ----------
-    def traits(self, ab: str) -> tuple[list[str], list[str]]:
-        """What a team does well and badly, strongest first, as short phrases with the rank behind each."""
+    def stat(self, ab: str, k: str) -> dict | None:
+        """One team metric with its rank: national for Barttorvik's, Power 4 for box score metrics."""
         t = self.teams.get(ab) or {}
-        tv, rk, n = t.get("tv") or {}, self.rk.get(ab) or {}, len(self.p4)
-        good, bad = [], []
-        for k, what in (("adjoe_rk", "offense"), ("adjde_rk", "defense")):
-            if tv.get(k) and tv[k] <= 25:
-                good.append((tv[k] / 40, f"No. {tv[k]} {what} in the country"))
-            elif tv.get(k) and tv[k] >= 100 and t.get("conf") in P4:
-                bad.append((0.1, f"{ordinal(tv[k])}-ranked {what}"))
-        for k, (_, hi, up, dn) in FACTORS.items():
-            if hi is None or k not in rk:
-                continue
-            if rk[k] <= STRONG:
-                good.append((rk[k] / STRONG, f"{up} ({ordinal(rk[k])})"))
-            elif rk[k] > n - WEAK:
-                bad.append(((n - rk[k] + 1) / WEAK, f"{dn} ({ordinal(rk[k])})"))
-        return [x for _, x in sorted(good)], [x for _, x in sorted(bad)]
+        tv, s = t.get("tv") or {}, t.get("season") or {}
+        if k in ("adjoe", "adjde", "adjt"):
+            return {"m": k, "v": tv[k], "r": int(tv[k + "_rk"]), "of": self.nat} if tv.get(k) is not None and tv.get(k + "_rk") else None
+        return {"m": k, "v": s[k], "r": self.rk[ab][k], "of": len(self.p4)} if k in self.rk.get(ab, {}) else None
 
-    def pace(self, ab: str) -> str:
-        r = ((self.teams.get(ab) or {}).get("tv") or {}).get("adjt_rk")
-        if not r:
-            return ""
-        back = self.nat - r + 1
-        if r <= 40:
-            return f"plays fast ({ordinal(r)} in the country)"
-        if back <= 40:
-            return "plays slower than anyone in the country" if back == 1 else f"plays slow ({ordinal(back)}-slowest in the country)"
-        return ""
+    def traits(self, ab: str) -> tuple[list[dict], list[dict]]:
+        """What a team does well and badly, most extreme first."""
+        good, bad, p4 = [], [], (self.teams.get(ab) or {}).get("conf") in P4
+        for k in ("adjoe", "adjde"):
+            x = self.stat(ab, k)
+            if x and x["r"] <= 25:
+                good.append((x["r"] / 40, x))
+            elif x and x["r"] >= 100 and p4:
+                bad.append((0.1, x))
+        for k in TRAITS:
+            x = self.stat(ab, k)
+            if x and x["r"] <= STRONG:
+                good.append((x["r"] / STRONG, x))
+            elif x and x["r"] > x["of"] - WEAK:
+                bad.append(((x["of"] - x["r"] + 1) / WEAK, x))
+        key = lambda y: y[0]                                              # noqa: E731
+        return [x for _, x in sorted(good, key=key)], [x for _, x in sorted(bad, key=key)]
 
-    def identity(self, ab: str) -> str:
-        """One line on who a team is: its two best traits, its tempo if unusual, and its worst one."""
+    def identity(self, ab: str) -> list[dict]:
+        """Who a team is in up to four metrics: its two best, its tempo if unusual, and its worst. g: 1 good, -1 bad, 0 style."""
         good, bad = self.traits(ab)
-        bits = [x for x in (*good[:2], self.pace(ab)) if x]
-        s = ", ".join(bits)
-        if bad:
-            s = f"{s}. Weak spot: {bad[0]}" if s else f"Weak spot: {bad[0]}"
-        return s[:1].upper() + s[1:] + "." if s else "Middle of the pack in most areas so far."
+        t = self.stat(ab, "adjt")
+        out = [{**x, "g": 1} for x in good[:2]]
+        if t and (t["r"] <= 40 or t["r"] > t["of"] - 40):
+            out.append({**t, "g": 0})
+        out += [{**x, "g": -1} for x in bad[:1]]
+        return out or [{**x, "g": 0} for k in ("adjoe", "adjde") if (x := self.stat(ab, k))]
 
     def profile(self, ab: str) -> dict:
         t, gids = self.teams[ab], self.sched.get(ab, [])
@@ -282,9 +298,9 @@ class Scout:
                     if not g.get("final") and ab in (g.get("home"), g.get("away")) and str(g.get("date")) >= self.today), None)
         p = {"abbr": ab, "name": self.name(ab), "conf": t.get("conf"), "ap": self.ap.get(ab) if self.fresh(ab) else None, "was": None if self.fresh(ab) else self.ap.get(ab), "rec": self.rec.get(ab) or (f"{w}-{len(gids) - w}" if p4 else None), "part": None if p4 else len(gids),
              "crec": f"{sum(self.won(g, ab) for g in cw)}-{sum(not self.won(g, ab) for g in cw)}" if cw else None,
-             "tv": {k: (t.get("tv") or {}).get(k) for k in ("rank", "adjoe_rk", "adjde_rk", "adjt_rk")}, "week": self.week.get(ab),
-             "id": self.identity(ab), "good": good[:5], "bad": bad[:4], "pace": self.pace(ab),
-             "style": [{"k": k, "l": FACTORS[k][0], "v": t["season"][k], "r": self.rk[ab][k]} for k in FACTORS if k in self.rk.get(ab, {})],
+             "tv": {k: (t.get("tv") or {}).get(k) for k in ("rank", "barthag")}, "core": [x for k in ("adjoe", "adjde", "adjt") if (x := self.stat(ab, k))], "week": self.week.get(ab),
+             "id": self.identity(ab), "good": good[:5], "bad": bad[:4],
+             "style": [x for k in ("ppg", "opp_ppg", *TRAITS, "tpar", "adjt") if (x := self.stat(ab, k))],
              "starters": order(last), "bench": bench, "out": out, "recent": gids[-5:][::-1], "next": nxt, "edge": self.wins_out(ab), "ats": t.get("ats"), "ou": t.get("ou")}
         left = []
         for x in (self.moves.get("left") or {}).get(ab, []):
@@ -309,13 +325,33 @@ class Scout:
         return round(sum(xs) / len(xs), 1) if xs else None
 
     # ---------- last night ----------
-    def added(self, x: dict) -> float | None:
-        return None if x["fga"] is None else round(x["pts"] - self.pps * (x["fga"] + 0.44 * (x["fta"] or 0)), 1)
-
-    def line(self, x: dict) -> dict:
-        p = {k: x[k] for k in ("id", "name", "team", "min", "pts", "fga", "fta", "reb", "ast") if x.get(k) is not None}
-        p["add"] = self.added(x)
+    def line(self, x: dict, gid: str) -> dict:
+        """A player's night, next to that player's average going into the game (None before a third game)."""
+        p = {k: x[k] for k in ("id", "name", "team", "pos", "min", "pts", "fgm", "fga", "reb", "ast") if x.get(k) is not None}
+        was = self.roster(x["team"], str(self.games[gid].get("start"))).get(x["id"])
+        if was and was["g"] >= 3:
+            p["avg"], p["mavg"] = was["pts"], was["min"]
+        f = self.frm.get(x["id"])
+        if f and f["team"] == x["team"]:
+            p["from"] = f["from"]
+        if self.yr.get(x["id"]):
+            p["yr"] = self.yr[x["id"]]
         return p
+
+    @staticmethod
+    def impact(p: dict) -> float:
+        """Order for Difference Makers: points, plus points above the player's own average."""
+        return p["pts"] + (p["pts"] - p["avg"] if "avg" in p else 0)
+
+    def usual(self, ab: str, f) -> float | None:
+        """A team's season average of f(own box score, opponent's box score)."""
+        xs = []
+        for gid in self.sched.get(ab, []):
+            g = self.games[gid]
+            a, b = self.tg.get((gid, ab)), self.tg.get((gid, g["away"] if g["home"] == ab else g["home"]))
+            if a and b and a["fga"] and b["fga"]:
+                xs.append(f(a, b))
+        return sum(xs) / len(xs) if len(xs) >= MIN_G else None
 
     def edges(self, gid: str) -> tuple[str, str, dict, dict, dict] | None:
         """Winner, loser, their box scores, and the winner's edge in each area: points for shooting and free throws, extra possessions for the rest."""
@@ -329,37 +365,60 @@ class Scout:
                                  "orb": a["oreb"] - b["oreb"], "ftr": ftm(a) - ftm(b)}
 
     def why(self, gid: str) -> dict | None:
-        """The biggest edge in the box score, and whether it fits what the winner (or loser) usually does."""
+        """What decided a game: t is the difference maker, more is up to three other notable things.
+
+        The difference maker is the winner's biggest edge. If the winner is strong there all season, its rank is shown (a strength that
+        held up); either way the season average sits beside it, so an unusually good night stands out."""
         e = self.edges(gid)
         if not e:
             return None
         win, lose, a, b, edges = e
-        k = max(edges, key=lambda x: edges[x])
+        W, L = self.short(win), self.short(lose)
+        fg = lambda t: 100 * t["fgm"] / t["fga"]                          # noqa: E731
+        order = sorted(edges, key=lambda x: -edges[x])
+        k = order[0]
+        # Was it the winner's offense or its defense? Its season strength decides, then the bigger gap from its own average.
+        own, other = {"efg": ("efg", "d_efg"), "d_tov": ("tov", "d_tov"), "orb": ("orb", "drb"), "ftr": ("ftr", "d_ftr")}[k]
+        # metric: (number from own and opponent's box score, higher is better?, tonight's number in words, the season average in words)
+        FACT = {"efg": (lambda x, y: fg(x), 1, f"{W} shot {{}}% FG", "{}% season average"), "d_efg": (lambda x, y: fg(y), -1, f"{L} shot {{}}% FG", f"{W} allows {{}}%"),
+                "tov": (lambda x, y: x["tov"], -1, f"{{}} TO to {L}'s {_n(b['tov'])}", "{} season average"), "d_tov": (lambda x, y: y["tov"], 1, "{} TO forced", "{} season average"),
+                "orb": (lambda x, y: x["oreb"], 1, f"{{}} OREB to {L}'s {_n(b['oreb'])}", "{} season average"), "drb": (lambda x, y: y["oreb"], -1, f"{L} held to {{}} OREB", f"{W} allows {{}}"),
+                "ftr": (lambda x, y: ftm(x), 1, f"{{}} FTM to {L}'s {_n(ftm(b))}", "{} season average"), "d_ftr": (lambda x, y: ftm(y), -1, f"{L} held to {{}} FTM", f"{W} allows {{}}")}
+        rw = self.rk.get(win) or {}
+
+        def gap(m):                                                       # how far above its own average the winner was, as a share of it
+            f, sign, *_ = FACT[m]
+            u = self.usual(win, f)
+            return sign * (f(a, b) - u) / u if u else 0.0
+        strong = [m for m in (own, other) if rw.get(m, 99) <= STRONG and gap(m) > -0.1]
+        m = max(strong or (own, other), key=gap)
+        compare = {"efg": f"{fg(a):.0f}% FG v {fg(b):.0f}%", "d_tov": f"{_n(a['tov'])} TO v {_n(b['tov'])}",
+                   "orb": f"{_n(a['oreb'])} OREB v {_n(b['oreb'])}", "ftr": f"{_n(ftm(a))} FTM v {_n(ftm(b))}"}
         if edges[k] < 2:
-            return {"k": None, "t": "No single edge stood out in the box score."}
-        W, pct = self.name(win), lambda t: round(100 * t["fgm"] / t["fga"])    # noqa: E731
-        if k == "efg":
-            threes = 3 * (a["fg3m"] - b["fg3m"])
-            t = (f"{W} made {_n(a['fg3m'])} threes to {_n(b['fg3m'])}." if threes >= 12 and threes >= edges[k] * 0.6
-                 else f"{W} shot {pct(a)}% to {pct(b)}%." if pct(a) - pct(b) >= 4 or (pct(a) > pct(b) and threes <= 0) else f"{W} got more out of its shots, with {_n(a['fg3m'])} threes to {_n(b['fg3m'])}.")
-        elif k == "d_tov":
-            t = f"{W} committed {_n(a['tov'])} turnovers to {_n(b['tov'])}."
-        elif k == "orb":
-            t = f"{W} grabbed {_n(a['oreb'])} offensive rebounds to {_n(b['oreb'])}."
+            t = "No stat separated them."
         else:
-            t = f"{W} made {_n(ftm(a))} free throws to {_n(ftm(b))}."
-        # Did a season strength win out, or did one give way?
-        rw, rl, n = self.rk.get(win) or {}, self.rk.get(lose) or {}, len(self.p4)
-        mine = {"efg": ("efg", "d_efg"), "d_tov": ("d_tov", "tov"), "orb": ("orb", "drb"), "ftr": ("ftr", "d_ftr")}[k]
-        opp = {"efg": "d_efg", "d_tov": "tov", "orb": "drb", "ftr": "d_ftr"}[k]
-        fit = next((m for m in mine if rw.get(m, 99) <= STRONG), None)
-        if rl.get(opp, 99) <= STRONG and lose in self.rk:
-            t += f" {self.name(lose)} is usually {ordinal(rl[opp])} in the Power 4 in {FACTORS[opp][0].lower()}."
-        elif fit:
-            t += f" That's a season strength: {ordinal(rw[fit])} in the Power 4 in {FACTORS[fit][0].lower()}."
-        elif rw.get(mine[0], 0) > n - WEAK:
-            t += f" That's not its norm: {ordinal(rw[mine[0]])} in the Power 4 in {FACTORS[mine[0]][0].lower()}."
-        return {"k": k, "t": t}
+            f, _, now, avg = FACT[m]
+            u = self.usual(win, f)
+            rank = f" (#{rw[m]} P4 [[{m}]])" if rw.get(m, 99) <= STRONG else ""
+            lead = f"{W}'s {EDGE[m]}{rank} was the difference maker." if rank or gap(m) >= 0.05 else f"{W}'s biggest edge was {EDGE[m]}."
+            t = f"{lead} {now.format(whole(f(a, b)))}"
+            if m == "efg" and a["fg3m"] - b["fg3m"] >= 4:
+                t += f" with {_n(a['fg3m'])} 3PM to {_n(b['fg3m'])}"
+            t += f" ({avg.format(whole(u))})." if u is not None else "."
+        more = []
+        if edges[order[1]] >= 5:
+            more.append(f"Also: {compare[order[1]]}.")
+        ps = [self.line(x, gid) for x in self.box.get(gid, {}).values() if x["played"]]
+        hot = max((p for p in ps if p["team"] == win and "avg" in p), key=lambda p: p["pts"] - p["avg"], default=None)
+        if hot and hot["pts"] - hot["avg"] >= 8:
+            more.append(f"{hot['name']}: {_n(hot['pts'])} PTS, {whole(hot['avg'])} PPG before.")
+        dd = max((p for p in ps if p["team"] == win and p["pts"] >= 10 and max(p.get("reb", 0), p.get("ast", 0)) >= 10 and p is not hot), key=lambda p: p["pts"], default=None)
+        if dd:
+            more.append(f"{dd['name']}: {_n(dd['pts'])} PTS, " + (f"{_n(dd['reb'])} REB." if dd.get("reb", 0) >= 10 else f"{_n(dd['ast'])} AST."))
+        up = max((p for p in ps if p["team"] == win and "mavg" in p and p is not hot), key=lambda p: p["min"] - p["mavg"], default=None)
+        if up and up["min"] - up["mavg"] >= 10 and up["pts"] >= 8:
+            more.append(f"{up['name']}: {_n(up['min'])} MIN, up from {whole(up['mavg'])}, and {_n(up['pts'])} PTS.")
+        return {"k": k, "t": t, "more": more[:3]}
 
     def recap(self, gid: str) -> dict:
         g, m = self.games[gid], self.lines.get(gid) or {}
@@ -375,13 +434,11 @@ class Scout:
             flags.append("Overtime")
         elif margin <= 4:
             flags.append("Close")
-        pl = sorted((x for x in self.box.get(gid, {}).values() if x["played"]), key=lambda x: -(x["pts"] + (self.added(x) or 0)))
-        best = lambda ab, n: [self.line(x) for x in pl if x["team"] == ab][:n]            # noqa: E731
+        pl = sorted((self.line(x, gid) for x in self.box.get(gid, {}).values() if x["played"]), key=self.impact, reverse=True)
+        best = lambda ab, n: [p for p in pl if p["team"] == ab][:n]                       # noqa: E731
         r = {"gid": gid, "win": win, "lose": lose, "flags": flags, "why": self.why(gid), "top": {win: best(win, 3), lose: best(lose, 2)}}
         if dog is not None and dog >= 1:
             r["dog"] = dog
-        # Ranks as of the game: weight for ordering
-        r["w"] = round((26 - (wr or 26)) + (26 - (lr or 26)) + 14 * ("Upset" in flags) + 6 * (margin <= 4) + 4 * bool(g.get("hc") and g.get("hc") == g.get("ac")), 1)
         return r
 
     def availability(self, gids: list[str]) -> list[dict]:
@@ -399,28 +456,25 @@ class Scout:
                     played = (here.get(p["id"]) or {}).get("played")
                     if p["min"] >= REG_MIN and p["g"] >= REG_G and p["pts"] >= 8:
                         if not played and p["missed"] == 0:
-                            out.append({"t": "out", "id": p["id"], "name": p["name"], "team": ab, "pts": p["pts"], "gid": gid, "won": self.won(gid, ab)})
+                            out.append({"t": "out", "id": p["id"], "name": p["name"], "pos": p["pos"], "team": ab, "pts": p["pts"], "gid": gid, "won": self.won(gid, ab)})
                         elif played and p["missed"] >= 2:
-                            out.append({"t": "back", "id": p["id"], "name": p["name"], "team": ab, "pts": p["pts"], "n": p["missed"], "had": here[p["id"]]["pts"], "gid": gid})
+                            out.append({"t": "back", "id": p["id"], "name": p["name"], "pos": p["pos"], "team": ab, "pts": p["pts"], "n": p["missed"], "had": here[p["id"]]["pts"], "gid": gid})
                 # A starter-level debut once the season is well under way (5+ games in): someone back from a preseason injury.
                 n = sum(1 for x in self.sched[ab] if str(self.games[x].get("start")) < str(g.get("start")))
                 for x in here.values():
                     if x["team"] == ab and x["played"] and x["id"] not in before and n >= 5 and self.conf.get(ab) in P4 and x["min"] >= REG_MIN:
-                        out.append({"t": "debut", "id": x["id"], "name": x["name"], "team": ab, "had": x["pts"], "n": n, "gid": gid})
+                        out.append({"t": "debut", "id": x["id"], "name": x["name"], "pos": x["pos"], "team": ab, "had": x["pts"], "n": n, "gid": gid})
         return sorted(out, key=lambda a: (a["team"] not in MINE, -(a.get("pts") or a.get("had") or 0)))
 
     def night(self, day: str) -> dict:
-        gids = [gid for gid, g in self.games.items() if g.get("date") == day and g.get("final") and g.get("hs") is not None and g.get("as") is not None
+        gids = [gid for gid, g in self.by_time() if g.get("date") == day and g.get("final") and g.get("hs") is not None and g.get("as") is not None
                 and (g.get("home") in self.covered or g.get("away") in self.covered)]
-        recs = sorted((self.recap(g) for g in gids), key=lambda r: -r["w"])
-        lines = [x for gid in gids for x in self.box.get(gid, {}).values() if x["played"] and x["team"] in self.covered and self.added(x) is not None]
+        recs = [self.recap(g) for g in gids]
+        lines = [(self.line(x, gid), gid) for gid in gids for x in self.box.get(gid, {}).values() if x["played"] and x["team"] in self.covered]
         stars = []
-        for x in sorted(lines, key=lambda x: -(x["pts"] + self.added(x)))[:8]:
-            gid = next(g for g in gids if self.box[g].get(x["id"]) is x)
+        for p, gid in sorted(lines, key=lambda y: -self.impact(y[0]))[:8]:
             g = self.games[gid]
-            p = self.roster(x["team"]).get(x["id"], {})
-            stars.append({**self.line(x), "gid": gid, "opp": g["away"] if g["home"] == x["team"] else g["home"], "won": self.won(gid, x["team"]),
-                          "avg": p.get("pts"), "g": p.get("g"), "pos": p.get("pos"), "from": p.get("from")})
+            stars.append({**p, "gid": gid, "opp": g["away"] if g["home"] == p["team"] else g["home"], "won": self.won(gid, p["team"])})
         ex = []                                                         # players who left one of Michael's teams
         for ab in MINE:
             for aid, f in self.frm.items():
@@ -429,39 +483,31 @@ class Scout:
                 for gid in gids:
                     x = self.box.get(gid, {}).get(aid)
                     if x and x["played"]:
-                        ex.append({**self.line(x), "ex": ab, "gid": gid, "avg": self.roster_by_id(aid)})
+                        ex.append({**self.line(x, gid), "ex": ab, "gid": gid})
         return {"date": day, "games": recs, "stars": stars, "avail": self.availability(gids), "ex": ex}
 
     # ---------- look ahead ----------
-    def clashes(self, a: str, h: str) -> list[str]:
-        """Up to two lines on where the styles meet: strength on strength first, then the widest mismatch, then tempo."""
-        th = (self.teams.get(h) or {}).get("tv") or {}
-        ta = (self.teams.get(a) or {}).get("tv") or {}
+    def clashes(self, a: str, h: str) -> list[dict]:
+        """Up to two places the styles meet, as pairs of metrics: strength on strength first, then the widest mismatch, then tempo."""
         out, n = [], len(self.p4)
-        for o, d, x, y in ((a, h, ta, th), (h, a, th, ta)):
-            if x.get("adjoe_rk") and y.get("adjde_rk") and x["adjoe_rk"] <= 25 and y["adjde_rk"] <= 25:
-                out.append((x["adjoe_rk"] + y["adjde_rk"], f"{self.name(o)}'s No. {x['adjoe_rk']} offense meets {self.name(d)}'s No. {y['adjde_rk']} defense."))
         for o, d in ((a, h), (h, a)):
-            ro, rd = self.rk.get(o) or {}, self.rk.get(d) or {}
+            x, y = self.stat(o, "adjoe"), self.stat(d, "adjde")
+            if x and y and x["r"] <= 25 and y["r"] <= 25:
+                out.append((x["r"] + y["r"], "Strength v strength", o, x, d, y))
             for k, dk in CLASH:
-                if k not in ro or dk not in rd:
+                x, y = self.stat(o, k), self.stat(d, dk)
+                if not x or not y:
                     continue
-                if ro[k] <= STRONG and rd[dk] <= STRONG:
-                    out.append((20 + ro[k] + rd[dk], f"{self.name(o)} {FACTORS[k][2]} ({ordinal(ro[k])}), and {self.name(d)} {FACTORS[dk][2]} ({ordinal(rd[dk])})."))
-                elif ro[k] <= STRONG and rd[dk] > n - 20:
-                    out.append((40 + ro[k] + n - rd[dk], f"Edge {self.name(o)}: it {FACTORS[k][2]} ({ordinal(ro[k])}), and {self.name(d)} {FACTORS[dk][3]} ({ordinal(rd[dk])})."))
-                elif rd[dk] <= STRONG and ro[k] > n - 20:
-                    out.append((40 + rd[dk] + n - ro[k], f"Edge {self.name(d)}: it {FACTORS[dk][2]} ({ordinal(rd[dk])}), and {self.name(o)} {FACTORS[k][3]} ({ordinal(ro[k])})."))
-        if ta.get("adjt_rk") and th.get("adjt_rk") and abs(ta["adjt_rk"] - th["adjt_rk"]) >= 200:
-            f, s = (a, h) if ta["adjt_rk"] < th["adjt_rk"] else (h, a)
-            rf, rs = sorted((ta["adjt_rk"], th["adjt_rk"]))
-            out.append((35, f"Tempo fight: {self.name(f)} is {ordinal(rf)} in the country in pace, and {self.name(s)} is {ordinal(rs)}."))
-        seen, best = set(), []
-        for _, t in sorted(out):
-            if t not in seen and len(best) < 2:
-                seen.add(t)
-                best.append(t)
-        return best
+                if x["r"] <= STRONG and y["r"] <= STRONG:
+                    out.append((20 + x["r"] + y["r"], "Strength v strength", o, x, d, y))
+                elif x["r"] <= STRONG and y["r"] > n - 20:
+                    out.append((40 + x["r"] + n - y["r"], f"Edge {o}", o, x, d, y))
+                elif y["r"] <= STRONG and x["r"] > n - 20:
+                    out.append((40 + y["r"] + n - x["r"], f"Edge {d}", d, y, o, x))
+        x, y = self.stat(a, "adjt"), self.stat(h, "adjt")
+        if x and y and abs(x["r"] - y["r"]) >= 200:
+            out.append((35, "Tempo gap", *((a, x, h, y) if x["r"] < y["r"] else (h, y, a, x))))
+        return [{"t": t, "a": {"ab": p, **u}, "b": {"ab": q, **v}} for _, t, p, u, q, v in sorted(out, key=lambda z: z[0])[:2]]
 
     def preview(self, gid: str) -> dict:
         g = self.games[gid]
@@ -469,18 +515,14 @@ class Scout:
         watch, out = {}, {}
         for ab in (a, h):
             ros = sorted((p for p in self.roster(ab).values() if p["missed"] == 0 and p["g"] >= 3), key=lambda p: -p["pts"])
-            watch[ab] = [{k: p[k] for k in ("id", "name", "pos", "pts", "reb", "ast", "from") if p.get(k) is not None} for p in ros[:3]]
+            watch[ab] = [{k: p[k] for k in ("id", "name", "pos", "yr", "pts", "reb", "ast", "from") if p.get(k) is not None} for p in ros[:3]]
             out[ab] = self.absences(ab) if ab in self.covered else []
-        sp = (self.lines.get(gid) or {}).get("sp")
-        sp = sp if sp is not None else (g.get("early") or {}).get("sp")
-        ra, rh = g.get("ar") or 26, g.get("hr") or 26
-        w = (26 - ra) + (26 - rh) + (8 if g.get("hc") and g.get("hc") == g.get("ac") else 0) + (6 if sp is not None and abs(sp) <= 4.5 else 0)
-        return {"gid": gid, "clash": self.clashes(a, h), "watch": watch, "out": out, "id": {ab: self.identity(ab) for ab in (a, h) if ab in self.covered}, "w": w}
+        return {"gid": gid, "clash": self.clashes(a, h), "watch": watch, "out": out, "id": {ab: self.identity(ab) for ab in (a, h) if ab in self.covered}}
 
     def ahead(self, day: str) -> dict | None:
-        gids = [gid for gid, g in self.games.items() if g.get("date") == day and not g.get("final") and g.get("home")
+        gids = [gid for gid, g in self.by_time() if g.get("date") == day and not g.get("final") and g.get("home")
                 and (g["home"] in self.covered or g["away"] in self.covered)]
-        return {"date": day, "games": sorted((self.preview(g) for g in gids), key=lambda r: -r["w"])} if gids else None
+        return {"date": day, "games": [self.preview(g) for g in gids]} if gids else None
 
     def meet(self) -> list[str]:
         """Two teams a day to get to know, in a fixed shuffled order, so every Big Ten, Big 12 and ranked team comes round."""
@@ -503,7 +545,7 @@ class Scout:
         why = {g: w for t in teams.values() for g in t["recent"] if (w := self.why(g))}
         return {
             "games": {g: {k: self.games[g][k] for k in keep if self.games[g].get(k) is not None} for g in sorted(used)},
-            "names": {ab: self.name(ab) for ab in sorted(ids)}, "why": {g: w["t"] for g, w in why.items()}, "pps": round(self.pps, 3),
+            "names": {ab: self.name(ab) for ab in sorted(ids)}, "why": why, "poll": self.poll,
             "generated_utc": self.now.isoformat(timespec="seconds"), "mine": MINE, "p4n": len(self.p4), "nat": self.nat,
             "nights": nights, "ahead": ahead, "meet": self.meet(),
             "up": moved([x for x in mv if x[0] > 0][:4]), "down": moved([x for x in reversed(mv) if x[0] < 0][:4]),
